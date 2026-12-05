@@ -1,0 +1,7 @@
+id: orbit_kits_arenapvp
+title: <dark_purple>Kits ARENAPVP
+rows: 6
+columns: 9
+scope: global
+appearance:
+  style: VANILLA

@@ -1,0 +1,7 @@
+id: smp_orbit_bounty_confirm
+title: <dark_purple>Confirmar recompensa
+rows: 3
+columns: 9
+scope: global
+appearance:
+  style: VANILLA

@@ -1,0 +1,89 @@
+id: smp_orbit_crates_admin_supernova
+title: '<dark_purple>Caixa: supernova'
+rows: 3
+columns: 9
+scope: smp
+appearance:
+  style: VANILLA
+items:
+  '11':
+    material: BLAZE_POWDER
+    amount: 1
+    name: <gradient:#ff6b35:#ffd166><bold>Caixa Supernova</bold></gradient>
+    lore:
+    - '<gray>ID: <white>supernova'
+    - '<gray>Coleção: <white>orbit:permanent/supernova'
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+  '13':
+    material: COMPARATOR
+    amount: 1
+    name: '<yellow>Status: ACTIVE'
+    lore:
+    - <gray>Clique para alternar entre RASCUNHO e ATIVA.
+    - <gray>Ativar exige ao menos um prêmio válido.
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.crates.admin.status|supernova
+  '15':
+    material: WRITABLE_BOOK
+    amount: 1
+    name: <aqua>Clonar definição
+    lore:
+    - <gray>Cria cópia independente em rascunho.
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.crates.admin.clone|supernova
+  '22':
+    material: BARRIER
+    amount: 1
+    name: <red>Arquivar
+    lore:
+    - <gray>Remove caixa da abertura pública.
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.crates.admin.archive|supernova
+  '24':
+    material: PAPER
+    amount: 1
+    name: <aqua>Exportar definição
+    lore:
+    - <gray>Salva uma cópia YAML em exports/.
+    - <gray>Arquivo existente não será sobrescrito.
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.crates.admin.export|supernova
+  '26':
+    material: ARROW
+    amount: 1
+    name: <yellow>Voltar
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: PLAYER_COMMAND
+        value: caixas admin

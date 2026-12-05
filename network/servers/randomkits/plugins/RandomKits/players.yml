@@ -1,0 +1,20 @@
+players:
+  b8e2aac4-fe6a-41a1-9a0c-028c3b374e3b:
+    kill-streak: 0
+    level-xp: 0
+    level-active-seconds: 0
+    active-kit-items:
+    - STONE_SWORD
+    - IRON_AXE
+    - SPRUCE_PLANKS
+    - GOLDEN_APPLE
+    - PRISMARINE_CRYSTALS
+    - COOKED_BEEF
+    - STONE_SWORD
+    - IRON_BOOTS
+    - DIAMOND_LEGGINGS
+    - GOLDEN_CHESTPLATE
+    - DIAMOND_HELMET
+    - SHIELD
+    active-kit-power: mordida-do-inverno
+    last-combat: 1796095589150

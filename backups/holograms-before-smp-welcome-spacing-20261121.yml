@@ -1,0 +1,483 @@
+version: 2 # DO NOT CHANGE
+holograms:
+  orbit_spawn_logo:
+    type: TEXT
+    location:
+      world: lobby_the_end
+      x: -158.00390625
+      y: 169.4628448486328
+      z: -123.01673889160156
+      yaw: 0.0
+      pitch: 0.0
+    visibility_distance: -1
+    visibility: ALL
+    persistent: true
+    scale_x: 1.0
+    scale_y: 1.0
+    scale_z: 1.0
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    text:
+    - <#B273FF></#B273FF>
+    text_shadow: true
+    see_through: false
+    text_alignment: center
+    update_text_interval: -1
+    background: '#0'
+    billboard: fixed
+  orbit_spawn:
+    type: TEXT
+    location:
+      world: lobby_the_end
+      x: -158.00390625
+      y: 167.22503662109375
+      z: -123.01673889160156
+      yaw: 0.0
+      pitch: 0.0
+    visibility_distance: -1
+    visibility: ALL
+    persistent: true
+    scale_x: 1.0
+    scale_y: 1.0
+    scale_z: 1.0
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    text:
+    - <#B273FF><bold>Bem-vindo à Rede Orbit!</bold></#B273FF>
+    - Sua próxima aventura começa aqui.
+    - <#B273FF>✦ ───────────── ✦</#B273FF>
+    - <#B273FF><bold>PRECISA DE AJUDA?</bold></#B273FF>
+    - Nossa equipe está por perto para ajudar.
+    - Use a bussola para abrir o seletor de modos.
+    - <aqua><bold>Tenha um ótimo jogo!</bold></aqua>
+    text_shadow: true
+    see_through: false
+    text_alignment: center
+    update_text_interval: -1
+    background: '#0'
+    billboard: fixed
+  orbit_spawn_south:
+    type: TEXT
+    location:
+      world: lobby_the_end
+      x: -158.00390625
+      y: 167.22503662109375
+      z: -114.94776916503906
+      yaw: 180.0
+      pitch: 0.0
+    visibility_distance: -1
+    visibility: ALL
+    persistent: true
+    scale_x: 1.0
+    scale_y: 1.0
+    scale_z: 1.0
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    text:
+    - <#B273FF><bold>Bem-vindo à Rede Orbit!</bold></#B273FF>
+    - Sua próxima aventura começa aqui.
+    - <#B273FF>✦ ───────────── ✦</#B273FF>
+    - <#B273FF><bold>PRECISA DE AJUDA?</bold></#B273FF>
+    - Nossa equipe está por perto para ajudar.
+    - Use a bussola para abrir o seletor de modos.
+    - <aqua><bold>Tenha um ótimo jogo!</bold></aqua>
+    text_shadow: true
+    see_through: false
+    text_alignment: center
+    update_text_interval: -1
+    background: '#0'
+    billboard: fixed
+  orbit_spawn_logo_south:
+    type: TEXT
+    location:
+      world: lobby_the_end
+      x: -158.00390625
+      y: 169.4628448486328
+      z: -114.94776916503906
+      yaw: 180.0
+      pitch: 0.0
+    visibility_distance: -1
+    visibility: ALL
+    persistent: true
+    scale_x: 1.0
+    scale_y: 1.0
+    scale_z: 1.0
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    text:
+    - <#B273FF></#B273FF>
+    text_shadow: true
+    see_through: false
+    text_alignment: center
+    update_text_interval: -1
+    background: '#0'
+    billboard: fixed
+  orbit_spawn_east:
+    type: TEXT
+    location:
+      world: lobby_the_end
+      x: -153.92259216308594
+      y: 167.22503662109375
+      z: -119.02908325195312
+      yaw: 90.0
+      pitch: 0.0
+    visibility_distance: -1
+    visibility: ALL
+    persistent: true
+    scale_x: 1.0
+    scale_y: 1.0
+    scale_z: 1.0
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    text:
+    - <#B273FF><bold>Bem-vindo à Rede Orbit!</bold></#B273FF>
+    - Sua próxima aventura começa aqui.
+    - <#B273FF>✦ ───────────── ✦</#B273FF>
+    - <#B273FF><bold>PRECISA DE AJUDA?</bold></#B273FF>
+    - Nossa equipe está por perto para ajudar.
+    - Use a bussola para abrir o seletor de modos.
+    - <aqua><bold>Tenha um ótimo jogo!</bold></aqua>
+    text_shadow: true
+    see_through: false
+    text_alignment: center
+    update_text_interval: -1
+    background: '#0'
+    billboard: fixed
+  orbit_spawn_logo_east:
+    type: TEXT
+    location:
+      world: lobby_the_end
+      x: -153.92259216308594
+      y: 169.4628448486328
+      z: -119.02908325195312
+      yaw: 90.0
+      pitch: 0.0
+    visibility_distance: -1
+    visibility: ALL
+    persistent: true
+    scale_x: 1.0
+    scale_y: 1.0
+    scale_z: 1.0
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    text:
+    - <#B273FF></#B273FF>
+    text_shadow: true
+    see_through: false
+    text_alignment: center
+    update_text_interval: -1
+    background: '#0'
+    billboard: fixed
+  orbit_spawn_west:
+    type: TEXT
+    location:
+      world: lobby_the_end
+      x: -161.99156188964844
+      y: 167.22503662109375
+      z: -119.02908325195312
+      yaw: -90.0
+      pitch: 0.0
+    visibility_distance: -1
+    visibility: ALL
+    persistent: true
+    scale_x: 1.0
+    scale_y: 1.0
+    scale_z: 1.0
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    text:
+    - <#B273FF><bold>Bem-vindo à Rede Orbit!</bold></#B273FF>
+    - Sua próxima aventura começa aqui.
+    - <#B273FF>✦ ───────────── ✦</#B273FF>
+    - <#B273FF><bold>PRECISA DE AJUDA?</bold></#B273FF>
+    - Nossa equipe está por perto para ajudar.
+    - Use a bussola para abrir o seletor de modos.
+    - <aqua><bold>Tenha um ótimo jogo!</bold></aqua>
+    text_shadow: true
+    see_through: false
+    text_alignment: center
+    update_text_interval: -1
+    background: '#0'
+    billboard: fixed
+  orbit_spawn_logo_west:
+    type: TEXT
+    location:
+      world: lobby_the_end
+      x: -161.99156188964844
+      y: 169.4628448486328
+      z: -119.02908325195312
+      yaw: -90.0
+      pitch: 0.0
+    visibility_distance: -1
+    visibility: ALL
+    persistent: true
+    scale_x: 1.0
+    scale_y: 1.0
+    scale_z: 1.0
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    text:
+    - <#B273FF></#B273FF>
+    text_shadow: true
+    see_through: false
+    text_alignment: center
+    update_text_interval: -1
+    background: '#0'
+    billboard: fixed
+  randomkits_pule_aqui:
+    type: TEXT
+    location:
+      world: randomkits
+      x: 9.075864791870117
+      y: -0.12374592572450638
+      z: 8.381721496582031
+      yaw: 1.2758789
+      pitch: 19.692951
+    visibility_distance: 80
+    visibility: ALL
+    persistent: true
+    scale_x: 7.0
+    scale_y: 7.0
+    scale_z: 7.0
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    text:
+    - <gradient:#7A2AFF:#E8C7FF:#7A2AFF><bold>PULE AQUI</bold></gradient>
+    text_shadow: true
+    see_through: false
+    text_alignment: center
+    update_text_interval: -1
+    background: transparent
+  SMP_Comece_Sua_Historia:
+    type: TEXT
+    location:
+      world: new_smp_spawn
+      x: 12.855506896972656
+      y: 15.454651832580566
+      z: 68.03829956054688
+      yaw: 83.843445
+      pitch: 76.63859
+    visibility_distance: 300
+    visibility: ALL
+    persistent: true
+    scale_x: 13.0
+    scale_y: 13.0
+    scale_z: 13.0
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    text:
+    - COMECE SUA HISTÓRIA
+    text_shadow: false
+    see_through: false
+    text_alignment: center
+    update_text_interval: -1
+  orbit_ranking_abates:
+    type: TEXT
+    location:
+      world: randomkits
+      x: 8.972536087036133
+      y: -0.7616512775421143
+      z: -1.7000000476837158
+      yaw: 0.0
+      pitch: 0.0
+    visibility_distance: 80
+    visibility: ALL
+    persistent: true
+    scale_x: 1.0
+    scale_y: 1.0
+    scale_z: 1.0
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    text:
+    - <#B273FF><bold>✦ ABATES ✦</bold></#B273FF>
+    - <gray>Posição · Jogador · Quantidade</gray>
+    - <light_purple>1º</light_purple> %orbit_rank_kills_prefix_1%%orbit_rank_kills_name_1%
+      <dark_gray>|</dark_gray> <white>%orbit_rank_kills_value_1%</white>
+    - <light_purple>2º</light_purple> %orbit_rank_kills_prefix_2%%orbit_rank_kills_name_2%
+      <dark_gray>|</dark_gray> <white>%orbit_rank_kills_value_2%</white>
+    - <light_purple>3º</light_purple> %orbit_rank_kills_prefix_3%%orbit_rank_kills_name_3%
+      <dark_gray>|</dark_gray> <white>%orbit_rank_kills_value_3%</white>
+    - <light_purple>4º</light_purple> %orbit_rank_kills_prefix_4%%orbit_rank_kills_name_4%
+      <dark_gray>|</dark_gray> <white>%orbit_rank_kills_value_4%</white>
+    - <light_purple>5º</light_purple> %orbit_rank_kills_prefix_5%%orbit_rank_kills_name_5%
+      <dark_gray>|</dark_gray> <white>%orbit_rank_kills_value_5%</white>
+    - <light_purple>6º</light_purple> %orbit_rank_kills_prefix_6%%orbit_rank_kills_name_6%
+      <dark_gray>|</dark_gray> <white>%orbit_rank_kills_value_6%</white>
+    - <light_purple>7º</light_purple> %orbit_rank_kills_prefix_7%%orbit_rank_kills_name_7%
+      <dark_gray>|</dark_gray> <white>%orbit_rank_kills_value_7%</white>
+    - <light_purple>8º</light_purple> %orbit_rank_kills_prefix_8%%orbit_rank_kills_name_8%
+      <dark_gray>|</dark_gray> <white>%orbit_rank_kills_value_8%</white>
+    - <light_purple>9º</light_purple> %orbit_rank_kills_prefix_9%%orbit_rank_kills_name_9%
+      <dark_gray>|</dark_gray> <white>%orbit_rank_kills_value_9%</white>
+    - <light_purple>10º</light_purple> %orbit_rank_kills_prefix_10%%orbit_rank_kills_name_10%
+      <dark_gray>|</dark_gray> <white>%orbit_rank_kills_value_10%</white>
+    text_shadow: true
+    see_through: false
+    text_alignment: center
+    update_text_interval: 100
+    background: transparent
+    billboard: fixed
+  orbit_smp_boas_vindas:
+    type: TEXT
+    location:
+      world: new_smp_spawn
+      x: -325.1893039864636
+      y: 53.485729469589735
+      z: 65.87453272677102
+      yaw: -270.0
+      pitch: 0.0
+    visibility_distance: 80
+    visibility: ALL
+    persistent: true
+    scale_x: 1.0
+    scale_y: 1.0
+    scale_z: 1.0
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    text:
+    - <gradient:#7A2AFF:#B273FF><bold>ORBIT SMP</bold></gradient>
+    - <#E8D7FF>Sua história começa aqui.</#E8D7FF>
+    - <#B273FF>Explore, construa e forme seu clã.</#B273FF>
+    - <#55E6FF>Use /rtp para encontrar seu lugar.</#55E6FF>
+    - <#B273FF>Negocie, evolua e viva sua aventura.</#B273FF>
+    - <gradient:#B273FF:#55E6FF><bold>Boa jornada, explorador!</bold></gradient>
+    text_shadow: true
+    see_through: false
+    text_alignment: center
+    update_text_interval: -1
+    background: transparent
+    billboard: fixed
+  orbit_ranking_kd:
+    type: TEXT
+    location:
+      world: randomkits
+      x: 15.548527717590332
+      y: -0.7616512775421143
+      z: 1.5789453983306885
+      yaw: 40.0
+      pitch: 0.0
+    visibility_distance: 80
+    visibility: ALL
+    persistent: true
+    scale_x: 1.0
+    scale_y: 1.0
+    scale_z: 1.0
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    text:
+    - <#B273FF><bold>✦ MAIOR KD ✦</bold></#B273FF>
+    - <gray>Posição · Jogador · Quantidade</gray>
+    - <light_purple>1º</light_purple> %orbit_rank_kd_prefix_1%%orbit_rank_kd_name_1%
+      <dark_gray>|</dark_gray> <white>%orbit_rank_kd_value_1%</white>
+    - <light_purple>2º</light_purple> %orbit_rank_kd_prefix_2%%orbit_rank_kd_name_2%
+      <dark_gray>|</dark_gray> <white>%orbit_rank_kd_value_2%</white>
+    - <light_purple>3º</light_purple> %orbit_rank_kd_prefix_3%%orbit_rank_kd_name_3%
+      <dark_gray>|</dark_gray> <white>%orbit_rank_kd_value_3%</white>
+    - <light_purple>4º</light_purple> %orbit_rank_kd_prefix_4%%orbit_rank_kd_name_4%
+      <dark_gray>|</dark_gray> <white>%orbit_rank_kd_value_4%</white>
+    - <light_purple>5º</light_purple> %orbit_rank_kd_prefix_5%%orbit_rank_kd_name_5%
+      <dark_gray>|</dark_gray> <white>%orbit_rank_kd_value_5%</white>
+    - <light_purple>6º</light_purple> %orbit_rank_kd_prefix_6%%orbit_rank_kd_name_6%
+      <dark_gray>|</dark_gray> <white>%orbit_rank_kd_value_6%</white>
+    - <light_purple>7º</light_purple> %orbit_rank_kd_prefix_7%%orbit_rank_kd_name_7%
+      <dark_gray>|</dark_gray> <white>%orbit_rank_kd_value_7%</white>
+    - <light_purple>8º</light_purple> %orbit_rank_kd_prefix_8%%orbit_rank_kd_name_8%
+      <dark_gray>|</dark_gray> <white>%orbit_rank_kd_value_8%</white>
+    - <light_purple>9º</light_purple> %orbit_rank_kd_prefix_9%%orbit_rank_kd_name_9%
+      <dark_gray>|</dark_gray> <white>%orbit_rank_kd_value_9%</white>
+    - <light_purple>10º</light_purple> %orbit_rank_kd_prefix_10%%orbit_rank_kd_name_10%
+      <dark_gray>|</dark_gray> <white>%orbit_rank_kd_value_10%</white>
+    text_shadow: true
+    see_through: false
+    text_alignment: center
+    update_text_interval: 100
+    background: transparent
+    billboard: fixed
+  orbit_ranking_streak:
+    type: TEXT
+    location:
+      world: randomkits
+      x: 2.523334264755249
+      y: -0.5792561769485474
+      z: 1.461896538734436
+      yaw: -40.0
+      pitch: 0.0
+    visibility_distance: 80
+    visibility: ALL
+    persistent: true
+    scale_x: 1.0
+    scale_y: 1.0
+    scale_z: 1.0
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    text:
+    - <#B273FF><bold>✦ MAIOR STREAK ✦</bold></#B273FF>
+    - <gray>Posição · Jogador · Quantidade</gray>
+    - <light_purple>1º</light_purple> %orbit_rank_streak_prefix_1%%orbit_rank_streak_name_1%
+      <dark_gray>|</dark_gray> <white>%orbit_rank_streak_value_1%</white>
+    - <light_purple>2º</light_purple> %orbit_rank_streak_prefix_2%%orbit_rank_streak_name_2%
+      <dark_gray>|</dark_gray> <white>%orbit_rank_streak_value_2%</white>
+    - <light_purple>3º</light_purple> %orbit_rank_streak_prefix_3%%orbit_rank_streak_name_3%
+      <dark_gray>|</dark_gray> <white>%orbit_rank_streak_value_3%</white>
+    - <light_purple>4º</light_purple> %orbit_rank_streak_prefix_4%%orbit_rank_streak_name_4%
+      <dark_gray>|</dark_gray> <white>%orbit_rank_streak_value_4%</white>
+    - <light_purple>5º</light_purple> %orbit_rank_streak_prefix_5%%orbit_rank_streak_name_5%
+      <dark_gray>|</dark_gray> <white>%orbit_rank_streak_value_5%</white>
+    - <light_purple>6º</light_purple> %orbit_rank_streak_prefix_6%%orbit_rank_streak_name_6%
+      <dark_gray>|</dark_gray> <white>%orbit_rank_streak_value_6%</white>
+    - <light_purple>7º</light_purple> %orbit_rank_streak_prefix_7%%orbit_rank_streak_name_7%
+      <dark_gray>|</dark_gray> <white>%orbit_rank_streak_value_7%</white>
+    - <light_purple>8º</light_purple> %orbit_rank_streak_prefix_8%%orbit_rank_streak_name_8%
+      <dark_gray>|</dark_gray> <white>%orbit_rank_streak_value_8%</white>
+    - <light_purple>9º</light_purple> %orbit_rank_streak_prefix_9%%orbit_rank_streak_name_9%
+      <dark_gray>|</dark_gray> <white>%orbit_rank_streak_value_9%</white>
+    - <light_purple>10º</light_purple> %orbit_rank_streak_prefix_10%%orbit_rank_streak_name_10%
+      <dark_gray>|</dark_gray> <white>%orbit_rank_streak_value_10%</white>
+    text_shadow: true
+    see_through: false
+    text_alignment: center
+    update_text_interval: 100
+    background: transparent
+    billboard: fixed

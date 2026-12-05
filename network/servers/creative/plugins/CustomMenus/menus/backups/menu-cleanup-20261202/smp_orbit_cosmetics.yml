@@ -1,0 +1,108 @@
+id: smp_orbit_cosmetics
+title: <gradient:#c62828:#e5b751><bold>Cosméticos de Natal</bold></gradient>
+rows: 4
+columns: 9
+scope: smp
+appearance:
+  style: VANILLA
+items:
+  '10':
+    material: PAPER
+    amount: 1
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.crates.cosmetics.category|pet
+  '12':
+    material: PAPER
+    amount: 1
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.crates.cosmetics.category|aura
+  '14':
+    material: FEATHER
+    amount: 1
+    name: <white>Rastros
+    lore:
+    - <gray>Veja os cosméticos desbloqueados.
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.crates.cosmetics.category|trail
+  '16':
+    material: LEATHER_HELMET
+    amount: 1
+    name: <gold>Acessórios
+    lore:
+    - <gray>Veja os cosméticos desbloqueados.
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.crates.cosmetics.category|accessory
+  '20':
+    material: FIREWORK_STAR
+    amount: 1
+    name: <red>Efeitos
+    lore:
+    - <gray>Veja os cosméticos desbloqueados.
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.crates.cosmetics.category|effect
+  '22':
+    material: BELL
+    amount: 1
+    name: <yellow>Gadgets
+    lore:
+    - <gray>Veja os cosméticos desbloqueados.
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.crates.cosmetics.category|gadget
+  '24':
+    material: NAME_TAG
+    amount: 1
+    name: <green>Títulos
+    lore:
+    - <gray>Veja os cosméticos desbloqueados.
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.crates.cosmetics.category|title
+  '31':
+    material: ARROW
+    amount: 1
+    name: <yellow>Fechar
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false

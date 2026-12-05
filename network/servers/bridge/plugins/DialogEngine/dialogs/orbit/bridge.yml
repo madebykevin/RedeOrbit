@@ -1,0 +1,30 @@
+bridge_legacy:
+  title: "<gradient:#B273FF:#67E8F9><bold>THE BRIDGE</bold></gradient>"
+  columns: 2
+  escape: true
+  after: seamless
+  body:
+    - "<gray>Escolha como deseja jogar:</gray>"
+    - item: red_concrete
+      name: "<red><bold>1x1</bold>"
+      description: "<gray>Duelo individual. Entre na fila e enfrente outro jogador.</gray>"
+    - item: blue_concrete
+      name: "<blue><bold>2x2</bold>"
+      description: "<gray>Partida em duplas. Times são formados automaticamente.</gray>"
+    - "<yellow>Objetivo: atravesse a arena e entre no portal inimigo.</yellow>"
+    - "<gray>Primeiro time a fazer 6 pontos vence.</gray>"
+  buttons:
+    - label: "<red><bold>JOGAR 1X1</bold>"
+      tooltip: "Entrar na fila individual"
+      actions:
+        - "[player] bridge fila 1v1"
+        - "[close]"
+    - label: "<blue><bold>JOGAR 2X2</bold>"
+      tooltip: "Entrar na fila de duplas"
+      actions:
+        - "[player] bridge fila 2v2"
+        - "[close]"
+    - label: "<gray>SAIR DA FILA</gray>"
+      actions:
+        - "[player] bridge sair"
+        - "[close]"

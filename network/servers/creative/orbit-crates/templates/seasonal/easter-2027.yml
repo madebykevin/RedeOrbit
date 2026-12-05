@@ -1,0 +1,28 @@
+# Modelo de configuração: copie o bloco para `crates:` em config.yml.
+# Ainda não contém catálogo, chaves ou assets; permanece como RASCUNHO.
+easter_2027:
+  status: DRAFT
+  theme: easter
+  display: "<gradient:#a78bfa:#fde68a><bold>Caixa Pascal 2027</bold></gradient>"
+  icon: EGG
+  collection:
+    id: orbit:easter_2027
+    prevent-duplicates: false
+    duplicate-weight-multiplier: 0.15
+  season:
+    timezone: America/Sao_Paulo
+    start: ""
+    end: ""
+  roulette:
+    enabled: true
+    duration-ticks: 120
+  key:
+    display: "<gradient:#a78bfa:#fde68a><bold>Chave Pascal</bold></gradient>"
+    material: TRIPWIRE_HOOK
+    lore:
+      - "<gray>Abre a Caixa Pascal 2027."
+  purchase:
+    enabled: false
+    currency: LUMENS
+    price: 0
+  rewards: {}

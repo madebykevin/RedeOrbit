@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {"all": "minecraft:block/grass_block_top"},
+  "overrides": [
+    {"predicate": {"custom_model_data": 9203}, "model": "orbit:item/lobby/sandbox_icon"}
+  ]
+}

@@ -1,0 +1,3 @@
+chat-format: "{prefix}{name}&r&7: &f{message}"
+group-formats: {}
+clear-chat-message: "&7O chat foi limpo pela equipe."

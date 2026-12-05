@@ -1,0 +1,13 @@
+name: OrbitMatchmaking
+version: 0.1.0
+main: net.redeorbit.matchmaking.OrbitMatchmaking
+api-version: '1.21'
+softdepend: [LuckPerms]
+commands:
+  matchmaking:
+    description: Gerencia filas e jaulas temporárias da Rede Orbit
+    aliases: [match, fila]
+    usage: /matchmaking <jaula|status|sair>
+permissions:
+  orbitmatchmaking.admin:
+    default: op

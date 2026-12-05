@@ -1,0 +1,18 @@
+{
+    "pack":  {
+                 "description":  "Orbit Resourcepack",
+                 "min_format":  [
+                                    69,
+                                    0
+                                ],
+                 "max_format":  [
+                                    97,
+                                    1
+                                ]
+             },
+    "overlays":  {
+                     "entries":  [
+
+                                 ]
+                 }
+}

@@ -1,0 +1,62 @@
+id: orbit_raid_public
+title: <gradient:#8b35ff:#cf79ff><bold>Raids Orbit SMP</bold></gradient>
+rows: 3
+columns: 9
+scope: global
+appearance:
+  style: VANILLA
+items:
+  '10':
+    material: CLOCK
+    amount: 1
+    name: <light_purple>Próxima raid
+    lore:
+    - <gray>Consulte o horário e estado.
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.raid.action|info
+  '12':
+    material: ENDER_EYE
+    amount: 1
+    name: <aqua>Entrar na fila
+    lore:
+    - <gray>Participe da próxima batalha.
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.raid.action|join
+  '14':
+    material: BARRIER
+    amount: 1
+    name: <yellow>Sair da fila
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.raid.action|leave
+  '16':
+    material: CHEST
+    amount: 1
+    name: <gold>Baú de espólios
+    lore:
+    - <gray>Retire itens obtidos na raid.
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.raid.action|loot

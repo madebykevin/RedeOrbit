@@ -1,0 +1,62 @@
+id: smp_orbitm_19bcb4243df23fe3
+title: <dark_purple>Forma de pagamento
+rows: 6
+scope: smp
+items:
+  '13':
+    material: ENCHANTED_GOLDEN_APPLE
+    amount: 32
+    lore:
+    - '<gray>Vendedor: <white>SerrHGG'
+    - '<gray>Total: <gold>1 Moedas'
+    glow: false
+    hidden: false
+    use-held-item: true
+    show-native-info: true
+    held-item: H4sIAAAAAAAA/wXBwQ2AIAwF0B+JidGjCzCHZ2fwShqoSoItwTqPq/LeDDgsOxkd3N6sAqz/hCEn+CcLx0anbSzxJjFO4dKSWALVWthhjPqJAfDowyeXK0kAAAA=
+  '20':
+    material: EMERALD
+    amount: 1
+    name: <green>Seu saldo
+    lore:
+    - '<gray>Disponível: <white>1.000.000,2 Moedas'
+    - <yellow>Pagar com dinheiro pessoal
+    glow: false
+    hidden: false
+    use-held-item: true
+    show-native-info: true
+    held-item: H4sIAAAAAAAA/+NiYGBm4HZJLEkMSy0qzszPY2AQns/BwJSZwiCYm5mXmlyUmFZilZqbWpSYk8LMwJqcX5pXwsDAwMgAAHhpmEY6AAAA
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.market|buy:a01de3c3-d5d9-4fbf-a0ac-1e7db63a1423
+  '24':
+    material: AMETHYST_SHARD
+    amount: 1
+    name: <light_purple>Banco do clã
+    lore:
+    - '<gray>Clã: <white>AliancaDosFemboy'
+    - '<gray>Saldo: <gold>0 Moedas'
+    - <yellow>Comprar usando o banco do clã
+    glow: false
+    hidden: false
+    use-held-item: true
+    show-native-info: true
+    held-item: H4sIAAAAAAAA/+NiYGBm4HZJLEkMSy0qzszPY2AQns/BwJSZwiCRm5mXmlyUmFZilZibWpJRWVwSX5yRWJTCzMCanF+aV8LAwMDIAACNjHIEQQAAAA==
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.market|buy-clan:a01de3c3-d5d9-4fbf-a0ac-1e7db63a1423
+  '45':
+    material: ARROW
+    amount: 1
+    name: <yellow>Voltar ao anúncio
+    glow: false
+    hidden: false
+    use-held-item: true
+    show-native-info: true
+    held-item: H4sIAAAAAAAA/+NiYGBm4HZJLEkMSy0qzszPY2AQns/BwJSZwsCfm5mXmlyUmFZilVhUlF/OzMCanF+aV8LAwMDIAABQP4gtOAAAAA==
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.market|detail:a01de3c3-d5d9-4fbf-a0ac-1e7db63a1423

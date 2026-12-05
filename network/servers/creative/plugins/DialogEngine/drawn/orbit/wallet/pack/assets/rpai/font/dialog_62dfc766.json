@@ -1,0 +1,29 @@
+{
+  "providers": [
+    {
+      "type": "space",
+      "advances": {
+        "": 0,
+        "": 0
+      }
+    },
+    {
+      "type": "bitmap",
+      "file": "rpai:font/dialog_62dfc766/dialog_orbit_wallet_background.png",
+      "ascent": 7,
+      "height": 185,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rpai:font/dialog_62dfc766/dialog_orbit_wallet_tile_r0c1.png",
+      "ascent": 7,
+      "height": 185,
+      "chars": [
+        ""
+      ]
+    }
+  ]
+}

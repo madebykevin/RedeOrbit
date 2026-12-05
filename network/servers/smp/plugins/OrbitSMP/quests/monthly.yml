@@ -1,0 +1,538 @@
+catalog-version: 1
+missions:
+  m_survival:
+    name: Mestre da sobrevivência
+    description: Combine mineração, combate e agricultura.
+    category: COMPOSTA
+    icon: NETHER_STAR
+    reward-lumens: '22.00'
+    reward-ethers: 0
+    weight: 100
+    difficulty: 3
+    enabled: true
+    logic: AND
+    objectives:
+    - id: ore
+      type: MINE
+      target: IRON_ORE
+      amount: 128
+    - id: combat
+      type: KILL
+      target: HOSTILE
+      amount: 100
+    - id: farm
+      type: HARVEST
+      target: WHEAT
+      amount: 256
+  m_cosmic:
+    name: Explorador cósmico
+    description: Descubra biomas, caminhe e visite o Nether.
+    category: EXPLORAÇÃO
+    icon: COMPASS
+    reward-lumens: '22.00'
+    reward-ethers: 0
+    weight: 100
+    difficulty: 3
+    enabled: true
+    logic: AND
+    objectives:
+    - id: biome
+      type: BIOME
+      target: UNIQUE
+      amount: 15
+    - id: walk
+      type: WALK
+      target: BLOCKS
+      amount: 30000
+    - id: nether
+      type: BIOME
+      target: NETHER_AND_BACK
+      amount: 5
+  m_merchant:
+    name: Mercador da Orbit
+    description: Conclua vendas, compras e trocas.
+    category: COMÉRCIO
+    icon: EMERALD
+    reward-lumens: '22.00'
+    reward-ethers: 0
+    weight: 100
+    difficulty: 3
+    enabled: true
+    logic: AND
+    objectives:
+    - id: sales
+      type: MARKET_SELL
+      target: COUNT
+      amount: 20
+    - id: buys
+      type: MARKET_BUY
+      target: COUNT
+      amount: 10
+    - id: trades
+      type: TRADE
+      target: COUNT
+      amount: 5
+  m_artisan:
+    name: Artesão supremo
+    description: Fabrique, encante e refine itens.
+    category: FABRICAÇÃO
+    icon: ANVIL
+    reward-lumens: '22.00'
+    reward-ethers: 0
+    weight: 100
+    difficulty: 3
+    enabled: true
+    logic: AND
+    objectives:
+    - id: craft
+      type: CRAFT
+      target: UNIQUE
+      amount: 30
+    - id: enchant
+      type: ENCHANT
+      target: ANY
+      amount: 10
+    - id: smelt
+      type: SMELT
+      target: ANY
+      amount: 256
+  m_legend:
+    name: Lenda do SMP
+    description: Conclua desafios de combate e exploração.
+    category: COMPOSTA
+    icon: DRAGON_EGG
+    reward-lumens: '22.00'
+    reward-ethers: 0
+    weight: 100
+    difficulty: 3
+    enabled: true
+    logic: AND
+    objectives:
+    - id: combat
+      type: KILL
+      target: HOSTILE
+      amount: 200
+    - id: biome
+      type: BIOME
+      target: UNIQUE
+      amount: 10
+    - id: walk
+      type: WALK
+      target: BLOCKS
+      amount: 25000
+  m_hostile:
+    name: Caçador versátil
+    description: Derrote vários tipos de criaturas hostis.
+    category: COMBATE
+    icon: DIAMOND_SWORD
+    reward-lumens: '22.00'
+    reward-ethers: 0
+    weight: 100
+    difficulty: 3
+    enabled: true
+    logic: AND
+    objectives:
+    - id: hostile
+      type: KILL
+      target: HOSTILE
+      amount: 300
+  m_defender:
+    name: Defensor da vila
+    description: Derrote ameças e fabrique defesas.
+    category: COMBATE
+    icon: SHIELD
+    reward-lumens: '22.00'
+    reward-ethers: 0
+    weight: 100
+    difficulty: 3
+    enabled: true
+    logic: AND
+    objectives:
+    - id: zombies
+      type: KILL
+      target: ZOMBIE
+      amount: 120
+    - id: skeletons
+      type: KILL
+      target: SKELETON
+      amount: 80
+    - id: shields
+      type: CRAFT
+      target: SHIELD
+      amount: 4
+  m_spiders:
+    name: Caçador de aranhas
+    description: Derrote aranhas e creepers.
+    category: COMBATE
+    icon: SPIDER_EYE
+    reward-lumens: '22.00'
+    reward-ethers: 0
+    weight: 100
+    difficulty: 3
+    enabled: true
+    logic: AND
+    objectives:
+    - id: spiders
+      type: KILL
+      target: SPIDER
+      amount: 100
+    - id: creepers
+      type: KILL
+      target: CREEPER
+      amount: 50
+  m_night:
+    name: Noites sem medo
+    description: Derrote criaturas hostis.
+    category: COMBATE
+    icon: PHANTOM_MEMBRANE
+    reward-lumens: '22.00'
+    reward-ethers: 0
+    weight: 100
+    difficulty: 3
+    enabled: true
+    logic: AND
+    objectives:
+    - id: mobs
+      type: KILL
+      target: HOSTILE
+      amount: 350
+  m_coal:
+    name: Reserva mineral
+    description: Minere carvão em veios naturais.
+    category: MINERAÇÃO
+    icon: COAL_ORE
+    reward-lumens: '22.00'
+    reward-ethers: 0
+    weight: 100
+    difficulty: 3
+    enabled: true
+    logic: AND
+    objectives:
+    - id: coal
+      type: MINE
+      target: COAL_ORE
+      amount: 256
+  m_iron:
+    name: Ferro para a comunidade
+    description: Minere ferro natural.
+    category: MINERAÇÃO
+    icon: IRON_INGOT
+    reward-lumens: '22.00'
+    reward-ethers: 0
+    weight: 100
+    difficulty: 3
+    enabled: true
+    logic: AND
+    objectives:
+    - id: iron
+      type: MINE
+      target: IRON_ORE
+      amount: 192
+  m_copper:
+    name: Cobre orbital
+    description: Minere cobre natural.
+    category: MINERAÇÃO
+    icon: COPPER_ORE
+    reward-lumens: '22.00'
+    reward-ethers: 0
+    weight: 100
+    difficulty: 3
+    enabled: true
+    logic: AND
+    objectives:
+    - id: copper
+      type: MINE
+      target: COPPER_ORE
+      amount: 192
+  m_gold:
+    name: Veios dourados
+    description: Minere ouro natural.
+    category: MINERAÇÃO
+    icon: GOLD_ORE
+    reward-lumens: '22.00'
+    reward-ethers: 0
+    weight: 100
+    difficulty: 3
+    enabled: true
+    logic: AND
+    objectives:
+    - id: gold
+      type: MINE
+      target: GOLD_ORE
+      amount: 96
+  m_redstone:
+    name: Engenheiro vermelho
+    description: Minere redstone natural.
+    category: MINERAÇÃO
+    icon: REDSTONE
+    reward-lumens: '22.00'
+    reward-ethers: 0
+    weight: 100
+    difficulty: 3
+    enabled: true
+    logic: AND
+    objectives:
+    - id: redstone
+      type: MINE
+      target: REDSTONE_ORE
+      amount: 128
+  m_diamond:
+    name: Reserva brilhante
+    description: Encontre diamantes naturais.
+    category: MINERAÇÃO
+    icon: DIAMOND
+    reward-lumens: '22.00'
+    reward-ethers: 0
+    weight: 100
+    difficulty: 3
+    enabled: true
+    logic: AND
+    objectives:
+    - id: diamond
+      type: MINE
+      target: DIAMOND_ORE
+      amount: 24
+  m_biomes:
+    name: Viajante do mundo
+    description: Visite muitos biomas diferentes.
+    category: EXPLORAÇÃO
+    icon: MAP
+    reward-lumens: '22.00'
+    reward-ethers: 0
+    weight: 100
+    difficulty: 3
+    enabled: true
+    logic: AND
+    objectives:
+    - id: biomes
+      type: BIOME
+      target: UNIQUE
+      amount: 15
+  m_nether:
+    name: Rota do Nether
+    description: Viaje entre Nether e Overworld.
+    category: EXPLORAÇÃO
+    icon: OBSIDIAN
+    reward-lumens: '22.00'
+    reward-ethers: 0
+    weight: 100
+    difficulty: 3
+    enabled: true
+    logic: AND
+    objectives:
+    - id: journeys
+      type: BIOME
+      target: NETHER_AND_BACK
+      amount: 12
+  m_forest:
+    name: Mosaico de biomas
+    description: Explore biomas de floresta.
+    category: EXPLORAÇÃO
+    icon: OAK_SAPLING
+    reward-lumens: '22.00'
+    reward-ethers: 0
+    weight: 100
+    difficulty: 3
+    enabled: true
+    logic: AND
+    objectives:
+    - id: forest
+      type: BIOME
+      target: FOREST
+      amount: 8
+  m_walk:
+    name: Peregrino
+    description: Caminhe 100.000 blocos no SMP.
+    category: EXPLORAÇÃO
+    icon: LEATHER_BOOTS
+    reward-lumens: '22.00'
+    reward-ethers: 0
+    weight: 100
+    difficulty: 3
+    enabled: true
+    logic: AND
+    objectives:
+    - id: walk
+      type: WALK
+      target: BLOCKS
+      amount: 100000
+  m_sales:
+    name: Feira do SMP
+    description: Conclua compras e vendas válidas.
+    category: COMÉRCIO
+    icon: EMERALD
+    reward-lumens: '22.00'
+    reward-ethers: 0
+    weight: 100
+    difficulty: 3
+    enabled: true
+    logic: AND
+    objectives:
+    - id: sales
+      type: MARKET_SELL
+      target: COUNT
+      amount: 30
+    - id: buys
+      type: MARKET_BUY
+      target: COUNT
+      amount: 10
+  m_generous:
+    name: Mãos abertas
+    description: Faça pagamentos válidos.
+    category: COMÉRCIO
+    icon: EMERALD
+    reward-lumens: '22.00'
+    reward-ethers: 0
+    weight: 100
+    difficulty: 3
+    enabled: true
+    logic: AND
+    objectives:
+    - id: pay
+      type: PAY
+      target: COUNT
+      amount: 20
+  m_partners:
+    name: Rede de parceiros
+    description: Troque com outros jogadores.
+    category: COOPERAÇÃO
+    icon: PLAYER_HEAD
+    reward-lumens: '22.00'
+    reward-ethers: 0
+    weight: 100
+    difficulty: 3
+    enabled: true
+    logic: AND
+    objectives:
+    - id: trades
+      type: TRADE
+      target: COUNT
+      amount: 15
+  m_wheat:
+    name: Colheita de trigo
+    description: Colha trigo maduro.
+    category: AGRICULTURA
+    icon: WHEAT
+    reward-lumens: '22.00'
+    reward-ethers: 0
+    weight: 100
+    difficulty: 3
+    enabled: true
+    logic: AND
+    objectives:
+    - id: wheat
+      type: HARVEST
+      target: WHEAT
+      amount: 1000
+  m_carrot:
+    name: Safra de cenouras
+    description: Colha cenouras maduras.
+    category: AGRICULTURA
+    icon: CARROT
+    reward-lumens: '22.00'
+    reward-ethers: 0
+    weight: 100
+    difficulty: 3
+    enabled: true
+    logic: AND
+    objectives:
+    - id: carrot
+      type: HARVEST
+      target: CARROTS
+      amount: 800
+  m_potato:
+    name: Safra de batatas
+    description: Colha batatas maduras.
+    category: AGRICULTURA
+    icon: POTATO
+    reward-lumens: '22.00'
+    reward-ethers: 0
+    weight: 100
+    difficulty: 3
+    enabled: true
+    logic: AND
+    objectives:
+    - id: potato
+      type: HARVEST
+      target: POTATOES
+      amount: 800
+  m_breed:
+    name: Grande rebanho
+    description: Reproduza animais.
+    category: AGRICULTURA
+    icon: WHEAT
+    reward-lumens: '22.00'
+    reward-ethers: 0
+    weight: 100
+    difficulty: 3
+    enabled: true
+    logic: AND
+    objectives:
+    - id: breed
+      type: BREED
+      target: ANY
+      amount: 100
+  m_fisher:
+    name: Mestre da pesca
+    description: Pesque peixes em capturas válidas.
+    category: PESCA
+    icon: FISHING_ROD
+    reward-lumens: '22.00'
+    reward-ethers: 0
+    weight: 100
+    difficulty: 3
+    enabled: true
+    logic: AND
+    objectives:
+    - id: fish
+      type: FISH
+      target: ANY_FISH
+      amount: 200
+  m_smelt:
+    name: Mestres da forja
+    description: Retire itens processados de fornalhas.
+    category: FABRICAÇÃO
+    icon: BLAST_FURNACE
+    reward-lumens: '22.00'
+    reward-ethers: 0
+    weight: 100
+    difficulty: 3
+    enabled: true
+    logic: AND
+    objectives:
+    - id: smelt
+      type: SMELT
+      target: ANY
+      amount: 1000
+  m_enchant:
+    name: Biblioteca arcana
+    description: Encante itens legitimamente.
+    category: PROGRESSÃO
+    icon: ENCHANTING_TABLE
+    reward-lumens: '22.00'
+    reward-ethers: 0
+    weight: 100
+    difficulty: 3
+    enabled: true
+    logic: AND
+    objectives:
+    - id: enchant
+      type: ENCHANT
+      target: ANY
+      amount: 30
+  m_dragon:
+    name: Fim de uma era
+    description: Derrote o dragão do End no SMP.
+    category: COMBATE
+    icon: DRAGON_EGG
+    reward-lumens: '22.00'
+    reward-ethers: 0
+    weight: 100
+    difficulty: 3
+    enabled: true
+    logic: AND
+    objectives:
+    - id: dragon
+      type: KILL
+      target: ENDER_DRAGON
+      amount: 1

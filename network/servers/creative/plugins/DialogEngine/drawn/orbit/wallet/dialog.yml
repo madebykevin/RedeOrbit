@@ -1,0 +1,231 @@
+title:
+command: carteira-drawn
+commandPermission: orbitsmp.economy.use
+style: dialog
+document:
+  column:
+    - row:
+        - icon: head:{player}
+          size: 24
+        - column:
+            - text: Sua Carteira
+              style: heading
+              align: left
+              scale: 1
+              w: fit
+            - text: "Saldos e movimentações de {player}"
+              style: muted
+              align: left
+              scale: 1
+              w: fit
+          w: grow
+          h: fit
+          gap: 2
+          pad: 0
+          align: start
+          cross: center
+      w: grow
+      h: fit
+      gap: 3
+      pad: 4
+      align: start
+      cross: center
+      surface: well
+      name: Cabeçalho
+    - row:
+        - row:
+            - icon: item:gold_nugget
+              size: 14
+            - column:
+                - text: LUMENS
+                  style: muted
+                  align: center
+                  scale: 1
+                  w: fit
+                - text: "%orbitsmp_wallet_lumens%"
+                  style: heading
+                  align: center
+                  scale: 1
+                  w: fit
+              w: fit
+              h: fit
+              gap: 1
+              pad: 0
+              align: center
+              cross: center
+          w: grow
+          h: fit
+          gap: 3
+          pad: 4
+          align: center
+          cross: center
+          surface: sheet
+          name: Lumens
+        - row:
+            - icon: item:ender_pearl
+              size: 14
+            - column:
+                - text: ÉTER
+                  style: muted
+                  align: center
+                  scale: 1
+                  w: fit
+                - text: "%orbitsmp_wallet_ether%"
+                  style: heading
+                  align: center
+                  scale: 1
+                  w: fit
+              w: fit
+              h: fit
+              gap: 1
+              pad: 0
+              align: center
+              cross: center
+          w: grow
+          h: fit
+          gap: 3
+          pad: 4
+          align: center
+          cross: center
+          surface: sheet
+          name: Éter
+      w: grow
+      h: fit
+      gap: 4
+      pad: 0
+      align: start
+      cross: start
+    - column:
+        - row:
+            - icon: item:prismarine_crystals
+              size: 18
+            - column:
+                - text: ESSÊNCIAS
+                  style: muted
+                  align: center
+                  scale: 1
+                  w: fit
+                - text: "%orbitsmp_wallet_essence%"
+                  style: heading
+                  align: center
+                  scale: 1
+                  w: fit
+              w: grow
+              h: fit
+              gap: 1
+              pad: 0
+              align: center
+              cross: center
+          w: grow
+          h: 26
+          gap: 3
+          pad: 0
+          align: center
+          cross: center
+      w: grow
+      h: 30
+      gap: 3
+      pad: 4
+      align: center
+      cross: center
+      surface: sheet
+      name: Essências
+    - column:
+        - row:
+            - space: 3
+            - text: Movimentações recentes
+              style: heading
+              align: left
+              scale: 1
+              w: grow
+            - space: 2
+          w: grow
+          h: 13
+          gap: 3
+          pad: 0
+          align: start
+          cross: center
+          surface: head
+          name: Título
+        - column:
+            - text: "%orbitsmp_wallet_history_1%"
+              style: body
+              align: left
+              scale: 1
+              w: grow
+            - text: "%orbitsmp_wallet_history_2%"
+              style: body
+              align: left
+              scale: 1
+              w: grow
+            - text: "%orbitsmp_wallet_history_3%"
+              style: body
+              align: left
+              scale: 1
+              w: grow
+          w: grow
+          h: fit
+          gap: 1
+          pad: 4
+          align: start
+          cross: start
+          surface: well
+          name: Histórico
+      w: grow
+      h: fit
+      gap: 4
+      pad: 0
+      align: start
+      cross: start
+    - row:
+        - space: grow
+        - button: Transferir
+          icon: ui:users
+          look: light
+          w: fit
+          onClick:
+            action: run_command
+            value: "[open] orbit:wallet_transfer"
+        - button: Atualizar
+          icon: ui:refresh
+          look: light
+          w: fit
+          onClick:
+            action: run_command
+            value: "/carteira"
+        - button: Fechar
+          icon: ui:exit
+          look: light
+          w: fit
+          onClick:
+            action: close
+            value: ""
+        - space: grow
+      w: grow
+      h: fit
+      gap: 4
+      pad: 0
+      align: start
+      cross: center
+  w: fit
+  h: fit
+  gap: 3
+  pad: 0
+  align: start
+  cross: start
+  theme:
+    face: "#c6c6c6"
+    accent: "#B273FF"
+contentWidth: 400
+columns: 2
+hideFooter: true
+canCloseWithEscape: true
+pause: true
+showWarning: false
+afterAction: none
+drawButtons: true
+nudge:
+  x: 0
+  y: 0
+buttons: []
+inputs: []

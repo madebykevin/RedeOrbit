@@ -1,0 +1,7 @@
+id: orbit_kits_survival
+title: <dark_purple>Kits SURVIVAL
+rows: 6
+columns: 9
+scope: global
+appearance:
+  style: VANILLA

@@ -1,0 +1,12 @@
+# Apenas mensagens e entrega inicial; /admin reload recarrega este arquivo.
+give-star-on-first-join: true
+setup-luckperms: true
+confirmation-seconds: 60
+resource-pack-http-host: 26.28.234.184
+resource-pack-http-port: 25667
+mode-command-guard:
+  enabled: true
+  plugins:
+    OrbitSMP: smp
+    RandomKits: randomkits
+    OrbitCreative: creative

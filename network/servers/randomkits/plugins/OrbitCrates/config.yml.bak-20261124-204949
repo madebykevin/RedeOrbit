@@ -1,0 +1,322 @@
+settings:
+  world-mode: smp
+  menu-scope: smp
+  key-consume: 1
+  open-sound: BLOCK_CHEST_OPEN
+  win-sound: ENTITY_PLAYER_LEVELUP
+
+crates:
+  sazonal:
+    display: <gradient:#ff304f:#ffbf00><bold>Caixa Sazonal</bold></gradient>
+    icon: CHEST
+    key:
+      display: <gradient:#ff304f:#ffbf00><bold>Chave Sazonal</bold></gradient>
+      material: TRIPWIRE_HOOK
+      item-model: orbit:crates/keys/natalina
+      lore:
+      - <gray>Abre uma Caixa Sazonal.
+    purchase:
+      enabled: true
+      currency: LUMENS
+      price: 10000.0
+    rewards:
+      machadinha_rena:
+        weight: 1
+        material: DIAMOND_AXE
+        amount: 1
+        name: <gradient:#c2141d:#ffffff:#c2141d><bold>Machadinha de Chifre de Rena</bold></gradient>
+        lore:
+        - <gray>Cosmético sazonal de Natal.
+        - '<dark_gray>Item físico: pode ser perdido.'
+        item-model: orbit:cosmetics/reindeer_axe
+        cosmetic-id: sazonal.natal.2026.machadinha_rena
+        enchants: {}
+  supernova:
+    display: <gradient:#ff6b35:#ffd166><bold>Caixa Supernova</bold></gradient>
+    icon: BLAZE_POWDER
+    key:
+      display: <gold><bold>Chave Supernova</bold></gold>
+      material: BLAZE_ROD
+      item-model: orbit:crates/keys/supernova
+      lore:
+      - <gray>Abre uma Caixa Supernova.
+    purchase:
+      enabled: true
+      currency: LUMENS
+      price: 25000.0
+    rewards:
+      fragmento:
+        weight: 1
+        material: AMETHYST_SHARD
+        amount: 4
+        name: <light_purple>Fragmento de Supernova
+        lore:
+        - <gray>Recompensa configurável.
+      kit_supernova:
+        weight: 0.18
+        rarity: Ã‰pica
+        material: BLAZE_POWDER
+        amount: 1
+        name: <gradient:#ff6b35:#ffd166><bold>Kit Chuva Solar</bold></gradient>
+        lore:
+        - <gray>Arsenal forjado no nÃºcleo de uma estrela.
+        items:
+          espada:
+            material: DIAMOND_SWORD
+            amount: 1
+            name: <gold>LÃ¢mina Solar
+            enchants:
+              sharpness: 3
+              fire_aspect: 1
+              unbreaking: 2
+          arco:
+            material: BOW
+            amount: 1
+            name: <gold>Arco de Fulgor
+            enchants:
+              power: 3
+              unbreaking: 2
+          flechas:
+            material: ARROW
+            amount: 32
+          armadura:
+            material: DIAMOND_CHESTPLATE
+            amount: 1
+            name: <gold>Peitoral Solar
+            enchants:
+              protection: 2
+              unbreaking: 2
+          comida:
+            material: COOKED_BEEF
+            amount: 32
+  antimateria:
+    display: <gradient:#20202a:#8b5cf6><bold>Caixa Antimatéria</bold></gradient>
+    icon: CRYING_OBSIDIAN
+    key:
+      display: <dark_purple><bold>Chave Antimatéria</bold></dark_purple>
+      material: ECHO_SHARD
+      item-model: orbit:crates/keys/antimateria
+      lore:
+      - <gray>Abre uma Caixa Antimatéria.
+    purchase:
+      enabled: true
+      currency: LUMENS
+      price: 50000.0
+    rewards:
+      fragmento:
+        weight: 1
+        material: ECHO_SHARD
+        amount: 2
+        name: <dark_purple>Fragmento de Antimatéria
+        lore:
+        - <gray>Recompensa configurável.
+      kit_antimateria:
+        weight: 0.12
+        rarity: LendÃ¡ria
+        material: ECHO_SHARD
+        amount: 1
+        name: <gradient:#20202a:#8b5cf6><bold>Kit Ruptura do Vazio</bold></gradient>
+        lore:
+        - <gray>Equipamento de combate da AntimatÃ©ria.
+        items:
+          espada:
+            material: NETHERITE_SWORD
+            amount: 1
+            name: <dark_purple>Corte Nulo
+            enchants:
+              sharpness: 4
+              unbreaking: 3
+          besta:
+            material: CROSSBOW
+            amount: 1
+            name: <dark_purple>Fenda
+            enchants:
+              quick_charge: 2
+              piercing: 3
+              unbreaking: 2
+          escudo:
+            material: SHIELD
+            amount: 1
+            name: <dark_purple>Escudo de VÃ¡cuo
+            enchants:
+              unbreaking: 2
+          capacete:
+            material: DIAMOND_HELMET
+            amount: 1
+            name: <dark_purple>Elmo Nulo
+            enchants:
+              protection: 3
+              unbreaking: 2
+          peitoral:
+            material: DIAMOND_CHESTPLATE
+            amount: 1
+            name: <dark_purple>CouraÃ§a Nula
+            enchants:
+              protection: 3
+              unbreaking: 2
+          calcas:
+            material: DIAMOND_LEGGINGS
+            amount: 1
+            name: <dark_purple>CalÃ§as Nulas
+            enchants:
+              protection: 3
+              unbreaking: 2
+          botas:
+            material: DIAMOND_BOOTS
+            amount: 1
+            name: <dark_purple>Botas Nulas
+            enchants:
+              protection: 3
+              feather_falling: 3
+              unbreaking: 2
+          perolas:
+            material: ENDER_PEARL
+            amount: 4
+  singularidade:
+    display: <gradient:#19152b:#00d5ff><bold>Caixa Singularidade</bold></gradient>
+    icon: ENDER_EYE
+    key:
+      display: <aqua><bold>Chave Singularidade</bold></aqua>
+      material: HEART_OF_THE_SEA
+      item-model: orbit:crates/keys/singularidade
+      lore:
+      - <gray>Abre uma Caixa Singularidade.
+    purchase:
+      enabled: true
+      currency: LUMENS
+      price: 100000.0
+    rewards:
+      fragmento:
+        weight: 1
+        material: END_CRYSTAL
+        amount: 1
+        name: <aqua>Fragmento Singular
+        lore:
+        - <gray>Recompensa configurável.
+      kit_singularidade:
+        weight: 0.08
+        rarity: MÃ­tica
+        material: END_CRYSTAL
+        amount: 1
+        name: <gradient:#19152b:#00d5ff><bold>Kit Horizonte de Eventos</bold></gradient>
+        lore:
+        - <gray>Conjunto raro para atravessar o impossÃ­vel.
+        items:
+          espada:
+            material: NETHERITE_SWORD
+            amount: 1
+            name: <aqua>LÃ¢mina do Horizonte
+            enchants:
+              sharpness: 5
+              unbreaking: 3
+          elmo:
+            material: NETHERITE_HELMET
+            amount: 1
+            name: <aqua>Elmo Singular
+            enchants:
+              protection: 3
+              respiration: 2
+              unbreaking: 3
+          peitoral:
+            material: NETHERITE_CHESTPLATE
+            amount: 1
+            name: <aqua>CouraÃ§a Singular
+            enchants:
+              protection: 3
+              unbreaking: 3
+          calcas:
+            material: NETHERITE_LEGGINGS
+            amount: 1
+            name: <aqua>CalÃ§as Singulares
+            enchants:
+              protection: 3
+              unbreaking: 3
+          botas:
+            material: NETHERITE_BOOTS
+            amount: 1
+            name: <aqua>Botas Singulares
+            enchants:
+              protection: 3
+              feather_falling: 4
+              unbreaking: 3
+          perolas:
+            material: ENDER_PEARL
+            amount: 8
+          macas:
+            material: GOLDEN_APPLE
+            amount: 4
+          blocos:
+            material: OBSIDIAN
+            amount: 16
+  nebulosa:
+    display: <gradient:#4b1d78:#d580ea><bold>Caixa Nebulosa</bold></gradient>
+    icon: PURPLE_DYE
+    key:
+      display: <light_purple><bold>Chave Nebulosa</bold></light_purple>
+      material: PRISMARINE_CRYSTALS
+      item-model: orbit:crates/keys/nebulosa
+      lore:
+      - <gray>Abre uma Caixa Nebulosa.
+    purchase:
+      enabled: true
+      currency: LUMENS
+      price: 5000.0
+    rewards:
+      fragmento:
+        weight: 1
+        material: AMETHYST_SHARD
+        amount: 2
+        name: <light_purple>Fragmento Nebuloso
+        lore:
+        - <gray>Recompensa configurável.
+      kit_nebulosa:
+        weight: 0.3
+        rarity: Ã‰pica
+        material: AMETHYST_SHARD
+        amount: 1
+        name: <gradient:#4b1d78:#d580ea><bold>Kit Chuva de Estrelas</bold></gradient>
+        lore:
+        - <gray>Arsenal leve para explorar a Nebulosa.
+        items:
+          espada:
+            material: DIAMOND_SWORD
+            amount: 1
+            name: <light_purple>LÃ¢mina Nebulosa
+            enchants:
+              sharpness: 3
+              unbreaking: 2
+          arco:
+            material: BOW
+            amount: 1
+            name: <light_purple>Arco Estelar
+            enchants:
+              power: 4
+              punch: 1
+              unbreaking: 2
+          flechas:
+            material: ARROW
+            amount: 32
+          peitoral:
+            material: DIAMOND_CHESTPLATE
+            amount: 1
+            name: <light_purple>Peitoral Nebuloso
+            enchants:
+              protection: 2
+              unbreaking: 2
+          perolas:
+            material: ENDER_PEARL
+            amount: 4
+          comida:
+            material: COOKED_BEEF
+            amount: 32
+
+seasonal-kits:
+  natal:
+    '2026':
+      display: <gradient:#c2141d:#ffffff:#c2141d><bold>Natal 2026</bold></gradient>
+      items: {}
+seasonal-crates:
+  enabled: true
+  defaults:
+    opening-animation: ORBIT_ROULETTE
+    show-collection-progress: true

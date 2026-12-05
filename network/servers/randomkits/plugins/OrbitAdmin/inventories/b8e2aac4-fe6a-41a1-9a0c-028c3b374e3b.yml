@@ -1,0 +1,377 @@
+worlds:
+  minecraft_overworld:
+    storage:
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:wooden_axe
+      count: 1
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:diamond_sword
+      count: 1
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:orange_terracotta
+      count: 1
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:lantern
+      count: 3
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:dark_oak_slab
+      count: 1
+      schema_version: 1
+    - null
+    - null
+    - null
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:nether_star
+      count: 1
+      components:
+        minecraft:lore: '[{color:"white",italic:0b,text:"Clique direito para abrir"},{color:"white",italic:0b,text:"/admin
+          guardar — tirar para o x1"},{color:"white",italic:0b,text:"/admin item —
+          recuperar"}]'
+        minecraft:custom_name: '{color:"light_purple",italic:0b,text:"Painel administrativo"}'
+        minecraft:custom_data: '{PublicBukkitValues:{"orbitadmin:admin_star":1b}}'
+      schema_version: 1
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    armor:
+    - null
+    - null
+    - null
+    - null
+    offhand:
+      ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      schema_version: 1
+      id: minecraft:air
+    ender-chest:
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+  admin-mode:
+    storage:
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:stone_axe
+      count: 1
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:stone_pickaxe
+      count: 1
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:cobblestone
+      count: 32
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:golden_apple
+      count: 1
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:snowball
+      count: 1
+      components:
+        minecraft:lore: '[{color:"gray",text:"Lança uma bola que cria teias temporárias
+          acima do terreno."},{color:"yellow",text:"Ativação: clique direito para
+          lançar; teias surgem no impacto."}]'
+        minecraft:custom_name: '{color:"light_purple",text:"Reino Das Aranhas"}'
+        minecraft:custom_data: '{PublicBukkitValues:{"randomkits:randomkits_power":"reino-das-aranhas"}}'
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:cooked_beef
+      count: 32
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:stone_axe
+      count: 1
+      schema_version: 1
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    armor:
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:chainmail_boots
+      count: 1
+      components:
+        minecraft:enchantments: '{"minecraft:mending":1,"minecraft:protection":2}'
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:iron_leggings
+      count: 1
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:diamond_chestplate
+      count: 1
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:diamond_helmet
+      count: 1
+      schema_version: 1
+    offhand:
+      ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      schema_version: 1
+      id: minecraft:air
+    ender-chest:
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+  minecraft_randomkits:
+    storage:
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:stone_sword
+      count: 1
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:iron_axe
+      count: 1
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:spruce_planks
+      count: 32
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:golden_apple
+      count: 1
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:prismarine_crystals
+      count: 1
+      components:
+        minecraft:lore: '[{color:"gray",text:"Retarda um adversário visível por 3
+          segundos."},{color:"yellow",text:"Ativação: clique direito para usar."}]'
+        minecraft:custom_name: '{color:"light_purple",text:"Mordida Do Inverno"}'
+        minecraft:custom_data: '{PublicBukkitValues:{"randomkits:randomkits_power":"mordida-do-inverno"}}'
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:cooked_beef
+      count: 32
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:stone_sword
+      count: 1
+      schema_version: 1
+    - null
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:nether_star
+      count: 1
+      components:
+        minecraft:lore: '[{color:"white",italic:0b,text:"Clique direito para abrir"},{color:"white",italic:0b,text:"/admin
+          guardar — tirar para o x1"},{color:"white",italic:0b,text:"/admin item —
+          recuperar"}]'
+        minecraft:custom_name: '{color:"light_purple",italic:0b,text:"Painel administrativo"}'
+        minecraft:custom_data: '{PublicBukkitValues:{"orbitadmin:admin_star":1b}}'
+      schema_version: 1
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    armor:
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:iron_boots
+      count: 1
+      components:
+        minecraft:enchantments: '{"minecraft:frost_walker":1,"minecraft:protection":2}'
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:diamond_leggings
+      count: 1
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:golden_chestplate
+      count: 1
+      components:
+        minecraft:enchantments: '{"minecraft:projectile_protection":1}'
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:diamond_helmet
+      count: 1
+      schema_version: 1
+    offhand:
+      ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:shield
+      count: 1
+      components:
+        minecraft:enchantments: '{"minecraft:mending":1}'
+      schema_version: 1
+    ender-chest:
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null

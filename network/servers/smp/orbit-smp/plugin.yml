@@ -1,0 +1,261 @@
+name: OrbitSMP
+version: 0.3.0
+main: net.redeorbit.smp.OrbitSMP
+api-version: '26.3'
+depend: [AuthMe]
+softdepend: [LuckPerms, Vault, CustomMenus, NetworkGuard, OrbitAdmin, PlaceholderAPI, SkinsRestorer, WorldGuard, DialogEngine, WorldEdit]
+commands:
+  money:
+    description: Consultar saldo, histórico ou ajuda da economia Orbit SMP
+    aliases: [dinheiro]
+    usage: /money [history|help]
+    permission: orbitsmp.economy.use
+  balance:
+    description: Consultar saldo da economia Orbit SMP
+    aliases: [bal, saldo]
+    usage: /balance [jogador]
+    permission: orbitsmp.economy.use
+  pay:
+    description: Transferir moedas a outro jogador
+    aliases: [pagar]
+    usage: /pay <jogador> <valor>
+    permission: orbitsmp.economy.use
+  carteira:
+    description: Abrir carteira de Lumens, Éter e Essências
+    aliases: [wallet]
+    usage: /carteira
+    permission: orbitsmp.economy.use
+  baltop:
+    description: Ver maiores saldos do Orbit SMP
+    aliases: [ricos]
+    usage: /baltop [página]
+    permission: orbitsmp.economy.use
+  top:
+    description: Consultar rankings do Orbit SMP
+    usage: /top <almas|dinheiro|clãs|almas-clãs|sequência|tempo> [página]
+    permission: orbitsmp.ranking.use
+  ranking:
+    description: Consultar rankings do Orbit SMP
+    aliases: [rankings]
+    usage: /ranking <almas|dinheiro|clãs|almas-clãs|sequência|tempo> [página]
+    permission: orbitsmp.ranking.use
+  smpmenu:
+    description: Abrir menu principal do Orbit SMP
+    aliases: [menusmp]
+    permission: orbitsmp.menu.use
+  smp:
+    description: Ajuda e administração dos sistemas Orbit SMP
+    usage: /smp <help|economy|mundo|kit|daily>
+  eventos:
+    description: Agenda e informações dos eventos do Orbit SMP
+    aliases: [evento, events]
+    usage: /eventos [atual|agenda|historico|iniciar|agendar|admin]
+    permission: orbitsmp.events.use
+  boosts:
+    description: Consultar boosts ativos do Orbit SMP
+    usage: /boosts [ativos|meus|cla]
+    permission: orbitsmp.events.use
+  orbitsmpspawn:
+    description: Voltar ao spawn principal do SMP
+    aliases: [inicio]
+    permission: orbitsmp.teleport.use
+  setspawn:
+    description: Definir spawn principal do SMP
+    aliases: [definirinicio]
+    permission: orbitsmp.teleport.manage
+  setrtp:
+    description: Definir centro do teleporte aleatório no mundo atual
+    aliases: [rtpcentro, definirrtp]
+    permission: orbitsmp.teleport.manage
+  sethome:
+    description: Salvar uma casa no SMP
+    aliases: [definircasa]
+    permission: orbitsmp.teleport.use
+  home:
+    description: Ir para uma casa salva no SMP
+    aliases: [casa]
+    permission: orbitsmp.teleport.use
+  homes:
+    description: Listar casas salvas
+    aliases: [casas]
+    permission: orbitsmp.teleport.use
+  delhome:
+    description: Apagar uma casa
+    aliases: [apagarcasa]
+    permission: orbitsmp.teleport.use
+  rtp:
+    description: Teleporte aleatório no SMP
+    aliases: [aleatorio, randomtp, teleportealeatorio]
+    permission: orbitsmp.teleport.use
+  tpa:
+    description: Pedir para ir até outro jogador
+    aliases: [tpar]
+    permission: orbitsmp.teleport.use
+  tpahere:
+    description: Pedir para outro jogador vir até você
+    aliases: [tpaaqui]
+    permission: orbitsmp.teleport.use
+  tpaccept:
+    description: Aceitar pedido de teleporte
+    aliases: [tpaceitar]
+    permission: orbitsmp.teleport.use
+  tpdeny:
+    description: Recusar pedido de teleporte
+    aliases: [tprecusar]
+    permission: orbitsmp.teleport.use
+  tpacancel:
+    description: Cancelar pedido de teleporte
+    aliases: [tpacancelar]
+    permission: orbitsmp.teleport.use
+  tpauto:
+    description: Alternar autoaceite de pedidos TPA
+    aliases: [tpaauto]
+    permission: orbitsmp.teleport.use
+  shop:
+    description: Abrir loja fixa do servidor
+    aliases: [loja]
+    permission: orbitsmp.market.use
+  buy:
+    description: Comprar item na loja fixa do servidor
+    aliases: [comprar]
+    permission: orbitsmp.market.use
+  sell:
+    description: Vender itens para a loja fixa do servidor
+    aliases: [vender]
+    permission: orbitsmp.market.use
+  market:
+    description: Abrir o mercado entre jogadores
+    aliases: [mercado]
+    permission: orbitsmp.market.use
+  ah:
+    description: Casa de leilões entre jogadores
+    aliases: [auctionhouse, leilao, leilão, casadeleiloes]
+    permission: orbitsmp.auction.use
+  clan:
+    description: Gerenciar seu clã no SMP
+    aliases: [cla, clã]
+    permission: orbitsmp.clan.use
+  souls:
+    description: Consultar almas e estatísticas de PvP
+    aliases: [almas]
+    permission: orbitsmp.souls.use
+  soulstop:
+    description: Ranking de almas do SMP
+    aliases: [topalmas]
+    permission: orbitsmp.souls.use
+  kits:
+    description: Listar kits disponíveis do SMP
+    permission: orbitsmp.kit.use
+  kit:
+    description: Visualizar, resgatar ou recuperar um kit do SMP
+    permission: orbitsmp.kit.use
+  trade:
+    description: Negociar itens e moedas diretamente com outro jogador
+    aliases: [trocar]
+    permission: orbitsmp.trade.use
+  daily:
+    description: Resgatar recompensa diária do SMP
+    aliases: [diario, rewards, recompensas]
+    permission: orbitsmp.daily.use
+  missoes:
+    description: Abrir missões do Orbit SMP
+    aliases: [missions, quests]
+    permission: orbitsmp.quests.use
+  bounty:
+    description: Criar e consultar caçadas do Orbit SMP
+    aliases: [recompensa, cacada, hunt]
+    usage: /bounty <menu|colocar|listar|info|minha|avistamentos|historico|admin|ajuda>
+    permission: orbitsmp.bounty.use
+  raid:
+    description: Participar e consultar raids do Ender Dragon no Orbit SMP
+    aliases: [raids]
+    usage: /raid [entrar|sair|status|proxima|participantes|bau|ajuda]
+    permission: orbitsmp.raid.use
+  spawners:
+    description: Abrir a loja de spawners evolutivos do SMP
+    aliases: [spawnerloja]
+    usage: /spawners [loja|shop]
+    permission: orbitsmp.spawners.use
+  spawner:
+    description: Consultar e gerenciar spawners evolutivos do SMP
+    usage: /spawner <info|ajuda|autorizar|revogar|admin>
+    permission: orbitsmp.spawners.use
+permissions:
+  orbitsmp.economy.use:
+    default: true
+  orbitsmp.economy.view-others:
+    default: op
+  orbitsmp.admin:
+    default: op
+    children:
+      orbitsmp.admin.economy: true
+      orbitsmp.admin.mundo: true
+      orbitsmp.admin.world: true
+      orbitsmp.admin.kit: true
+      orbitsmp.admin.daily: true
+      orbitsmp.admin.market: true
+      orbitsmp.admin.quests: true
+      orbitsmp.admin.bounty: true
+      orbitsmp.events.admin: true
+      orbitsmp.boosts.admin: true
+  orbitsmp.admin.economy:
+    default: op
+  orbitsmp.admin.mundo:
+    default: op
+  orbitsmp.admin.world:
+    default: op
+  orbitsmp.admin.kit:
+    default: op
+  orbitkits.admin:
+    default: op
+  orbitsmp.admin.daily:
+    default: op
+  orbitsmp.admin.market:
+    default: op
+  orbitsmp.teleport.use:
+    default: true
+  orbitsmp.teleport.manage:
+    default: op
+  orbitsmp.market.use:
+    default: true
+  orbitsmp.auction.use:
+    default: true
+  orbitsmp.clan.use:
+    default: true
+  orbitsmp.souls.use:
+    default: true
+  orbitsmp.kit.use:
+    default: true
+  orbitsmp.trade.use:
+    default: true
+  orbitsmp.daily.use:
+    default: true
+  orbitsmp.quests.use:
+    default: true
+  orbitsmp.admin.quests:
+    default: op
+  orbitsmp.bounty.use:
+    default: true
+  orbitsmp.raid.use:
+    default: true
+  orbitsmp.raid.admin:
+    default: op
+  orbitsmp.admin.bounty:
+    default: op
+  orbitsmp.ranking.use:
+    default: true
+  orbitsmp.menu.use:
+    default: true
+  orbitsmp.events.use:
+    default: true
+  orbitsmp.events.host:
+    description: Iniciar e agendar eventos do SMP
+    default: false
+  orbitsmp.events.admin:
+    default: op
+  orbitsmp.boosts.admin:
+    default: op
+  orbitsmp.spawners.use:
+    default: true
+  orbitsmp.spawners.admin:
+    default: op

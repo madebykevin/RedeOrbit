@@ -1,0 +1,7 @@
+{
+  "id": "orbitproxycommands",
+  "name": "Orbit Proxy Commands",
+  "version": "1.0.0",
+  "main": "net.redeorbit.velocity.OrbitProxyCommands",
+  "authors": ["RedeOrbit"]
+}

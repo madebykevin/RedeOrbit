@@ -1,0 +1,82 @@
+id: orbit_raid_admin
+title: <gradient:#ff5555:#aa00aa><bold>Administração de raids</bold></gradient>
+rows: 3
+columns: 9
+scope: global
+appearance:
+  style: VANILLA
+items:
+  '10':
+    material: DRAGON_EGG
+    amount: 1
+    name: <red>Começar agora
+    lore:
+    - <gray>Teste imediato, sem fila.
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.raid.action|start
+      - type: CUSTOM
+        value: orbit.raid.admin|start
+  '12':
+    material: CLOCK
+    amount: 1
+    name: <yellow>Abrir fila
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.raid.action|queue
+      - type: CUSTOM
+        value: orbit.raid.admin|queue
+  '14':
+    material: LIME_CONCRETE
+    amount: 1
+    name: <green>Iniciar fila agora
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.raid.action|force
+      - type: CUSTOM
+        value: orbit.raid.admin|force
+  '16':
+    material: BARRIER
+    amount: 1
+    name: <red>Encerrar raid
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.raid.action|stop
+      - type: CUSTOM
+        value: orbit.raid.admin|stop
+  '22':
+    material: AMETHYST_SHARD
+    amount: 1
+    name: <light_purple>Inteligência do Dragão
+    lore:
+    - <gray>Estado, alvo e decisão atual.
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.raid.action|odi
+      - type: CUSTOM
+        value: orbit.raid.admin|odi

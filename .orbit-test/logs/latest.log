@@ -1,0 +1,153 @@
+[11:43:14] [ServerMain/INFO]: [bootstrap] Running Java 25 (Java HotSpot(TM) 64-Bit Server VM 25.0.1+8-LTS-27; Oracle Corporation null) on Windows 11 10.0 (amd64)
+[11:43:14] [ServerMain/INFO]: [bootstrap] Loading Paper 26.3-253-main@63e41db (2026-11-15T17:14:05Z) for Minecraft 26.3
+[11:43:14] [ServerMain/INFO]: [PluginInitializerManager] Initializing plugins...
+[11:43:14] [ServerMain/INFO]: [PluginInitializerManager] Initialized 9 plugins
+[11:43:14] [ServerMain/INFO]: [PluginInitializerManager] Bukkit plugins (9):
+ - LPC (3.7.2), LuckPerms (5.5.71), OrbitAdmin (1.8.0), OrbitAdminProbe (1.0.0), PlaceholderAPI (2.12.3), RandomKits (1.0.0), TAB (6.2.1), packetevents (2.14.0), voicechat (2.6.25)
+[11:43:18] [DataConverter MCTypeRegistry init thread/INFO]: [ca.spottedleaf.dataconverter.minecraft.datatypes.MCTypeRegistry] Initialising converters for DataConverter...
+[11:43:19] [ServerMain/INFO]: [com.destroystokyo.paper.profile.PaperServicesDiscoveryService] Environment: Environment[discoveryUrl=https://discovery.minecraftservices.com/minecraft/client, name=PROD]
+[11:43:19] [DataConverter MCTypeRegistry init thread/INFO]: [ca.spottedleaf.dataconverter.minecraft.datatypes.MCTypeRegistry] Finished initialising converters for DataConverter in 420,3ms
+[11:43:20] [Worker-Main-4/INFO]: Loaded 1866 advancements
+[11:43:21] [Server thread/INFO]: Starting minecraft server version 26.3
+[11:43:21] [Server thread/INFO]: Loading properties
+[11:43:21] [Server thread/INFO]: This server is running Paper version 26.3-253-main@63e41db (2026-11-15T17:14:05Z) (Implementing API version 26.3.build.253-stable)
+[11:43:21] [Server thread/INFO]: [spark] This server bundles the spark profiler. For more information please visit https://docs.papermc.io/paper/profiling
+[11:43:21] [Server thread/INFO]: Server Ping Player Sample Count: 12
+[11:43:21] [Server thread/INFO]: Using 4 threads for Netty based IO
+[11:43:21] [Server thread/INFO]: [MoonriseCommon] Paper is using 3 worker threads, 1 I/O threads
+[11:43:21] [Paper FMA initialiser/INFO]: [ca.spottedleaf.moonrise.common.util.FMA] FMA supported: true as determined by performance comparison test
+[11:43:21] [Server thread/INFO]: Default game type: SURVIVAL
+[11:43:21] [Server thread/INFO]: Generating keypair
+[11:43:21] [Server thread/INFO]: Starting Minecraft server on 127.0.0.1:25575
+[11:43:21] [Server thread/INFO]: Paper: Using Java compression from Velocity.
+[11:43:21] [Server thread/INFO]: Paper: Using Java cipher from Velocity.
+[11:43:22] [Server thread/INFO]: [LuckPerms] Loading server plugin LuckPerms v5.5.71
+[11:43:23] [Server thread/INFO]: [LuckPerms] Loading configuration...
+[11:43:23] [Server thread/INFO]: [PlaceholderAPI] Loading server plugin PlaceholderAPI v2.12.3
+[11:43:23] [Server thread/INFO]: [TAB] Loading server plugin TAB v6.2.1
+[11:43:23] [Server thread/INFO]: [voicechat] Loading server plugin voicechat v2.6.25
+[11:43:23] [Server thread/INFO]: [packetevents] Loading server plugin packetevents v2.14.0
+[11:43:23] [Server thread/INFO]: [packetevents] Loading packetevents...
+[11:43:25] [Server thread/INFO]: [packetevents] Loading block mappings for V_26_3/23...
+[11:43:25] [Server thread/INFO]: [packetevents] Finished loading block mappings for V_26_3/23 in 281.7338ms
+[11:43:25] [Server thread/INFO]: [packetevents] Loaded packetevents v2.14.0
+[11:43:25] [Server thread/INFO]: [OrbitAdmin] Loading server plugin OrbitAdmin v1.8.0
+[11:43:25] [Server thread/INFO]: [RandomKits] Loading server plugin RandomKits v1.0.0
+[11:43:25] [Server thread/INFO]: [OrbitAdminProbe] Loading server plugin OrbitAdminProbe v1.0.0
+[11:43:25] [Server thread/INFO]: [LPC] Loading server plugin LPC v3.7.2
+[11:43:25] [Server thread/INFO]: [LuckPerms] Enabling LuckPerms v5.5.71
+[11:43:26] [Server thread/INFO]:         __    
+[11:43:26] [Server thread/INFO]:   |    |__)   LuckPerms v5.5.71
+[11:43:26] [Server thread/INFO]:   |___ |      Running on Bukkit - Paper
+[11:43:26] [Server thread/INFO]: 
+[11:43:26] [Server thread/INFO]: [LuckPerms] Loading storage provider... [H2]
+[11:43:26] [Server thread/INFO]: [LuckPerms] Loading internal permission managers...
+[11:43:26] [Server thread/INFO]: [LuckPerms] Performing initial data load...
+[11:43:27] [Server thread/INFO]: [LuckPerms] Successfully enabled. (took 1208ms)
+[11:43:27] [Server thread/INFO]: Preparing level "world"
+[11:43:27] [Server thread/INFO]: Loading 0 persistent chunks for level 'minecraft:overworld'...
+[11:43:27] [Server thread/INFO]: Preparing spawn area: 100%
+[11:43:27] [Server thread/INFO]: Prepared spawn area in 3 ms
+[11:43:27] [Server thread/INFO]: Loading 0 persistent chunks for level 'minecraft:the_nether'...
+[11:43:27] [Server thread/INFO]: Prepared spawn area in 1 ms
+[11:43:27] [Server thread/INFO]: Loading 0 persistent chunks for level 'minecraft:the_end'...
+[11:43:27] [Server thread/INFO]: Prepared spawn area in 1 ms
+[11:43:27] [Server thread/INFO]: Done preparing level "world" (0.609s)
+[11:43:27] [Server thread/INFO]: [PlaceholderAPI] Enabling PlaceholderAPI v2.12.3
+[11:43:27] [Server thread/INFO]: [PlaceholderAPI] Fetching available expansion information...
+[11:43:27] [Server thread/INFO]: [TAB] Enabling TAB v6.2.1
+[11:43:27] [Server thread/INFO]: [TAB] Found NMS implementation: me.neznamy.tab.platforms.bukkit.paper_26_2.NMSImplementationProvider
+[11:43:28] [Server thread/INFO]: [TAB] Enabled in 305ms
+[11:43:28] [Server thread/INFO]: [voicechat] Enabling voicechat v2.6.25
+[11:43:28] [Server thread/INFO]: [voicechat] Initializing compatibility for version 26.3.build.253-stable
+[11:43:28] [Server thread/INFO]: [voicechat] Compatibility version 20
+[11:43:28] [Server thread/INFO]: [voicechat] Successfully initialized commodore command completion
+[11:43:28] [Server thread/INFO]: [PlaceholderAPI] Successfully registered internal expansion: voicechat [2.6.25]
+[11:43:28] [Server thread/INFO]: [voicechat] Successfully registered PlaceholderAPI expansion
+[11:43:28] [Server thread/INFO]: [packetevents] Enabling packetevents v2.14.0
+[11:43:28] [packetevents-update-check-thread/INFO]: [packetevents] Checking for updates, please wait...
+[11:43:28] [Server thread/INFO]: [OrbitAdmin] Enabling OrbitAdmin v1.8.0
+[11:43:28] [Server thread/INFO]: [OrbitAdmin] Servidor HTTP do pacote de recursos desativado pela configuracao.
+[11:43:28] [Server thread/INFO]: [OrbitAdmin] Mundo configurado carregado: world (minecraft:overworld)
+[11:43:28] [Server thread/INFO]: [OrbitAdmin] Sons de portal desativados no mundo do lobby.
+[11:43:28] [Server thread/INFO]: [PlaceholderAPI] Successfully registered internal expansion: orbit [1.8.0]
+[11:43:28] [Server thread/INFO]: [OrbitAdmin] Painel e estrela inicializados. Estrela removível; slot 9 protegido contra substituição.
+[11:43:28] [Server thread/INFO]: [RandomKits] Enabling RandomKits v1.0.0
+[11:43:28] [packetevents-update-check-thread/INFO]: [packetevents] You are running the latest release: 2.14.0
+[11:43:28] [Server thread/INFO]: [OrbitAdminProbe] Enabling OrbitAdminProbe v1.0.0
+[11:43:28] [Server thread/INFO]: [LPC] Enabling LPC v3.7.2
+[11:43:28] [Server thread/INFO]: [spark] Starting background profiler...
+[11:43:28] [Server thread/INFO]: [spark] The async-profiler engine is not supported for your os/arch (windows11/amd64), so the built-in Java engine will be used instead.
+[11:43:28] [Server thread/INFO]: [PlaceholderAPI] Placeholder expansion registration initializing...
+[11:43:28] [Server thread/INFO]: 0 placeholder hook(s) registered!
+[11:43:28] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
+[11:43:29] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
+[11:43:29] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end
+[11:43:29] [Server thread/INFO]: Running delayed init tasks
+[11:43:29] [Server thread/INFO]: Done (16.348s)! For help, type "help"
+[11:43:29] [luckperms-worker-2/INFO]: [OrbitAdmin] Hierarquia Orbit aplicada via LuckPerms: cargos separados, permissões administrativas explícitas e herança Default preservada.
+[11:43:29] [Server thread/INFO]: [voicechat] Loading plugins
+[11:43:29] [Server thread/INFO]: [voicechat] Loaded 1 plugin(s)
+[11:43:29] [Server thread/INFO]: [voicechat] Initializing plugins
+[11:43:29] [Server thread/INFO]: [voicechat] Initialized 1 plugin(s)
+[11:43:29] [Server thread/INFO]: [voicechat] Registering events for 'redeorbit_nameplates'
+[11:43:29] [VoiceChatServerThread/INFO]: [voicechat] Voice chat server started at port 24455
+[11:43:29] [Paper Async Task Handler Thread - 1/INFO]: *** Currently you are 9 builds behind ***
+[11:43:29] [Paper Async Task Handler Thread - 1/INFO]: *** It is highly recommended to download the latest build from https://papermc.io/downloads/paper ***
+[11:43:31] [Server thread/INFO]: [OrbitAdminProbe] ADMIN_MODE_PERMISSION_PROBE_PASS
+[11:43:31] [Server thread/INFO]: Loading 0 persistent chunks for level 'minecraft:orbit-probe-world'...
+[11:43:31] [Server thread/INFO]: Preparing spawn area: 100%
+[11:43:31] [Server thread/INFO]: Prepared spawn area in 1 ms
+[11:43:31] [Server thread/INFO]: [OrbitAdmin] Promoção anunciada: OrbitPromProbe -> Eclipse
+[11:43:33] [Server thread/INFO]: [OrbitAdmin] Promoção anunciada: OrbitPromProbe -> Admin
+[11:43:33] [luckperms-command-executor/INFO]: [LP] Erro: Arquivo E:\RedeOrbit\.orbit-test\plugins\LuckPerms\orbit-admin-verificado.json.gz já existe.
+[11:43:34] [Server thread/INFO]: [OrbitAdminProbe] ORBIT_PROBE_PASS: 115 verificacoes
+[11:43:36] [Server thread/INFO]: System chat: Stopping the server
+[11:43:36] [Server thread/INFO]: Stopping server
+[11:43:36] [Server thread/INFO]: [LPC] Disabling LPC v3.7.2
+[11:43:36] [Server thread/INFO]: [OrbitAdminProbe] Disabling OrbitAdminProbe v1.0.0
+[11:43:36] [Server thread/INFO]: [RandomKits] Disabling RandomKits v1.0.0
+[11:43:36] [Server thread/INFO]: [OrbitAdmin] Disabling OrbitAdmin v1.8.0
+[11:43:36] [Server thread/INFO]: [packetevents] Disabling packetevents v2.14.0
+[11:43:36] [Server thread/INFO]: [voicechat] Disabling voicechat v2.6.25
+[11:43:36] [Server thread/INFO]: [TAB] Disabling TAB v6.2.1
+[11:43:36] [Server thread/INFO]: [TAB] Disabled in 1ms
+[11:43:36] [Server thread/INFO]: [PlaceholderAPI] Disabling PlaceholderAPI v2.12.3
+[11:43:36] [Server thread/INFO]: [LuckPerms] Disabling LuckPerms v5.5.71
+[11:43:36] [Server thread/INFO]: [LuckPerms] Starting shutdown process...
+[11:43:36] [Server thread/INFO]: [LuckPerms] Closing storage...
+[11:43:36] [Server thread/INFO]: [LuckPerms] Goodbye!
+[11:43:36] [Server thread/INFO]: Saving players
+[11:43:36] [Server thread/INFO]: Saving worlds
+[11:43:36] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
+[11:43:36] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'minecraft:overworld'
+[11:43:36] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'minecraft:overworld'
+[11:43:36] [Server thread/INFO]: [ChunkHolderManager] Saving all chunkholders for world 'minecraft:overworld'
+[11:43:36] [Server thread/INFO]: [ChunkHolderManager] Saved 0 block chunks, 0 entity chunks, 0 poi chunks in world 'minecraft:overworld' in 0,00s
+[11:43:36] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk I/O to halt for world 'minecraft:overworld'
+[11:43:36] [Server thread/INFO]: [ChunkHolderManager] Halted I/O scheduler for world 'minecraft:overworld'
+[11:43:36] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
+[11:43:36] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'minecraft:the_nether'
+[11:43:36] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'minecraft:the_nether'
+[11:43:36] [Server thread/INFO]: [ChunkHolderManager] Saving all chunkholders for world 'minecraft:the_nether'
+[11:43:36] [Server thread/INFO]: [ChunkHolderManager] Saved 0 block chunks, 0 entity chunks, 0 poi chunks in world 'minecraft:the_nether' in 0,00s
+[11:43:36] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk I/O to halt for world 'minecraft:the_nether'
+[11:43:36] [Server thread/INFO]: [ChunkHolderManager] Halted I/O scheduler for world 'minecraft:the_nether'
+[11:43:36] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end
+[11:43:36] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'minecraft:the_end'
+[11:43:36] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'minecraft:the_end'
+[11:43:36] [Server thread/INFO]: [ChunkHolderManager] Saving all chunkholders for world 'minecraft:the_end'
+[11:43:36] [Server thread/INFO]: [ChunkHolderManager] Saved 0 block chunks, 0 entity chunks, 0 poi chunks in world 'minecraft:the_end' in 0,00s
+[11:43:36] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk I/O to halt for world 'minecraft:the_end'
+[11:43:36] [Server thread/INFO]: [ChunkHolderManager] Halted I/O scheduler for world 'minecraft:the_end'
+[11:43:36] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:orbit-probe-world
+[11:43:36] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'minecraft:orbit-probe-world'
+[11:43:36] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'minecraft:orbit-probe-world'
+[11:43:36] [Server thread/INFO]: [ChunkHolderManager] Saving all chunkholders for world 'minecraft:orbit-probe-world'
+[11:43:36] [Server thread/INFO]: [ChunkHolderManager] Saved 0 block chunks, 0 entity chunks, 0 poi chunks in world 'minecraft:orbit-probe-world' in 0,00s
+[11:43:36] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk I/O to halt for world 'minecraft:orbit-probe-world'
+[11:43:36] [Server thread/INFO]: [ChunkHolderManager] Halted I/O scheduler for world 'minecraft:orbit-probe-world'
+[11:43:36] [Server thread/INFO]: Waiting for all RegionFile I/O tasks to complete...
+[11:43:36] [Server thread/INFO]: All RegionFile I/O tasks to complete
+[11:43:36] [Server thread/INFO]: [MoonriseCommon] Awaiting termination of worker pool for up to 60s...
+[11:43:36] [Server thread/INFO]: [MoonriseCommon] Awaiting termination of I/O pool for up to 60s...

@@ -1,0 +1,49 @@
+join-at-lobby: false
+proxy-routing:
+  enabled: true
+  channel: BungeeCord
+  servers:
+    lobby: lobby
+    smp: smp
+    creative: creative
+    randomkits: randomkits
+teleport-queue:
+  interval-ticks: 4
+modes:
+  creative:
+    name: Orbit Creative
+    icon: GRASS_BLOCK
+    enabled: true
+  survival:
+    name: Survival
+    icon: GRASS_BLOCK
+    enabled: false
+  smp:
+    name: SMP
+    icon: GRASS_BLOCK
+    enabled: false
+  skywars:
+    name: SkyWars
+    icon: FEATHER
+    enabled: false
+  bedwars:
+    name: BedWars
+    icon: RED_BED
+    enabled: false
+  arenapvp:
+    name: Arena PvP
+    icon: DIAMOND_SWORD
+    enabled: false
+  randomkits:
+    name: Random Kits
+    icon: IRON_SWORD
+    enabled: false
+external-world-generators:
+  creative_v2: true
+world-game-modes:
+  creative_v2: creative
+mode-inventory-profiles:
+  creative: minecraft_creative
+world-hierarchy:
+  creative_v2:
+    environment: NORMAL

@@ -1,0 +1,28 @@
+name: CustomMenus
+version: 0.1.0
+main: net.redeorbit.custommenus.CustomMenusPlugin
+api-version: '26.3'
+author: Rede Orbit
+description: Menus visuais configuráveis e reutilizáveis para a Rede Orbit
+softdepend: [PlaceholderAPI, FancyNpcs, packetevents]
+commands:
+  menus:
+    description: Gerencia menus personalizados da Rede Orbit
+    usage: /menus ajuda
+permissions:
+  custommenus.open:
+    default: true
+  custommenus.admin:
+    default: op
+  custommenus.create:
+    default: op
+  custommenus.edit:
+    default: op
+  custommenus.delete:
+    default: op
+  custommenus.npc:
+    default: op
+  custommenus.open.other:
+    default: op
+  custommenus.reload:
+    default: op

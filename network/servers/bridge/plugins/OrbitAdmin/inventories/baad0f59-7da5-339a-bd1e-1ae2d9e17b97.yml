@@ -1,0 +1,842 @@
+worlds:
+  minecraft_lobby:
+    storage:
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:nether_star
+      count: 1
+      components:
+        minecraft:lore: '[{color:"white",italic:0b,text:"Clique direito para abrir"},{color:"white",italic:0b,text:"/admin
+          guardar — tirar para o x1"},{color:"white",italic:0b,text:"/admin item —
+          recuperar"}]'
+        minecraft:custom_name: '{color:"light_purple",italic:0b,text:"Painel administrativo"}'
+        minecraft:custom_data: '{PublicBukkitValues:{"orbitadmin:admin_star":1b}}'
+      schema_version: 1
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    armor:
+    - null
+    - null
+    - null
+    - null
+    offhand:
+      ==: org.bukkit.inventory.ItemStack
+      id: minecraft:air
+      schema_version: 1
+      DataVersion: 5023
+    ender-chest:
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+  minecraft_smp:
+    storage:
+    - null
+    - null
+    - null
+    - null
+    - null
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:diamond_boots
+      count: 1
+      components:
+        minecraft:custom_name: '{color:"dark_purple",text:"Botas Nulas"}'
+        minecraft:enchantments: '{"minecraft:feather_falling":3,"minecraft:protection":3,"minecraft:unbreaking":2}'
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:diamond_leggings
+      count: 1
+      components:
+        minecraft:custom_name: '{color:"dark_purple",text:"Calças Nulas"}'
+        minecraft:enchantments: '{"minecraft:protection":3,"minecraft:unbreaking":2}'
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:diamond_chestplate
+      count: 1
+      components:
+        minecraft:custom_name: '{color:"dark_purple",text:"Couraça Nula"}'
+        minecraft:enchantments: '{"minecraft:protection":3,"minecraft:unbreaking":2}'
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:diamond_helmet
+      count: 1
+      components:
+        minecraft:custom_name: '{color:"dark_purple",text:"Elmo Nulo"}'
+        minecraft:enchantments: '{"minecraft:protection":3,"minecraft:unbreaking":2}'
+      schema_version: 1
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    armor:
+    - null
+    - null
+    - null
+    - null
+    offhand:
+      ==: org.bukkit.inventory.ItemStack
+      id: minecraft:air
+      schema_version: 1
+      DataVersion: 5023
+    ender-chest:
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:netherite_helmet
+      count: 1
+      components:
+        minecraft:repair_cost: '31'
+        minecraft:enchantments: '{"minecraft:aqua_affinity":1,"minecraft:mending":1,"minecraft:protection":4,"minecraft:respiration":3,"minecraft:unbreaking":3}'
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:netherite_chestplate
+      count: 1
+      components:
+        minecraft:repair_cost: '7'
+        minecraft:enchantments: '{"minecraft:mending":1,"minecraft:protection":4,"minecraft:unbreaking":3}'
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:netherite_leggings
+      count: 1
+      components:
+        minecraft:repair_cost: '7'
+        minecraft:enchantments: '{"minecraft:blast_protection":4,"minecraft:mending":1,"minecraft:unbreaking":3}'
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:netherite_boots
+      count: 1
+      components:
+        minecraft:repair_cost: '31'
+        minecraft:enchantments: '{"minecraft:blast_protection":4,"minecraft:feather_falling":4,"minecraft:mending":1,"minecraft:soul_speed":3,"minecraft:unbreaking":3}'
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:netherite_helmet
+      count: 1
+      components:
+        minecraft:equippable: '{asset_id:"orbit:soberano_solsticio",slot:"head"}'
+        minecraft:custom_name: '{color:"gold",text:"Coroa da Estrela Polar"}'
+        minecraft:enchantments: '{"minecraft:aqua_affinity":1,"minecraft:mending":1,"minecraft:protection":4,"minecraft:respiration":3,"minecraft:unbreaking":3}'
+        minecraft:custom_data: '{PublicBukkitValues:{"orbitcrates:cosmetic_id":"sazonal.natal.2026.solstice.helmet"}}'
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:netherite_sword
+      count: 1
+      components:
+        minecraft:custom_name: '{color:"dark_purple",text:"Corte Nulo"}'
+        minecraft:enchantments: '{"minecraft:sharpness":4,"minecraft:unbreaking":3}'
+      schema_version: 1
+    - null
+    - null
+    - null
+    - null
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:crossbow
+      count: 1
+      components:
+        minecraft:custom_name: '{color:"dark_purple",text:"Fenda"}'
+        minecraft:enchantments: '{"minecraft:piercing":3,"minecraft:quick_charge":2,"minecraft:unbreaking":2}'
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:netherite_chestplate
+      count: 1
+      components:
+        minecraft:equippable: '{asset_id:"orbit:soberano_solsticio",slot:"chest"}'
+        minecraft:custom_name: '{color:"gold",text:"Couraça do Solstício"}'
+        minecraft:enchantments: '{"minecraft:mending":1,"minecraft:protection":4,"minecraft:unbreaking":3}'
+        minecraft:custom_data: '{PublicBukkitValues:{"orbitcrates:cosmetic_id":"sazonal.natal.2026.solstice.chestplate"}}'
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:netherite_leggings
+      count: 1
+      components:
+        minecraft:equippable: '{asset_id:"orbit:soberano_solsticio",slot:"legs"}'
+        minecraft:custom_name: '{color:"gold",text:"Vestes da Noite Feliz"}'
+        minecraft:enchantments: '{"minecraft:mending":1,"minecraft:protection":4,"minecraft:swift_sneak":3,"minecraft:unbreaking":3}'
+        minecraft:custom_data: '{PublicBukkitValues:{"orbitcrates:cosmetic_id":"sazonal.natal.2026.solstice.leggings"}}'
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:netherite_boots
+      count: 1
+      components:
+        minecraft:equippable: '{asset_id:"orbit:soberano_solsticio",slot:"feet"}'
+        minecraft:custom_name: '{color:"gold",text:"Pegadas do Papai Noel"}'
+        minecraft:enchantments: '{"minecraft:feather_falling":4,"minecraft:frost_walker":2,"minecraft:mending":1,"minecraft:protection":4,"minecraft:unbreaking":3}'
+        minecraft:custom_data: '{PublicBukkitValues:{"orbitcrates:cosmetic_id":"sazonal.natal.2026.solstice.boots"}}'
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:elytra
+      count: 1
+      components:
+        minecraft:item_model: '"orbit:seasonal/sleigh_elytra"'
+        minecraft:equippable: '{asset_id:"orbit:sleigh_elytra",slot:"chest"}'
+        minecraft:lore: '[{color:"gray",text:"Elytra natalina. Mantém funcionamento
+          normal."},{color:"dark_gray",extra:[{color:"red",text:"Mítica"}],text:"Raridade:
+          "}]'
+        minecraft:enchantments: '{"minecraft:mending":1,"minecraft:unbreaking":3}'
+        minecraft:custom_name: '{bold:1b,extra:[{color:"#C62828",text:"A"},{color:"#C72F2A",text:"s"},{color:"#C9352C",text:"a"},{color:"#CA3C2E",text:"s"},{color:"#CC422F",text:"
+          "},{color:"#CD4931",text:"d"},{color:"#CE4F33",text:"o"},{color:"#D05635",text:"
+          "},{color:"#D15C37",text:"T"},{color:"#D36339",text:"r"},{color:"#D4693B",text:"e"},{color:"#D6703D",text:"n"},{color:"#D7763E",text:"ó"},{color:"#D87C40",text:"
+          "},{color:"#DA8342",text:"E"},{color:"#DB8A44",text:"n"},{color:"#DD9046",text:"c"},{color:"#DE9748",text:"a"},{color:"#DF9D4A",text:"n"},{color:"#E1A44B",text:"t"},{color:"#E2AA4D",text:"a"},{color:"#E4B14F",text:"d"},{color:"#E5B751",text:"o"}],text:""}'
+        minecraft:custom_data: '{PublicBukkitValues:{"orbitcrates:cosmetic_id":"sazonal.natal.2026.asas_treno_encantado"}}'
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:mace
+      count: 1
+      components:
+        minecraft:item_model: '"orbit:seasonal/midnight_bell"'
+        minecraft:lore: '[{color:"gray",text:"Maça pesada com sino dourado."},{color:"dark_gray",extra:[{color:"red",text:"Mítica"}],text:"Raridade:
+          "}]'
+        minecraft:enchantments: '{"minecraft:density":5,"minecraft:mending":1,"minecraft:unbreaking":3,"minecraft:wind_burst":3}'
+        minecraft:custom_name: '{bold:1b,extra:[{color:"#E5B751",text:"S"},{color:"#DFAE4F",text:"i"},{color:"#DAA54C",text:"n"},{color:"#D49C4A",text:"o"},{color:"#CF9347",text:"
+          "},{color:"#C98945",text:"d"},{color:"#C38043",text:"a"},{color:"#BE7740",text:"
+          "},{color:"#B86E3E",text:"M"},{color:"#B3653B",text:"e"},{color:"#AD5C39",text:"i"},{color:"#A85336",text:"a"},{color:"#A24A34",text:"-"},{color:"#9C4032",text:"N"},{color:"#97372F",text:"o"},{color:"#912E2D",text:"i"},{color:"#8C252A",text:"t"},{color:"#861C28",text:"e"}],text:""}'
+        minecraft:custom_data: '{PublicBukkitValues:{"orbitcrates:cosmetic_id":"sazonal.natal.2026.sino_meia_noite"}}'
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:netherite_sword
+      count: 1
+      components:
+        minecraft:item_model: '"orbit:seasonal/silent_night"'
+        minecraft:lore: '[{color:"gray",text:"Espada azul-escura com flocos prateados."},{color:"dark_gray",extra:[{color:"gold",text:"Lendária"}],text:"Raridade:
+          "}]'
+        minecraft:enchantments: '{"minecraft:looting":3,"minecraft:mending":1,"minecraft:sharpness":5,"minecraft:unbreaking":3}'
+        minecraft:custom_name: '{bold:1b,extra:[{color:"#163E30",text:"L"},{color:"#1D4437",text:"â"},{color:"#23493D",text:"m"},{color:"#2A4F44",text:"i"},{color:"#31544B",text:"n"},{color:"#375A52",text:"a"},{color:"#3E5F58",text:"
+          "},{color:"#45655F",text:"d"},{color:"#4B6A66",text:"a"},{color:"#52706C",text:"
+          "},{color:"#597673",text:"N"},{color:"#5F7B7A",text:"o"},{color:"#668181",text:"i"},{color:"#6D8687",text:"t"},{color:"#748C8E",text:"e"},{color:"#7A9195",text:"
+          "},{color:"#81979C",text:"S"},{color:"#889DA2",text:"i"},{color:"#8EA2A9",text:"l"},{color:"#95A8B0",text:"e"},{color:"#9CADB6",text:"n"},{color:"#A2B3BD",text:"c"},{color:"#A9B8C4",text:"i"},{color:"#B0BECB",text:"o"},{color:"#B6C3D1",text:"s"},{color:"#BDC9D8",text:"a"}],text:""}'
+        minecraft:custom_data: '{PublicBukkitValues:{"orbitcrates:cosmetic_id":"sazonal.natal.2026.lamina_noite_silenciosa"}}'
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:flowering_azalea
+      count: 1
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:netherite_shovel
+      count: 1
+      components:
+        minecraft:item_model: '"orbit:seasonal/eternal_snow_shovel"'
+        minecraft:lore: '[{color:"gray",text:"Pá de gelo azul lapidado."},{color:"dark_gray",extra:[{color:"light_purple",text:"Épica"}],text:"Raridade:
+          "}]'
+        minecraft:enchantments: '{"minecraft:efficiency":5,"minecraft:mending":1,"minecraft:silk_touch":1,"minecraft:unbreaking":3}'
+        minecraft:custom_name: '{bold:1b,extra:[{color:"#70D8FA",text:"P"},{color:"#78DAFA",text:"á"},{color:"#80DCFB",text:"
+          "},{color:"#88DEFB",text:"d"},{color:"#91E0FB",text:"a"},{color:"#99E2FC",text:"
+          "},{color:"#A1E4FC",text:"N"},{color:"#A9E6FC",text:"e"},{color:"#B1E8FD",text:"v"},{color:"#B9EAFD",text:"e"},{color:"#C1ECFD",text:"
+          "},{color:"#C9EEFD",text:"E"},{color:"#D2F0FE",text:"t"},{color:"#DAF2FE",text:"e"},{color:"#E2F4FE",text:"r"},{color:"#EAF6FF",text:"n"},{color:"#F2F8FF",text:"a"}],text:""}'
+        minecraft:custom_data: '{PublicBukkitValues:{"orbitcrates:cosmetic_id":"sazonal.natal.2026.pa_neve_eterna"}}'
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:netherite_pickaxe
+      count: 1
+      components:
+        minecraft:item_model: '"orbit:seasonal/sugar_pickaxe"'
+        minecraft:lore: '[{color:"gray",text:"Picareta listrada de bengala doce."},{color:"dark_gray",extra:[{color:"light_purple",text:"Épica"}],text:"Raridade:
+          "}]'
+        minecraft:custom_name: '{bold:1b,extra:[{color:"#C62828",text:"P"},{color:"#C93435",text:"i"},{color:"#CB4041",text:"c"},{color:"#CE4D4E",text:"a"},{color:"#D0595B",text:"r"},{color:"#D36567",text:"e"},{color:"#D67174",text:"t"},{color:"#D87E81",text:"a"},{color:"#DB8A8D",text:"
+          "},{color:"#DD969A",text:"A"},{color:"#E0A2A6",text:"ç"},{color:"#E2AFB3",text:"u"},{color:"#E5BBC0",text:"c"},{color:"#E8C7CC",text:"a"},{color:"#EAD3D9",text:"r"},{color:"#EDE0E6",text:"a"},{color:"#EFECF2",text:"d"},{color:"#F2F8FF",text:"a"}],text:""}'
+        minecraft:enchantments: '{"minecraft:efficiency":5,"minecraft:fortune":3,"minecraft:mending":1,"minecraft:unbreaking":3}'
+        minecraft:custom_data: '{PublicBukkitValues:{"orbitcrates:cosmetic_id":"sazonal.natal.2026.picareta_acucarada"}}'
+        minecraft:damage: '1'
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:netherite_sword
+      count: 1
+      components:
+        minecraft:item_model: '"orbit:seasonal/candy_sword"'
+        minecraft:lore: '[{color:"gray",text:"Lâmina listrada de açúcar cristalizado."},{color:"dark_gray",extra:[{color:"gold",text:"Lendária"}],text:"Raridade:
+          "}]'
+        minecraft:enchantments: '{"minecraft:fire_aspect":2,"minecraft:looting":3,"minecraft:mending":1,"minecraft:sharpness":5,"minecraft:unbreaking":3}'
+        minecraft:custom_name: '{bold:1b,extra:[{color:"#C62828",text:"L"},{color:"#C83232",text:"â"},{color:"#CA3C3C",text:"m"},{color:"#CC4647",text:"i"},{color:"#CE5051",text:"n"},{color:"#D05A5B",text:"a"},{color:"#D36365",text:"
+          "},{color:"#D56D70",text:"d"},{color:"#D7777A",text:"a"},{color:"#D98184",text:"
+          "},{color:"#DB8B8E",text:"B"},{color:"#DD9599",text:"e"},{color:"#DF9FA3",text:"n"},{color:"#E1A9AD",text:"g"},{color:"#E3B3B7",text:"a"},{color:"#E5BDC2",text:"l"},{color:"#E8C6CC",text:"a"},{color:"#EAD0D6",text:"
+          "},{color:"#ECDAE0",text:"D"},{color:"#EEE4EB",text:"o"},{color:"#F0EEF5",text:"c"},{color:"#F2F8FF",text:"e"}],text:""}'
+        minecraft:custom_data: '{PublicBukkitValues:{"orbitcrates:cosmetic_id":"sazonal.natal.2026.lamina_bengala_doce"}}'
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:diamond_axe
+      count: 1
+      components:
+        minecraft:item_model: '"orbit:cosmetics/reindeer_axe"'
+        minecraft:lore: '[{color:"gray",text:"Cosmético sazonal de Natal."},{color:"dark_gray",text:"Item
+          físico: pode ser perdido."}]'
+        minecraft:custom_name: '{bold:1b,extra:[{color:"#C2141D",text:"M"},{color:"#C7252E",text:"a"},{color:"#CB373E",text:"c"},{color:"#D0484F",text:"h"},{color:"#D45A60",text:"a"},{color:"#D96B71",text:"d"},{color:"#DD7C81",text:"i"},{color:"#E28E92",text:"n"},{color:"#E69FA3",text:"h"},{color:"#EBB1B4",text:"a"},{color:"#EFC2C4",text:"
+          "},{color:"#F4D3D5",text:"d"},{color:"#F8E5E6",text:"e"},{color:"#FDF6F7",text:"
+          C"},{color:"#F8E5E6",text:"h"},{color:"#F4D3D5",text:"i"},{color:"#EFC2C4",text:"f"},{color:"#EBB1B4",text:"r"},{color:"#E69FA3",text:"e"},{color:"#E28E92",text:"
+          "},{color:"#DD7C81",text:"d"},{color:"#D96B71",text:"e"},{color:"#D45A60",text:"
+          "},{color:"#D0484F",text:"R"},{color:"#CB373E",text:"e"},{color:"#C7252E",text:"n"},{color:"#C2141D",text:"a"}],text:""}'
+        minecraft:custom_data: '{PublicBukkitValues:{"orbitcrates:cosmetic_id":"sazonal.natal.2026.machadinha_rena"}}'
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:fishing_rod
+      count: 1
+      components:
+        minecraft:item_model: '"orbit:seasonal/frozen_lake_rod"'
+        minecraft:lore: '[{color:"gray",text:"Vara azul com cristal de gelo."},{color:"dark_gray",extra:[{color:"aqua",text:"Rara"}],text:"Raridade:
+          "}]'
+        minecraft:custom_name: '{bold:1b,extra:[{color:"#70D8FA",text:"V"},{color:"#74D7F8",text:"a"},{color:"#77D7F7",text:"r"},{color:"#7BD6F5",text:"a"},{color:"#7FD5F4",text:"
+          "},{color:"#82D4F2",text:"d"},{color:"#86D4F0",text:"o"},{color:"#8AD3EF",text:"
+          "},{color:"#8DD2ED",text:"L"},{color:"#91D2EB",text:"a"},{color:"#95D1EA",text:"g"},{color:"#98D0E8",text:"o"},{color:"#9CCFE7",text:"
+          "},{color:"#A0CFE5",text:"C"},{color:"#A3CEE3",text:"o"},{color:"#A7CDE2",text:"n"},{color:"#ABCDE0",text:"g"},{color:"#AECCDE",text:"e"},{color:"#B2CBDD",text:"l"},{color:"#B6CADB",text:"a"},{color:"#B9CADA",text:"d"},{color:"#BDC9D8",text:"o"}],text:""}'
+        minecraft:enchantments: '{"minecraft:luck_of_the_sea":3,"minecraft:lure":3,"minecraft:mending":1,"minecraft:unbreaking":3}'
+        minecraft:custom_data: '{PublicBukkitValues:{"orbitcrates:cosmetic_id":"sazonal.natal.2026.vara_lago_congelado"}}'
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:diamond_axe
+      count: 1
+      components:
+        minecraft:item_model: '"orbit:seasonal/nutcracker_axe"'
+        minecraft:lore: '[{color:"gray",text:"Machado de guarda natalina."},{color:"dark_gray",extra:[{color:"light_purple",text:"Épica"}],text:"Raridade:
+          "}]'
+        minecraft:enchantments: '{"minecraft:efficiency":5,"minecraft:mending":1,"minecraft:sharpness":5,"minecraft:unbreaking":3}'
+        minecraft:custom_name: '{bold:1b,extra:[{color:"#C62828",text:"Q"},{color:"#C8312B",text:"u"},{color:"#CA3A2D",text:"e"},{color:"#CC4330",text:"b"},{color:"#CE4C32",text:"r"},{color:"#D05535",text:"a"},{color:"#D25E37",text:"-"},{color:"#D4673A",text:"N"},{color:"#D6703D",text:"o"},{color:"#D7783F",text:"z"},{color:"#D98142",text:"e"},{color:"#DB8A44",text:"s"},{color:"#DD9347",text:"
+          "},{color:"#DF9C49",text:"R"},{color:"#E1A54C",text:"e"},{color:"#E3AE4E",text:"a"},{color:"#E5B751",text:"l"}],text:""}'
+        minecraft:custom_data: '{PublicBukkitValues:{"orbitcrates:cosmetic_id":"sazonal.natal.2026.quebra_nozes_real"}}'
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:crossbow
+      count: 1
+      components:
+        minecraft:item_model: '"orbit:seasonal/explosive_present"'
+        minecraft:lore: '[{color:"gray",text:"Besta decorada; não cria explosões."},{color:"dark_gray",extra:[{color:"light_purple",text:"Épica"}],text:"Raridade:
+          "}]'
+        minecraft:enchantments: '{"minecraft:mending":1,"minecraft:multishot":1,"minecraft:quick_charge":3,"minecraft:unbreaking":3}'
+        minecraft:custom_name: '{bold:1b,extra:[{color:"#C62828",text:"P"},{color:"#BC2C2A",text:"r"},{color:"#B3312C",text:"e"},{color:"#A9352D",text:"s"},{color:"#A03A2F",text:"e"},{color:"#963E31",text:"n"},{color:"#8D4333",text:"t"},{color:"#834735",text:"e"},{color:"#7A4C37",text:"
+          "},{color:"#705038",text:"E"},{color:"#67553A",text:"x"},{color:"#5D593C",text:"p"},{color:"#545E3E",text:"l"},{color:"#4A6240",text:"o"},{color:"#416742",text:"s"},{color:"#376B43",text:"i"},{color:"#2E7045",text:"v"},{color:"#247447",text:"o"}],text:""}'
+        minecraft:custom_data: '{PublicBukkitValues:{"orbitcrates:cosmetic_id":"sazonal.natal.2026.presente_explosivo"}}'
+      schema_version: 1
+    - null
+    - null
+  minecraft_orbit_raid_a294ca9358534f57bf6f2c80f87ce862:
+    storage:
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    armor:
+    - null
+    - null
+    - null
+    - null
+    offhand:
+      ==: org.bukkit.inventory.ItemStack
+      id: minecraft:air
+      schema_version: 1
+      DataVersion: 5023
+    ender-chest:
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+  minecraft_randomkits:
+    storage:
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:iron_axe
+      count: 1
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:bow
+      count: 1
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:written_book
+      count: 1
+      components:
+        minecraft:written_book_content: '{author:"Rede Orbit",pages:[{raw:{extra:[{bold:1b,color:"dark_purple",italic:0b,obfuscated:0b,strikethrough:0b,text:"REGRAS
+          DA ORBIT\n\n",underlined:0b},{bold:0b,color:"black",italic:0b,text:"• Respeite
+          jogadores e equipe.\n\n"},{color:"black",italic:0b,text:"• Não use hacks
+          ou vantagens externas.\n\n"},{color:"black",italic:0b,text:"• Não abuse
+          de bugs ou exploits."}],text:""}},{raw:{extra:[{bold:1b,color:"dark_purple",italic:0b,obfuscated:0b,strikethrough:0b,text:"BOA
+          CONVIVÊNCIA\n\n",underlined:0b},{bold:0b,color:"black",italic:0b,text:"•
+          Evite spam e ofensas no chat.\n\n"},{color:"black",italic:0b,text:"• Siga
+          as regras específicas de cada modo e as orientações da equipe.\n\n"},{color:"black",italic:0b,text:"Divirta-se
+          e bom jogo!"}],text:""}}],title:{raw:"Regras da Rede Orbit"}}'
+        minecraft:lore: '[{color:"white",italic:0b,text:"Clique para consultar as
+          regras da rede"}]'
+        minecraft:custom_name: '{color:"light_purple",italic:0b,text:"Regras"}'
+        minecraft:custom_data: '{PublicBukkitValues:{"orbitadmin:lobby_rules":1b}}'
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:arrow
+      count: 8
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:clock
+      count: 1
+      components:
+        minecraft:item_model: '"orbit:controller"'
+        minecraft:lore: '[{color:"white",italic:0b,text:"Clique direito para abrir"},{color:"white",italic:0b,text:"Ou
+          use /modos"}]'
+        minecraft:custom_name: '{color:"light_purple",italic:0b,text:"Selecionar modo"}'
+        minecraft:custom_data: '{PublicBukkitValues:{"orbitadmin:lobby_compass":1b}}'
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:arrow
+      count: 16
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:lime_dye
+      count: 1
+      components:
+        minecraft:lore: '[{color:"white",italic:0b,text:"Clique para mostrar os jogadores"}]'
+        minecraft:custom_name: '{color:"green",italic:0b,text:"Jogadores ocultos"}'
+        minecraft:custom_data: '{PublicBukkitValues:{"orbitadmin:lobby_player_visibility":1b}}'
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:cooked_beef
+      count: 32
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:andesite
+      count: 32
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:prismarine_crystals
+      count: 1
+      components:
+        minecraft:lore: '[{color:"gray",text:"Retarda um adversário visível por 3
+          segundos."},{color:"yellow",text:"Ativação: clique direito para usar."}]'
+        minecraft:custom_name: '{color:"light_purple",text:"Mordida Do Inverno"}'
+        minecraft:custom_data: '{PublicBukkitValues:{"randomkits:randomkits_power":"mordida-do-inverno"}}'
+      schema_version: 1
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    armor:
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:iron_boots
+      count: 1
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:golden_leggings
+      count: 1
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:leather_chestplate
+      count: 1
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:leather_helmet
+      count: 1
+      schema_version: 1
+    offhand:
+      ==: org.bukkit.inventory.ItemStack
+      id: minecraft:air
+      schema_version: 1
+      DataVersion: 5023
+    ender-chest:
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+  minecraft_survival:
+    storage:
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:arrow
+      count: 1
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:leaf_litter
+      count: 9
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:written_book
+      count: 1
+      components:
+        minecraft:written_book_content: '{author:"Rede Orbit",pages:[{raw:{extra:[{bold:1b,color:"dark_purple",italic:0b,obfuscated:0b,strikethrough:0b,text:"REGRAS
+          DA ORBIT\n\n",underlined:0b},{bold:0b,color:"black",italic:0b,text:"• Respeite
+          jogadores e equipe.\n\n"},{color:"black",italic:0b,text:"• Não use hacks
+          ou vantagens externas.\n\n"},{color:"black",italic:0b,text:"• Não abuse
+          de bugs ou exploits."}],text:""}},{raw:{extra:[{bold:1b,color:"dark_purple",italic:0b,obfuscated:0b,strikethrough:0b,text:"BOA
+          CONVIVÊNCIA\n\n",underlined:0b},{bold:0b,color:"black",italic:0b,text:"•
+          Evite spam e ofensas no chat.\n\n"},{color:"black",italic:0b,text:"• Siga
+          as regras específicas de cada modo e as orientações da equipe.\n\n"},{color:"black",italic:0b,text:"Divirta-se
+          e bom jogo!"}],text:""}}],title:{raw:"Regras da Rede Orbit"}}'
+        minecraft:lore: '[{color:"white",italic:0b,text:"Clique para consultar as
+          regras da rede"}]'
+        minecraft:custom_name: '{color:"light_purple",italic:0b,text:"Regras"}'
+        minecraft:custom_data: '{PublicBukkitValues:{"orbitadmin:lobby_rules":1b}}'
+      schema_version: 1
+    - null
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:clock
+      count: 1
+      components:
+        minecraft:item_model: '"orbit:controller"'
+        minecraft:lore: '[{color:"white",italic:0b,text:"Clique direito para abrir"},{color:"white",italic:0b,text:"Ou
+          use /modos"}]'
+        minecraft:custom_name: '{color:"light_purple",italic:0b,text:"Selecionar modo"}'
+        minecraft:custom_data: '{PublicBukkitValues:{"orbitadmin:lobby_compass":1b}}'
+      schema_version: 1
+    - null
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:lime_dye
+      count: 1
+      components:
+        minecraft:lore: '[{color:"white",italic:0b,text:"Clique para mostrar os jogadores"}]'
+        minecraft:custom_name: '{color:"green",italic:0b,text:"Jogadores ocultos"}'
+        minecraft:custom_data: '{PublicBukkitValues:{"orbitadmin:lobby_player_visibility":1b}}'
+      schema_version: 1
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    armor:
+    - null
+    - null
+    - null
+    - null
+    offhand:
+      ==: org.bukkit.inventory.ItemStack
+      id: minecraft:air
+      schema_version: 1
+      DataVersion: 5023
+    ender-chest:
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+  minecraft_orbit_raid_3015772a8d564345a11f547f466229d8:
+    storage:
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    armor:
+    - null
+    - null
+    - null
+    - null
+    offhand:
+      ==: org.bukkit.inventory.ItemStack
+      id: minecraft:air
+      schema_version: 1
+      DataVersion: 5023
+    ender-chest:
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null

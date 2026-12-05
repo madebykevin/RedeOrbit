@@ -1,0 +1,7 @@
+id: smp_orbit_kits_lobby
+title: <dark_purple>Kits LOBBY
+rows: 6
+columns: 9
+scope: global
+appearance:
+  style: VANILLA

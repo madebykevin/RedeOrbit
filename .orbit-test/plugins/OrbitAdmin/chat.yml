@@ -1,0 +1,104 @@
+# Orbit chat settings. Cross-server NETWORK requires a Velocity network bridge;
+# this installation runs one Paper server, so NETWORK currently means this process.
+enabled: true
+smp:
+  local:
+    enabled: true
+    radius: 100.0
+    same-world-only: true
+  global:
+    enabled: true
+private:
+  enabled: true
+  cross-mode: false
+announcements:
+  rotation: sequential
+  layout:
+    reference-width: 320
+    max-line-width: 280
+    horizontal-offset: 0
+    blank-lines: 1
+  urls:
+    store: ''
+    discord: ''
+  templates:
+    orbit_support:
+      enabled: true
+      scope: global
+      title: <gradient:#A855F7:#F7D16A><bold>APOIE NOSSA COMUNIDADE</bold></gradient>
+      header: <gradient:#7C3AED:#C084FC><bold>ORBIT</bold></gradient>
+      priority: 100
+      spacing:
+        before: 1
+        after: 1
+      lines:
+      - <white>Ajude a manter a Orbit online</white>
+      - <white>e em constante evolucao!</white>
+      - <green><bold>CONHECA NOSSA LOJA OFICIAL</bold></green>
+      - '{link:store|Acessar loja oficial}'
+    orbit_discord:
+      enabled: false
+      scope: global
+      title: <gradient:#A855F7:#C084FC><bold>FAÇA PARTE DA COMUNIDADE</bold></gradient>
+      header: <gradient:#7C3AED:#C084FC><bold>ORBIT</bold></gradient>
+      priority: 100
+      spacing:
+        before: 1
+        after: 1
+      lines:
+      - <white>Converse com outros jogadores e acompanhe novidades.
+      - <aqua><bold>✦ ENTRE NO NOSSO DISCORD ✦</bold></aqua>
+      - 'Discord: {link:discord|abrir convite}'
+    orbit_events:
+      enabled: true
+      scope: global
+      title: <gradient:#A855F7:#F7D16A><bold>✧ EVENTOS ESPECIAIS ✧</bold></gradient>
+      header: <gradient:#7C3AED:#C084FC><bold>ORBIT</bold></gradient>
+      priority: 100
+      spacing:
+        before: 1
+        after: 1
+      lines:
+      - <white>Fique de olho nos proximos eventos</white>
+      - <white>e desafios da Orbit!</white>
+      - <gold><bold>✦ NÃO PERCA AS NOVIDADES ✦</bold></gold>
+    orbit_modes:
+      enabled: true
+      scope: global
+      title: <gradient:#A855F7:#67E8F9><bold>✧ DESCUBRA NOVAS AVENTURAS ✧</bold></gradient>
+      header: <gradient:#7C3AED:#C084FC><bold>ORBIT</bold></gradient>
+      priority: 100
+      spacing:
+        before: 1
+        after: 1
+      lines:
+      - <white>Explore os diferentes modos de jogo</white>
+      - <white>e encontre sua proxima aventura!</white>
+      - <aqua><bold>✦ VISITE NOSSO MENU DE MODOS ✦</bold></aqua>
+    orbit_updates:
+      enabled: true
+      scope: global
+      title: <gradient:#A855F7:#F7D16A><bold>✧ A ORBIT ESTÁ EVOLUINDO ✧</bold></gradient>
+      header: <gradient:#7C3AED:#C084FC><bold>ORBIT</bold></gradient>
+      priority: 100
+      spacing:
+        before: 1
+        after: 1
+      lines:
+      - <white>Estamos trabalhando em melhorias, conteudos</white>
+      - <white>e novas experiencias para a comunidade!</white>
+      - <gold><bold>✦ ACOMPANHE AS ATUALIZAÇÕES ✦</bold></gold>
+  enabled: true
+  interval-minutes: 10
+  quiet-hours:
+    enabled: false
+    start: '23:00'
+    end: 08:00
+  last-sent: 1795617809365
+  last-index: -1
+  history: []
+  sent-count: 0
+  messages:
+  - Explore os modos da Rede Orbit com /modos.
+  - Precisa de ajuda? Converse com a equipe de suporte.
+  - Aproveite sua jornada na Rede Orbit!

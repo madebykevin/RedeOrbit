@@ -1,0 +1,49 @@
+id: orbit_bounty_profile
+title: <dark_purple>Perfil de caçada
+rows: 3
+columns: 9
+scope: global
+appearance:
+  style: VANILLA
+items:
+  '13':
+    material: PAPER
+    amount: 1
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.bounty.entry|profile
+  '18':
+    material: ARROW
+    amount: 1
+    name: <gray>Voltar
+    lore:
+    - <yellow>Lista de procurados
+    - <yellow>Clique para abrir
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.bounty.list|
+  '22':
+    material: GOLD_INGOT
+    amount: 1
+    name: <gold>Contribuir
+    lore:
+    - <gray>Adicionar Lumens à recompensa
+    - <yellow>Clique para abrir
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.bounty.contribute|

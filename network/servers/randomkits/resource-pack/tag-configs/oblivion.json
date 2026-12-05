@@ -1,0 +1,165 @@
+{
+  "version": 1,
+  "generator": "nogard.dev/tools/pixel-art-tag-generator",
+  "build": "ngd-d347nx.260927",
+  "text": {
+    "content": "OBLIVION",
+    "font": "minecraft",
+    "bold": true,
+    "letterSpacing": 1,
+    "align": "center",
+    "colors": {
+      "list": [
+        {
+          "hex": "#ffffff",
+          "opacity": 1,
+          "stop": 0
+        }
+      ],
+      "direction": "horizontal",
+      "hard": false
+    },
+    "shadow": {
+      "mode": 1,
+      "distance": 1,
+      "length": 1,
+      "color": "#000000",
+      "opacity": 0.39
+    },
+    "outline": {
+      "thickness": 0,
+      "color": "#000000",
+      "opacity": 1,
+      "wrapShadow": false
+    }
+  },
+  "background": {
+    "colors": {
+      "list": [
+        {
+          "hex": "#AD7929",
+          "opacity": 1,
+          "stop": 0
+        },
+        {
+          "hex": "#D9A542",
+          "opacity": 1,
+          "stop": 0.5
+        },
+        {
+          "hex": "#F5D17B",
+          "opacity": 1,
+          "stop": 1
+        }
+      ],
+      "direction": "vertical",
+      "hard": false
+    },
+    "padding": {
+      "horizontal": 3,
+      "vertical": 1,
+      "asymmetric": false,
+      "top": 1,
+      "right": 2,
+      "bottom": 1,
+      "left": 2
+    },
+    "shadow": {
+      "mode": 0,
+      "distance": 1,
+      "length": 1,
+      "color": "#000000",
+      "opacity": 1,
+      "matchBackground": false
+    },
+    "outline": {
+      "thickness": 1,
+      "placement": "outside",
+      "color": "#000000",
+      "opacity": 0.59,
+      "cornerBlend": false,
+      "asymmetric": false,
+      "asymmetricColors": false,
+      "wrapShadow": false,
+      "sides": {
+        "top": {
+          "thickness": 0,
+          "color": "#000000",
+          "opacity": 0.5
+        },
+        "right": {
+          "thickness": 0,
+          "color": "#000000",
+          "opacity": 0.5
+        },
+        "bottom": {
+          "thickness": 0,
+          "color": "#000000",
+          "opacity": 0.5
+        },
+        "left": {
+          "thickness": 0,
+          "color": "#000000",
+          "opacity": 0.5
+        }
+      }
+    },
+    "emboss": {
+      "thickness": 1,
+      "placement": "inside",
+      "autoColor": true,
+      "cornerBlend": true,
+      "asymmetric": false,
+      "sides": {
+        "top": {
+          "thickness": 0,
+          "color": "#c6c6c6",
+          "opacity": 1
+        },
+        "right": {
+          "thickness": 0,
+          "color": "#555555",
+          "opacity": 1
+        },
+        "bottom": {
+          "thickness": 0,
+          "color": "#555555",
+          "opacity": 1
+        },
+        "left": {
+          "thickness": 0,
+          "color": "#c6c6c6",
+          "opacity": 1
+        }
+      }
+    },
+    "shape": {
+      "cornerRadius": 2,
+      "asymmetric": false,
+      "corners": {
+        "tl": 1,
+        "tr": 1,
+        "bl": 1,
+        "br": 1
+      },
+      "chamfer": false,
+      "notch": {
+        "enabled": false,
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      }
+    }
+  },
+  "output": {
+    "renderScale": 1,
+    "scaleEffects": true
+  },
+  "icons": {
+    "spacing": 1,
+    "standaloneIslands": false,
+    "compactPadding": false,
+    "list": []
+  }
+}

@@ -1,0 +1,47 @@
+name: OrbitCreative
+version: 1.0.0
+main: net.redeorbit.creative.OrbitCreative
+api-version: '26.3'
+softdepend: [LuckPerms, WorldEdit, CustomMenus, OrbitAdmin, NetworkGuard]
+commands:
+  creative:
+    description: Administração e ajuda do Orbit Creative
+    aliases: [criativo]
+    usage: /creative [admin|help]
+    permission: orbitcreative.use
+  plot:
+    description: Gerencie seus terrenos criativos
+    aliases: [plots, terreno, terrenos]
+    usage: /plot [auto|claim|home|visit|merge|unmerge|trust|settings|help]
+    permission: orbitcreative.use
+permissions:
+  orbitcreative.use:
+    default: true
+  orbitcreative.claim.extra.eclipse:
+    default: false
+  orbitcreative.claim.extra.astral:
+    default: false
+  orbitcreative.claim.extra.quasar:
+    default: false
+  orbitcreative.claim.extra.oblivion:
+    default: false
+  orbitcreative.claim.extra.parceiro:
+    default: false
+  orbitcreative.claim.extra.staff:
+    default: false
+  orbitcreative.admin:
+    default: op
+  orbitcreative.worldedit.bypass:
+    default: op
+  orbitcreative.we.limit.eclipse:
+    default: false
+  orbitcreative.we.limit.astral:
+    default: false
+  orbitcreative.we.limit.quasar:
+    default: false
+  orbitcreative.we.limit.oblivion:
+    default: false
+  orbitcreative.we.limit.parceiro:
+    default: false
+  orbitcreative.we.limit.staff:
+    default: false

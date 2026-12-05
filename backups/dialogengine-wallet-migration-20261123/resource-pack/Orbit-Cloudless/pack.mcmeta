@@ -1,0 +1,7 @@
+{
+  "pack": {
+    "description": "Rede Orbit - nuvens desativadas por mundo",
+    "min_format": [69, 0],
+    "max_format": [97, 1]
+  }
+}

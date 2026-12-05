@@ -1,0 +1,41 @@
+* { box-sizing: border-box; }
+html, body { margin: 0; width: 100%; height: 100%; overflow: hidden; }
+body { display: grid; place-items: center; background: transparent; color: #3f3f3f; font-family: Minecraft, "Minecraftia", monospace; image-rendering: pixelated; }
+.mc-screen { width: min(900px, 96vw); max-height: 96vh; display: flex; flex-direction: column; gap: 8px; }
+.mc-title { text-align: center; color: #3f3f3f; font-size: 24px; line-height: 1.3; text-shadow: 1px 1px #fff; }
+.mc-panel { padding: 16px; background: #c6c6c6; border: 4px solid #191919; box-shadow: inset 3px 3px #fff, inset -3px -3px #555, 5px 6px 0 #111; }
+.label { margin: 0 0 12px; color: #555; font-size: 14px; text-align: center; }
+.balances { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+.mc-well { min-width: 0; padding: 10px; background: #8b8b8b; border: 3px solid #222; box-shadow: inset 2px 2px #d5d5d5, inset -2px -2px #555; }
+.balance { display: grid; grid-template-columns: 54px 1fr; align-items: center; gap: 10px; }
+.mc-slot { width: 50px; height: 50px; display: grid; place-items: center; background: #8b8b8b; border: 3px solid #222; box-shadow: inset 2px 2px #ddd, inset -2px -2px #555; }
+.currency-icon { font-size: 28px; font-weight: bold; text-shadow: 2px 2px #333; }
+.lumens .currency-icon { color: #ffdc55; }
+.ether .currency-icon { color: #55ffff; }
+.essence .currency-icon { color: #d875ff; }
+.currency-label { color: #fff; font-size: 13px; text-shadow: 2px 2px #3f3f3f; }
+.amount { margin-top: 5px; color: #fff; font-size: 17px; overflow-wrap: anywhere; text-shadow: 2px 2px #3f3f3f; }
+.history { margin-top: 12px; padding: 10px 12px; background: #b1b1b1; border: 3px solid #555; box-shadow: inset 2px 2px #dedede, inset -2px -2px #777; }
+.history-title { margin-bottom: 6px; color: #404040; text-align: center; font-size: 16px; }
+.history-row { display: grid; grid-template-columns: 22px minmax(0, 1fr) auto; gap: 8px; align-items: center; min-height: 28px; padding: 3px 5px; color: #404040; border-top: 1px solid rgba(40,40,40,.2); font-size: 12px; }
+.history-row small { display: block; margin-top: 2px; color: #555; font-size: 10px; }
+.history-row strong { font-size: 12px; white-space: nowrap; }
+.in { color: #168a24 !important; }
+.out { color: #b12626 !important; }
+.empty { padding: 12px; color: #555; text-align: center; font-size: 12px; }
+.actions { display: flex; justify-content: center; gap: 12px; margin-top: 12px; }
+.mc-btn, button.mc-btn { min-height: 38px; padding: 6px 16px; color: #fff; font: inherit; font-size: 14px; cursor: pointer; background: #777; border: 3px solid #171717; box-shadow: inset 2px 2px #ddd, inset -2px -2px #444; text-shadow: 2px 2px #333; }
+.mc-btn:hover, button.mc-btn:hover { color: #ffff55; background: #898989; }
+.mc-btn.primary { background: #6d43a5; }
+.mc-btn.secondary { background: #777; }
+.mc-hint { text-align: center; color: #eee; font-size: 11px; text-shadow: 2px 2px #222; }
+.targets { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; max-height: 300px; overflow: auto; }
+button.target { display: flex; align-items: center; gap: 8px; width: 100%; text-align: left; color: #fff; font: inherit; font-size: 12px; cursor: pointer; }
+.target .mc-slot { width: 38px; height: 38px; flex: none; color: #fff; font-size: 14px; }
+.target small { display: block; margin-top: 3px; color: #ddd; font-size: 10px; }
+.transfer-form { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.transfer-form label { display: grid; gap: 5px; color: #404040; font-size: 12px; }
+.transfer-form select, .transfer-form input { width: 100%; min-height: 38px; padding: 6px 8px; color: #222; font: inherit; font-size: 13px; background: #fff; border: 2px solid #555; box-shadow: inset 2px 2px #999; }
+.transfer-form .actions { grid-column: 1 / -1; }
+.back { display: block; margin: 10px auto 0; }
+@media (max-width: 650px) { .balances { grid-template-columns: 1fr; } .targets { grid-template-columns: repeat(2, minmax(0, 1fr)); } .mc-panel { padding: 10px; } }

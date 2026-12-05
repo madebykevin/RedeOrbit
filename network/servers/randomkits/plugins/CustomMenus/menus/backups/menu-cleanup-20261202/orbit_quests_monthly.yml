@@ -1,0 +1,94 @@
+id: orbit_quests_monthly
+title: <aqua>Missões mensais
+rows: 4
+columns: 9
+scope: global
+appearance:
+  style: VANILLA
+items:
+  '10':
+    material: PAPER
+    amount: 1
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.quests.entry|MONTHLY:0
+      right:
+      - type: CUSTOM
+        value: orbit.quests.detail|MONTHLY:0
+  '11':
+    material: PAPER
+    amount: 1
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.quests.entry|MONTHLY:1
+      right:
+      - type: CUSTOM
+        value: orbit.quests.detail|MONTHLY:1
+  '12':
+    material: PAPER
+    amount: 1
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.quests.entry|MONTHLY:2
+      right:
+      - type: CUSTOM
+        value: orbit.quests.detail|MONTHLY:2
+  '13':
+    material: PAPER
+    amount: 1
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.quests.entry|MONTHLY:3
+      right:
+      - type: CUSTOM
+        value: orbit.quests.detail|MONTHLY:3
+  '31':
+    material: ARROW
+    amount: 1
+    name: <gray>Voltar
+    lore:
+    - <yellow>Menu de missões
+    - <yellow>Clique para abrir
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.quests.home|home
+  '35':
+    material: CHEST
+    amount: 1
+    name: <gold>Pendências
+    lore:
+    - <gray>Recompensas concluídas
+    - <yellow>Clique para abrir
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.quests.pending|pending

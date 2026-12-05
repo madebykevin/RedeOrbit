@@ -1,0 +1,79 @@
+join-at-lobby: false
+proxy-routing:
+  enabled: true
+  channel: BungeeCord
+  servers:
+    lobby: lobby
+    smp: smp
+    creative: creative
+    randomkits: randomkits
+teleport-queue:
+  interval-ticks: 4
+modes:
+  smp:
+    name: SMP
+    icon: GRASS_BLOCK
+    enabled: true
+    spawnpoint:
+      world: 311e9294-8024-4f9b-bfd3-8123086fc577
+      world-name: new_smp_spawn
+      x: -333.8670160127964
+      y: 53.0
+      z: 65.98174871900825
+      yaw: -89.638435
+      pitch: 0.38782167
+  survival:
+    name: Survival
+    icon: GRASS_BLOCK
+    enabled: false
+  skywars:
+    name: SkyWars
+    icon: FEATHER
+    enabled: false
+  bedwars:
+    name: BedWars
+    icon: RED_BED
+    enabled: false
+  arenapvp:
+    name: Arena PvP
+    icon: DIAMOND_SWORD
+    enabled: false
+  randomkits:
+    name: Random Kits
+    icon: IRON_SWORD
+    enabled: false
+world-dimensions:
+  smp:
+    managed: true
+    nether: smp_nether
+    end: smp_the_end
+  new_smp_spawn:
+    managed: true
+world-game-modes:
+  smp: smp
+  new_smp_spawn: smp
+mode-inventory-profiles:
+  smp: minecraft_smp
+world-hierarchy:
+  smp:
+    environment: NORMAL
+  new_smp_spawn:
+    parent: smp
+    environment: NORMAL
+  smp_nether:
+    parent: smp
+    environment: NETHER
+  smp_the_end:
+    parent: smp
+    environment: THE_END
+player-last-smp:
+  b8e2aac4-fe6a-41a1-9a0c-028c3b374e3b:
+    world: 311e9294-8024-4f9b-bfd3-8123086fc577
+    world-name: new_smp_spawn
+    x: -329.69743029870847
+    y: 55.21618742408565
+    z: 94.89673910711835
+    yaw: -0.57525635
+    pitch: 16.562645
+player-last-mode:
+  b8e2aac4-fe6a-41a1-9a0c-028c3b374e3b: smp

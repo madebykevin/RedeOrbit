@@ -1,0 +1,277 @@
+id: smp_clan_banner
+title: <dark_purple>Bandeira do clã
+rows: 4
+scope: smp
+items:
+  '4':
+    material: PURPLE_BANNER
+    amount: 1
+    name: <light_purple>Prévia
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.clan.banner.preview|preview
+  '9':
+    material: WHITE_BANNER
+    amount: 1
+    name: <light_purple>WHITE
+    lore:
+    - <gray>Selecionar cor
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.clan.banner|color_WHITE
+  '10':
+    material: ORANGE_BANNER
+    amount: 1
+    name: <light_purple>ORANGE
+    lore:
+    - <gray>Selecionar cor
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.clan.banner|color_ORANGE
+  '11':
+    material: MAGENTA_BANNER
+    amount: 1
+    name: <light_purple>MAGENTA
+    lore:
+    - <gray>Selecionar cor
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.clan.banner|color_MAGENTA
+  '12':
+    material: LIGHT_BLUE_BANNER
+    amount: 1
+    name: <light_purple>LIGHT_BLUE
+    lore:
+    - <gray>Selecionar cor
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.clan.banner|color_LIGHT_BLUE
+  '13':
+    material: YELLOW_BANNER
+    amount: 1
+    name: <light_purple>YELLOW
+    lore:
+    - <gray>Selecionar cor
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.clan.banner|color_YELLOW
+  '14':
+    material: LIME_BANNER
+    amount: 1
+    name: <light_purple>LIME
+    lore:
+    - <gray>Selecionar cor
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.clan.banner|color_LIME
+  '15':
+    material: PINK_BANNER
+    amount: 1
+    name: <light_purple>PINK
+    lore:
+    - <gray>Selecionar cor
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.clan.banner|color_PINK
+  '16':
+    material: GRAY_BANNER
+    amount: 1
+    name: <light_purple>GRAY
+    lore:
+    - <gray>Selecionar cor
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.clan.banner|color_GRAY
+  '17':
+    material: LIGHT_GRAY_BANNER
+    amount: 1
+    name: <light_purple>LIGHT_GRAY
+    lore:
+    - <gray>Selecionar cor
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.clan.banner|color_LIGHT_GRAY
+  '18':
+    material: CYAN_BANNER
+    amount: 1
+    name: <light_purple>CYAN
+    lore:
+    - <gray>Selecionar cor
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.clan.banner|color_CYAN
+  '19':
+    material: PURPLE_BANNER
+    amount: 1
+    name: <light_purple>PURPLE
+    lore:
+    - <gray>Selecionar cor
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.clan.banner|color_PURPLE
+  '20':
+    material: BLUE_BANNER
+    amount: 1
+    name: <light_purple>BLUE
+    lore:
+    - <gray>Selecionar cor
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.clan.banner|color_BLUE
+  '21':
+    material: BROWN_BANNER
+    amount: 1
+    name: <light_purple>BROWN
+    lore:
+    - <gray>Selecionar cor
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.clan.banner|color_BROWN
+  '22':
+    material: GREEN_BANNER
+    amount: 1
+    name: <light_purple>GREEN
+    lore:
+    - <gray>Selecionar cor
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.clan.banner|color_GREEN
+  '23':
+    material: RED_BANNER
+    amount: 1
+    name: <light_purple>RED
+    lore:
+    - <gray>Selecionar cor
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.clan.banner|color_RED
+  '24':
+    material: BLACK_BANNER
+    amount: 1
+    name: <light_purple>BLACK
+    lore:
+    - <gray>Selecionar cor
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.clan.banner|color_BLACK
+  '31':
+    material: LIME_DYE
+    amount: 1
+    name: <green>Salvar bandeira
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.clan.banner|save
+  '32':
+    material: BARRIER
+    amount: 1
+    name: <red>Restaurar padrão
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.clan.banner|reset
+  '35':
+    material: ARROW
+    amount: 1
+    name: <gray>Voltar
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.clan.nav|info

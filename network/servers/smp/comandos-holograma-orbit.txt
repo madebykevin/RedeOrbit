@@ -1,0 +1,18 @@
+Holograma da Rede Orbit
+
+Execute no jogo ou no console:
+/fancyholograms reload
+
+Os rankings do RandomKits agora são hologramas de texto do FancyHolograms, atualizados a cada 5 segundos. Os dados vêm das estatísticas persistentes do modo e o nome usa o prefixo atual do LuckPerms.
+
+Depois de reiniciar o servidor, posicione cada ranking onde estiver:
+/hologram moveHere orbit_ranking_abates
+/hologram moveHere orbit_ranking_kd
+/hologram moveHere orbit_ranking_streak
+
+Os hologramas criados são:
+- orbit_ranking_abates — abates no RandomKits
+- orbit_ranking_kd — maior proporção de abates/mortes no RandomKits
+- orbit_ranking_streak — maior sequência de abates no RandomKits
+
+As posições são salvas pelo FancyHolograms. A logo do lobby continua separada do holograma de texto.

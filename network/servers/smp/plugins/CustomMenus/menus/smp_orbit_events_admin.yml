@@ -1,0 +1,233 @@
+id: smp_orbit_events_admin
+title: <gradient:#8b35ff:#cf79ff><bold>Administração de eventos</bold></gradient>
+rows: 4
+columns: 9
+scope: global
+appearance:
+  style: VANILLA
+items:
+  '10':
+    material: NETHER_STAR
+    amount: 1
+    name: <light_purple>Convergência Astral
+    lore:
+    - <gray>Experiência vanilla elegível recebe +20%.
+    - <yellow>Clique para iniciar por 90 min.
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.events.start|convergencia_astral
+  '11':
+    material: NETHER_STAR
+    amount: 1
+    name: <light_purple>Tempestade de Lumens
+    lore:
+    - <gray>Bônus reservado a recompensas Lumens aprovadas.
+    - <yellow>Clique para iniciar por 90 min.
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.events.start|tempestade_lumens
+  '12':
+    material: NETHER_STAR
+    amount: 1
+    name: <light_purple>Fortuna Nebular
+    lore:
+    - <gray>Minérios elegíveis têm chance de drop adicional.
+    - <yellow>Clique para iniciar por 90 min.
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.events.start|fortuna_nebular
+  '13':
+    material: NETHER_STAR
+    amount: 1
+    name: <light_purple>Florescer Cósmico
+    lore:
+    - <gray>Colheitas maduras elegíveis têm chance de drop adicional.
+    - <yellow>Clique para iniciar por 90 min.
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.events.start|florescer_cosmico
+  '14':
+    material: NETHER_STAR
+    amount: 1
+    name: <light_purple>Maré Estelar
+    lore:
+    - <gray>Pesca tem chance de item extra.
+    - <yellow>Clique para iniciar por 90 min.
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.events.start|mare_estelar
+  '15':
+    material: NETHER_STAR
+    amount: 1
+    name: <light_purple>Forja Celestial
+    lore:
+    - <gray>XP legítima de fornalhas recebe +30%.
+    - <yellow>Clique para iniciar por 90 min.
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.events.start|forja_celestial
+  '16':
+    material: NETHER_STAR
+    amount: 1
+    name: <light_purple>Pulso Mercantil
+    lore:
+    - <gray>Reduz taxa configurada do mercado, se houver.
+    - <yellow>Clique para iniciar por 90 min.
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.events.start|pulso_mercantil
+  '17':
+    material: NETHER_STAR
+    amount: 1
+    name: <light_purple>Eco da Jornada
+    lore:
+    - <gray>Bônus só em recompensa Lumens elegível de missão.
+    - <yellow>Clique para iniciar por 90 min.
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.events.start|eco_jornada
+  '18':
+    material: NETHER_STAR
+    amount: 1
+    name: <light_purple>Caçada Estelar
+    lore:
+    - <gray>XP vanilla de criaturas recebe +25%.
+    - <yellow>Clique para iniciar por 90 min.
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.events.start|cacada_estelar
+  '19':
+    material: NETHER_STAR
+    amount: 1
+    name: <light_purple>Horizontes Infinitos
+    lore:
+    - <gray>Objetivo comunitário de exploração; sem bônus financeiro automático.
+    - <yellow>Clique para iniciar por 90 min.
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.events.start|horizontes_infinitos
+  '20':
+    material: NETHER_STAR
+    amount: 1
+    name: <light_purple>O Chamado das Estrelas
+    lore:
+    - <gray>Meta coletiva de criaturas derrotadas.
+    - <yellow>Clique para iniciar por 120 min.
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.events.start|chamado_estrelas
+  '21':
+    material: NETHER_STAR
+    amount: 1
+    name: <light_purple>Colheita das Constelações
+    lore:
+    - <gray>Meta coletiva de colheitas.
+    - <yellow>Clique para iniciar por 120 min.
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.events.start|colheita_constelacoes
+  '22':
+    material: NETHER_STAR
+    amount: 1
+    name: <light_purple>Riquezas do Cosmos
+    lore:
+    - <gray>Meta coletiva de minérios minerados.
+    - <yellow>Clique para iniciar por 120 min.
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.events.start|riquezas_cosmos
+  '23':
+    material: NETHER_STAR
+    amount: 1
+    name: <light_purple>Marés da Galáxia
+    lore:
+    - <gray>Meta coletiva de pescas.
+    - <yellow>Clique para iniciar por 120 min.
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.events.start|mares_galaxia
+  '24':
+    material: NETHER_STAR
+    amount: 1
+    name: <light_purple>Jornada Estelar
+    lore:
+    - <gray>Meta coletiva de exploração.
+    - <yellow>Clique para iniciar por 120 min.
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.events.start|jornada_estelar

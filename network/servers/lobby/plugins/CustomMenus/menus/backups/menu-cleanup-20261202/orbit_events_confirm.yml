@@ -1,0 +1,34 @@
+id: orbit_events_confirm
+title: <gradient:#8b35ff:#cf79ff><bold>Confirmar evento</bold></gradient>
+rows: 3
+columns: 9
+scope: global
+appearance:
+  style: VANILLA
+items:
+  '11':
+    material: LIME_CONCRETE
+    amount: 1
+    name: <green>Confirmar início
+    lore:
+    - <gray>O evento começará agora.
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.events.confirm|confirm
+  '15':
+    material: RED_CONCRETE
+    amount: 1
+    name: <red>Cancelar
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.events.cancel|cancel

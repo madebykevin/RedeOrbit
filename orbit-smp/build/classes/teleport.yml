@@ -1,0 +1,28 @@
+teleport:
+  root-world: smp
+  rtp-target-world: smp
+  rtp-entry-worlds:
+    - smp_spawn
+    - new_smp_spawn
+  rtp-entry-region: rtp_hole
+  rtp-worlds:
+    - smp
+  rtp-origins: {}
+  rtp-min-distance: 5000
+  rtp-max-distance: 50000
+  rtp-attempts: 16
+  rtp-cooldown-seconds: 10
+  tpa-expiry-seconds: 60
+  tpa-cooldown-seconds: 15
+  allow-tpa-auto: false
+  allow-cross-world-tpa: true
+  tpa-move-cancel-distance-squared: 0.25
+  combat-tag-seconds: 15
+  combat-logout-kill: false
+  default-home-limit: 2
+  home-limits:
+    orbitsmp.homes.4: 4
+    orbitsmp.homes.6: 6
+    orbitsmp.homes.unlimited: 50
+  home-cooldown-seconds: 0
+  spawn: {}

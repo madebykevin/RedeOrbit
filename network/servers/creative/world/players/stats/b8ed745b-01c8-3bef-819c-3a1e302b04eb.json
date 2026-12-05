@@ -1,0 +1,77 @@
+{
+  "stats": {
+    "minecraft:crafted": {
+      "minecraft:oak_boat": 1,
+      "minecraft:oak_planks": 20,
+      "minecraft:birch_planks": 8,
+      "minecraft:crafting_table": 1
+    },
+    "minecraft:used": {
+      "minecraft:birch_planks": 8,
+      "minecraft:leaf_litter": 7,
+      "minecraft:crafting_table": 1,
+      "minecraft:totem_of_undying": 10,
+      "minecraft:oak_planks": 6,
+      "minecraft:dirt": 40,
+      "minecraft:oak_boat": 1
+    },
+    "minecraft:picked_up": {
+      "minecraft:leaf_litter": 136,
+      "minecraft:dirt": 41,
+      "minecraft:oak_log": 6,
+      "minecraft:totem_of_undying": 19,
+      "minecraft:dandelion": 5,
+      "minecraft:birch_log": 4,
+      "minecraft:wheat_seeds": 4,
+      "minecraft:bone": 1,
+      "minecraft:arrow": 2,
+      "minecraft:gunpowder": 1
+    },
+    "minecraft:killed": {
+      "minecraft:zombie": 1
+    },
+    "minecraft:killed_by": {
+      "minecraft:zombie": 2
+    },
+    "minecraft:dropped": {
+      "minecraft:dandelion": 2,
+      "minecraft:bone": 1
+    },
+    "minecraft:custom": {
+      "minecraft:interact_with_crafting_table": 1,
+      "minecraft:time_since_rest": 5106,
+      "minecraft:walk_one_cm": 251955,
+      "minecraft:leave_game": 4,
+      "minecraft:walk_under_water_one_cm": 3801,
+      "minecraft:mob_kills": 1,
+      "minecraft:damage_taken": 3709,
+      "minecraft:boat_one_cm": 9535,
+      "minecraft:play_time": 47607,
+      "minecraft:damage_dealt": 87,
+      "minecraft:damage_absorbed": 400,
+      "minecraft:jump": 599,
+      "minecraft:time_since_death": 5086,
+      "minecraft:drop": 3,
+      "minecraft:sprint_one_cm": 16377,
+      "minecraft:fall_one_cm": 44859,
+      "minecraft:total_world_time": 47607,
+      "minecraft:fly_one_cm": 728472,
+      "minecraft:walk_on_water_one_cm": 2734,
+      "minecraft:crouch_one_cm": 272,
+      "minecraft:sneak_time": 830,
+      "minecraft:deaths": 7
+    },
+    "minecraft:mined": {
+      "minecraft:short_grass": 53,
+      "minecraft:tall_grass": 17,
+      "minecraft:dirt": 15,
+      "minecraft:dandelion": 4,
+      "minecraft:birch_log": 6,
+      "minecraft:leaf_litter": 117,
+      "minecraft:oak_log": 10,
+      "minecraft:birch_leaves": 4,
+      "minecraft:grass_block": 16
+    }
+  },
+  "DataVersion": 5023
+}

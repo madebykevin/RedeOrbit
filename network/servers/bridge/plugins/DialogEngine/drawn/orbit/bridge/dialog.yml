@@ -1,0 +1,137 @@
+title:
+command: bridge-drawn
+style: dialog
+document:
+  column:
+    - text: THE BRIDGE
+      style: heading
+      align: center
+      scale: 1.2
+      w: grow
+    - text: Escolha um modo de jogo
+      style: muted
+      align: center
+      scale: 1
+      w: grow
+    - row:
+        - column:
+            - icon: item:red_concrete
+              size: 24
+            - text: 1X1
+              style: heading
+              align: center
+              scale: 1
+              w: grow
+            - text: Duelo individual
+              style: body
+              align: center
+              scale: 1
+              w: grow
+            - text: "◉ %orbit_bridge_queue_1v1% na fila"
+              style: muted
+              align: center
+              scale: 1
+              w: grow
+            - button: JOGAR
+              icon: ui:play
+              look: raised
+              selected: true
+              w: grow
+              onClick:
+                action: run_command
+                value: "[player] bridge fila 1v1"
+          w: grow
+          h: fit
+          gap: 3
+          pad: 5
+          align: center
+          cross: center
+          surface: sheet
+          theme:
+            accent: "#2DBE5B"
+          name: 1x1
+        - column:
+            - icon: item:blue_concrete
+              size: 24
+            - text: 2X2
+              style: heading
+              align: center
+              scale: 1
+              w: grow
+            - text: Batalha em duplas
+              style: body
+              align: center
+              scale: 1
+              w: grow
+            - text: "◉ %orbit_bridge_queue_2v2% na fila"
+              style: muted
+              align: center
+              scale: 1
+              w: grow
+            - button: JOGAR
+              icon: ui:play
+              look: raised
+              selected: true
+              w: grow
+              onClick:
+                action: run_command
+                value: "[player] bridge fila 2v2"
+          w: grow
+          h: fit
+          gap: 3
+          pad: 5
+          align: center
+          cross: center
+          surface: sheet
+          theme:
+            accent: "#2DBE5B"
+          name: 2x2
+      w: grow
+      h: fit
+      gap: 5
+      pad: 4
+      align: center
+      cross: start
+    - row:
+        - button: Sair da fila
+          icon: ui:exit
+          look: light
+          w: fit
+          onClick:
+            action: run_command
+            value: "[player] bridge sair"
+        - button: Fechar
+          icon: ui:exit
+          look: light
+          w: fit
+          onClick:
+            action: close
+            value: ""
+      w: grow
+      h: fit
+      gap: 4
+      pad: 0
+      align: center
+      cross: center
+  w: fit
+  h: fit
+  gap: 4
+  pad: 0
+  align: start
+  cross: start
+  theme:
+    face: "#c6c6c6"
+    accent: "#B273FF"
+contentWidth: 560
+columns: 2
+hideFooter: true
+canCloseWithEscape: true
+pause: true
+showWarning: false
+afterAction: none
+drawButtons: true
+nudge:
+  x: 0
+  y: 0
+buttons: []
+inputs: []

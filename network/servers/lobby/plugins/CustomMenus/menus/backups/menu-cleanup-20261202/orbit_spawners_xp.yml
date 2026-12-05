@@ -1,0 +1,23 @@
+id: orbit_spawners_xp
+title: <green>XP DO SPAWNER
+rows: 3
+columns: 9
+scope: global
+appearance:
+  style: VANILLA
+items:
+  '13':
+    material: EXPERIENCE_BOTTLE
+    amount: 1
+    name: '<green>Resgatar XP: {spawner_xp}'
+    lore:
+    - <gray>XP em pontos, sem orbes no chão
+    - <yellow>Clique para resgatar tudo
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.spawners.action|xp

@@ -1,0 +1,361 @@
+id: smp_clan_invites
+title: <dark_purple>Convites do clan
+rows: 6
+scope: global
+items:
+  '4':
+    material: NAME_TAG
+    amount: 1
+    name: <light_purple>Convidar jogador
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.clan.nav|invite
+  '10':
+    material: PAPER
+    amount: 1
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.clan.invite.cancel|0
+  '11':
+    material: PAPER
+    amount: 1
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.clan.invite.cancel|1
+  '12':
+    material: PAPER
+    amount: 1
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.clan.invite.cancel|2
+  '13':
+    material: PAPER
+    amount: 1
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.clan.invite.cancel|3
+  '14':
+    material: PAPER
+    amount: 1
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.clan.invite.cancel|4
+  '15':
+    material: PAPER
+    amount: 1
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.clan.invite.cancel|5
+  '16':
+    material: PAPER
+    amount: 1
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.clan.invite.cancel|6
+  '19':
+    material: PAPER
+    amount: 1
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.clan.invite.cancel|7
+  '20':
+    material: PAPER
+    amount: 1
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.clan.invite.cancel|8
+  '21':
+    material: PAPER
+    amount: 1
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.clan.invite.cancel|9
+  '22':
+    material: PAPER
+    amount: 1
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.clan.invite.cancel|10
+  '23':
+    material: PAPER
+    amount: 1
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.clan.invite.cancel|11
+  '24':
+    material: PAPER
+    amount: 1
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.clan.invite.cancel|12
+  '25':
+    material: PAPER
+    amount: 1
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.clan.invite.cancel|13
+  '28':
+    material: PAPER
+    amount: 1
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.clan.invite.cancel|14
+  '29':
+    material: PAPER
+    amount: 1
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.clan.invite.cancel|15
+  '30':
+    material: PAPER
+    amount: 1
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.clan.invite.cancel|16
+  '31':
+    material: PAPER
+    amount: 1
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.clan.invite.cancel|17
+  '32':
+    material: PAPER
+    amount: 1
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.clan.invite.cancel|18
+  '33':
+    material: PAPER
+    amount: 1
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.clan.invite.cancel|19
+  '34':
+    material: PAPER
+    amount: 1
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.clan.invite.cancel|20
+  '37':
+    material: PAPER
+    amount: 1
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.clan.invite.cancel|21
+  '38':
+    material: PAPER
+    amount: 1
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.clan.invite.cancel|22
+  '39':
+    material: PAPER
+    amount: 1
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.clan.invite.cancel|23
+  '40':
+    material: PAPER
+    amount: 1
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.clan.invite.cancel|24
+  '41':
+    material: PAPER
+    amount: 1
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.clan.invite.cancel|25
+  '42':
+    material: PAPER
+    amount: 1
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.clan.invite.cancel|26
+  '43':
+    material: PAPER
+    amount: 1
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.clan.invite.cancel|27
+  '45':
+    material: ARROW
+    amount: 1
+    name: <gray>Pagina anterior
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.clan.invite.page|prev
+  '49':
+    material: ARROW
+    amount: 1
+    name: <gray>Voltar
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.clan.nav|root
+  '53':
+    material: ARROW
+    amount: 1
+    name: <gray>Proxima pagina
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.clan.invite.page|next

@@ -1,0 +1,382 @@
+npcs:
+  c759499d-fc74-4974-922e-d6d020d2ef3b:
+    name: NPC_SkyWars
+    creator: b8e2aac4-fe6a-41a1-9a0c-028c3b374e3b
+    displayName: NPC_SkyWars
+    type: PLAYER
+    location:
+      world: lobby
+      x: -0.48076491742694955
+      y: 87.0
+      z: -3.0537262664495035
+      yaw: 43.123108
+      pitch: 26.262543
+    showInTab: false
+    spawnEntity: true
+    collidable: true
+    glowing: false
+    glowingColor: white
+    turnToPlayer: true
+    turnToPlayerDistance: -1
+    interactionCooldown: 0.0
+    scale: 1.0
+    visibility_distance: -1
+    visibility: ALL
+    skin:
+      mirrorSkin: false
+  
+  90000000-0000-4000-8000-000000000001:
+    name: NPC_TopAbates_1
+    creator: b8e2aac4-fe6a-41a1-9a0c-028c3b374e3b
+    displayName: <gold>#1 <white>%orbit_rank_global_kills_name_1%</white>
+    type: PLAYER
+    location:
+      world: lobby_the_end
+      x: -170.43660922495292
+      y: 170.0
+      z: -131.49052870531895
+      yaw: -42.847473
+      pitch: 7.6378098
+    showInTab: false
+    spawnEntity: true
+    collidable: true
+    glowing: false
+    glowingColor: white
+    turnToPlayer: true
+    turnToPlayerDistance: -1
+    interactionCooldown: 0.0
+    scale: 1.0
+    visibility_distance: -1
+    visibility: ALL
+    skin:
+      mirrorSkin: false
+  90000000-0000-4000-8000-000000000002:
+    name: NPC_TopAbates_2
+    creator: b8e2aac4-fe6a-41a1-9a0c-028c3b374e3b
+    displayName: <gray>#2 <white>%orbit_rank_global_kills_name_2%</white>
+    type: PLAYER
+    location:
+      world: lobby_the_end
+      x: -171.55224476713772
+      y: 169.0
+      z: -130.51426692065453
+      yaw: -44.687622
+      pitch: -7.205074
+    showInTab: false
+    spawnEntity: true
+    collidable: true
+    glowing: false
+    glowingColor: white
+    turnToPlayer: true
+    turnToPlayerDistance: -1
+    interactionCooldown: 0.0
+    scale: 1.0
+    visibility_distance: -1
+    visibility: ALL
+    skin:
+      mirrorSkin: false
+  90000000-0000-4000-8000-000000000003:
+    name: NPC_TopAbates_3
+    creator: b8e2aac4-fe6a-41a1-9a0c-028c3b374e3b
+    displayName: <dark_gray>#3 <white>%orbit_rank_global_kills_name_3%</white>
+    type: PLAYER
+    location:
+      world: lobby_the_end
+      x: -169.48275387172924
+      y: 169.0
+      z: -132.52967372697145
+      yaw: -44.40393
+      pitch: 1.2348461
+    showInTab: false
+    spawnEntity: true
+    collidable: true
+    glowing: false
+    glowingColor: white
+    turnToPlayer: true
+    turnToPlayerDistance: -1
+    interactionCooldown: 0.0
+    scale: 1.0
+    visibility_distance: -1
+    visibility: ALL
+    skin:
+      mirrorSkin: false
+  90000000-0000-4000-8000-000000000004:
+    name: NPC_TopTempo_1
+    creator: b8e2aac4-fe6a-41a1-9a0c-028c3b374e3b
+    displayName: <gold>#1 <white>%orbit_rank_global_playtime_name_1%</white>
+    type: PLAYER
+    location:
+      world: lobby_the_end
+      x: -145.52979335515963
+      y: 170.0
+      z: -106.51697558168034
+      yaw: 135.94653
+      pitch: 1.6229486
+    showInTab: false
+    spawnEntity: true
+    collidable: true
+    glowing: false
+    glowingColor: white
+    turnToPlayer: true
+    turnToPlayerDistance: -1
+    interactionCooldown: 0.0
+    scale: 1.0
+    visibility_distance: -1
+    visibility: ALL
+    skin:
+      mirrorSkin: false
+  90000000-0000-4000-8000-000000000005:
+    name: NPC_TopTempo_2
+    creator: b8e2aac4-fe6a-41a1-9a0c-028c3b374e3b
+    displayName: <gray>#2 <white>%orbit_rank_global_playtime_name_2%</white>
+    type: PLAYER
+    location:
+      world: lobby_the_end
+      x: -144.44010830346008
+      y: 169.0
+      z: -107.58967112954836
+      yaw: 137.59546
+      pitch: 0.36186457
+    showInTab: false
+    spawnEntity: true
+    collidable: true
+    glowing: false
+    glowingColor: white
+    turnToPlayer: true
+    turnToPlayerDistance: -1
+    interactionCooldown: 0.0
+    scale: 1.0
+    visibility_distance: -1
+    visibility: ALL
+    skin:
+      mirrorSkin: false
+  90000000-0000-4000-8000-000000000006:
+    name: NPC_TopTempo_3
+    creator: b8e2aac4-fe6a-41a1-9a0c-028c3b374e3b
+    displayName: <dark_gray>#3 <white>%orbit_rank_global_playtime_name_3%</white>
+    type: PLAYER
+    location:
+      world: lobby_the_end
+      x: -146.5020769486362
+      y: 169.0
+      z: -105.52940627063553
+      yaw: 142.73615
+      pitch: 4.1447926
+    showInTab: false
+    spawnEntity: true
+    collidable: true
+    glowing: false
+    glowingColor: white
+    turnToPlayer: true
+    turnToPlayerDistance: -1
+    interactionCooldown: 0.0
+    scale: 1.0
+    visibility_distance: -1
+    visibility: ALL
+    skin:
+      mirrorSkin: false
+  90000000-0000-4000-8000-000000000007:
+    name: NPC_TopVitorias_1
+    creator: b8e2aac4-fe6a-41a1-9a0c-028c3b374e3b
+    displayName: <gold>#1 <white>%orbit_rank_minigame_wins_name_1%</white>
+    type: PLAYER
+    location:
+      world: lobby_the_end
+      x: -145.6225872291358
+      y: 170.0
+      z: -131.48025570933225
+      yaw: 46.986572
+      pitch: 3.3690739
+    showInTab: false
+    spawnEntity: true
+    collidable: true
+    glowing: false
+    glowingColor: white
+    turnToPlayer: true
+    turnToPlayerDistance: -1
+    interactionCooldown: 0.0
+    scale: 1.0
+    visibility_distance: -1
+    visibility: ALL
+    skin:
+      mirrorSkin: false
+  90000000-0000-4000-8000-000000000008:
+    name: NPC_TopVitorias_2
+    creator: b8e2aac4-fe6a-41a1-9a0c-028c3b374e3b
+    displayName: <gray>#2 <white>%orbit_rank_minigame_wins_name_2%</white>
+    type: PLAYER
+    location:
+      world: lobby_the_end
+      x: -146.558847127597
+      y: 169.0
+      z: -132.6167482967084
+      yaw: 44.06549
+      pitch: 0.45908213
+    showInTab: false
+    spawnEntity: true
+    collidable: true
+    glowing: false
+    glowingColor: white
+    turnToPlayer: true
+    turnToPlayerDistance: -1
+    interactionCooldown: 0.0
+    scale: 1.0
+    visibility_distance: -1
+    visibility: ALL
+    skin:
+      mirrorSkin: false
+  90000000-0000-4000-8000-000000000009:
+    name: NPC_TopVitorias_3
+    creator: b8e2aac4-fe6a-41a1-9a0c-028c3b374e3b
+    displayName: <dark_gray>#3 <white>%orbit_rank_minigame_wins_name_3%</white>
+    type: PLAYER
+    location:
+      world: lobby_the_end
+      x: -144.54873081127064
+      y: 169.0
+      z: -130.5639763895898
+      yaw: 46.87854
+      pitch: 1.8171177
+    showInTab: false
+    spawnEntity: true
+    collidable: true
+    glowing: false
+    glowingColor: white
+    turnToPlayer: true
+    turnToPlayerDistance: -1
+    interactionCooldown: 0.0
+    scale: 1.0
+    visibility_distance: -1
+    visibility: ALL
+    skin:
+      mirrorSkin: false
+  d41d6ee4-a7c2-40ab-853c-00e3117c0c79:
+    name: NPC_Pilar
+    creator: b8e2aac4-fe6a-41a1-9a0c-028c3b374e3b
+    displayName: NPC_Pilar
+    type: PLAYER
+    location:
+      world: lobby
+      x: -3.5204323331606275
+      y: 87.0
+      z: -0.6416860782762157
+      yaw: -40.149902
+      pitch: 44.11398
+    showInTab: false
+    spawnEntity: true
+    collidable: true
+    glowing: false
+    glowingColor: white
+    turnToPlayer: false
+    turnToPlayerDistance: -1
+    interactionCooldown: 0.0
+    scale: 1.0
+    visibility_distance: -1
+    visibility: ALL
+    skin:
+      mirrorSkin: false
+  5cad14b7-3585-4a4e-be21-315fdc783e7e:
+    name: NPC_RandomKits
+    creator: b8e2aac4-fe6a-41a1-9a0c-028c3b374e3b
+    displayName: NPC_RandomKits
+    type: PLAYER
+    location:
+      world: lobby
+      x: -1.2697575200316713
+      y: 87.0
+      z: -1.191477600930239
+      yaw: -40.149902
+      pitch: 44.11398
+    showInTab: false
+    spawnEntity: true
+    collidable: true
+    glowing: false
+    glowingColor: white
+    turnToPlayer: true
+    turnToPlayerDistance: -1
+    interactionCooldown: 0.0
+    scale: 1.0
+    visibility_distance: -1
+    visibility: ALL
+    skin:
+      mirrorSkin: false
+  eef0b3b0-3597-4259-aa2e-455d43428a10:
+    name: NPC_SMP
+    creator: b8e2aac4-fe6a-41a1-9a0c-028c3b374e3b
+    displayName: <gradient:#a855f7:#d8b4fe>SMP</gradient>
+    type: PLAYER
+    location:
+      world: lobby
+      x: -2.1272876215445455
+      y: 87.0
+      z: -3.2007191200513296
+      yaw: 58.516663
+      pitch: 26.166943
+    showInTab: false
+    spawnEntity: true
+    collidable: true
+    glowing: false
+    glowingColor: white
+    turnToPlayer: true
+    turnToPlayerDistance: -1
+    interactionCooldown: 0.0
+    scale: 1.0
+    visibility_distance: -1
+    visibility: ALL
+    skin:
+      mirrorSkin: false
+    actions:
+      RIGHT_CLICK:
+        '1':
+          action: player_command
+          value: modos ir SMP
+  dca38468-f1d2-4fe1-961a-ddbf21c55da3:
+    name: NPC_ArenaPvp
+    creator: b8e2aac4-fe6a-41a1-9a0c-028c3b374e3b
+    displayName: NPC_ArenaPvp
+    type: PLAYER
+    location:
+      world: lobby
+      x: -1.4363594109714046
+      y: 87.0
+      z: -2.4289162404178892
+      yaw: 58.516663
+      pitch: 26.166943
+    showInTab: false
+    spawnEntity: true
+    collidable: true
+    glowing: false
+    glowingColor: white
+    turnToPlayer: true
+    turnToPlayerDistance: -1
+    interactionCooldown: 0.0
+    scale: 1.0
+    visibility_distance: -1
+    visibility: ALL
+    skin:
+      mirrorSkin: false
+  e72d594d-05f3-4cb4-b22c-12af134f3866:
+    name: NPC_Bedwars
+    creator: b8e2aac4-fe6a-41a1-9a0c-028c3b374e3b
+    displayName: NPC_Bedwars
+    type: PLAYER
+    location:
+      world: lobby
+      x: -2.4690657950781096
+      y: 87.0
+      z: -1.528746091370385
+      yaw: -40.149902
+      pitch: 44.11398
+    showInTab: false
+    spawnEntity: true
+    collidable: true
+    glowing: false
+    glowingColor: white
+    turnToPlayer: true
+    turnToPlayerDistance: -1
+    interactionCooldown: 0.0
+    scale: 1.0
+    visibility_distance: -1
+    visibility: ALL
+    skin:
+      mirrorSkin: false

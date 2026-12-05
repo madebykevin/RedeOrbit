@@ -1,0 +1,79 @@
+schema-version: 2
+kits: {}
+mode-settings:
+  smp:
+    enabled: true
+    policy: claim
+    default-kit: basico
+    cooldown-seconds: 86400
+  randomkits:
+    enabled: false
+  lobby:
+    enabled: false
+  creative:
+    enabled: false
+modes:
+  smp:
+    kits:
+      basico:
+        name: basico
+        permission: orbitkits.kit.smp.basico
+        cooldown-seconds: 0
+        icon: AIR
+        display-name: <light_purple>basico
+        lore:
+        - <gray>Kit do modo smp
+        storage:
+        - H4sIAAAAAAAA/+NiYGBm4HZJLEkMSy0qzszPY2AQns/BwJSZwiCSm5mXmlyUmFZilVmUnxdfXJ5flMLMwJqcX5pXwsDAwMgAADX5xzg9AAAA
+        - H4sIAAAAAAAA/+NiYGBm4HZJLEkMSy0qzszPY2AQns/BwJSZwiCWm5mXmlyUmFZilVmUnxdfkJmcnViRyszAmpxfmlfCwMDAyAAAAS2waD8AAAA=
+        - H4sIAAAAAAAA/+NiYGBm4HZJLEkMSy0qzszPY2AQns/BwJSZwiCUm5mXmlyUmFZilVmUnxefWJHKzMCanF+aV8LAwMDIAAAeGENxOwAAAA==
+        - H4sIAAAAAAAA/+NiYGBm4HZJLEkMSy0qzszPY2AQns/BwJSZwiCam5mXmlyUmFZilZyfn52aEp+UmprGzMCanF+aV8LAwKDAAABlIBcJPgAAAA==
+        - ''
+        - ''
+        - ''
+        - ''
+        - ''
+        - ''
+        - ''
+        - ''
+        - ''
+        - ''
+        - ''
+        - ''
+        - ''
+        - ''
+        - ''
+        - ''
+        - ''
+        - ''
+        - ''
+        - ''
+        - ''
+        - ''
+        - ''
+        - ''
+        - ''
+        - ''
+        - ''
+        - ''
+        - ''
+        - ''
+        - ''
+        - ''
+        armor:
+        - H4sIAAAAAAAA/+NiYGBm4HZJLEkMSy0qzszPY2AQns/BwJSZwiCSm5mXmlyUmFZilVmUnxeflJ9fUszMwJqcX5pXwsDAwMgAAHGH8ik9AAAA
+        - H4sIAAAAAAAA/+NiYGBm4HZJLEkMSy0qzszPY2AQns/BwJSZwiCem5mXmlyUmFZilVmUnxefk5qenpmXXszMwJqcX5pXwsDAwMgAAKOhVbpAAAAA
+        - H4sIAAAAAAAA/+NiYGBm4HZJLEkMSy0qzszPY2AQns/BwJSZwiCZm5mXmlyUmFZilVmUnxefnJFaXFKQk1iSyszAmpxfmlfCwMDAyAAAmk38ykIAAAA=
+        - H4sIAAAAAAAA/+NiYGBm4HZJLEkMSy0qzszPY2AQns/BwJSZwiCam5mXmlyUmFZilVmUnxefkZqTm1rCzMCanF+aV8LAwMDIAAD3ORQAPgAAAA==
+        offhand:
+        - H4sIAAAAAAAA/+NiYGBm4HZJLEkMSy0qzszPY2AQns/BwJSZwiCQm5mXmlyUmFZiVZyRmZqTwszAmpxfmlfCwMDAyAAAmqcN7jkAAAA=
+        items:
+        - H4sIAAAAAAAA/+NiYGBm4HZJLEkMSy0qzszPY2AQns/BwJSZwiCSm5mXmlyUmFZilVmUnxdfXJ5flMLMwJqcX5pXwsDAwMgAADX5xzg9AAAA
+        - H4sIAAAAAAAA/+NiYGBm4HZJLEkMSy0qzszPY2AQns/BwJSZwiCWm5mXmlyUmFZilVmUnxdfkJmcnViRyszAmpxfmlfCwMDAyAAAAS2waD8AAAA=
+        - H4sIAAAAAAAA/+NiYGBm4HZJLEkMSy0qzszPY2AQns/BwJSZwiCUm5mXmlyUmFZilVmUnxefWJHKzMCanF+aV8LAwMDIAAAeGENxOwAAAA==
+        - H4sIAAAAAAAA/+NiYGBm4HZJLEkMSy0qzszPY2AQns/BwJSZwiCam5mXmlyUmFZilZyfn52aEp+UmprGzMCanF+aV8LAwKDAAABlIBcJPgAAAA==
+        - H4sIAAAAAAAA/+NiYGBm4HZJLEkMSy0qzszPY2AQns/BwJSZwiCSm5mXmlyUmFZilVmUnxeflJ9fUszMwJqcX5pXwsDAwMgAAHGH8ik9AAAA
+        - H4sIAAAAAAAA/+NiYGBm4HZJLEkMSy0qzszPY2AQns/BwJSZwiCem5mXmlyUmFZilVmUnxefk5qenpmXXszMwJqcX5pXwsDAwMgAAKOhVbpAAAAA
+        - H4sIAAAAAAAA/+NiYGBm4HZJLEkMSy0qzszPY2AQns/BwJSZwiCZm5mXmlyUmFZilVmUnxefnJFaXFKQk1iSyszAmpxfmlfCwMDAyAAAmk38ykIAAAA=
+        - H4sIAAAAAAAA/+NiYGBm4HZJLEkMSy0qzszPY2AQns/BwJSZwiCam5mXmlyUmFZilVmUnxefkZqTm1rCzMCanF+aV8LAwMDIAAD3ORQAPgAAAA==
+        - H4sIAAAAAAAA/+NiYGBm4HZJLEkMSy0qzszPY2AQns/BwJSZwiCQm5mXmlyUmFZiVZyRmZqTwszAmpxfmlfCwMDAyAAAmqcN7jkAAAA=

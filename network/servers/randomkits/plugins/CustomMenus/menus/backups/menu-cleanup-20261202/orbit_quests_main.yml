@@ -1,0 +1,83 @@
+id: orbit_quests_main
+title: <gradient:#7b2cff:#d19aff><bold>Missões do Orbit SMP</bold></gradient>
+rows: 3
+columns: 9
+scope: global
+appearance:
+  style: VANILLA
+items:
+  '10':
+    material: CLOCK
+    amount: 1
+    name: <yellow>Diárias
+    lore:
+    - <gray>6 desafios novos por dia
+    - <yellow>Clique para abrir
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.quests.open|DAILY
+  '13':
+    material: AMETHYST_SHARD
+    amount: 1
+    name: <light_purple>Semanais
+    lore:
+    - <gray>Desafios para a semana
+    - <yellow>Clique para abrir
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.quests.open|WEEKLY
+  '16':
+    material: NETHER_STAR
+    amount: 1
+    name: <aqua>Mensais
+    lore:
+    - <gray>Metas de longo prazo
+    - <yellow>Clique para abrir
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.quests.open|MONTHLY
+  '21':
+    material: CHEST
+    amount: 1
+    name: <gold>Recompensas pendentes
+    lore:
+    - <gray>Resgate missões j· concluídas
+    - <yellow>Clique para abrir
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.quests.pending|pending
+  '23':
+    material: BOOK
+    amount: 1
+    name: <white>Meu histórico
+    lore:
+    - <gray>Missões concluídas no SMP
+    - <yellow>Clique para abrir
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.quests.history|history

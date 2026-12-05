@@ -1,0 +1,151 @@
+Starting org.bukkit.craftbukkit.Main
+[12:50:07 INFO]: [bootstrap] Running Java 25 (Java HotSpot(TM) 64-Bit Server VM 25.0.1+8-LTS-27; Oracle Corporation null) on Windows 11 10.0 (amd64)
+[12:50:07 INFO]: [bootstrap] Loading Paper 26.3-253-main@63e41db (2026-11-15T17:14:05Z) for Minecraft 26.3
+[12:50:07 INFO]: [PluginInitializerManager] Initializing plugins...
+[12:50:07 INFO]: [PluginInitializerManager] Initialized 3 plugins
+[12:50:07 INFO]: [PluginInitializerManager] Bukkit plugins (3):
+ - LPC (3.7.2), LuckPerms (5.5.71), TAB (6.2.1)
+[12:50:12 INFO]: [ca.spottedleaf.dataconverter.minecraft.datatypes.MCTypeRegistry] Initialising converters for DataConverter...
+[12:50:12 INFO]: [com.destroystokyo.paper.profile.PaperServicesDiscoveryService] Environment: Environment[discoveryUrl=https://discovery.minecraftservices.com/minecraft/client, name=PROD]
+[12:50:12 INFO]: [ca.spottedleaf.dataconverter.minecraft.datatypes.MCTypeRegistry] Finished initialising converters for DataConverter in 462,2ms
+[12:50:14 INFO]: Loaded 1866 advancements
+[12:50:14 INFO]: Starting minecraft server version 26.3
+[12:50:14 INFO]: Loading properties
+[12:50:14 INFO]: This server is running Paper version 26.3-253-main@63e41db (2026-11-15T17:14:05Z) (Implementing API version 26.3.build.253-stable)
+[12:50:14 INFO]: [spark] This server bundles the spark profiler. For more information please visit https://docs.papermc.io/paper/profiling
+[12:50:14 INFO]: Server Ping Player Sample Count: 12
+[12:50:14 INFO]: Using 4 threads for Netty based IO
+[12:50:14 INFO]: [MoonriseCommon] Paper is using 3 worker threads, 1 I/O threads
+[12:50:14 INFO]: [ca.spottedleaf.moonrise.common.util.FMA] FMA supported: true as determined by performance comparison test
+[12:50:14 INFO]: Default game type: SURVIVAL
+[12:50:14 INFO]: Generating keypair
+[12:50:14 INFO]: Starting Minecraft server on 127.0.0.1:25575
+>   [12:50:14 INFO]: Paper: Using Java compression from Velocity.
+>   [12:50:14 INFO]: Paper: Using Java cipher from Velocity.
+>   [12:50:15 INFO]: [LuckPerms] Loading server plugin LuckPerms v5.5.71
+>   [12:50:15 INFO]: [LuckPerms] Loading configuration...
+>   [12:50:15 INFO]: [TAB] Loading server plugin TAB v6.2.1
+>   [12:50:15 INFO]: [LPC] Loading server plugin LPC v3.7.2
+>   [12:50:15 INFO]: [LuckPerms] Enabling LuckPerms v5.5.71
+>   [12:50:15 INFO]: [96m       [36m __    [0m
+>   [12:50:15 INFO]: [96m  |    [36m|__)   [32mLuckPerms[0m [96mv5.5.71[0m
+>   [12:50:15 INFO]: [96m  |___ [36m|      [90mRunning on Bukkit - Paper[0m
+>   [12:50:15 INFO]: 
+>   [12:50:15 INFO]: [LuckPerms] Loading storage provider... [H2]
+>   [12:50:15 INFO]: [LuckPerms] Loading internal permission managers...
+>   [12:50:15 INFO]: [LuckPerms] Performing initial data load...
+>   [12:50:16 INFO]: [LuckPerms] Successfully enabled. (took 606ms)
+>   [12:50:16 INFO]: Preparing level "world"
+>   [12:50:16 INFO]: Loading 0 persistent chunks for level 'minecraft:overworld'...
+>   [12:50:16 INFO]: Preparing spawn area: 100%
+>   [12:50:16 INFO]: Prepared spawn area in 2 ms
+>   [12:50:16 INFO]: Loading 0 persistent chunks for level 'minecraft:the_nether'...
+>   [12:50:16 INFO]: Prepared spawn area in 2 ms
+>   [12:50:16 INFO]: Loading 0 persistent chunks for level 'minecraft:the_end'...
+>   [12:50:16 INFO]: Prepared spawn area in 1 ms
+>   [12:50:16 INFO]: Done preparing level "world" (0.421s)
+>   [12:50:16 INFO]: [TAB] Enabling TAB v6.2.1
+>   [12:50:16 INFO]: [TAB] [37mFound NMS implementation: me.neznamy.tab.platforms.bukkit.paper_26_2.NMSImplementationProvider[0m
+>   [12:50:16 INFO]: [TAB] [92mEnabled in 244ms[0m
+>   [12:50:16 INFO]: [LPC] Enabling LPC v3.7.2
+>   [12:50:16 INFO]: [spark] Starting background profiler...
+>   [12:50:16 INFO]: [spark] The async-profiler engine is not supported for your os/arch (windows11/amd64), so the built-in Java engine will be used instead.
+>   [12:50:16 INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
+>   [12:50:16 INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
+>   [12:50:16 INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end
+>   [12:50:16 INFO]: Running delayed init tasks
+>   [12:50:16 INFO]: Done (10.400s)! For help, type "help"
+> >   [12:50:17 INFO]: [37m[[1m[37m[96mL[36mP[0m[37m][0m [96mExibindo entradas de grupo:    [37m(página [97m1[37m de [97m2[37m - [97m9[37m entradas)[0m
+>   [12:50:17 INFO]: [37m[[1m[37m[96mL[36mP[0m[37m][0m [92mGrupos: [37m(name, weight, tracks)[0m
+>   [12:50:17 INFO]: [37m[[1m[37m[96mL[36mP[0m[37m][0m [97m-  [36mdono[37m - [96m900[0m
+>   [12:50:17 INFO]: [37m[[1m[37m[96mL[36mP[0m[37m][0m [97m-  [36madmin[37m - [96m800[0m
+>   [12:50:17 INFO]: [37m[[1m[37m[96mL[36mP[0m[37m][0m [97m-  [36msuporte[37m - [96m700[0m
+>   [12:50:17 INFO]: [37m[[1m[37m[96mL[36mP[0m[37m][0m [97m-  [36mparceiro[37m - [96m600[0m
+>   [12:50:17 INFO]: [37m[[1m[37m[96mL[36mP[0m[37m][0m [97m-  [36mshine[37m - [96m500[0m
+>   [12:50:17 INFO]: [37m[[1m[37m[96mL[36mP[0m[37m][0m [97m-  [36moverlord[37m - [96m400[0m
+>   [12:50:17 INFO]: [37m[[1m[37m[96mL[36mP[0m[37m][0m [97m-  [36mpro[37m - [96m300[0m
+>   [12:50:17 INFO]: [37m[[1m[37m[96mL[36mP[0m[37m][0m [97m-  [36mvip[37m - [96m200[0m
+> >   [12:50:17 INFO]: [37m[[1m[37m[96mL[36mP[0m[37m][0m [96mPrefixos de dono[0m
+>   [12:50:17 INFO]: [37m[[1m[37m[96mL[36mP[0m[37m][0m [96m->[0m [96m900[97m - '[35m[Dono] [97m'[0m [90m([37mherdado de [92msi mesmo[37m)[90m [0m
+>   [12:50:17 INFO]: [37m[[1m[37m[96mL[36mP[0m[37m][0m [96m->[0m [96m1[97m - ''[0m [90m([37mherdado de [92mdefault[37m)[90m [0m
+>   [12:50:17 INFO]: [37m[[1m[37m[96mL[36mP[0m[37m][0m [96mdono não tem sufixos.[0m
+>   [12:50:17 INFO]: [37m[[1m[37m[96mL[36mP[0m[37m][0m [96mdono não tem meta.[0m
+> >   [12:50:17 INFO]: [37m[[1m[37m[96mL[36mP[0m[37m][0m [96mPrefixos de admin[0m
+>   [12:50:17 INFO]: [37m[[1m[37m[96mL[36mP[0m[37m][0m [96m->[0m [96m800[97m - '[31m[Admin] [97m'[0m [90m([37mherdado de [92msi mesmo[37m)[90m [0m
+>   [12:50:17 INFO]: [37m[[1m[37m[96mL[36mP[0m[37m][0m [96m->[0m [96m1[97m - ''[0m [90m([37mherdado de [92mdefault[37m)[90m [0m
+>   [12:50:17 INFO]: [37m[[1m[37m[96mL[36mP[0m[37m][0m [96madmin não tem sufixos.[0m
+>   [12:50:17 INFO]: [37m[[1m[37m[96mL[36mP[0m[37m][0m [96madmin não tem meta.[0m
+> >   [12:50:17 INFO]: [37m[[1m[37m[96mL[36mP[0m[37m][0m [96mPrefixos de suporte[0m
+>   [12:50:17 INFO]: [37m[[1m[37m[96mL[36mP[0m[37m][0m [96m->[0m [96m700[97m - '[93m[Suporte] [97m'[0m [90m([37mherdado de [92msi mesmo[37m)[90m [0m
+>   [12:50:17 INFO]: [37m[[1m[37m[96mL[36mP[0m[37m][0m [96m->[0m [96m1[97m - ''[0m [90m([37mherdado de [92mdefault[37m)[90m [0m
+>   [12:50:17 INFO]: [37m[[1m[37m[96mL[36mP[0m[37m][0m [96msuporte não tem sufixos.[0m
+>   [12:50:17 INFO]: [37m[[1m[37m[96mL[36mP[0m[37m][0m [96msuporte não tem meta.[0m
+> >   [12:50:18 INFO]: [37m[[1m[37m[96mL[36mP[0m[37m][0m [96mPrefixos de parceiro[0m
+>   [12:50:18 INFO]: [37m[[1m[37m[96mL[36mP[0m[37m][0m [96m->[0m [96m600[97m - '[91m[Parceiro] [97m'[0m [90m([37mherdado de [92msi mesmo[37m)[90m [0m
+>   [12:50:18 INFO]: [37m[[1m[37m[96mL[36mP[0m[37m][0m [96m->[0m [96m1[97m - ''[0m [90m([37mherdado de [92mdefault[37m)[90m [0m
+>   [12:50:18 INFO]: [37m[[1m[37m[96mL[36mP[0m[37m][0m [96mparceiro não tem sufixos.[0m
+>   [12:50:18 INFO]: [37m[[1m[37m[96mL[36mP[0m[37m][0m [96mparceiro não tem meta.[0m
+> >   [12:50:18 INFO]: [37m[[1m[37m[96mL[36mP[0m[37m][0m [96mPrefixos de shine[0m
+>   [12:50:18 INFO]: [37m[[1m[37m[96mL[36mP[0m[37m][0m [96m->[0m [96m500[97m - '[Shine] '[0m [90m([37mherdado de [92msi mesmo[37m)[90m [0m
+>   [12:50:18 INFO]: [37m[[1m[37m[96mL[36mP[0m[37m][0m [96m->[0m [96m1[97m - ''[0m [90m([37mherdado de [92mdefault[37m)[90m [0m
+>   [12:50:18 INFO]: [37m[[1m[37m[96mL[36mP[0m[37m][0m [96mshine não tem sufixos.[0m
+>   [12:50:18 INFO]: [37m[[1m[37m[96mL[36mP[0m[37m][0m [96mshine não tem meta.[0m
+> >   [12:50:18 INFO]: [37m[[1m[37m[96mL[36mP[0m[37m][0m [96mPrefixos de overlord[0m
+>   [12:50:18 INFO]: [37m[[1m[37m[96mL[36mP[0m[37m][0m [96m->[0m [96m400[97m - '[30m[Overlord] [97m'[0m [90m([37mherdado de [92msi mesmo[37m)[90m [0m
+>   [12:50:18 INFO]: [37m[[1m[37m[96mL[36mP[0m[37m][0m [96m->[0m [96m1[97m - ''[0m [90m([37mherdado de [92mdefault[37m)[90m [0m
+>   [12:50:18 INFO]: [37m[[1m[37m[96mL[36mP[0m[37m][0m [96moverlord não tem sufixos.[0m
+>   [12:50:18 INFO]: [37m[[1m[37m[96mL[36mP[0m[37m][0m [96moverlord não tem meta.[0m
+> >   [12:50:18 INFO]: [37m[[1m[37m[96mL[36mP[0m[37m][0m [96mPrefixos de pro[0m
+>   [12:50:18 INFO]: [37m[[1m[37m[96mL[36mP[0m[37m][0m [96m->[0m [96m300[97m - '[94m[Pro] [97m'[0m [90m([37mherdado de [92msi mesmo[37m)[90m [0m
+>   [12:50:18 INFO]: [37m[[1m[37m[96mL[36mP[0m[37m][0m [96m->[0m [96m1[97m - ''[0m [90m([37mherdado de [92mdefault[37m)[90m [0m
+>   [12:50:18 INFO]: [37m[[1m[37m[96mL[36mP[0m[37m][0m [96mpro não tem sufixos.[0m
+>   [12:50:18 INFO]: [37m[[1m[37m[96mL[36mP[0m[37m][0m [96mpro não tem meta.[0m
+> >   [12:50:19 INFO]: [37m[[1m[37m[96mL[36mP[0m[37m][0m [96mPrefixos de vip[0m
+>   [12:50:19 INFO]: [37m[[1m[37m[96mL[36mP[0m[37m][0m [96m->[0m [96m200[97m - '[92m[Vip] [97m'[0m [90m([37mherdado de [92msi mesmo[37m)[90m [0m
+>   [12:50:19 INFO]: [37m[[1m[37m[96mL[36mP[0m[37m][0m [96m->[0m [96m1[97m - ''[0m [90m([37mherdado de [92mdefault[37m)[90m [0m
+>   [12:50:19 INFO]: [37m[[1m[37m[96mL[36mP[0m[37m][0m [96mvip não tem sufixos.[0m
+>   [12:50:19 INFO]: [37m[[1m[37m[96mL[36mP[0m[37m][0m [96mvip não tem meta.[0m
+> >   [12:50:19 INFO]: [37m[[1m[37m[96mL[36mP[0m[37m][0m [96mPrefixos de default[0m
+>   [12:50:19 INFO]: [37m[[1m[37m[96mL[36mP[0m[37m][0m [96m->[0m [96m1[97m - ''[0m [90m([37mherdado de [92msi mesmo[37m)[90m [0m
+>   [12:50:19 INFO]: [37m[[1m[37m[96mL[36mP[0m[37m][0m [96mdefault não tem sufixos.[0m
+>   [12:50:19 INFO]: [37m[[1m[37m[96mL[36mP[0m[37m][0m [96mdefault não tem meta.[0m
+> >   [12:50:19 INFO]: [96m? [97mServer Plugins (3):[0m
+>   [12:50:19 INFO]: [33mBukkit Plugins:[0m
+>   [12:50:19 INFO]:  [90m- [0m[92mLPC[0m, [92mLuckPerms[0m, [92mTAB[0m
+> >   [12:50:22 INFO]: System chat: Stopping the server
+>   [12:50:22 INFO]: Stopping server
+>   [12:50:22 INFO]: [LPC] Disabling LPC v3.7.2
+>   [12:50:22 INFO]: [TAB] Disabling TAB v6.2.1
+>   [12:50:22 INFO]: [TAB] [92mDisabled in 0ms[0m
+>   [12:50:22 INFO]: [LuckPerms] Disabling LuckPerms v5.5.71
+>   [12:50:22 INFO]: [LuckPerms] Starting shutdown process...
+>   [12:50:22 INFO]: [LuckPerms] Closing storage...
+>   [12:50:22 INFO]: [LuckPerms] Goodbye!
+>   [12:50:22 INFO]: Saving players
+>   [12:50:22 INFO]: Saving worlds
+>   [12:50:22 INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
+>   [12:50:22 INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'minecraft:overworld'
+>   [12:50:22 INFO]: [ChunkHolderManager] Halted chunk system for world 'minecraft:overworld'
+>   [12:50:22 INFO]: [ChunkHolderManager] Saving all chunkholders for world 'minecraft:overworld'
+>   [12:50:22 INFO]: [ChunkHolderManager] Saved 0 block chunks, 0 entity chunks, 0 poi chunks in world 'minecraft:overworld' in 0,00s
+>   [12:50:22 INFO]: [ChunkHolderManager] Waiting 60s for chunk I/O to halt for world 'minecraft:overworld'
+>   [12:50:22 INFO]: [ChunkHolderManager] Halted I/O scheduler for world 'minecraft:overworld'
+>   [12:50:22 INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
+>   [12:50:22 INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'minecraft:the_nether'
+>   [12:50:22 INFO]: [ChunkHolderManager] Halted chunk system for world 'minecraft:the_nether'
+>   [12:50:22 INFO]: [ChunkHolderManager] Saving all chunkholders for world 'minecraft:the_nether'
+>   [12:50:22 INFO]: [ChunkHolderManager] Saved 0 block chunks, 0 entity chunks, 0 poi chunks in world 'minecraft:the_nether' in 0,00s
+>   [12:50:22 INFO]: [ChunkHolderManager] Waiting 60s for chunk I/O to halt for world 'minecraft:the_nether'
+>   [12:50:22 INFO]: [ChunkHolderManager] Halted I/O scheduler for world 'minecraft:the_nether'
+>   [12:50:22 INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end
+>   [12:50:22 INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'minecraft:the_end'
+>   [12:50:22 INFO]: [ChunkHolderManager] Halted chunk system for world 'minecraft:the_end'
+>   [12:50:22 INFO]: [ChunkHolderManager] Saving all chunkholders for world 'minecraft:the_end'
+>   [12:50:22 INFO]: [ChunkHolderManager] Saved 0 block chunks, 0 entity chunks, 0 poi chunks in world 'minecraft:the_end' in 0,00s
+>   [12:50:22 INFO]: [ChunkHolderManager] Waiting 60s for chunk I/O to halt for world 'minecraft:the_end'
+>   [12:50:22 INFO]: [ChunkHolderManager] Halted I/O scheduler for world 'minecraft:the_end'
+>   [12:50:22 INFO]: Waiting for all RegionFile I/O tasks to complete...
+>   [12:50:22 INFO]: All RegionFile I/O tasks to complete
+>   [12:50:22 INFO]: [MoonriseCommon] Awaiting termination of worker pool for up to 60s...
+>   [12:50:22 INFO]: [MoonriseCommon] Awaiting termination of I/O pool for up to 60s...
+> 

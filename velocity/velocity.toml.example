@@ -1,0 +1,28 @@
+# Orbit Velocity base configuration.
+# Copy to velocity.toml inside the dedicated Velocity folder.
+config-version = "2.7"
+bind = "0.0.0.0:25565"
+motd = "<gradient:#A855F7:#67E8F9>Rede Orbit</gradient>"
+show-max-players = 200
+online-mode = true
+player-info-forwarding-mode = "modern"
+forwarding-secret-file = "forwarding.secret"
+
+[advanced]
+bungee-plugin-message-channel = true
+accepts-transfers = true
+
+[servers]
+lobby = "127.0.0.1:25566"
+smp = "127.0.0.1:25567"
+creative = "127.0.0.1:25568"
+randomkits = "127.0.0.1:25569"
+bridge = "127.0.0.1:25570"
+skywars-01 = "127.0.0.1:25570"
+bedwars-01 = "127.0.0.1:25571"
+arenapvp-01 = "127.0.0.1:25572"
+
+try = ["lobby"]
+
+[forced-hosts]
+"redeorbit.com.br" = ["lobby"]

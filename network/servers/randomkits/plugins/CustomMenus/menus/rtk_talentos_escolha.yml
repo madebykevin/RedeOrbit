@@ -1,0 +1,83 @@
+id: rtk_talentos_escolha
+title: <gradient:#A855F7:#E879F9><bold>Escolha um Talento</bold></gradient>
+rows: 3
+scope: randomkits
+items:
+  '10':
+    material: REDSTONE
+    amount: 1
+    name: <red>Vampiro
+    lore:
+    - <gray>35% de chance de recuperar meio coração.
+    - <yellow>Clique para escolher.
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: randomkits.talents.choose|0
+  '11':
+    material: TOTEM_OF_UNDYING
+    amount: 1
+    name: <gold>Segunda Chance
+    lore:
+    - <gray>Evita um golpe fatal uma vez por vida.
+    - <yellow>Clique para escolher.
+    actions:
+      left:
+      - type: CUSTOM
+        value: randomkits.talents.choose|1
+  '12':
+    material: BLAZE_POWDER
+    amount: 1
+    name: <red>Instinto Berserker
+    lore:
+    - <gray>Ativa Força e Velocidade em vida baixa.
+    - <yellow>Clique para escolher.
+    actions:
+      left:
+      - type: CUSTOM
+        value: randomkits.talents.choose|2
+  '13':
+    material: IRON_CHESTPLATE
+    amount: 1
+    name: <gray>Pele de Ferro
+    lore:
+    - <gray>Reduz o dano do próximo golpe periodicamente.
+    - <yellow>Clique para escolher.
+    actions:
+      left:
+      - type: CUSTOM
+        value: randomkits.talents.choose|3
+  '14':
+    material: TRIDENT
+    amount: 1
+    name: <aqua>Caçador de Estrelas
+    lore:
+    - <gray>Causa mais dano contra adversários com vida alta.
+    - <yellow>Clique para escolher.
+    actions:
+      left:
+      - type: CUSTOM
+        value: randomkits.talents.choose|4
+  '15':
+    material: FIREWORK_STAR
+    amount: 1
+    name: <light_purple>Passos do Cometa
+    lore:
+    - <gray>Ao eliminar adversário, ganha velocidade e cura.
+    - <yellow>Clique para escolher.
+    actions:
+      left:
+      - type: CUSTOM
+        value: randomkits.talents.choose|5
+  '26':
+    material: ARROW
+    amount: 1
+    name: <gray>Voltar
+    actions:
+      left:
+      - type: CUSTOM
+        value: randomkits.talents.open

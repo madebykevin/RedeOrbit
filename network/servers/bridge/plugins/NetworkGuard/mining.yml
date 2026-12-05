@@ -1,0 +1,9 @@
+players:
+  36edc05a-2af2-3171-a3ac-9c8962177632:
+    new_smp_spawn:DEEPSLATE_DIAMOND_ORE: 3
+  fdb8e282-dd4a-368b-a9c4-46f0e9fec704:
+    smp:COAL_ORE: 21
+    smp:EMERALD_ORE: 1
+    smp:IRON_ORE: 4
+  1ec2e18d-d356-3802-9448-dfa8662fe8aa:
+    smp:COAL_ORE: 2

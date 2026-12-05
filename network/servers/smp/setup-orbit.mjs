@@ -1,0 +1,20 @@
+import fs from 'node:fs';
+import path from 'node:path';
+import {spawn} from 'node:child_process';
+const root=process.cwd(), test=path.join(root,'.orbit-test');
+fs.mkdirSync(path.join(test,'plugins'),{recursive:true});
+const json=async u=>{const r=await fetch(u);if(!r.ok)throw Error(`${r.status} ${u}`);return r.json()};
+const lp=(await json('https://api.modrinth.com/v2/project/luckperms/version')).find(v=>v.loaders.some(l=>['bukkit','paper','spigot'].includes(l)));
+const lpc=(await json('https://api.modrinth.com/v2/project/lpc-free/version'))[0];
+const tab=await json('https://api.github.com/repos/NEZNAMY/TAB/releases/latest');
+const downloads=[lp.files.find(f=>f.primary)||lp.files[0],lpc.files.find(f=>f.primary)||lpc.files[0],...tab.assets.filter(a=>a.name===`TAB.v${tab.tag_name}.jar`).map(a=>({url:a.browser_download_url,filename:a.name}))];
+for(const f of downloads){const r=await fetch(f.url);if(!r.ok)throw Error(`${r.status} ${f.url}`);fs.writeFileSync(path.join(test,'plugins',f.filename),Buffer.from(await r.arrayBuffer()));console.log(f.filename,f.url)}
+fs.writeFileSync(path.join(test,'downloads.json'),JSON.stringify(downloads,null,2));
+for(const name of ['paper.jar','eula.txt'])fs.copyFileSync(path.join(root,name),path.join(test,name));
+for(const name of ['cache','libraries','versions'])if(!fs.existsSync(path.join(test,name)))fs.symlinkSync(path.join(root,name),path.join(test,name),'junction');
+fs.writeFileSync(path.join(test,'server.properties'),'server-ip=127.0.0.1\nserver-port=25575\nonline-mode=true\nview-distance=2\nsimulation-distance=2\nlevel-type=minecraft:flat\ngenerate-structures=false\nmax-players=1\n');
+const log=fs.createWriteStream(path.join(test,'validation.log'));
+const p=spawn('java',['-Xms512M','-Xmx1G','-jar','paper.jar','--nogui'],{cwd:test,windowsHide:true,stdio:['pipe','pipe','pipe']});
+let ready=false;const timeout=setTimeout(()=>{p.stdin.write('stop\n');process.exitCode=1},180000);
+for(const stream of [p.stdout,p.stderr])stream.on('data',b=>{log.write(b);const s=b.toString();if(/Enabling|ERROR|Done \(/.test(s))console.log(s.trim());if(s.includes('Done (')&&!ready){ready=true;setTimeout(()=>p.stdin.write('plugins\nstop\n'),3000)}});
+p.on('exit',code=>{clearTimeout(timeout);console.log('Test exit',code);log.end()});

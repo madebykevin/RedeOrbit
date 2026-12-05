@@ -1,0 +1,21 @@
+name: OrbitCrates
+version: 1.0.0
+main: net.redeorbit.crates.OrbitCrates
+api-version: '1.21'
+softdepend: [CustomMenus, OrbitSMP, OrbitAdmin]
+commands:
+  caixas:
+    description: Abre e administra as caixas Orbit
+    aliases: [caixa, crates]
+    permission: orbitcrates.use
+  cosmeticos:
+    description: Abre e administra seus cosméticos Orbit
+    aliases: [cosmetico, cosmetics]
+    permission: orbitcrates.use
+permissions:
+  orbitcrates.use:
+    default: true
+  orbitcrates.admin:
+    default: op
+  orbitcrates.kit:
+    default: op

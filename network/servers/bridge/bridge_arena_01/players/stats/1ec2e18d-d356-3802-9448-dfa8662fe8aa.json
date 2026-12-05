@@ -1,0 +1,44 @@
+{
+  "stats": {
+    "minecraft:dropped": {
+      "minecraft:red_concrete": 2
+    },
+    "minecraft:mined": {
+      "minecraft:red_concrete": 1,
+      "minecraft:blue_concrete": 1
+    },
+    "minecraft:used": {
+      "minecraft:iron_pickaxe": 2,
+      "minecraft:red_concrete": 559,
+      "minecraft:blue_concrete": 123,
+      "minecraft:iron_sword": 123
+    },
+    "minecraft:killed_by": {
+      "minecraft:player": 7
+    },
+    "minecraft:picked_up": {
+      "minecraft:blue_concrete": 1,
+      "minecraft:red_concrete": 3
+    },
+    "minecraft:custom": {
+      "minecraft:time_since_rest": 2450,
+      "minecraft:walk_one_cm": 41537,
+      "minecraft:leave_game": 2,
+      "minecraft:damage_taken": 8602,
+      "minecraft:damage_dealt": 4506,
+      "minecraft:play_time": 33409,
+      "minecraft:jump": 1368,
+      "minecraft:time_since_death": 2450,
+      "minecraft:drop": 2,
+      "minecraft:sprint_one_cm": 109845,
+      "minecraft:fall_one_cm": 113320,
+      "minecraft:total_world_time": 33409,
+      "minecraft:fly_one_cm": 307621,
+      "minecraft:crouch_one_cm": 5156,
+      "minecraft:sneak_time": 920,
+      "minecraft:deaths": 7,
+      "minecraft:player_kills": 7
+    }
+  },
+  "DataVersion": 5023
+}

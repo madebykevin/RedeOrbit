@@ -1,0 +1,68 @@
+{
+  "providers": [
+    {
+      "id": "orbit-logo-scoreboard",
+      "file": "logo/orbit-wordmark.png",
+      "ascent": 12,
+      "height": 16,
+      "chars": ["E009"]
+    },
+    {
+      "id": "orbit-logo-large",
+      "file": "logo/orbit-wordmark.png",
+      "ascent": 36,
+      "height": 48,
+      "chars": ["E00A"]
+    },
+    {
+      "id": "orbit-logo-medium",
+      "file": "logo/orbit-wordmark.png",
+      "ascent": 12,
+      "height": 16,
+      "chars": ["E00C"]
+    },
+    {
+      "id": "random-kits-logo-scoreboard",
+      "file": "logo/random-kits-scoreboard.png",
+      "ascent": 14,
+      "height": 16,
+      "chars": ["E00D"]
+    },
+    {
+      "id": "creative-logo-scoreboard",
+      "file": "logo/creative.png",
+      "ascent": 14,
+      "height": 16,
+      "chars": ["E00E"]
+    },
+    {
+      "id": "smp-logo-scoreboard",
+      "file": "logo/smp-banner-bitmap.png",
+      "ascent": 30,
+      "height": 40,
+      "chars": ["E00B"]
+    },
+    {
+      "id": "voice-icon",
+      "file": "icons/voice.png",
+      "ascent": 8,
+      "height": 8,
+      "chars": ["E028"]
+    },
+    {
+      "id": "tag-blazar",
+      "file": "tags/blazar.png",
+      "ascent": 7,
+      "height": 8,
+      "chars": ["E02C"]
+    },
+    {
+      "id": "tag-hypernova",
+      "file": "tags/hypernova.png",
+      "ascent": 7,
+      "height": 8,
+      "chars": ["E02D"]
+    }
+  ]
+}
+

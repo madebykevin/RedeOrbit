@@ -1,0 +1,112 @@
+id: smp_orbit_crate_roulette
+title: <dark_purple><bold>Caixa Orbit</bold></dark_purple>
+rows: 3
+columns: 9
+scope: smp
+appearance:
+  style: VANILLA
+items:
+  '4':
+    material: GREEN_STAINED_GLASS_PANE
+    amount: 1
+    name: <green><bold>▼ PRÊMIO ▼</bold>
+    lore:
+    - <gray>O item entre as setas será seu prêmio.
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+  '10':
+    material: PAPER
+    amount: 1
+    name: <gray>Sorteando...
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.crates.roulette.tile|0
+  '11':
+    material: PAPER
+    amount: 1
+    name: <gray>Sorteando...
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.crates.roulette.tile|1
+  '12':
+    material: PAPER
+    amount: 1
+    name: <gray>Sorteando...
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.crates.roulette.tile|2
+  '13':
+    material: PAPER
+    amount: 1
+    name: <gray>Sorteando...
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.crates.roulette.tile|3
+  '14':
+    material: PAPER
+    amount: 1
+    name: <gray>Sorteando...
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.crates.roulette.tile|4
+  '15':
+    material: PAPER
+    amount: 1
+    name: <gray>Sorteando...
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.crates.roulette.tile|5
+  '16':
+    material: PAPER
+    amount: 1
+    name: <gray>Sorteando...
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.crates.roulette.tile|6
+  '22':
+    material: GREEN_STAINED_GLASS_PANE
+    amount: 1
+    name: <green><bold>▲ PRÊMIO ▲</bold>
+    lore:
+    - <gray>O item entre as setas será seu prêmio.
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false

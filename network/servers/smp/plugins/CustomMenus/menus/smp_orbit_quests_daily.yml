@@ -1,0 +1,122 @@
+id: smp_orbit_quests_daily
+title: <yellow>Missões diárias
+rows: 4
+columns: 9
+scope: global
+appearance:
+  style: VANILLA
+items:
+  '10':
+    material: PAPER
+    amount: 1
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.quests.entry|DAILY:0
+      right:
+      - type: CUSTOM
+        value: orbit.quests.detail|DAILY:0
+  '11':
+    material: PAPER
+    amount: 1
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.quests.entry|DAILY:1
+      right:
+      - type: CUSTOM
+        value: orbit.quests.detail|DAILY:1
+  '12':
+    material: PAPER
+    amount: 1
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.quests.entry|DAILY:2
+      right:
+      - type: CUSTOM
+        value: orbit.quests.detail|DAILY:2
+  '13':
+    material: PAPER
+    amount: 1
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.quests.entry|DAILY:3
+      right:
+      - type: CUSTOM
+        value: orbit.quests.detail|DAILY:3
+  '14':
+    material: PAPER
+    amount: 1
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.quests.entry|DAILY:4
+      right:
+      - type: CUSTOM
+        value: orbit.quests.detail|DAILY:4
+  '15':
+    material: PAPER
+    amount: 1
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.quests.entry|DAILY:5
+      right:
+      - type: CUSTOM
+        value: orbit.quests.detail|DAILY:5
+  '31':
+    material: ARROW
+    amount: 1
+    name: <gray>Voltar
+    lore:
+    - <yellow>Menu de missões
+    - <yellow>Clique para abrir
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.quests.home|home
+  '35':
+    material: CHEST
+    amount: 1
+    name: <gold>Pendências
+    lore:
+    - <gray>Recompensas concluídas
+    - <yellow>Clique para abrir
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.quests.pending|pending

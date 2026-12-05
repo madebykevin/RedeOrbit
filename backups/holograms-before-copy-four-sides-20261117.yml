@@ -1,0 +1,64 @@
+version: 2 # DO NOT CHANGE
+holograms:
+  orbit_spawn_logo:
+    type: TEXT
+    location:
+      world: lobby_the_end
+      x: -158.00390625
+      y: 169.4628448486328
+      z: -123.01673889160156
+      yaw: 0.0
+      pitch: 0.0
+    visibility_distance: -1
+    visibility: ALL
+    persistent: true
+    scale_x: 1.0
+    scale_y: 1.0
+    scale_z: 1.0
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    text:
+    - <#B273FF></#B273FF>
+    text_shadow: true
+    see_through: false
+    text_alignment: center
+    update_text_interval: -1
+    background: '#0'
+    billboard: fixed
+  orbit_spawn:
+    type: TEXT
+    location:
+      world: lobby_the_end
+      x: -158.00390625
+      y: 167.22503662109375
+      z: -123.01673889160156
+      yaw: 0.0
+      pitch: 0.0
+    visibility_distance: -1
+    visibility: ALL
+    persistent: true
+    scale_x: 1.0
+    scale_y: 1.0
+    scale_z: 1.0
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    text:
+    - <#B273FF><bold>Bem-vindo à Rede Orbit!</bold></#B273FF>
+    - Sua próxima aventura começa aqui.
+    - <#B273FF>✦ ───────────── ✦</#B273FF>
+    - <#B273FF><bold>PRECISA DE AJUDA?</bold></#B273FF>
+    - Nossa equipe está por perto para ajudar.
+    - Use a bussola para abrir o seletor de modos.
+    - <aqua><bold>Tenha um ótimo jogo!</bold></aqua>
+    text_shadow: true
+    see_through: false
+    text_alignment: center
+    update_text_interval: -1
+    background: '#0'
+    billboard: fixed

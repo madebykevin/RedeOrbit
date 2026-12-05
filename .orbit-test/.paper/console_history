@@ -1,0 +1,136 @@
+1794844156436:plugins
+1794844156439:stop
+1794844186594:lp creategroup dono
+1794844186851:lp group dono parent add default
+1794844187100:lp group dono setweight 900
+1794844187356:lp group dono meta setprefix 900 "&5[Dono] &f"
+1794844187605:lp creategroup admin
+1794844187857:lp group admin parent add default
+1794844188108:lp group admin setweight 800
+1794844188360:lp group admin meta setprefix 800 "&4[Admin] &f"
+1794844188612:lp creategroup suporte
+1794844188865:lp group suporte parent add default
+1794844189115:lp group suporte setweight 700
+1794844189368:lp group suporte meta setprefix 700 "&e[Suporte] &f"
+1794844189621:lp creategroup parceiro
+1794844189879:lp group parceiro parent add default
+1794844190129:lp group parceiro setweight 600
+1794844190382:lp group parceiro meta setprefix 600 "&c[Parceiro] &f"
+1794844190633:lp creategroup shine
+1794844190887:lp group shine parent add default
+1794844191142:lp group shine setweight 500
+1794844191393:lp group shine meta setprefix 500 "&f[Shine] &f"
+1794844191645:lp creategroup overlord
+1794844191899:lp group overlord parent add default
+1794844192150:lp group overlord setweight 400
+1794844192402:lp group overlord meta setprefix 400 "&0[Overlord] &f"
+1794844192666:lp creategroup pro
+1794844192921:lp group pro parent add default
+1794844193175:lp group pro setweight 300
+1794844193427:lp group pro meta setprefix 300 "&9[Pro] &f"
+1794844193679:lp creategroup vip
+1794844193934:lp group vip parent add default
+1794844194199:lp group vip setweight 200
+1794844194454:lp group vip meta setprefix 200 "&a[Vip] &f"
+1794844194704:lp group default meta setprefix 1 "&f"
+1794844194959:lp listgroups
+1794844195212:lp export rede-orbit-cargos
+1794844197967:stop
+1794844216975:lp listgroups
+1794844217234:lp group dono meta info
+1794844217488:lp group admin meta info
+1794844217741:lp group suporte meta info
+1794844217998:lp group parceiro meta info
+1794844218248:lp group shine meta info
+1794844218500:lp group overlord meta info
+1794844218756:lp group pro meta info
+1794844219009:lp group vip meta info
+1794844219260:lp group default meta info
+1794844219515:plugins
+1794844222271:stop
+1794845975448:lp import orbit-tags-visuais
+1794845978459:lp group dono meta info
+1794845978676:lp group admin meta info
+1794845978878:lp group suporte meta info
+1794845979079:lp group parceiro meta info
+1794845979282:lp group shine meta info
+1794845979488:lp group overlord meta info
+1794845979693:lp group pro meta info
+1794845979898:lp group vip meta info
+1794845980105:lp export orbit-tags-verificado
+1794845981619:stop
+1794846670559:lp import orbit-tags-visuais
+1794846673562:lp group dono meta info
+1794846673771:lp group admin meta info
+1794846673977:lp group suporte meta info
+1794846674179:lp group parceiro meta info
+1794846674381:lp group shine meta info
+1794846674585:lp group overlord meta info
+1794846674789:lp group pro meta info
+1794846674993:lp group vip meta info
+1794846675199:lp export orbit-tags-verificado
+1794846676709:stop
+1794846771511:lp export orbit-admin-verificado
+1794846774502:stop
+1794847471974:lp export orbit-admin-verificado
+1794847474970:stop
+1794848255051:lp export orbit-admin-verificado
+1794848258044:stop
+1794848875623:lp export orbit-admin-verificado
+1794848878622:stop
+1794849054832:lp export orbit-admin-verificado
+1794849057829:stop
+1794849269856:lp export orbit-admin-verificado
+1794849272852:stop
+1794970720939:lp export orbit-admin-verificado
+1794970723927:stop
+1794970782559:lp export orbit-admin-verificado
+1794970785554:stop
+1794970814563:lp export orbit-admin-verificado
+1794970817564:stop
+1794970843479:lp export orbit-admin-verificado
+1794970846475:stop
+1794970936245:lp export orbit-admin-verificado
+1794970939229:stop
+1794971083408:lp export orbit-admin-verificado
+1794971086399:stop
+1794971193068:lp export orbit-admin-verificado
+1794971196063:stop
+1794971303414:lp export orbit-admin-verificado
+1794971306400:stop
+1794974477852:lp export orbit-admin-verificado
+1794974480855:stop
+1794974911237:lp export orbit-admin-verificado
+1794974914242:stop
+1795010308140:lp export orbit-admin-verificado
+1795010311138:stop
+1795010397575:lp export orbit-admin-verificado
+1795010400563:stop
+1795385490967:lp export orbit-admin-verificado
+1795385493959:stop
+1795385631963:lp export orbit-admin-verificado
+1795385634952:stop
+1795385719413:lp export orbit-admin-verificado
+1795385722400:stop
+1795385782500:lp export orbit-admin-verificado
+1795385785502:stop
+1795385828680:lp export orbit-admin-verificado
+1795385831677:stop
+1795385872350:lp export orbit-admin-verificado
+1795385875344:stop
+1795385925538:lp export orbit-admin-verificado
+1795385928525:stop
+1795385964860:lp export orbit-admin-verificado
+1795385967855:stop
+1795386010212:lp export orbit-admin-verificado
+1795386013216:stop
+1795386081089:lp export orbit-admin-verificado
+1795386084095:stop
+1795386151069:lp export orbit-admin-verificado
+1795386154067:stop
+1795386273906:lp export orbit-admin-verificado
+1795386276908:stop
+1795386346177:lp export orbit-admin-verificado
+1795386349175:stop
+1795617813389:lp export orbit-admin-verificado
+1795617816375:stop

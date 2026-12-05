@@ -1,0 +1,30 @@
+[
+  {
+    "id": "rbEmZznl",
+    "hashes": {
+      "sha512": "188a91f0a543d23bfda32385fca6db63d61e49c8a422bd452a260bd9cbc6a7d7fe45071199e9fca8f3ce43c2b41ee84fd315bd15464577028ff3951a7d4fab27",
+      "sha1": "fc8bb9919fa77c670b7ed5c284bcb66770ea71fc"
+    },
+    "url": "https://cdn.modrinth.com/data/Vebnzrzj/versions/b0mk8uS6/LuckPerms-Bukkit-5.5.71.jar",
+    "filename": "LuckPerms-Bukkit-5.5.71.jar",
+    "primary": true,
+    "size": 1501521,
+    "file_type": null
+  },
+  {
+    "id": "eNu0HR7c",
+    "hashes": {
+      "sha512": "0338b88c8909f6410868931024fad2e05495d7302d2d3baa02ad91b94400cc58add07714bc32d42a298c1ea667694907b4d4d106eddd29e07a94033eba788d91",
+      "sha1": "bc99fc7ec7a3ec47bf367568b43be26de30a098c"
+    },
+    "url": "https://cdn.modrinth.com/data/4o7Lp9aB/versions/aqfFPEOS/LPC-3.7.2.jar",
+    "filename": "LPC-3.7.2.jar",
+    "primary": true,
+    "size": 12390,
+    "file_type": null
+  },
+  {
+    "url": "https://github.com/NEZNAMY/TAB/releases/download/6.2.1/TAB.v6.2.1.jar",
+    "filename": "TAB.v6.2.1.jar"
+  }
+]

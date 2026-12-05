@@ -1,0 +1,132 @@
+1794843110429:op Crownlez
+1794843118323:whitelist on
+1794843132391:whitelist add Crownlez
+1794843144735:whitelist off
+1794843161441:whitelist add Crownlez
+1794843164296:whitelist on
+1794843284163:op Crownlez
+1794845228731:stop
+1794845744283:lp user Crownlez parent set dono
+1794847413255:stop
+1794854256939:/stop
+1794855701563:tab reload
+1794856002015:stop
+1794856079064:tab reload
+1794857794973:stop
+1794858653626:tab reload
+1794860384749:stop
+1794865594476:construirlobby
+1794865623873:execute in minecraft:lobby run data get block 0 -62 0
+1794865623878:execute in minecraft:lobby run data get block 0 -61 0
+1794865623884:execute in minecraft:lobby run data get block 0 -60 0
+1794865623889:execute in minecraft:lobby run data get block 0 -57 0
+1794865623893:execute in minecraft:lobby run data get block 0 -56 0
+1794865623897:execute in minecraft:lobby run data get block 0 -55 0
+1794865669820:stop
+1794865694871:construirlobby
+1794867519117:stop
+1794867563477:lp group dono permission set fancynpcs.command.npc.* true
+1794867563481:lp group admin permission set fancynpcs.command.npc.* true
+1794867563487:lp group dono permission check fancynpcs.command.npc.create
+1794867563491:lp group admin permission check fancynpcs.command.npc.create
+1794870046905:tab reload
+1794870267762:stop
+1794870819169:execute in minecraft:lobby run gamerule minecraft:advance_time false
+1794870819175:execute in minecraft:lobby run time set minecraft:day
+1794870819181:execute in minecraft:lobby run gamerule minecraft:advance_weather false
+1794870819184:execute in minecraft:lobby run weather clear
+1794871120050:lp group admin permission check orbitadmin.protected
+1794871120055:lp group admin permission check orbitlobby.manage
+1794871120059:lp user Crownlez parent info
+1794871123352:lp group admin permission check orbitadmin.protected
+1794871151993:lp user Drayzxc permission check orbitadmin.protected
+1794871151994:build status lobby
+1794871202091:build off lobby
+1794871204992:stop
+1794871238357:build status lobby
+1794871238362:lp group admin permission check orbitadmin.protected
+1794871692697:tab reload
+1794872432907:stop
+1794875416850:close
+1794875422686:fechar
+1794876102016:/lp group default permission set voicechat.speak true
+1794876102030:/lp group default permission set voicechat.listen true
+1794876104453:/lp group default permission set voicechat.groups true
+1794876137278:stop
+1794876545390:/lp user tac0p parent set admin
+1794876822382:op Crownlez
+1794877574133:stop
+1794878067476:/operm group minecraft.command.tp true
+1794878125542:/operm user KonxzzBW minecraft.command.tp true
+1794881301984:stop
+1794889916007:/mundo lobby gamerule fallDamage false
+1794889941379:/mundo lobby dificuldade pacifico
+1794891465684:stop
+1794924409466:/lp user Crownlez info
+1794924609960:stop
+1794927090152:close
+1794927094126:stop
+1794937168736:/lp import orbit-tags-visuais
+1794937191559:stop
+1794977575784:stop]
+1794977577996:stop
+1795034614819:sstop
+1795034616867:stop
+1795049931881:close
+1795049935923:stop
+1795151612151:minecraft:gamemode survival SerrHGG
+1795151616912:minecraft:effect clear SerrHGG
+1795151622566:ungod SerrHGG
+1795153027813:stop
+1795177994543:creative zerarplots confirmar
+1795179622409:stop
+1795180258122:menus reload
+1795181297063:list
+1795181578701:execute in minecraft:randomkits run setworldspawn 9 -1 29
+1795185153174:stop
+1795220810316:/admin reload
+1795221076008:stop
+1795230873270:close
+1795230875832:stop
+1795393197819:/lp user Crownlez parent set dono
+1795394299178:op Crownlez
+1795400022288:stop
+1795407495924:op Crownlez
+1795408327863:stop
+1795448846022:op Crownlez
+1795457362719:stop
+1795469498132:op Crownlez
+1795469551765:stopo
+1795469553515:stop
+1795492556326:stop]
+1795492559562:stop
+1795531555890:sstop
+1795531560799:stop
+1795552482381:top
+1795552483981:stop
+1795835158247:op Crownlez
+1795836130548:deop Crownlez
+1795836915150:stop
+1795887439149:STOP
+1795887441136:stop
+1795888964609:STOP
+1795888967179:stop
+1796090030360:op Crownlez
+1796090349134:lp user Crownlez parent set dono
+1796091296099:stop
+1796350017412:lp export luckperms-pre-mariadb
+1796350027344:stop
+1796350096717:lp import luckperms-pre-mariadb.json.gz
+1796350109292:lp user Crownlez parent info
+1796350109298:stop
+1796350587938:lp import ../smp/plugins/LuckPerms/luckperms-smp.json.gz
+1796350587945:lp import ../creative/plugins/LuckPerms/luckperms-creative.json.gz
+1796350587952:lp import ../randomkits/plugins/LuckPerms/luckperms-randomkits.json.gz
+1796350612265:lp import luckperms-smp.json.gz
+1796350622265:lp import luckperms-creative.json.gz
+1796350632573:lp import luckperms-randomkits.json.gz
+1796350643660:lp user Crownlez parent info
+1796350643662:lp listgroups
+1796350653926:stop
+1796357087777:authme changepassword Crownlez 145869@orbit
+1796358387802:stop

@@ -1,0 +1,129 @@
+id: smp_kits_admin_modes
+title: <dark_purple>Administração de kits
+rows: 6
+columns: 9
+scope: smp
+appearance:
+  style: VANILLA
+items:
+  '10':
+    material: CHEST
+    amount: 1
+    name: <light_purple>ARENAPVP
+    lore:
+    - '<gray>Kits: []'
+    - <yellow>Clique para administrar
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.kits.admin.mode|arenapvp
+  '11':
+    material: CHEST
+    amount: 1
+    name: <light_purple>BEDWARS
+    lore:
+    - '<gray>Kits: []'
+    - <yellow>Clique para administrar
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.kits.admin.mode|bedwars
+  '12':
+    material: CHEST
+    amount: 1
+    name: <light_purple>CREATIVE
+    lore:
+    - '<gray>Kits: []'
+    - <yellow>Clique para administrar
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.kits.admin.mode|creative
+  '13':
+    material: CHEST
+    amount: 1
+    name: <light_purple>LOBBY
+    lore:
+    - '<gray>Kits: []'
+    - <yellow>Clique para administrar
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.kits.admin.mode|lobby
+  '14':
+    material: CHEST
+    amount: 1
+    name: <light_purple>RANDOMKITS
+    lore:
+    - '<gray>Kits: []'
+    - <yellow>Clique para administrar
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.kits.admin.mode|randomkits
+  '15':
+    material: CHEST
+    amount: 1
+    name: <light_purple>SKYWARS
+    lore:
+    - '<gray>Kits: []'
+    - <yellow>Clique para administrar
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.kits.admin.mode|skywars
+  '16':
+    material: CHEST
+    amount: 1
+    name: <light_purple>SMP
+    lore:
+    - '<gray>Kits: [antimateria, astral, basico, eclipse, nebulosa, oblivion, quasar,
+      singularidade, supernova]'
+    - <yellow>Clique para administrar
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.kits.admin.mode|smp
+  '17':
+    material: CHEST
+    amount: 1
+    name: <light_purple>SURVIVAL
+    lore:
+    - '<gray>Kits: []'
+    - <yellow>Clique para administrar
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.kits.admin.mode|survival

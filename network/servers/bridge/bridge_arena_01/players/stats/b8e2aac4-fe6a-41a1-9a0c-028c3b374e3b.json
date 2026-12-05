@@ -1,0 +1,51 @@
+{
+  "stats": {
+    "minecraft:mined": {
+      "minecraft:large_fern": 2,
+      "minecraft:red_concrete": 3,
+      "minecraft:blue_concrete": 6
+    },
+    "minecraft:used": {
+      "minecraft:spruce_log": 124,
+      "minecraft:cut_sandstone": 29,
+      "minecraft:deepslate_bricks": 190,
+      "minecraft:deepslate_tile_stairs": 106,
+      "minecraft:stripped_birch_log": 3,
+      "minecraft:iron_pickaxe": 14,
+      "minecraft:red_concrete": 116,
+      "minecraft:purple_stained_glass_pane": 107,
+      "minecraft:blue_concrete": 137,
+      "minecraft:iron_sword": 124
+    },
+    "minecraft:killed_by": {
+      "minecraft:player": 5
+    },
+    "minecraft:custom": {
+      "minecraft:time_since_rest": 7692,
+      "minecraft:walk_one_cm": 83727,
+      "minecraft:leave_game": 28,
+      "minecraft:damage_taken": 9985,
+      "minecraft:damage_dealt": 4901,
+      "minecraft:play_time": 464666,
+      "minecraft:jump": 999,
+      "minecraft:time_since_death": 7692,
+      "minecraft:sprint_one_cm": 99805,
+      "minecraft:fall_one_cm": 46169,
+      "minecraft:total_world_time": 464666,
+      "minecraft:fly_one_cm": 516881,
+      "minecraft:crouch_one_cm": 10158,
+      "minecraft:sneak_time": 3305,
+      "minecraft:deaths": 17,
+      "minecraft:player_kills": 5
+    },
+    "minecraft:picked_up": {
+      "minecraft:blue_concrete": 5,
+      "minecraft:red_concrete": 3,
+      "minecraft:leather_boots": 1,
+      "minecraft:leather_helmet": 1,
+      "minecraft:leather_chestplate": 2,
+      "minecraft:arrow": 8
+    }
+  },
+  "DataVersion": 5023
+}

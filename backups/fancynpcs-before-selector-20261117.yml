@@ -1,0 +1,156 @@
+npcs:
+  eef0b3b0-3597-4259-aa2e-455d43428a10:
+    name: NPC_SMP
+    creator: b8e2aac4-fe6a-41a1-9a0c-028c3b374e3b
+    displayName: <gradient:#a855f7:#d8b4fe>SMP</gradient>
+    type: PLAYER
+    location:
+      world: lobby
+      x: -2.1272876215445455
+      y: 87.0
+      z: -3.2007191200513296
+      yaw: 58.516663
+      pitch: 26.166943
+    showInTab: false
+    spawnEntity: true
+    collidable: true
+    glowing: false
+    glowingColor: white
+    turnToPlayer: true
+    turnToPlayerDistance: -1
+    interactionCooldown: 0.0
+    scale: 1.0
+    visibility_distance: -1
+    visibility: ALL
+    skin:
+      mirrorSkin: false
+    actions:
+      RIGHT_CLICK:
+        '1':
+          action: player_command
+          value: modos ir SMP
+  c759499d-fc74-4974-922e-d6d020d2ef3b:
+    name: NPC_SkyWars
+    creator: b8e2aac4-fe6a-41a1-9a0c-028c3b374e3b
+    displayName: NPC_SkyWars
+    type: PLAYER
+    location:
+      world: lobby
+      x: -0.48076491742694955
+      y: 87.0
+      z: -3.0537262664495035
+      yaw: 43.123108
+      pitch: 26.262543
+    showInTab: false
+    spawnEntity: true
+    collidable: true
+    glowing: false
+    glowingColor: white
+    turnToPlayer: true
+    turnToPlayerDistance: -1
+    interactionCooldown: 0.0
+    scale: 1.0
+    visibility_distance: -1
+    visibility: ALL
+    skin:
+      mirrorSkin: false
+  5cad14b7-3585-4a4e-be21-315fdc783e7e:
+    name: NPC_RandomKits
+    creator: b8e2aac4-fe6a-41a1-9a0c-028c3b374e3b
+    displayName: NPC_RandomKits
+    type: PLAYER
+    location:
+      world: lobby
+      x: -1.2697575200316713
+      y: 87.0
+      z: -1.191477600930239
+      yaw: -40.149902
+      pitch: 44.11398
+    showInTab: false
+    spawnEntity: true
+    collidable: true
+    glowing: false
+    glowingColor: white
+    turnToPlayer: true
+    turnToPlayerDistance: -1
+    interactionCooldown: 0.0
+    scale: 1.0
+    visibility_distance: -1
+    visibility: ALL
+    skin:
+      mirrorSkin: false
+  dca38468-f1d2-4fe1-961a-ddbf21c55da3:
+    name: NPC_ArenaPvp
+    creator: b8e2aac4-fe6a-41a1-9a0c-028c3b374e3b
+    displayName: NPC_ArenaPvp
+    type: PLAYER
+    location:
+      world: lobby
+      x: -1.4363594109714046
+      y: 87.0
+      z: -2.4289162404178892
+      yaw: 58.516663
+      pitch: 26.166943
+    showInTab: false
+    spawnEntity: true
+    collidable: true
+    glowing: false
+    glowingColor: white
+    turnToPlayer: true
+    turnToPlayerDistance: -1
+    interactionCooldown: 0.0
+    scale: 1.0
+    visibility_distance: -1
+    visibility: ALL
+    skin:
+      mirrorSkin: false
+  e72d594d-05f3-4cb4-b22c-12af134f3866:
+    name: NPC_Bedwars
+    creator: b8e2aac4-fe6a-41a1-9a0c-028c3b374e3b
+    displayName: NPC_Bedwars
+    type: PLAYER
+    location:
+      world: lobby
+      x: -2.4690657950781096
+      y: 87.0
+      z: -1.528746091370385
+      yaw: -40.149902
+      pitch: 44.11398
+    showInTab: false
+    spawnEntity: true
+    collidable: true
+    glowing: false
+    glowingColor: white
+    turnToPlayer: true
+    turnToPlayerDistance: -1
+    interactionCooldown: 0.0
+    scale: 1.0
+    visibility_distance: -1
+    visibility: ALL
+    skin:
+      mirrorSkin: false
+  d41d6ee4-a7c2-40ab-853c-00e3117c0c79:
+    name: NPC_Pilar
+    creator: b8e2aac4-fe6a-41a1-9a0c-028c3b374e3b
+    displayName: NPC_Pilar
+    type: PLAYER
+    location:
+      world: lobby
+      x: -3.5204323331606275
+      y: 87.0
+      z: -0.6416860782762157
+      yaw: -40.149902
+      pitch: 44.11398
+    showInTab: false
+    spawnEntity: true
+    collidable: true
+    glowing: false
+    glowingColor: white
+    turnToPlayer: false
+    turnToPlayerDistance: -1
+    interactionCooldown: 0.0
+    scale: 1.0
+    visibility_distance: -1
+    visibility: ALL
+    skin:
+      mirrorSkin: false

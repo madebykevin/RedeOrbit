@@ -1,0 +1,103 @@
+# Orbit Bounty Hunt. Values ending in cents use 100 = 1 Lumen.
+limits:
+  minimum-cents: 10000
+  max-contribution-cents: 100000000
+  sponsor-target-cap-cents: 1000000000
+  target-total-cap-cents: 5000000000
+  max-contributions-per-window: 8
+  contribution-interval-seconds: 10
+combat:
+  tag-seconds: 90
+anti-abuse:
+  pair-cooldown-hours: 24
+  review-clan-kills: true
+protection:
+  require-pvp: true
+  allow-without-worldguard: false
+  spawn-radius: 150
+  # IDs de regiões seguras do WorldGuard, separados pelo mundo.
+  safe-regions: {}
+wanted-levels:
+  enabled: true
+  levels:
+    wanted:
+      display-name: "Procurado"
+      min-lumens: 100
+      color: "#C6A56B"
+      sightings:
+        min-interval-minutes: 18
+        max-interval-minutes: 25
+      level-up-message: "<color:{color}><bold>ALERTA DE CAÇADA!</bold></color> <white>A recompensa de <red>{target}<white> chegou a <color:{color}>{level}</color>: <light_purple>{total}."
+      completion-message: "<gold>CAÇADA CONCLUÍDA!</gold> <white>{hunter} derrotou <red>{target}<white> e recebeu <light_purple>{total}."
+    hunted:
+      display-name: "Caçado"
+      min-lumens: 5000
+      color: "#E58B4E"
+      sightings:
+        min-interval-minutes: 15
+        max-interval-minutes: 22
+      level-up-message: "<color:{color}><bold>CAÇADA EM ALERTA!</bold></color> <white>{target}<white> agora está classificado como <color:{color}>{level}</color>, com <light_purple>{total}."
+      completion-message: "<color:{color}><bold>CAÇADA FINALIZADA!</bold></color> <white>{hunter} conquistou <light_purple>{total}<white> pela cabeça de <red>{target}."
+    priority:
+      display-name: "Alvo Prioritário"
+      min-lumens: 25000
+      color: "#EF5350"
+      sightings:
+        min-interval-minutes: 12
+        max-interval-minutes: 20
+      level-up-message: "<color:{color}><bold>ALVO PRIORITÁRIO IDENTIFICADO!</bold></color> <white>{target}<white> agora vale <light_purple>{total}. Os caçadores da Orbit estão em alerta."
+      completion-message: "<color:{color}><bold>ALVO PRIORITÁRIO ELIMINADO!</bold></color> <white>{hunter} derrotou <red>{target}<white> e conquistou <light_purple>{total}."
+    public-enemy:
+      display-name: "Inimigo Público"
+      min-lumens: 100000
+      color: "#CE48E8"
+      sightings:
+        min-interval-minutes: 10
+        max-interval-minutes: 18
+      level-up-message: "<color:{color}><bold>INIMIGO PÚBLICO!</bold></color> <white>A recompensa de <red>{target}<white> chegou a <light_purple>{total}. Uma das maiores caçadas da Orbit está em andamento!"
+      completion-message: "<color:{color}><bold>INIMIGO PÚBLICO ELIMINADO!</bold></color> <white>{hunter} derrotou <red>{target}<white> e recebeu <light_purple>{total}. Uma das maiores caçadas da Orbit chegou ao fim!"
+announcements:
+  enabled: true
+  chat: true
+  actionbar: false
+  title: false
+  rate-limit-seconds: 2
+  new-sound: ENTITY_EXPERIENCE_ORB_PICKUP
+  increase-sound: BLOCK_NOTE_BLOCK_PLING
+  milestone-sound: UI_TOAST_CHALLENGE_COMPLETE
+  # Chaves em centavos; 1000000 = 10.000 Lumens.
+  milestones-cents:
+    "1000000": "<gold>CAÇADA EM DESTAQUE! <red>{target}<white> agora vale <light_purple>{total}!"
+    "5000000": "<light_purple>CAÇADA RARA! <red>{target}<white> vale <light_purple>{total}!"
+    "10000000": "<gold><bold>CAÇADA LENDÁRIA! <red>{target}<white> vale <light_purple>{total}!"
+sightings:
+  enabled: true
+  worlds:
+    overworld: true
+    nether: true
+    end: true
+    other: false
+  player-sightings: true
+  village-sightings: true
+  village-radius-blocks: 128
+  village-search-radius-chunks: 16
+  village-cache-minutes: 15
+  witness-radius-blocks: 48
+  player-chance: 0.2
+  require-line-of-sight: true
+  scan-period-seconds: 180
+  chance-per-scan: 0.15
+  value-chance-tiers-cents:
+    "1000000": 0.20
+    "10000000": 0.25
+    "50000000": 0.35
+  delay-seconds: 60
+  global-announcement-cooldown-seconds: 120
+  max-public-announcements-per-period: 10
+  public-announcement-period-minutes: 60
+  coordinate-mode: APPROXIMATE
+  rounding-blocks: 100
+  notify-target: true
+  suspended-targets: []
+  expiry-minutes: 30
+  retention-per-target: 20

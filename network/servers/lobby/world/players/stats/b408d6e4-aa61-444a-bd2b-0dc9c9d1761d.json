@@ -1,0 +1,35 @@
+{
+  "stats": {
+    "minecraft:dropped": {
+      "minecraft:stripped_spruce_wood": 1
+    },
+    "minecraft:picked_up": {
+      "minecraft:leaf_litter": 2,
+      "minecraft:stripped_spruce_wood": 1
+    },
+    "minecraft:used": {
+      "minecraft:stone": 54
+    },
+    "minecraft:mined": {
+      "minecraft:leaf_litter": 1
+    },
+    "minecraft:custom": {
+      "minecraft:time_since_rest": 40310,
+      "minecraft:walk_one_cm": 6743,
+      "minecraft:leave_game": 12,
+      "minecraft:damage_taken": 530,
+      "minecraft:play_time": 67940,
+      "minecraft:jump": 162,
+      "minecraft:time_since_death": 40290,
+      "minecraft:drop": 1,
+      "minecraft:sprint_one_cm": 16848,
+      "minecraft:fall_one_cm": 24077,
+      "minecraft:total_world_time": 67940,
+      "minecraft:fly_one_cm": 104321,
+      "minecraft:crouch_one_cm": 969,
+      "minecraft:sneak_time": 448,
+      "minecraft:deaths": 1
+    }
+  },
+  "DataVersion": 5023
+}

@@ -1,0 +1,36 @@
+join-at-lobby: true
+lobby:
+  world: cd181236-a5b7-45ac-9d3e-82f77b2c2a71
+  world-name: world
+  x: 0.0
+  y: -60.0
+  z: 0.0
+  yaw: 0.0
+  pitch: 0.0
+modes:
+  survival:
+    name: Survival
+    icon: GRASS_BLOCK
+    enabled: false
+  smp:
+    name: SMP
+    icon: GRASS_BLOCK
+    enabled: false
+  skywars:
+    name: SkyWars
+    icon: FEATHER
+    enabled: false
+  bedwars:
+    name: BedWars
+    icon: RED_BED
+    enabled: false
+  arenapvp:
+    name: Arena PvP
+    icon: DIAMOND_SWORD
+    enabled: false
+  randomkits:
+    name: Random Kits
+    icon: IRON_SWORD
+    enabled: false
+teleport-queue:
+  interval-ticks: 4

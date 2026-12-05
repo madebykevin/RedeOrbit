@@ -1,0 +1,16 @@
+resource-pack-http-host: 26.28.234.184
+resource-pack-http-port: 25666
+mode-command-guard:
+  plugins: {}
+setup-luckperms: false
+setup-rkstats-permission-v1: true
+setup-staff-permissions-v2: true
+setup-nametag-permissions: true
+setup-gerente-nametag: true
+setup-plugin-wildcard-admin-permissions: true
+setup-exclusive-nametag-ranks: true
+setup-vanilla-admin-commands: true
+setup-default-voicechat-permissions: true
+lobby-permissions-installed: true
+voicechat-disabled-worlds:
+- lobby_the_end

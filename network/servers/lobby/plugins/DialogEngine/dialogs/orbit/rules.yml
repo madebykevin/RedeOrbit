@@ -1,0 +1,54 @@
+# Regras da Rede Orbit. Abra com /de open orbit:rules.
+rules:
+  title: "      <#B273FF><bold>  REGRAS DA REDE ORBIT"
+  columns: 1
+  body:
+    - text:
+        - "<#B273FF><bold>1. RESPEITO E CONVIVÊNCIA"
+        - "<gray>Trate jogadores e equipe com respeito. Assédio, ameaças, discriminação, discurso de ódio e perseguição não são tolerados."
+        - ""
+        - "<#B273FF><bold>2. CHAT E COMUNICAÇÃO"
+        - "<gray>Não faça spam, flood, propaganda não autorizada, divulgação de outros servidores ou uso abusivo de CAPS."
+        - ""
+        - "<#B273FF><bold>3. CONDUTA NO JOGO"
+        - "<gray>Não atrapalhe partidas, não explore falhas para prejudicar outros jogadores e não tente burlar sistemas de fila, proteção ou economia."
+      width: 340
+    - "<dark_gray>Punição possível: aviso, mute, expulsão ou banimento, conforme gravidade e reincidência."
+  buttons:
+    - label: "<#B273FF><bold>PRÓXIMA PÁGINA"
+      actions:
+        - "[open] rules_page_2"
+    - label: "<gray>FECHAR"
+      actions:
+        - "[close]"
+  exit:
+    label: "<gray>Fechar"
+
+rules_page_2:
+  title: "<#B273FF><bold>REGRAS DA REDE ORBIT"
+  columns: 1
+  body:
+    - text:
+        - "<#B273FF><bold>4. CLIENTE E VANTAGENS"
+        - "<gray>É proibido usar hacks, macros, bots, injeções, autoclickers, exploits, x-ray ou qualquer recurso que ofereça vantagem injusta."
+        - ""
+        - "<#B273FF><bold>5. BUGS, DUPLICAÇÃO E FRAUDE"
+        - "<gray>Não abuse, divulgue ou esconda bugs. Avise a equipe ao encontrar falhas. Tentativas de duplicação, fraude ou manipulação de moedas podem zerar seus saldos."
+        - ""
+        - "<#B273FF><bold>6. CONSTRUÇÕES E PROPRIEDADE"
+        - "<gray>Respeite terrenos, itens e construções de outros jogadores. No SMP, roubo, grief e invasão sem autorização podem gerar restauração e punição."
+        - ""
+        - "<#B273FF><bold>7. DECISÕES DA EQUIPE"
+        - "<gray>A equipe pode aplicar medidas preventivas, revisar evidências e ajustar punições. Não tente escapar usando contas alternativas."
+      width: 340
+    - "<dark_gray>As regras podem ser atualizadas. Continuar jogando significa aceitar a versão vigente."
+    - "<red><bold>IMPORTANTE: punições podem incluir mute, kick, ban temporário ou permanente e remoção de vantagens obtidas irregularmente."
+  buttons:
+    - label: "<#B273FF>VOLTAR"
+      actions:
+        - "[back]"
+    - label: "<gray>FECHAR"
+      actions:
+        - "[close]"
+  exit:
+    label: "<gray>Fechar"

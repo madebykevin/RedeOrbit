@@ -1,0 +1,15 @@
+name: NetworkGuard
+version: 0.1.0
+main: net.redeorbit.networkguard.NetworkGuard
+api-version: '26.3'
+softdepend: [GrimAC, RandomKits, LuckPerms]
+commands:
+  networkguard:
+    description: Gerencia a segurança da Rede Orbit
+    usage: /ng help
+    aliases: [ng]
+permissions:
+  networkguard.admin:
+    default: op
+  networkguard.alerts:
+    default: op

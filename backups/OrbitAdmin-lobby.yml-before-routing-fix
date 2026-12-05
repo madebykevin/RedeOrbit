@@ -1,0 +1,66 @@
+join-at-lobby: true
+lobby:
+  world: 087187e1-7e9c-4d2a-a441-4c334be1f907
+  world-name: lobby_the_end
+  x: 281.4008461240848
+  y: 75.0
+  z: -183.4866875548455
+  yaw: -178.29832
+  pitch: -0.89914703
+modes:
+  survival:
+    name: Survival
+    icon: GRASS_BLOCK
+    enabled: true
+    destination:
+      world: 49b910d4-73f5-472b-859d-3d48a6abe703
+      world-name: survival
+      x: 304.0
+      y: 79.0
+      z: -64.0
+      yaw: 0.0
+      pitch: 0.0
+  smp:
+    name: smp
+    icon: GRASS_BLOCK
+    destination:
+      world: 93adb89a-2ca4-4102-ac3b-6fb304ee5204
+      world-name: smp
+      x: 64.0
+      y: 65.0
+      z: -128.0
+      yaw: 0.0
+      pitch: 0.0
+    enabled: false
+world-dimensions:
+  lobby:
+    managed: true
+    end: lobby_the_end
+  survival:
+    managed: true
+    nether: survival_nether
+    end: survival_the_end
+  smp:
+    managed: true
+    end: smp_the_end
+    nether: smp_nether
+  lobby_the_end:
+    managed: true
+world-hierarchy:
+  survival_nether:
+    parent: survival
+    environment: NETHER
+  survival_the_end:
+    parent: survival
+    environment: THE_END
+  smp:
+    environment: NORMAL
+  smp_the_end:
+    parent: smp
+    environment: THE_END
+  smp_nether:
+    parent: smp
+    environment: NETHER
+  lobby_the_end:
+    parent: lobby
+    environment: THE_END

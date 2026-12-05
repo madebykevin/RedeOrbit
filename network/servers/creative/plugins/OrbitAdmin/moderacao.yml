@@ -1,0 +1,4 @@
+limits:
+  suporte-mute-minutes: 30
+  moderador-mute-hours: 24
+  admin-mute-days: 30

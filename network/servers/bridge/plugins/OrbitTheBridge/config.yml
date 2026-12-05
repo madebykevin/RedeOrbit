@@ -1,0 +1,45 @@
+max-score: 6
+goal-build-protection-radius: 4.0
+default-return-server: lobby
+rewards:
+  ether-chance: 0.01
+  ether-amount: 1
+waiting:
+  world: bridge_waiting
+  spawn: {}
+  spacing: 16
+arenas:
+  principal:
+    world: bridge_arena_01
+    min:
+      z: -24
+      world: bridge_arena_01
+      y: -66
+      x: -69
+    max:
+      z: 37
+      world: bridge_arena_01
+      y: -6
+      x: 91
+    red:
+      spawn:
+        z: 8
+        world: bridge_arena_01
+        y: -40
+        x: 46
+      goal:
+        z: 8
+        world: bridge_arena_01
+        y: -46
+        x: 44
+    blue:
+      spawn:
+        z: 8
+        world: bridge_arena_01
+        y: -40
+        x: -30
+      goal:
+        z: 8
+        world: bridge_arena_01
+        y: -46
+        x: -28

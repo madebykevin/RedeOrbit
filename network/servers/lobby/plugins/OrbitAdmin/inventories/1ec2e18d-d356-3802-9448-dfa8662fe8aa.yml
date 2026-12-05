@@ -1,0 +1,482 @@
+worlds:
+  minecraft_randomkits:
+    storage:
+    - null
+    - null
+    - null
+    - null
+    - null
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:jungle_planks
+      count: 12
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:jungle_planks
+      count: 9
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:jungle_planks
+      count: 64
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:shield
+      count: 1
+      components:
+        minecraft:enchantments: '{"minecraft:vanishing_curse":1}'
+      schema_version: 1
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    armor:
+    - null
+    - null
+    - null
+    - null
+    offhand:
+      ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:air
+      schema_version: 1
+    ender-chest:
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+  minecraft_lobby:
+    storage:
+    - null
+    - null
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:written_book
+      count: 1
+      components:
+        minecraft:written_book_content: '{author:"Rede Orbit",pages:[{raw:{extra:[{bold:1b,color:"dark_purple",italic:0b,obfuscated:0b,strikethrough:0b,text:"REGRAS
+          DA ORBIT\n\n",underlined:0b},{bold:0b,color:"black",italic:0b,text:"• Respeite
+          jogadores e equipe.\n\n"},{color:"black",italic:0b,text:"• Não use hacks
+          ou vantagens externas.\n\n"},{color:"black",italic:0b,text:"• Não abuse
+          de bugs ou exploits."}],text:""}},{raw:{extra:[{bold:1b,color:"dark_purple",italic:0b,obfuscated:0b,strikethrough:0b,text:"BOA
+          CONVIVÊNCIA\n\n",underlined:0b},{bold:0b,color:"black",italic:0b,text:"•
+          Evite spam e ofensas no chat.\n\n"},{color:"black",italic:0b,text:"• Siga
+          as regras específicas de cada modo e as orientações da equipe.\n\n"},{color:"black",italic:0b,text:"Divirta-se
+          e bom jogo!"}],text:""}}],title:{raw:"Regras da Rede Orbit"}}'
+        minecraft:lore: '[{color:"white",italic:0b,text:"Clique para consultar as
+          regras da rede"}]'
+        minecraft:custom_name: '{bold:1b,extra:[{color:"#B273FF",text:"R"},{color:"#BE7EFE",text:"e"},{color:"#CB89FE",text:"g"},{color:"#D795FD",text:"r"},{color:"#E4A0FD",text:"a"},{color:"#F0ABFC",text:"s"}],italic:0b,text:""}'
+        minecraft:custom_data: '{PublicBukkitValues:{"orbitadmin:lobby_rules":1b}}'
+      schema_version: 1
+    - null
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:clock
+      count: 1
+      components:
+        minecraft:item_model: '"orbit:controller"'
+        minecraft:lore: '[{color:"white",italic:0b,text:"Clique direito para abrir"},{color:"white",italic:0b,text:"Ou
+          use /modos"}]'
+        minecraft:custom_name: '{bold:1b,extra:[{color:"#B273FF",text:"S"},{color:"#B677FF",text:"e"},{color:"#BB7BFF",text:"l"},{color:"#BF7FFE",text:"e"},{color:"#C483FE",text:"c"},{color:"#C887FE",text:"i"},{color:"#CD8BFE",text:"o"},{color:"#D18FFE",text:"n"},{color:"#D593FD",text:"a"},{color:"#DA97FD",text:"r"},{color:"#DE9BFD",text:"
+          "},{color:"#E39FFD",text:"m"},{color:"#E7A3FC",text:"o"},{color:"#ECA7FC",text:"d"},{color:"#F0ABFC",text:"o"}],italic:0b,text:""}'
+        minecraft:custom_data: '{PublicBukkitValues:{"orbitadmin:lobby_compass":1b}}'
+      schema_version: 1
+    - null
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:lime_dye
+      count: 1
+      components:
+        minecraft:lore: '[{color:"white",italic:0b,text:"Clique para mostrar os jogadores"}]'
+        minecraft:custom_name: '{bold:1b,color:"gray",italic:0b,text:"Jogadores ocultos"}'
+        minecraft:custom_data: '{PublicBukkitValues:{"orbitadmin:lobby_player_visibility":1b}}'
+      schema_version: 1
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    armor:
+    - null
+    - null
+    - null
+    - null
+    offhand:
+      ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:air
+      schema_version: 1
+    ender-chest:
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+  admin-mode:
+    storage:
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:stone_sword
+      count: 1
+      components:
+        minecraft:enchantments: '{"minecraft:fire_aspect":2,"minecraft:knockback":1}'
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:stone_axe
+      count: 1
+      schema_version: 1
+    - null
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:golden_apple
+      count: 2
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:bricks
+      count: 1
+      components:
+        minecraft:lore: '[{color:"gray",text:"Ergue uma barreira temporária em espaços
+          vazios."},{color:"yellow",text:"Ativação: clique direito para usar."}]'
+        minecraft:custom_name: '{color:"light_purple",text:"Muralha Instantanea"}'
+        minecraft:custom_data: '{PublicBukkitValues:{"randomkits:randomkits_power":"muralha-instantanea"}}'
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:purple_concrete
+      count: 1
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:lava_bucket
+      count: 1
+      schema_version: 1
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    armor:
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:diamond_boots
+      count: 1
+      components:
+        minecraft:damage: '1'
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:iron_leggings
+      count: 1
+      components:
+        minecraft:enchantments: '{"minecraft:binding_curse":1,"minecraft:swift_sneak":1}'
+        minecraft:damage: '1'
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:chainmail_chestplate
+      count: 1
+      components:
+        minecraft:damage: '1'
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:leather_helmet
+      count: 1
+      components:
+        minecraft:damage: '1'
+      schema_version: 1
+    offhand:
+      ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:air
+      schema_version: 1
+    ender-chest:
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:red_shulker_box
+      count: 1
+      components:
+        minecraft:container: '[{item:{components:{"minecraft:damage":127,"minecraft:enchantments":{"minecraft:fire_aspect":2,"minecraft:sharpness":5},"minecraft:repair_cost":3},id:"minecraft:netherite_sword"},slot:0},{item:{components:{"minecraft:enchantments":{"minecraft:density":5,"minecraft:fire_aspect":2,"minecraft:wind_burst":2},"minecraft:repair_cost":7},id:"minecraft:mace"},slot:1},{item:{count:51,id:"minecraft:enchanted_golden_apple"},slot:2},{item:{count:16,id:"minecraft:ender_pearl"},slot:3},{item:{count:64,id:"minecraft:wind_charge"},slot:4},{item:{count:64,id:"minecraft:cobweb"},slot:5},{item:{components:{"minecraft:damage":12},id:"minecraft:netherite_axe"},slot:6},{item:{components:{"minecraft:damage":3,"minecraft:enchantments":{"minecraft:fire_aspect":2,"minecraft:lunge":3,"minecraft:sharpness":5},"minecraft:repair_cost":7},id:"minecraft:netherite_spear"},slot:7},{item:{components:{"minecraft:damage":127,"minecraft:enchantments":{"minecraft:fire_aspect":2,"minecraft:sharpness":5},"minecraft:repair_cost":3},id:"minecraft:netherite_sword"},slot:9},{item:{components:{"minecraft:enchantments":{"minecraft:density":5,"minecraft:fire_aspect":2,"minecraft:wind_burst":2},"minecraft:repair_cost":7},id:"minecraft:mace"},slot:10},{item:{count:64,id:"minecraft:enchanted_golden_apple"},slot:11},{item:{count:16,id:"minecraft:ender_pearl"},slot:12},{item:{count:64,id:"minecraft:wind_charge"},slot:13},{item:{count:64,id:"minecraft:cobweb"},slot:14},{item:{components:{"minecraft:damage":12},id:"minecraft:netherite_axe"},slot:15},{item:{components:{"minecraft:damage":3,"minecraft:enchantments":{"minecraft:fire_aspect":2,"minecraft:lunge":3,"minecraft:sharpness":5},"minecraft:repair_cost":7},id:"minecraft:netherite_spear"},slot:16},{item:{components:{"minecraft:damage":127,"minecraft:enchantments":{"minecraft:fire_aspect":2,"minecraft:sharpness":5},"minecraft:repair_cost":3},id:"minecraft:netherite_sword"},slot:18},{item:{count:64,id:"minecraft:enchanted_golden_apple"},slot:20},{item:{count:16,id:"minecraft:ender_pearl"},slot:21},{item:{count:64,id:"minecraft:cobweb"},slot:23},{item:{components:{"minecraft:damage":12},id:"minecraft:netherite_axe"},slot:24},{item:{components:{"minecraft:damage":3,"minecraft:enchantments":{"minecraft:fire_aspect":2,"minecraft:lunge":3,"minecraft:sharpness":5},"minecraft:repair_cost":7},id:"minecraft:netherite_spear"},slot:25}]'
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:red_shulker_box
+      count: 1
+      components:
+        minecraft:container: '[{item:{id:"minecraft:totem_of_undying"},slot:0},{item:{id:"minecraft:totem_of_undying"},slot:1},{item:{id:"minecraft:totem_of_undying"},slot:2},{item:{id:"minecraft:totem_of_undying"},slot:3},{item:{id:"minecraft:totem_of_undying"},slot:4},{item:{id:"minecraft:totem_of_undying"},slot:5},{item:{id:"minecraft:totem_of_undying"},slot:6},{item:{components:{"minecraft:potion_contents":{potion:"minecraft:long_strength"}},id:"minecraft:splash_potion"},slot:7},{item:{components:{"minecraft:potion_contents":{potion:"minecraft:long_swiftness"}},id:"minecraft:splash_potion"},slot:8},{item:{id:"minecraft:totem_of_undying"},slot:9},{item:{id:"minecraft:totem_of_undying"},slot:10},{item:{id:"minecraft:totem_of_undying"},slot:11},{item:{id:"minecraft:totem_of_undying"},slot:12},{item:{id:"minecraft:totem_of_undying"},slot:13},{item:{id:"minecraft:totem_of_undying"},slot:14},{item:{id:"minecraft:totem_of_undying"},slot:15},{item:{components:{"minecraft:potion_contents":{potion:"minecraft:long_strength"}},id:"minecraft:splash_potion"},slot:16},{item:{components:{"minecraft:potion_contents":{potion:"minecraft:long_swiftness"}},id:"minecraft:splash_potion"},slot:17},{item:{id:"minecraft:totem_of_undying"},slot:18},{item:{id:"minecraft:totem_of_undying"},slot:19},{item:{id:"minecraft:totem_of_undying"},slot:20},{item:{id:"minecraft:totem_of_undying"},slot:21},{item:{id:"minecraft:totem_of_undying"},slot:22},{item:{id:"minecraft:totem_of_undying"},slot:23},{item:{id:"minecraft:totem_of_undying"},slot:24},{item:{components:{"minecraft:potion_contents":{potion:"minecraft:long_strength"}},id:"minecraft:splash_potion"},slot:25},{item:{components:{"minecraft:potion_contents":{potion:"minecraft:long_swiftness"}},id:"minecraft:splash_potion"},slot:26}]'
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:red_shulker_box
+      count: 1
+      components:
+        minecraft:container: '[{item:{id:"minecraft:totem_of_undying"},slot:0},{item:{components:{"minecraft:damage":185,"minecraft:enchantments":{"minecraft:mending":1,"minecraft:protection":4,"minecraft:unbreaking":3},"minecraft:repair_cost":7,"minecraft:trim":{material:"minecraft:redstone",pattern:"minecraft:silence"}},id:"minecraft:netherite_boots"},slot:1},{item:{components:{"minecraft:damage":185,"minecraft:enchantments":{"minecraft:mending":1,"minecraft:protection":4,"minecraft:unbreaking":3},"minecraft:repair_cost":7,"minecraft:trim":{material:"minecraft:redstone",pattern:"minecraft:silence"}},id:"minecraft:netherite_boots"},slot:2},{item:{components:{"minecraft:damage":192,"minecraft:enchantments":{"minecraft:mending":1,"minecraft:protection":4,"minecraft:unbreaking":3},"minecraft:repair_cost":7,"minecraft:trim":{material:"minecraft:redstone",pattern:"minecraft:silence"}},id:"minecraft:netherite_leggings"},slot:3},{item:{components:{"minecraft:damage":192,"minecraft:enchantments":{"minecraft:mending":1,"minecraft:protection":4,"minecraft:unbreaking":3},"minecraft:repair_cost":7,"minecraft:trim":{material:"minecraft:redstone",pattern:"minecraft:silence"}},id:"minecraft:netherite_leggings"},slot:4},{item:{components:{"minecraft:damage":199,"minecraft:enchantments":{"minecraft:mending":1,"minecraft:protection":4,"minecraft:unbreaking":3},"minecraft:repair_cost":7,"minecraft:trim":{material:"minecraft:redstone",pattern:"minecraft:silence"}},id:"minecraft:netherite_chestplate"},slot:5},{item:{components:{"minecraft:damage":199,"minecraft:enchantments":{"minecraft:mending":1,"minecraft:protection":4,"minecraft:unbreaking":3},"minecraft:repair_cost":7,"minecraft:trim":{material:"minecraft:redstone",pattern:"minecraft:silence"}},id:"minecraft:netherite_chestplate"},slot:6},{item:{components:{"minecraft:damage":170,"minecraft:enchantments":{"minecraft:mending":1,"minecraft:protection":4,"minecraft:unbreaking":3},"minecraft:repair_cost":7,"minecraft:trim":{material:"minecraft:redstone",pattern:"minecraft:silence"}},id:"minecraft:netherite_helmet"},slot:7},{item:{components:{"minecraft:damage":170,"minecraft:enchantments":{"minecraft:mending":1,"minecraft:protection":4,"minecraft:unbreaking":3},"minecraft:repair_cost":7,"minecraft:trim":{material:"minecraft:redstone",pattern:"minecraft:silence"}},id:"minecraft:netherite_helmet"},slot:8},{item:{id:"minecraft:totem_of_undying"},slot:9},{item:{components:{"minecraft:damage":185,"minecraft:enchantments":{"minecraft:mending":1,"minecraft:protection":4,"minecraft:unbreaking":3},"minecraft:repair_cost":7,"minecraft:trim":{material:"minecraft:redstone",pattern:"minecraft:silence"}},id:"minecraft:netherite_boots"},slot:10},{item:{components:{"minecraft:damage":185,"minecraft:enchantments":{"minecraft:mending":1,"minecraft:protection":4,"minecraft:unbreaking":3},"minecraft:repair_cost":7,"minecraft:trim":{material:"minecraft:redstone",pattern:"minecraft:silence"}},id:"minecraft:netherite_boots"},slot:11},{item:{components:{"minecraft:damage":192,"minecraft:enchantments":{"minecraft:mending":1,"minecraft:protection":4,"minecraft:unbreaking":3},"minecraft:repair_cost":7,"minecraft:trim":{material:"minecraft:redstone",pattern:"minecraft:silence"}},id:"minecraft:netherite_leggings"},slot:12},{item:{components:{"minecraft:damage":192,"minecraft:enchantments":{"minecraft:mending":1,"minecraft:protection":4,"minecraft:unbreaking":3},"minecraft:repair_cost":7,"minecraft:trim":{material:"minecraft:redstone",pattern:"minecraft:silence"}},id:"minecraft:netherite_leggings"},slot:13},{item:{components:{"minecraft:damage":199,"minecraft:enchantments":{"minecraft:mending":1,"minecraft:protection":4,"minecraft:unbreaking":3},"minecraft:repair_cost":7,"minecraft:trim":{material:"minecraft:redstone",pattern:"minecraft:silence"}},id:"minecraft:netherite_chestplate"},slot:14},{item:{components:{"minecraft:damage":199,"minecraft:enchantments":{"minecraft:mending":1,"minecraft:protection":4,"minecraft:unbreaking":3},"minecraft:repair_cost":7,"minecraft:trim":{material:"minecraft:redstone",pattern:"minecraft:silence"}},id:"minecraft:netherite_chestplate"},slot:15},{item:{components:{"minecraft:damage":170,"minecraft:enchantments":{"minecraft:mending":1,"minecraft:protection":4,"minecraft:unbreaking":3},"minecraft:repair_cost":7,"minecraft:trim":{material:"minecraft:redstone",pattern:"minecraft:silence"}},id:"minecraft:netherite_helmet"},slot:16},{item:{components:{"minecraft:damage":170,"minecraft:enchantments":{"minecraft:mending":1,"minecraft:protection":4,"minecraft:unbreaking":3},"minecraft:repair_cost":7,"minecraft:trim":{material:"minecraft:redstone",pattern:"minecraft:silence"}},id:"minecraft:netherite_helmet"},slot:17},{item:{id:"minecraft:totem_of_undying"},slot:18},{item:{components:{"minecraft:damage":185,"minecraft:enchantments":{"minecraft:mending":1,"minecraft:protection":4,"minecraft:unbreaking":3},"minecraft:repair_cost":7,"minecraft:trim":{material:"minecraft:redstone",pattern:"minecraft:silence"}},id:"minecraft:netherite_boots"},slot:19},{item:{components:{"minecraft:damage":185,"minecraft:enchantments":{"minecraft:mending":1,"minecraft:protection":4,"minecraft:unbreaking":3},"minecraft:repair_cost":7,"minecraft:trim":{material:"minecraft:redstone",pattern:"minecraft:silence"}},id:"minecraft:netherite_boots"},slot:20},{item:{components:{"minecraft:damage":192,"minecraft:enchantments":{"minecraft:mending":1,"minecraft:protection":4,"minecraft:unbreaking":3},"minecraft:repair_cost":7,"minecraft:trim":{material:"minecraft:redstone",pattern:"minecraft:silence"}},id:"minecraft:netherite_leggings"},slot:21},{item:{components:{"minecraft:damage":192,"minecraft:enchantments":{"minecraft:mending":1,"minecraft:protection":4,"minecraft:unbreaking":3},"minecraft:repair_cost":7,"minecraft:trim":{material:"minecraft:redstone",pattern:"minecraft:silence"}},id:"minecraft:netherite_leggings"},slot:22},{item:{components:{"minecraft:damage":199,"minecraft:enchantments":{"minecraft:mending":1,"minecraft:protection":4,"minecraft:unbreaking":3},"minecraft:repair_cost":7,"minecraft:trim":{material:"minecraft:redstone",pattern:"minecraft:silence"}},id:"minecraft:netherite_chestplate"},slot:23},{item:{components:{"minecraft:damage":199,"minecraft:enchantments":{"minecraft:mending":1,"minecraft:protection":4,"minecraft:unbreaking":3},"minecraft:repair_cost":7,"minecraft:trim":{material:"minecraft:redstone",pattern:"minecraft:silence"}},id:"minecraft:netherite_chestplate"},slot:24},{item:{components:{"minecraft:damage":170,"minecraft:enchantments":{"minecraft:mending":1,"minecraft:protection":4,"minecraft:unbreaking":3},"minecraft:repair_cost":7,"minecraft:trim":{material:"minecraft:redstone",pattern:"minecraft:silence"}},id:"minecraft:netherite_helmet"},slot:25},{item:{components:{"minecraft:damage":170,"minecraft:enchantments":{"minecraft:mending":1,"minecraft:protection":4,"minecraft:unbreaking":3},"minecraft:repair_cost":7,"minecraft:trim":{material:"minecraft:redstone",pattern:"minecraft:silence"}},id:"minecraft:netherite_helmet"},slot:26}]'
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:red_shulker_box
+      count: 1
+      components:
+        minecraft:container: '[{item:{components:{"minecraft:damage":127,"minecraft:enchantments":{"minecraft:fire_aspect":2,"minecraft:sharpness":5},"minecraft:repair_cost":3},id:"minecraft:netherite_sword"},slot:0},{item:{components:{"minecraft:enchantments":{"minecraft:density":5,"minecraft:fire_aspect":2,"minecraft:wind_burst":2},"minecraft:repair_cost":7},id:"minecraft:mace"},slot:1},{item:{count:51,id:"minecraft:enchanted_golden_apple"},slot:2},{item:{count:16,id:"minecraft:ender_pearl"},slot:3},{item:{count:64,id:"minecraft:wind_charge"},slot:4},{item:{count:64,id:"minecraft:cobweb"},slot:5},{item:{components:{"minecraft:damage":12},id:"minecraft:netherite_axe"},slot:6},{item:{components:{"minecraft:damage":3,"minecraft:enchantments":{"minecraft:fire_aspect":2,"minecraft:lunge":3,"minecraft:sharpness":5},"minecraft:repair_cost":7},id:"minecraft:netherite_spear"},slot:7},{item:{components:{"minecraft:damage":127,"minecraft:enchantments":{"minecraft:fire_aspect":2,"minecraft:sharpness":5},"minecraft:repair_cost":3},id:"minecraft:netherite_sword"},slot:9},{item:{components:{"minecraft:enchantments":{"minecraft:density":5,"minecraft:fire_aspect":2,"minecraft:wind_burst":2},"minecraft:repair_cost":7},id:"minecraft:mace"},slot:10},{item:{count:64,id:"minecraft:enchanted_golden_apple"},slot:11},{item:{count:16,id:"minecraft:ender_pearl"},slot:12},{item:{count:64,id:"minecraft:wind_charge"},slot:13},{item:{count:64,id:"minecraft:cobweb"},slot:14},{item:{components:{"minecraft:damage":12},id:"minecraft:netherite_axe"},slot:15},{item:{components:{"minecraft:damage":3,"minecraft:enchantments":{"minecraft:fire_aspect":2,"minecraft:lunge":3,"minecraft:sharpness":5},"minecraft:repair_cost":7},id:"minecraft:netherite_spear"},slot:16},{item:{components:{"minecraft:damage":127,"minecraft:enchantments":{"minecraft:fire_aspect":2,"minecraft:sharpness":5},"minecraft:repair_cost":3},id:"minecraft:netherite_sword"},slot:18},{item:{components:{"minecraft:enchantments":{"minecraft:density":5,"minecraft:fire_aspect":2,"minecraft:wind_burst":2},"minecraft:repair_cost":7},id:"minecraft:mace"},slot:19},{item:{count:64,id:"minecraft:enchanted_golden_apple"},slot:20},{item:{count:16,id:"minecraft:ender_pearl"},slot:21},{item:{count:64,id:"minecraft:wind_charge"},slot:22},{item:{count:64,id:"minecraft:cobweb"},slot:23},{item:{components:{"minecraft:damage":12},id:"minecraft:netherite_axe"},slot:24},{item:{components:{"minecraft:damage":3,"minecraft:enchantments":{"minecraft:fire_aspect":2,"minecraft:lunge":3,"minecraft:sharpness":5},"minecraft:repair_cost":7},id:"minecraft:netherite_spear"},slot:25}]'
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:red_shulker_box
+      count: 1
+      components:
+        minecraft:container: '[{item:{id:"minecraft:totem_of_undying"},slot:0},{item:{id:"minecraft:totem_of_undying"},slot:1},{item:{id:"minecraft:totem_of_undying"},slot:2},{item:{id:"minecraft:totem_of_undying"},slot:3},{item:{id:"minecraft:totem_of_undying"},slot:4},{item:{id:"minecraft:totem_of_undying"},slot:5},{item:{id:"minecraft:totem_of_undying"},slot:6},{item:{components:{"minecraft:potion_contents":{potion:"minecraft:long_strength"}},id:"minecraft:splash_potion"},slot:7},{item:{components:{"minecraft:potion_contents":{potion:"minecraft:long_swiftness"}},id:"minecraft:splash_potion"},slot:8},{item:{id:"minecraft:totem_of_undying"},slot:9},{item:{id:"minecraft:totem_of_undying"},slot:10},{item:{id:"minecraft:totem_of_undying"},slot:11},{item:{id:"minecraft:totem_of_undying"},slot:12},{item:{id:"minecraft:totem_of_undying"},slot:13},{item:{id:"minecraft:totem_of_undying"},slot:14},{item:{id:"minecraft:totem_of_undying"},slot:15},{item:{components:{"minecraft:potion_contents":{potion:"minecraft:long_strength"}},id:"minecraft:splash_potion"},slot:16},{item:{components:{"minecraft:potion_contents":{potion:"minecraft:long_swiftness"}},id:"minecraft:splash_potion"},slot:17},{item:{id:"minecraft:totem_of_undying"},slot:18},{item:{id:"minecraft:totem_of_undying"},slot:19},{item:{id:"minecraft:totem_of_undying"},slot:20},{item:{id:"minecraft:totem_of_undying"},slot:21},{item:{id:"minecraft:totem_of_undying"},slot:22},{item:{id:"minecraft:totem_of_undying"},slot:23},{item:{id:"minecraft:totem_of_undying"},slot:24},{item:{components:{"minecraft:potion_contents":{potion:"minecraft:long_strength"}},id:"minecraft:splash_potion"},slot:25},{item:{components:{"minecraft:potion_contents":{potion:"minecraft:long_swiftness"}},id:"minecraft:splash_potion"},slot:26}]'
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:red_shulker_box
+      count: 1
+      components:
+        minecraft:container: '[{item:{components:{"minecraft:damage":127,"minecraft:enchantments":{"minecraft:fire_aspect":2,"minecraft:sharpness":5},"minecraft:repair_cost":3},id:"minecraft:netherite_sword"},slot:0},{item:{components:{"minecraft:enchantments":{"minecraft:density":5,"minecraft:fire_aspect":2,"minecraft:wind_burst":2},"minecraft:repair_cost":7},id:"minecraft:mace"},slot:1},{item:{count:51,id:"minecraft:enchanted_golden_apple"},slot:2},{item:{count:16,id:"minecraft:ender_pearl"},slot:3},{item:{count:64,id:"minecraft:wind_charge"},slot:4},{item:{count:64,id:"minecraft:cobweb"},slot:5},{item:{components:{"minecraft:damage":12},id:"minecraft:netherite_axe"},slot:6},{item:{components:{"minecraft:damage":3,"minecraft:enchantments":{"minecraft:fire_aspect":2,"minecraft:lunge":3,"minecraft:sharpness":5},"minecraft:repair_cost":7},id:"minecraft:netherite_spear"},slot:7},{item:{components:{"minecraft:damage":127,"minecraft:enchantments":{"minecraft:fire_aspect":2,"minecraft:sharpness":5},"minecraft:repair_cost":3},id:"minecraft:netherite_sword"},slot:9},{item:{components:{"minecraft:enchantments":{"minecraft:density":5,"minecraft:fire_aspect":2,"minecraft:wind_burst":2},"minecraft:repair_cost":7},id:"minecraft:mace"},slot:10},{item:{count:64,id:"minecraft:enchanted_golden_apple"},slot:11},{item:{count:16,id:"minecraft:ender_pearl"},slot:12},{item:{count:64,id:"minecraft:wind_charge"},slot:13},{item:{count:64,id:"minecraft:cobweb"},slot:14},{item:{components:{"minecraft:damage":12},id:"minecraft:netherite_axe"},slot:15},{item:{components:{"minecraft:damage":3,"minecraft:enchantments":{"minecraft:fire_aspect":2,"minecraft:lunge":3,"minecraft:sharpness":5},"minecraft:repair_cost":7},id:"minecraft:netherite_spear"},slot:16},{item:{components:{"minecraft:damage":127,"minecraft:enchantments":{"minecraft:fire_aspect":2,"minecraft:sharpness":5},"minecraft:repair_cost":3},id:"minecraft:netherite_sword"},slot:18},{item:{components:{"minecraft:enchantments":{"minecraft:density":5,"minecraft:fire_aspect":2,"minecraft:wind_burst":2},"minecraft:repair_cost":7},id:"minecraft:mace"},slot:19},{item:{count:64,id:"minecraft:enchanted_golden_apple"},slot:20},{item:{count:16,id:"minecraft:ender_pearl"},slot:21},{item:{count:64,id:"minecraft:wind_charge"},slot:22},{item:{count:64,id:"minecraft:cobweb"},slot:23},{item:{components:{"minecraft:damage":12},id:"minecraft:netherite_axe"},slot:24},{item:{components:{"minecraft:damage":3,"minecraft:enchantments":{"minecraft:fire_aspect":2,"minecraft:lunge":3,"minecraft:sharpness":5},"minecraft:repair_cost":7},id:"minecraft:netherite_spear"},slot:25}]'
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:red_shulker_box
+      count: 1
+      components:
+        minecraft:container: '[{item:{components:{"minecraft:damage":127,"minecraft:enchantments":{"minecraft:fire_aspect":2,"minecraft:sharpness":5},"minecraft:repair_cost":3},id:"minecraft:netherite_sword"},slot:0},{item:{components:{"minecraft:enchantments":{"minecraft:density":5,"minecraft:fire_aspect":2,"minecraft:wind_burst":2},"minecraft:repair_cost":7},id:"minecraft:mace"},slot:1},{item:{count:51,id:"minecraft:enchanted_golden_apple"},slot:2},{item:{count:16,id:"minecraft:ender_pearl"},slot:3},{item:{count:64,id:"minecraft:wind_charge"},slot:4},{item:{count:64,id:"minecraft:cobweb"},slot:5},{item:{components:{"minecraft:damage":12},id:"minecraft:netherite_axe"},slot:6},{item:{components:{"minecraft:damage":3,"minecraft:enchantments":{"minecraft:fire_aspect":2,"minecraft:lunge":3,"minecraft:sharpness":5},"minecraft:repair_cost":7},id:"minecraft:netherite_spear"},slot:7},{item:{components:{"minecraft:damage":127,"minecraft:enchantments":{"minecraft:fire_aspect":2,"minecraft:sharpness":5},"minecraft:repair_cost":3},id:"minecraft:netherite_sword"},slot:9},{item:{components:{"minecraft:enchantments":{"minecraft:density":5,"minecraft:fire_aspect":2,"minecraft:wind_burst":2},"minecraft:repair_cost":7},id:"minecraft:mace"},slot:10},{item:{count:64,id:"minecraft:enchanted_golden_apple"},slot:11},{item:{count:16,id:"minecraft:ender_pearl"},slot:12},{item:{count:64,id:"minecraft:wind_charge"},slot:13},{item:{count:64,id:"minecraft:cobweb"},slot:14},{item:{components:{"minecraft:damage":12},id:"minecraft:netherite_axe"},slot:15},{item:{components:{"minecraft:damage":3,"minecraft:enchantments":{"minecraft:fire_aspect":2,"minecraft:lunge":3,"minecraft:sharpness":5},"minecraft:repair_cost":7},id:"minecraft:netherite_spear"},slot:16},{item:{components:{"minecraft:damage":127,"minecraft:enchantments":{"minecraft:fire_aspect":2,"minecraft:sharpness":5},"minecraft:repair_cost":3},id:"minecraft:netherite_sword"},slot:18},{item:{components:{"minecraft:enchantments":{"minecraft:density":5,"minecraft:fire_aspect":2,"minecraft:wind_burst":2},"minecraft:repair_cost":7},id:"minecraft:mace"},slot:19},{item:{count:64,id:"minecraft:enchanted_golden_apple"},slot:20},{item:{count:16,id:"minecraft:ender_pearl"},slot:21},{item:{count:64,id:"minecraft:wind_charge"},slot:22},{item:{count:64,id:"minecraft:cobweb"},slot:23},{item:{components:{"minecraft:damage":12},id:"minecraft:netherite_axe"},slot:24},{item:{components:{"minecraft:damage":3,"minecraft:enchantments":{"minecraft:fire_aspect":2,"minecraft:lunge":3,"minecraft:sharpness":5},"minecraft:repair_cost":7},id:"minecraft:netherite_spear"},slot:25}]'
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:red_shulker_box
+      count: 1
+      components:
+        minecraft:container: '[{item:{components:{"minecraft:damage":127,"minecraft:enchantments":{"minecraft:fire_aspect":2,"minecraft:sharpness":5},"minecraft:repair_cost":3},id:"minecraft:netherite_sword"},slot:0},{item:{components:{"minecraft:enchantments":{"minecraft:density":5,"minecraft:fire_aspect":2,"minecraft:wind_burst":2},"minecraft:repair_cost":7},id:"minecraft:mace"},slot:1},{item:{count:51,id:"minecraft:enchanted_golden_apple"},slot:2},{item:{count:16,id:"minecraft:ender_pearl"},slot:3},{item:{count:64,id:"minecraft:wind_charge"},slot:4},{item:{count:64,id:"minecraft:cobweb"},slot:5},{item:{components:{"minecraft:damage":12},id:"minecraft:netherite_axe"},slot:6},{item:{components:{"minecraft:damage":3,"minecraft:enchantments":{"minecraft:fire_aspect":2,"minecraft:lunge":3,"minecraft:sharpness":5},"minecraft:repair_cost":7},id:"minecraft:netherite_spear"},slot:7},{item:{components:{"minecraft:damage":127,"minecraft:enchantments":{"minecraft:fire_aspect":2,"minecraft:sharpness":5},"minecraft:repair_cost":3},id:"minecraft:netherite_sword"},slot:9},{item:{components:{"minecraft:enchantments":{"minecraft:density":5,"minecraft:fire_aspect":2,"minecraft:wind_burst":2},"minecraft:repair_cost":7},id:"minecraft:mace"},slot:10},{item:{count:64,id:"minecraft:enchanted_golden_apple"},slot:11},{item:{count:16,id:"minecraft:ender_pearl"},slot:12},{item:{count:64,id:"minecraft:wind_charge"},slot:13},{item:{count:64,id:"minecraft:cobweb"},slot:14},{item:{components:{"minecraft:damage":12},id:"minecraft:netherite_axe"},slot:15},{item:{components:{"minecraft:damage":3,"minecraft:enchantments":{"minecraft:fire_aspect":2,"minecraft:lunge":3,"minecraft:sharpness":5},"minecraft:repair_cost":7},id:"minecraft:netherite_spear"},slot:16},{item:{components:{"minecraft:damage":127,"minecraft:enchantments":{"minecraft:fire_aspect":2,"minecraft:sharpness":5},"minecraft:repair_cost":3},id:"minecraft:netherite_sword"},slot:18},{item:{components:{"minecraft:enchantments":{"minecraft:density":5,"minecraft:fire_aspect":2,"minecraft:wind_burst":2},"minecraft:repair_cost":7},id:"minecraft:mace"},slot:19},{item:{count:64,id:"minecraft:enchanted_golden_apple"},slot:20},{item:{count:16,id:"minecraft:ender_pearl"},slot:21},{item:{count:64,id:"minecraft:wind_charge"},slot:22},{item:{count:64,id:"minecraft:cobweb"},slot:23},{item:{components:{"minecraft:damage":12},id:"minecraft:netherite_axe"},slot:24},{item:{components:{"minecraft:damage":3,"minecraft:enchantments":{"minecraft:fire_aspect":2,"minecraft:lunge":3,"minecraft:sharpness":5},"minecraft:repair_cost":7},id:"minecraft:netherite_spear"},slot:25}]'
+      schema_version: 1
+    - null
+    - null
+    - null
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:red_shulker_box
+      count: 1
+      components:
+        minecraft:container: '[{item:{id:"minecraft:totem_of_undying"},slot:0},{item:{components:{"minecraft:damage":185,"minecraft:enchantments":{"minecraft:mending":1,"minecraft:protection":4,"minecraft:unbreaking":3},"minecraft:repair_cost":7,"minecraft:trim":{material:"minecraft:redstone",pattern:"minecraft:silence"}},id:"minecraft:netherite_boots"},slot:1},{item:{components:{"minecraft:damage":185,"minecraft:enchantments":{"minecraft:mending":1,"minecraft:protection":4,"minecraft:unbreaking":3},"minecraft:repair_cost":7,"minecraft:trim":{material:"minecraft:redstone",pattern:"minecraft:silence"}},id:"minecraft:netherite_boots"},slot:2},{item:{components:{"minecraft:damage":192,"minecraft:enchantments":{"minecraft:mending":1,"minecraft:protection":4,"minecraft:unbreaking":3},"minecraft:repair_cost":7,"minecraft:trim":{material:"minecraft:redstone",pattern:"minecraft:silence"}},id:"minecraft:netherite_leggings"},slot:3},{item:{components:{"minecraft:damage":192,"minecraft:enchantments":{"minecraft:mending":1,"minecraft:protection":4,"minecraft:unbreaking":3},"minecraft:repair_cost":7,"minecraft:trim":{material:"minecraft:redstone",pattern:"minecraft:silence"}},id:"minecraft:netherite_leggings"},slot:4},{item:{components:{"minecraft:damage":199,"minecraft:enchantments":{"minecraft:mending":1,"minecraft:protection":4,"minecraft:unbreaking":3},"minecraft:repair_cost":7,"minecraft:trim":{material:"minecraft:redstone",pattern:"minecraft:silence"}},id:"minecraft:netherite_chestplate"},slot:5},{item:{components:{"minecraft:damage":199,"minecraft:enchantments":{"minecraft:mending":1,"minecraft:protection":4,"minecraft:unbreaking":3},"minecraft:repair_cost":7,"minecraft:trim":{material:"minecraft:redstone",pattern:"minecraft:silence"}},id:"minecraft:netherite_chestplate"},slot:6},{item:{components:{"minecraft:damage":170,"minecraft:enchantments":{"minecraft:mending":1,"minecraft:protection":4,"minecraft:unbreaking":3},"minecraft:repair_cost":7,"minecraft:trim":{material:"minecraft:redstone",pattern:"minecraft:silence"}},id:"minecraft:netherite_helmet"},slot:7},{item:{components:{"minecraft:damage":170,"minecraft:enchantments":{"minecraft:mending":1,"minecraft:protection":4,"minecraft:unbreaking":3},"minecraft:repair_cost":7,"minecraft:trim":{material:"minecraft:redstone",pattern:"minecraft:silence"}},id:"minecraft:netherite_helmet"},slot:8},{item:{id:"minecraft:totem_of_undying"},slot:9},{item:{components:{"minecraft:damage":185,"minecraft:enchantments":{"minecraft:mending":1,"minecraft:protection":4,"minecraft:unbreaking":3},"minecraft:repair_cost":7,"minecraft:trim":{material:"minecraft:redstone",pattern:"minecraft:silence"}},id:"minecraft:netherite_boots"},slot:10},{item:{components:{"minecraft:damage":185,"minecraft:enchantments":{"minecraft:mending":1,"minecraft:protection":4,"minecraft:unbreaking":3},"minecraft:repair_cost":7,"minecraft:trim":{material:"minecraft:redstone",pattern:"minecraft:silence"}},id:"minecraft:netherite_boots"},slot:11},{item:{components:{"minecraft:damage":192,"minecraft:enchantments":{"minecraft:mending":1,"minecraft:protection":4,"minecraft:unbreaking":3},"minecraft:repair_cost":7,"minecraft:trim":{material:"minecraft:redstone",pattern:"minecraft:silence"}},id:"minecraft:netherite_leggings"},slot:12},{item:{components:{"minecraft:damage":192,"minecraft:enchantments":{"minecraft:mending":1,"minecraft:protection":4,"minecraft:unbreaking":3},"minecraft:repair_cost":7,"minecraft:trim":{material:"minecraft:redstone",pattern:"minecraft:silence"}},id:"minecraft:netherite_leggings"},slot:13},{item:{components:{"minecraft:damage":199,"minecraft:enchantments":{"minecraft:mending":1,"minecraft:protection":4,"minecraft:unbreaking":3},"minecraft:repair_cost":7,"minecraft:trim":{material:"minecraft:redstone",pattern:"minecraft:silence"}},id:"minecraft:netherite_chestplate"},slot:14},{item:{components:{"minecraft:damage":199,"minecraft:enchantments":{"minecraft:mending":1,"minecraft:protection":4,"minecraft:unbreaking":3},"minecraft:repair_cost":7,"minecraft:trim":{material:"minecraft:redstone",pattern:"minecraft:silence"}},id:"minecraft:netherite_chestplate"},slot:15},{item:{components:{"minecraft:damage":170,"minecraft:enchantments":{"minecraft:mending":1,"minecraft:protection":4,"minecraft:unbreaking":3},"minecraft:repair_cost":7,"minecraft:trim":{material:"minecraft:redstone",pattern:"minecraft:silence"}},id:"minecraft:netherite_helmet"},slot:16},{item:{components:{"minecraft:damage":170,"minecraft:enchantments":{"minecraft:mending":1,"minecraft:protection":4,"minecraft:unbreaking":3},"minecraft:repair_cost":7,"minecraft:trim":{material:"minecraft:redstone",pattern:"minecraft:silence"}},id:"minecraft:netherite_helmet"},slot:17},{item:{id:"minecraft:totem_of_undying"},slot:18},{item:{components:{"minecraft:damage":185,"minecraft:enchantments":{"minecraft:mending":1,"minecraft:protection":4,"minecraft:unbreaking":3},"minecraft:repair_cost":7,"minecraft:trim":{material:"minecraft:redstone",pattern:"minecraft:silence"}},id:"minecraft:netherite_boots"},slot:19},{item:{components:{"minecraft:damage":185,"minecraft:enchantments":{"minecraft:mending":1,"minecraft:protection":4,"minecraft:unbreaking":3},"minecraft:repair_cost":7,"minecraft:trim":{material:"minecraft:redstone",pattern:"minecraft:silence"}},id:"minecraft:netherite_boots"},slot:20},{item:{components:{"minecraft:damage":192,"minecraft:enchantments":{"minecraft:mending":1,"minecraft:protection":4,"minecraft:unbreaking":3},"minecraft:repair_cost":7,"minecraft:trim":{material:"minecraft:redstone",pattern:"minecraft:silence"}},id:"minecraft:netherite_leggings"},slot:21},{item:{components:{"minecraft:damage":192,"minecraft:enchantments":{"minecraft:mending":1,"minecraft:protection":4,"minecraft:unbreaking":3},"minecraft:repair_cost":7,"minecraft:trim":{material:"minecraft:redstone",pattern:"minecraft:silence"}},id:"minecraft:netherite_leggings"},slot:22},{item:{components:{"minecraft:damage":199,"minecraft:enchantments":{"minecraft:mending":1,"minecraft:protection":4,"minecraft:unbreaking":3},"minecraft:repair_cost":7,"minecraft:trim":{material:"minecraft:redstone",pattern:"minecraft:silence"}},id:"minecraft:netherite_chestplate"},slot:23},{item:{components:{"minecraft:damage":199,"minecraft:enchantments":{"minecraft:mending":1,"minecraft:protection":4,"minecraft:unbreaking":3},"minecraft:repair_cost":7,"minecraft:trim":{material:"minecraft:redstone",pattern:"minecraft:silence"}},id:"minecraft:netherite_chestplate"},slot:24},{item:{components:{"minecraft:damage":170,"minecraft:enchantments":{"minecraft:mending":1,"minecraft:protection":4,"minecraft:unbreaking":3},"minecraft:repair_cost":7,"minecraft:trim":{material:"minecraft:redstone",pattern:"minecraft:silence"}},id:"minecraft:netherite_helmet"},slot:25},{item:{components:{"minecraft:damage":170,"minecraft:enchantments":{"minecraft:mending":1,"minecraft:protection":4,"minecraft:unbreaking":3},"minecraft:repair_cost":7,"minecraft:trim":{material:"minecraft:redstone",pattern:"minecraft:silence"}},id:"minecraft:netherite_helmet"},slot:26}]'
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:red_shulker_box
+      count: 1
+      components:
+        minecraft:container: '[{item:{id:"minecraft:totem_of_undying"},slot:0},{item:{id:"minecraft:totem_of_undying"},slot:1},{item:{id:"minecraft:totem_of_undying"},slot:2},{item:{id:"minecraft:totem_of_undying"},slot:3},{item:{id:"minecraft:totem_of_undying"},slot:4},{item:{id:"minecraft:totem_of_undying"},slot:5},{item:{id:"minecraft:totem_of_undying"},slot:6},{item:{components:{"minecraft:potion_contents":{potion:"minecraft:long_strength"}},id:"minecraft:splash_potion"},slot:7},{item:{components:{"minecraft:potion_contents":{potion:"minecraft:long_swiftness"}},id:"minecraft:splash_potion"},slot:8},{item:{id:"minecraft:totem_of_undying"},slot:9},{item:{id:"minecraft:totem_of_undying"},slot:10},{item:{id:"minecraft:totem_of_undying"},slot:11},{item:{id:"minecraft:totem_of_undying"},slot:12},{item:{id:"minecraft:totem_of_undying"},slot:13},{item:{id:"minecraft:totem_of_undying"},slot:14},{item:{id:"minecraft:totem_of_undying"},slot:15},{item:{components:{"minecraft:potion_contents":{potion:"minecraft:long_strength"}},id:"minecraft:splash_potion"},slot:16},{item:{components:{"minecraft:potion_contents":{potion:"minecraft:long_swiftness"}},id:"minecraft:splash_potion"},slot:17},{item:{id:"minecraft:totem_of_undying"},slot:18},{item:{id:"minecraft:totem_of_undying"},slot:19},{item:{id:"minecraft:totem_of_undying"},slot:20},{item:{id:"minecraft:totem_of_undying"},slot:21},{item:{id:"minecraft:totem_of_undying"},slot:22},{item:{id:"minecraft:totem_of_undying"},slot:23},{item:{id:"minecraft:totem_of_undying"},slot:24},{item:{components:{"minecraft:potion_contents":{potion:"minecraft:long_strength"}},id:"minecraft:splash_potion"},slot:25},{item:{components:{"minecraft:potion_contents":{potion:"minecraft:long_swiftness"}},id:"minecraft:splash_potion"},slot:26}]'
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:red_shulker_box
+      count: 1
+      components:
+        minecraft:container: '[{item:{id:"minecraft:totem_of_undying"},slot:0},{item:{components:{"minecraft:damage":185,"minecraft:enchantments":{"minecraft:mending":1,"minecraft:protection":4,"minecraft:unbreaking":3},"minecraft:repair_cost":7,"minecraft:trim":{material:"minecraft:redstone",pattern:"minecraft:silence"}},id:"minecraft:netherite_boots"},slot:1},{item:{components:{"minecraft:damage":185,"minecraft:enchantments":{"minecraft:mending":1,"minecraft:protection":4,"minecraft:unbreaking":3},"minecraft:repair_cost":7,"minecraft:trim":{material:"minecraft:redstone",pattern:"minecraft:silence"}},id:"minecraft:netherite_boots"},slot:2},{item:{components:{"minecraft:damage":192,"minecraft:enchantments":{"minecraft:mending":1,"minecraft:protection":4,"minecraft:unbreaking":3},"minecraft:repair_cost":7,"minecraft:trim":{material:"minecraft:redstone",pattern:"minecraft:silence"}},id:"minecraft:netherite_leggings"},slot:3},{item:{components:{"minecraft:damage":192,"minecraft:enchantments":{"minecraft:mending":1,"minecraft:protection":4,"minecraft:unbreaking":3},"minecraft:repair_cost":7,"minecraft:trim":{material:"minecraft:redstone",pattern:"minecraft:silence"}},id:"minecraft:netherite_leggings"},slot:4},{item:{components:{"minecraft:damage":199,"minecraft:enchantments":{"minecraft:mending":1,"minecraft:protection":4,"minecraft:unbreaking":3},"minecraft:repair_cost":7,"minecraft:trim":{material:"minecraft:redstone",pattern:"minecraft:silence"}},id:"minecraft:netherite_chestplate"},slot:5},{item:{components:{"minecraft:damage":199,"minecraft:enchantments":{"minecraft:mending":1,"minecraft:protection":4,"minecraft:unbreaking":3},"minecraft:repair_cost":7,"minecraft:trim":{material:"minecraft:redstone",pattern:"minecraft:silence"}},id:"minecraft:netherite_chestplate"},slot:6},{item:{components:{"minecraft:damage":170,"minecraft:enchantments":{"minecraft:mending":1,"minecraft:protection":4,"minecraft:unbreaking":3},"minecraft:repair_cost":7,"minecraft:trim":{material:"minecraft:redstone",pattern:"minecraft:silence"}},id:"minecraft:netherite_helmet"},slot:7},{item:{components:{"minecraft:damage":170,"minecraft:enchantments":{"minecraft:mending":1,"minecraft:protection":4,"minecraft:unbreaking":3},"minecraft:repair_cost":7,"minecraft:trim":{material:"minecraft:redstone",pattern:"minecraft:silence"}},id:"minecraft:netherite_helmet"},slot:8},{item:{id:"minecraft:totem_of_undying"},slot:9},{item:{components:{"minecraft:damage":185,"minecraft:enchantments":{"minecraft:mending":1,"minecraft:protection":4,"minecraft:unbreaking":3},"minecraft:repair_cost":7,"minecraft:trim":{material:"minecraft:redstone",pattern:"minecraft:silence"}},id:"minecraft:netherite_boots"},slot:10},{item:{components:{"minecraft:damage":185,"minecraft:enchantments":{"minecraft:mending":1,"minecraft:protection":4,"minecraft:unbreaking":3},"minecraft:repair_cost":7,"minecraft:trim":{material:"minecraft:redstone",pattern:"minecraft:silence"}},id:"minecraft:netherite_boots"},slot:11},{item:{components:{"minecraft:damage":192,"minecraft:enchantments":{"minecraft:mending":1,"minecraft:protection":4,"minecraft:unbreaking":3},"minecraft:repair_cost":7,"minecraft:trim":{material:"minecraft:redstone",pattern:"minecraft:silence"}},id:"minecraft:netherite_leggings"},slot:12},{item:{components:{"minecraft:damage":192,"minecraft:enchantments":{"minecraft:mending":1,"minecraft:protection":4,"minecraft:unbreaking":3},"minecraft:repair_cost":7,"minecraft:trim":{material:"minecraft:redstone",pattern:"minecraft:silence"}},id:"minecraft:netherite_leggings"},slot:13},{item:{components:{"minecraft:damage":199,"minecraft:enchantments":{"minecraft:mending":1,"minecraft:protection":4,"minecraft:unbreaking":3},"minecraft:repair_cost":7,"minecraft:trim":{material:"minecraft:redstone",pattern:"minecraft:silence"}},id:"minecraft:netherite_chestplate"},slot:14},{item:{components:{"minecraft:damage":199,"minecraft:enchantments":{"minecraft:mending":1,"minecraft:protection":4,"minecraft:unbreaking":3},"minecraft:repair_cost":7,"minecraft:trim":{material:"minecraft:redstone",pattern:"minecraft:silence"}},id:"minecraft:netherite_chestplate"},slot:15},{item:{components:{"minecraft:damage":170,"minecraft:enchantments":{"minecraft:mending":1,"minecraft:protection":4,"minecraft:unbreaking":3},"minecraft:repair_cost":7,"minecraft:trim":{material:"minecraft:redstone",pattern:"minecraft:silence"}},id:"minecraft:netherite_helmet"},slot:16},{item:{components:{"minecraft:damage":170,"minecraft:enchantments":{"minecraft:mending":1,"minecraft:protection":4,"minecraft:unbreaking":3},"minecraft:repair_cost":7,"minecraft:trim":{material:"minecraft:redstone",pattern:"minecraft:silence"}},id:"minecraft:netherite_helmet"},slot:17},{item:{id:"minecraft:totem_of_undying"},slot:18},{item:{components:{"minecraft:damage":185,"minecraft:enchantments":{"minecraft:mending":1,"minecraft:protection":4,"minecraft:unbreaking":3},"minecraft:repair_cost":7,"minecraft:trim":{material:"minecraft:redstone",pattern:"minecraft:silence"}},id:"minecraft:netherite_boots"},slot:19},{item:{components:{"minecraft:damage":185,"minecraft:enchantments":{"minecraft:mending":1,"minecraft:protection":4,"minecraft:unbreaking":3},"minecraft:repair_cost":7,"minecraft:trim":{material:"minecraft:redstone",pattern:"minecraft:silence"}},id:"minecraft:netherite_boots"},slot:20},{item:{components:{"minecraft:damage":192,"minecraft:enchantments":{"minecraft:mending":1,"minecraft:protection":4,"minecraft:unbreaking":3},"minecraft:repair_cost":7,"minecraft:trim":{material:"minecraft:redstone",pattern:"minecraft:silence"}},id:"minecraft:netherite_leggings"},slot:21},{item:{components:{"minecraft:damage":192,"minecraft:enchantments":{"minecraft:mending":1,"minecraft:protection":4,"minecraft:unbreaking":3},"minecraft:repair_cost":7,"minecraft:trim":{material:"minecraft:redstone",pattern:"minecraft:silence"}},id:"minecraft:netherite_leggings"},slot:22},{item:{components:{"minecraft:damage":199,"minecraft:enchantments":{"minecraft:mending":1,"minecraft:protection":4,"minecraft:unbreaking":3},"minecraft:repair_cost":7,"minecraft:trim":{material:"minecraft:redstone",pattern:"minecraft:silence"}},id:"minecraft:netherite_chestplate"},slot:23},{item:{components:{"minecraft:damage":199,"minecraft:enchantments":{"minecraft:mending":1,"minecraft:protection":4,"minecraft:unbreaking":3},"minecraft:repair_cost":7,"minecraft:trim":{material:"minecraft:redstone",pattern:"minecraft:silence"}},id:"minecraft:netherite_chestplate"},slot:24},{item:{components:{"minecraft:damage":170,"minecraft:enchantments":{"minecraft:mending":1,"minecraft:protection":4,"minecraft:unbreaking":3},"minecraft:repair_cost":7,"minecraft:trim":{material:"minecraft:redstone",pattern:"minecraft:silence"}},id:"minecraft:netherite_helmet"},slot:25},{item:{components:{"minecraft:damage":170,"minecraft:enchantments":{"minecraft:mending":1,"minecraft:protection":4,"minecraft:unbreaking":3},"minecraft:repair_cost":7,"minecraft:trim":{material:"minecraft:redstone",pattern:"minecraft:silence"}},id:"minecraft:netherite_helmet"},slot:26}]'
+      schema_version: 1
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+  minecraft_smp:
+    storage:
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    armor:
+    - null
+    - null
+    - null
+    - null
+    offhand:
+      ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:air
+      schema_version: 1
+    ender-chest:
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null

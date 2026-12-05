@@ -1,0 +1,193 @@
+worlds:
+  lobby:
+    profile: lobby
+    rules:
+      combat: ALLOW
+      movement: BLOCK
+      invalid-packets: BLOCK
+      reach: ALLOW
+      speed: ALLOW
+      fly: ALLOW
+    esp:
+      players: false
+      chests: false
+    xray:
+      enabled: false
+      engine: 1
+  lobby_the_end:
+    profile: lobby
+    rules:
+      combat: ALLOW
+      movement: ALLOW
+      invalid-packets: ALLOW
+    esp:
+      players: false
+      chests: false
+    xray:
+      enabled: false
+      engine: 1
+  survival:
+    profile: survival
+    rules:
+      combat: ALLOW
+      movement: ALLOW
+      invalid-packets: ALLOW
+      reach: ALLOW
+      speed: ALLOW
+      fly: ALLOW
+    esp:
+      players: false
+      chests: false
+    xray:
+      enabled: false
+      engine: 2
+  survival_nether:
+    profile: survival
+    rules:
+      combat: ALLOW
+      movement: ALLOW
+      invalid-packets: ALLOW
+      reach: ALLOW
+      speed: ALLOW
+      fly: ALLOW
+    esp:
+      players: false
+      chests: false
+    xray:
+      enabled: false
+      engine: 2
+  survival_the_end:
+    profile: survival
+    rules:
+      combat: ALLOW
+      movement: ALLOW
+      invalid-packets: ALLOW
+      reach: ALLOW
+      speed: ALLOW
+      fly: ALLOW
+    esp:
+      players: false
+      chests: false
+    xray:
+      enabled: false
+      engine: 2
+  randomkits:
+    profile: randomkits
+    rules:
+      combat: ALLOW
+      movement: ALLOW
+      invalid-packets: ALLOW
+      reach: ALLOW
+      speed: ALLOW
+      fly: ALLOW
+    esp:
+      players: false
+      chests: false
+    xray:
+      enabled: false
+      engine: 1
+  smp:
+    profile: survival
+    rules:
+      combat: BLOCK
+      movement: BLOCK
+      invalid-packets: BLOCK
+      reach: BLOCK
+      speed: BLOCK
+      fly: BLOCK
+    esp:
+      players: false
+      chests: false
+    xray:
+      enabled: false
+      engine: 2
+  smp_nether:
+    profile: survival
+    rules:
+      combat: BLOCK
+      movement: BLOCK
+      invalid-packets: BLOCK
+      reach: BLOCK
+      speed: BLOCK
+      fly: BLOCK
+    esp:
+      players: false
+      chests: false
+    xray:
+      enabled: false
+      engine: 2
+  smp_the_end:
+    profile: survival
+    rules:
+      combat: BLOCK
+      movement: BLOCK
+      invalid-packets: BLOCK
+      reach: BLOCK
+      speed: BLOCK
+      fly: BLOCK
+    esp:
+      players: false
+      chests: false
+    xray:
+      enabled: false
+      engine: 2
+  world:
+    profile: survival
+    rules:
+      combat: ALLOW
+      movement: ALLOW
+      invalid-packets: ALLOW
+    esp:
+      players: false
+      chests: false
+    xray:
+      enabled: false
+      engine: 1
+  world_nether:
+    profile: survival
+    rules:
+      combat: ALLOW
+      movement: ALLOW
+      invalid-packets: ALLOW
+    esp:
+      players: false
+      chests: false
+    xray:
+      enabled: false
+      engine: 1
+  world_the_end:
+    profile: survival
+    rules:
+      combat: ALLOW
+      movement: ALLOW
+      invalid-packets: ALLOW
+    esp:
+      players: false
+      chests: false
+    xray:
+      enabled: false
+      engine: 1
+  smp_spawn:
+    profile: survival
+    rules:
+      combat: ALLOW
+      movement: ALLOW
+      invalid-packets: ALLOW
+    esp:
+      players: false
+      chests: false
+    xray:
+      enabled: false
+      engine: 1
+  new_smp_spawn:
+    profile: survival
+    rules:
+      combat: ALLOW
+      movement: ALLOW
+      invalid-packets: ALLOW
+    esp:
+      players: false
+      chests: false
+    xray:
+      enabled: false
+      engine: 1

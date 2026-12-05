@@ -1,0 +1,7 @@
+id: smp_kits_admin_creative
+title: <dark_purple>Kits CREATIVE
+rows: 6
+columns: 9
+scope: smp
+appearance:
+  style: VANILLA

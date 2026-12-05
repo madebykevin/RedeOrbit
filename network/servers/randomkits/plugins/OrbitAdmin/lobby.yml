@@ -1,0 +1,62 @@
+join-at-lobby: false
+proxy-routing:
+  enabled: true
+  channel: BungeeCord
+  servers:
+    lobby: lobby
+    smp: smp
+    creative: creative
+    randomkits: randomkits
+teleport-queue:
+  interval-ticks: 4
+modes:
+  randomkits:
+    name: Random Kits
+    icon: IRON_SWORD
+    enabled: true
+    destination:
+      world: 489537ad-6eea-4e54-a161-65503ed011af
+      world-name: randomkits
+      x: 9.0
+      y: -1.0
+      z: 30.0
+      yaw: 179.71716
+      pitch: -1.2260871
+    spawnpoint:
+      world: 489537ad-6eea-4e54-a161-65503ed011af
+      world-name: randomkits
+      x: 9.017730537649769
+      y: -1.0
+      z: 29.913071064566218
+      yaw: -179.50908
+      pitch: -2.1963243
+  survival:
+    name: Survival
+    icon: GRASS_BLOCK
+    enabled: false
+  smp:
+    name: SMP
+    icon: GRASS_BLOCK
+    enabled: false
+  skywars:
+    name: SkyWars
+    icon: FEATHER
+    enabled: false
+  bedwars:
+    name: BedWars
+    icon: RED_BED
+    enabled: false
+  arenapvp:
+    name: Arena PvP
+    icon: DIAMOND_SWORD
+    enabled: false
+world-game-modes:
+  randomkits: randomkits
+mode-inventory-profiles:
+  randomkits: minecraft_randomkits
+world-hierarchy:
+  randomkits:
+    environment: NORMAL
+world-dimensions:
+  randomkits:
+    managed: true

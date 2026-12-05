@@ -1,0 +1,35 @@
+lp creategroup dono
+lp group dono parent add default
+lp group dono setweight 900
+lp group dono meta setprefix 900 "&5[Dono] &f"
+lp creategroup admin
+lp group admin parent add default
+lp group admin setweight 800
+lp group admin meta setprefix 800 "&4[Admin] &f"
+lp creategroup suporte
+lp group suporte parent add default
+lp group suporte setweight 700
+lp group suporte meta setprefix 700 "&e[Suporte] &f"
+lp creategroup parceiro
+lp group parceiro parent add default
+lp group parceiro setweight 600
+lp group parceiro meta setprefix 600 "&c[Parceiro] &f"
+lp creategroup oblivion
+lp group oblivion parent add default
+lp group oblivion setweight 500
+lp group oblivion meta setprefix 500 "&x&F&F&B&F&0&0[Oblivion] &f"
+lp creategroup quasar
+lp group quasar parent add default
+lp group quasar setweight 400
+lp group quasar meta setprefix 400 "&x&0&0&D&5&F&F[Quasar] &f"
+lp creategroup astral
+lp group astral parent add default
+lp group astral setweight 300
+lp group astral meta setprefix 300 "&x&B&4&4&A&F&F[Astral] &f"
+lp creategroup eclipse
+lp group eclipse parent add default
+lp group eclipse setweight 200
+lp group eclipse meta setprefix 200 "&x&F&F&3&0&4&F[Eclipse] &f"
+lp group default meta setprefix 1 "&f"
+lp listgroups
+lp export rede-orbit-cargos

@@ -1,0 +1,314 @@
+id: smp_orbit_quests_pending
+title: <gold>Recompensas pendentes
+rows: 4
+columns: 9
+scope: global
+appearance:
+  style: VANILLA
+items:
+  '10':
+    material: PAPER
+    amount: 1
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.quests.pending-entry|0
+      right:
+      - type: CUSTOM
+        value: orbit.quests.claim|PENDING:0
+  '11':
+    material: PAPER
+    amount: 1
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.quests.pending-entry|1
+      right:
+      - type: CUSTOM
+        value: orbit.quests.claim|PENDING:1
+  '12':
+    material: PAPER
+    amount: 1
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.quests.pending-entry|2
+      right:
+      - type: CUSTOM
+        value: orbit.quests.claim|PENDING:2
+  '13':
+    material: PAPER
+    amount: 1
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.quests.pending-entry|3
+      right:
+      - type: CUSTOM
+        value: orbit.quests.claim|PENDING:3
+  '14':
+    material: PAPER
+    amount: 1
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.quests.pending-entry|4
+      right:
+      - type: CUSTOM
+        value: orbit.quests.claim|PENDING:4
+  '15':
+    material: PAPER
+    amount: 1
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.quests.pending-entry|5
+      right:
+      - type: CUSTOM
+        value: orbit.quests.claim|PENDING:5
+  '16':
+    material: PAPER
+    amount: 1
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.quests.pending-entry|6
+      right:
+      - type: CUSTOM
+        value: orbit.quests.claim|PENDING:6
+  '17':
+    material: PAPER
+    amount: 1
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.quests.pending-entry|7
+      right:
+      - type: CUSTOM
+        value: orbit.quests.claim|PENDING:7
+  '18':
+    material: PAPER
+    amount: 1
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.quests.pending-entry|8
+      right:
+      - type: CUSTOM
+        value: orbit.quests.claim|PENDING:8
+  '19':
+    material: PAPER
+    amount: 1
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.quests.pending-entry|9
+      right:
+      - type: CUSTOM
+        value: orbit.quests.claim|PENDING:9
+  '20':
+    material: PAPER
+    amount: 1
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.quests.pending-entry|10
+      right:
+      - type: CUSTOM
+        value: orbit.quests.claim|PENDING:10
+  '21':
+    material: PAPER
+    amount: 1
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.quests.pending-entry|11
+      right:
+      - type: CUSTOM
+        value: orbit.quests.claim|PENDING:11
+  '22':
+    material: PAPER
+    amount: 1
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.quests.pending-entry|12
+      right:
+      - type: CUSTOM
+        value: orbit.quests.claim|PENDING:12
+  '23':
+    material: PAPER
+    amount: 1
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.quests.pending-entry|13
+      right:
+      - type: CUSTOM
+        value: orbit.quests.claim|PENDING:13
+  '24':
+    material: PAPER
+    amount: 1
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.quests.pending-entry|14
+      right:
+      - type: CUSTOM
+        value: orbit.quests.claim|PENDING:14
+  '25':
+    material: PAPER
+    amount: 1
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.quests.pending-entry|15
+      right:
+      - type: CUSTOM
+        value: orbit.quests.claim|PENDING:15
+  '26':
+    material: PAPER
+    amount: 1
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.quests.pending-entry|16
+      right:
+      - type: CUSTOM
+        value: orbit.quests.claim|PENDING:16
+  '27':
+    material: PAPER
+    amount: 1
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.quests.pending-entry|17
+      right:
+      - type: CUSTOM
+        value: orbit.quests.claim|PENDING:17
+  '28':
+    material: PAPER
+    amount: 1
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.quests.pending-entry|18
+      right:
+      - type: CUSTOM
+        value: orbit.quests.claim|PENDING:18
+  '29':
+    material: PAPER
+    amount: 1
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.quests.pending-entry|19
+      right:
+      - type: CUSTOM
+        value: orbit.quests.claim|PENDING:19
+  '30':
+    material: PAPER
+    amount: 1
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.quests.pending-entry|20
+      right:
+      - type: CUSTOM
+        value: orbit.quests.claim|PENDING:20
+  '31':
+    material: ARROW
+    amount: 1
+    name: <gray>Voltar
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.quests.home|

@@ -1,0 +1,36 @@
+id: smp_orbit_cosmetics_aura
+title: <gradient:#c62828:#e5b751>Cosméticos · aura</gradient>
+rows: 6
+columns: 9
+scope: smp
+appearance:
+  style: VANILLA
+items:
+  '0':
+    material: NETHER_STAR
+    amount: 1
+    lore:
+    - <gray>Flocos, estrelas douradas e partículas ciano ao redor.
+    - <gray>Desbloqueio permanente ao obter na caixa.
+    - <yellow>Clique para equipar ou remover.
+    glow: false
+    hidden: false
+    use-held-item: true
+    show-native-info: false
+    held-item: H4sIAAAAAAAA/3WTz46bMBDGh92smlCplfpHPRap6q3KbjAEmhsJ5FRVVQ97RRM8ba2AvbKN1PZlqj5An2JfrGYlCEjZG8yP+T575sMHuISnOVq8JW2EkgAv/8zhQnB43QhJlcZvdiPJ/iBdGov6Eq4q1UoLAJ4PfqWaOyVJWjOHV6cGYakpG8WphvdKH4TdGEKjJNbXlTINWVGZa2y10lhKZ14v4Nmpu1aafGdwMe/M3BvMvmv8NYeZpZ8Wkn2tnMqHgIzVVKMJuGo1cvdAwR1qe/+vartyJVCqAFWgiSu9hEFuwVEfy05zAVdOUmNn543sVM17u8Unkvz+rxYIfcn/ilpw5LQJwB8PqmqNVY27UkNj5eeD8pN3u3WYhmmv5GUwZikLw+3A2gnL2C4sBqYnLI8SthqYmrB9vGLR+b58FW9ZMjCcMLaOWTawYMLWyQ3LB8YnLE0yth8YTViWRlH4iOYuLaJ4YJ8nrPiYRun5cxarjEWnmdkJY1keFY/0xdskPs2sBg9mB7d2ry/B2dVyl1YfXnxpD7Wotu3xKOwt1i25/L95SLr72pLZ9DEv3Z/01uDvLvvLh6gvw5twvRyH31nBf9aV/nSJAwAA
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.crates.cosmetics.toggle|aurora_natal
+  '49':
+    material: ARROW
+    amount: 1
+    name: <yellow>Voltar
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.crates.cosmetics.back|

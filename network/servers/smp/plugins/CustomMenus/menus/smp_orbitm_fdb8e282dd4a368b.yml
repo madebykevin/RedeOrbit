@@ -1,0 +1,82 @@
+id: smp_orbitm_fdb8e282dd4a368b
+title: <dark_purple>Mercado entre jogadores
+rows: 6
+scope: smp
+items:
+  '10':
+    material: CHEST
+    amount: 1
+    name: <light_purple>Explorar anúncios
+    lore:
+    - <gray>Itens anunciados por jogadores
+    - <yellow>Clique para buscar
+    glow: false
+    hidden: false
+    use-held-item: true
+    show-native-info: true
+    held-item: H4sIAAAAAAAA/+NiYGBm4HZJLEkMSy0qzszPY2AQns/BwJSZwsCfm5mXmlyUmFZilZyRWlzCzMCanF+aV8LAwMDIAABsxwlrOAAAAA==
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.market|explore:0
+  '12':
+    material: EMERALD
+    amount: 1
+    name: <green>Anunciar item em mãos
+    lore:
+    - <gray>Você define preço e quantidade
+    - <yellow>Clique para iniciar
+    glow: false
+    hidden: false
+    use-held-item: true
+    show-native-info: true
+    held-item: H4sIAAAAAAAA/+NiYGBm4HZJLEkMSy0qzszPY2AQns/BwJSZwiCYm5mXmlyUmFZilZqbWpSYk8LMwJqcX5pXwsDAwMgAAHhpmEY6AAAA
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.market|announce
+  '14':
+    material: BARREL
+    amount: 1
+    name: <aqua>Meus anúncios
+    lore:
+    - <gray>Consultar ou cancelar anúncios ativos
+    glow: false
+    hidden: false
+    use-held-item: true
+    show-native-info: true
+    held-item: H4sIAAAAAAAA/+NiYGBm4HZJLEkMSy0qzszPY2AQns/BwJSZwiCQm5mXmlyUmFZilZRYVJSaw8zAmpxfmlfCwMDAyAAA8EaALjkAAAA=
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.market|mine
+  '16':
+    material: BOOK
+    amount: 1
+    name: <gold>Histórico comercial
+    lore:
+    - <gray>Suas compras e vendas
+    glow: false
+    hidden: false
+    use-held-item: true
+    show-native-info: true
+    held-item: H4sIAAAAAAAA/+NiYGBm4HZJLEkMSy0qzszPY2AQns/BwJSZwsCXm5mXmlyUmFZilZSfn83MwJqcX5pXwsDAwMgAAK550Jc3AAAA
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.market|history
+  '22':
+    material: HOPPER
+    amount: 1
+    name: <yellow>Recebimentos pendentes
+    lore:
+    - <gray>Itens comprados, cancelados ou expirados
+    glow: false
+    hidden: false
+    use-held-item: true
+    show-native-info: true
+    held-item: H4sIAAAAAAAA/+NiYGBm4HZJLEkMSy0qzszPY2AQns/BwJSZwiCQm5mXmlyUmFZilZFfUJBaxMzAmpxfmlfCwMDAyAAARZMNtDkAAAA=
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.market|claim

@@ -1,0 +1,77 @@
+{
+  "stats": {
+    "minecraft:killed_by": {
+      "minecraft:player": 3
+    },
+    "minecraft:used": {
+      "minecraft:grass_block": 1,
+      "minecraft:crying_obsidian": 112,
+      "minecraft:stone_sword": 7,
+      "minecraft:lava_bucket": 2,
+      "minecraft:dark_oak_slab": 174,
+      "minecraft:trident": 28,
+      "minecraft:wind_charge": 77,
+      "minecraft:orange_terracotta": 46,
+      "minecraft:diamond_sword": 4,
+      "minecraft:dark_oak_log": 4,
+      "minecraft:purpur_stairs": 26,
+      "minecraft:spruce_log": 21,
+      "minecraft:golden_apple": 2,
+      "minecraft:yellow_concrete_powder": 1,
+      "minecraft:blue_concrete_powder": 1,
+      "minecraft:bucket": 1,
+      "minecraft:light_blue_concrete": 2,
+      "minecraft:amethyst_block": 86,
+      "minecraft:stone_bricks": 57,
+      "minecraft:dark_oak_stairs": 35,
+      "minecraft:oak_planks": 1,
+      "minecraft:purpur_slab": 67,
+      "minecraft:purpur_block": 24,
+      "minecraft:cyan_concrete": 137
+    },
+    "minecraft:mined": {
+      "minecraft:oak_leaves": 1
+    },
+    "minecraft:picked_up": {
+      "minecraft:dark_oak_slab": 1,
+      "minecraft:purpur_pillar": 1,
+      "minecraft:stick": 2,
+      "minecraft:golden_helmet": 1,
+      "minecraft:golden_boots": 1,
+      "minecraft:purpur_block": 1,
+      "minecraft:oak_sapling": 9,
+      "minecraft:spruce_log": 1,
+      "minecraft:wooden_axe": 1,
+      "minecraft:lantern": 3,
+      "minecraft:stone_axe": 1,
+      "minecraft:golden_leggings": 1,
+      "minecraft:dark_oak_stairs": 1,
+      "minecraft:amethyst_block": 2,
+      "minecraft:slime_ball": 1,
+      "minecraft:amethyst_shard": 12,
+      "minecraft:chainmail_chestplate": 1
+    },
+    "minecraft:custom": {
+      "minecraft:time_since_rest": 143387,
+      "minecraft:walk_one_cm": 201548,
+      "minecraft:leave_game": 33,
+      "minecraft:damage_taken": 878,
+      "minecraft:play_time": 679950,
+      "minecraft:damage_dealt": 519,
+      "minecraft:damage_absorbed": 37,
+      "minecraft:jump": 1287,
+      "minecraft:time_since_death": 143367,
+      "minecraft:sprint_one_cm": 219489,
+      "minecraft:fall_one_cm": 17324,
+      "minecraft:total_world_time": 679950,
+      "minecraft:fly_one_cm": 1235010,
+      "minecraft:interact_with_anvil": 1,
+      "minecraft:walk_on_water_one_cm": 1969,
+      "minecraft:crouch_one_cm": 6703,
+      "minecraft:sneak_time": 5587,
+      "minecraft:deaths": 6,
+      "minecraft:player_kills": 3
+    }
+  },
+  "DataVersion": 5023
+}

@@ -1,0 +1,13 @@
+powers:
+  reino-das-aranhas: {enabled: true, item: SNOWBALL, rarity: comum, weight: 12, radius: 2, duration-seconds: 6, cooldown-seconds: 24}
+  passos-do-espectro: {enabled: true, item: PHANTOM_MEMBRANE, rarity: comum, weight: 12, speed-level: 2, duration-seconds: 4, cooldown-seconds: 22}
+  eco-do-trovao: {enabled: true, item: AMETHYST_SHARD, rarity: raro, weight: 7, radius: 4, damage: 4.0, cooldown-seconds: 24}
+  veu-da-fumaca: {enabled: true, item: GRAY_DYE, rarity: incomum, weight: 10, radius: 5, duration-seconds: 5, cooldown-seconds: 24}
+  salto-do-cometa: {enabled: true, item: FIREWORK_STAR, rarity: comum, weight: 12, horizontal: 1.0, vertical: 0.8, cooldown-seconds: 18}
+  correntes-do-abismo: {enabled: true, item: CHAIN, rarity: raro, weight: 7, range: 16, strength: 1.15, cooldown-seconds: 22}
+  coracao-da-fenix: {enabled: true, item: BLAZE_POWDER, rarity: raro, weight: 7, heal: 4.0, regeneration-seconds: 3, cooldown-seconds: 35}
+  raizes-de-gaia: {enabled: true, item: ROOTED_DIRT, rarity: incomum, weight: 10, radius: 4, duration-seconds: 4, cooldown-seconds: 22}
+  muralha-instantanea: {enabled: true, item: BRICKS, rarity: incomum, weight: 10, width: 3, height: 2, duration-seconds: 8, cooldown-seconds: 28}
+  mordida-do-inverno: {enabled: true, item: PRISMARINE_CRYSTALS, rarity: incomum, weight: 10, range: 18, duration-seconds: 3, cooldown-seconds: 24}
+  furia-do-berserker: {enabled: true, item: BLAZE_ROD, rarity: epico, weight: 5, duration-seconds: 5, cooldown-seconds: 30}
+  troca-de-destino: {enabled: true, item: ENDER_EYE, rarity: epico, weight: 4, range: 16, cooldown-seconds: 40}

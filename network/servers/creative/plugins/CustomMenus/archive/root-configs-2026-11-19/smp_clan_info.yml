@@ -1,0 +1,54 @@
+id: smp_clan_info
+title: <dark_purple>{smp_clan_name} - Informações
+rows: 3
+scope: global
+items:
+  '11':
+    material: BOOK
+    amount: 1
+    name: <light_purple>Dados do clã
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.clan.nav|info
+      - type: CUSTOM
+        value: orbit.smp.clan.info|details
+  '13':
+    material: MAP
+    amount: 1
+    name: <light_purple>Personalizar cor
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.clan.setting|color
+  '15':
+    material: PAPER
+    amount: 1
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.clan.banner|open
+  '22':
+    material: ARROW
+    amount: 1
+    name: <light_purple>Voltar
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.clan.nav|root

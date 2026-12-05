@@ -1,0 +1,69 @@
+join-at-lobby: true
+proxy-routing:
+  enabled: true
+  channel: BungeeCord
+  servers:
+    lobby: lobby
+    smp: smp
+    creative: creative
+    randomkits: randomkits
+    skywars: skywars-01
+    bedwars: bedwars-01
+    arenapvp: arenapvp-01
+teleport-queue:
+  interval-ticks: 4
+lobby:
+  world: 9d6c0c1a-6db8-4047-9642-a151dc4d9f12
+  world-name: lobby_the_end
+  x: -157.95707840516428
+  y: 166.0
+  z: -118.98225454199869
+  yaw: -179.94733
+  pitch: -2.1605082
+modes:
+  survival:
+    name: Survival
+    icon: GRASS_BLOCK
+    enabled: true
+  smp:
+    name: SMP
+    icon: GRASS_BLOCK
+    enabled: true
+  randomkits:
+    name: Random Kits
+    icon: IRON_SWORD
+    enabled: true
+  creative:
+    name: Orbit Creative
+    icon: GRASS_BLOCK
+    enabled: true
+  skywars:
+    name: SkyWars
+    icon: FEATHER
+    enabled: true
+  bedwars:
+    name: BedWars
+    icon: RED_BED
+    enabled: false
+  arenapvp:
+    name: Arena PvP
+    icon: DIAMOND_SWORD
+    enabled: false
+world-dimensions:
+  lobby:
+    managed: true
+    end: lobby_the_end
+  lobby_the_end:
+    managed: true
+  bridgearena1:
+    managed: true
+world-hierarchy:
+  lobby:
+    environment: NORMAL
+  lobby_the_end:
+    parent: lobby
+    environment: THE_END
+  bridgearena1:
+    environment: NORMAL
+player-visibility:
+  b8e2aac4-fe6a-41a1-9a0c-028c3b374e3b: false

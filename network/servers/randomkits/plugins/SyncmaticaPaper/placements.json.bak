@@ -1,0 +1,26 @@
+{
+  "placements": [
+    {
+      "id": "aeae65f8-7298-47c5-a23f-0471b2bd45ef",
+      "hash": "0cee5b2d-06e3-3626-a86a-3d7e0debad32",
+      "file_name": "circular-stone-gazebo-nether-portal-pavilion.litematic",
+      "display_name": "Portal",
+      "owner": {
+        "uuid": "19bcb424-3df2-3fe3-a870-03cd251e3391",
+        "name": "Crownlez"
+      },
+      "origin": {
+        "position": [
+          17,
+          85,
+          30
+        ],
+        "dimension": "minecraft:lobby"
+      },
+      "rotation": "NONE",
+      "mirror": "NONE",
+      "litematicVersion": 7,
+      "dataVersion": 4671
+    }
+  ]
+}

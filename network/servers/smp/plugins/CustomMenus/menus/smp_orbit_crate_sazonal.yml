@@ -1,0 +1,166 @@
+id: smp_orbit_crate_sazonal
+title: <gradient:#ff304f:#ffbf00><bold>Caixa Sazonal</bold></gradient>
+rows: 3
+columns: 9
+scope: smp
+appearance:
+  style: VANILLA
+items:
+  '4':
+    material: CHEST
+    amount: 1
+    name: <gradient:#ff304f:#ffbf00><bold>Caixa Sazonal</bold></gradient>
+    lore:
+    - <gray>Recompensas possíveis
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+  '10':
+    material: DIAMOND_AXE
+    amount: 1
+    name: <gradient:#c2141d:#ffffff:#c2141d><bold>Machadinha de Chifre de Rena</bold></gradient>
+    lore:
+    - <gray>Cosmético sazonal de Natal.
+    - '<dark_gray>Item físico: pode ser perdido.'
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.crates.reward|sazonal/machadinha_rena
+  '11':
+    material: DIAMOND_CHESTPLATE
+    amount: 1
+    name: <gradient:#70d8fa:#f2f8ff><bold>Conjunto Guardião da Nevasca</bold></gradient>
+    lore:
+    - '<gray>Conjunto completo de diamante: 4 peças.'
+    - <aqua>Proteção IV em todas as peças.
+    - '<dark_gray>Raridade: <light_purple>Épica'
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.crates.reward|sazonal/conjunto_guardiao_nevasca
+  '12':
+    material: NETHERITE_CHESTPLATE
+    amount: 1
+    name: <gradient:#c62828:#e5b751><bold>Conjunto Soberano do Solstício</bold></gradient>
+    lore:
+    - '<gray>Conjunto completo de netherita: 4 peças.'
+    - <gold>Proteção IV em todas as peças.
+    - '<dark_gray>Raridade: <gold>Lendária'
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.crates.reward|sazonal/conjunto_soberano_solsticio
+  '13':
+    material: NETHERITE_SWORD
+    amount: 1
+    name: <gradient:#c62828:#f2f8ff><bold>Lâmina da Bengala Doce</bold></gradient>
+    lore:
+    - <gray>Lâmina listrada de açúcar cristalizado.
+    - '<dark_gray>Raridade: <gold>Lendária'
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.crates.reward|sazonal/lamina_bengala_doce
+  '14':
+    material: MACE
+    amount: 1
+    name: <gradient:#e5b751:#861c28><bold>Sino da Meia-Noite</bold></gradient>
+    lore:
+    - <gray>Maça pesada com sino dourado.
+    - '<dark_gray>Raridade: <red>Mítica'
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.crates.reward|sazonal/sino_meia_noite
+  '15':
+    material: BOW
+    amount: 1
+    name: <gradient:#70d8fa:#e5b751><bold>Arco da Estrela de Belém</bold></gradient>
+    lore:
+    - <gray>Arco de gelo com estrela central.
+    - '<dark_gray>Raridade: <gold>Lendária'
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.crates.reward|sazonal/arco_estrela_belem
+  '16':
+    material: DIAMOND_SWORD
+    amount: 1
+    name: <gradient:#70d8fa:#f2f8ff><bold>Estrela Cadente de Natal</bold></gradient>
+    lore:
+    - <gray>Espada prateada com guarda estelar.
+    - '<dark_gray>Raridade: <light_purple>Épica'
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.crates.reward|sazonal/estrela_cadente
+  '18':
+    material: GOLD_INGOT
+    amount: 1
+    name: <gold>Comprar chave
+    lore:
+    - '<gray>Preço: <white>50 Lumens'
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.crates.buy|sazonal
+  '22':
+    material: TRIPWIRE_HOOK
+    amount: 1
+    name: <green><bold>Abrir caixa</bold>
+    lore:
+    - <gray>Consome uma chave <gradient:#ff304f:#ffbf00><bold>Chave Sazonal</bold></gradient>.
+    glow: false
+    hidden: false
+    use-held-item: true
+    show-native-info: true
+    held-item: H4sIAAAAAAAA/3XSQU/CMBgG4G8CcczoQSUknpZ4l7ENmdzYcGcTEq5Lt1VptrWk6xT4M/5Vi4QuNXJsn3zv16SvBdCBqwUSaIV5TRgFuPs24YLkMKwIxRlH72ImONl8EY6TNWNFB3oZa6gAAMMCK2PVhlFMRW3CfTtCBK6SiuW4hAfGUyJm8l7gelTgXT2icmFJKOrDTTtSMo6tQ6p52CBP0P3gaGdCV+CtgOE85dhuKmRHiGyRvUR7RlH5BBYM2pCsqQWrEooq3IeenOPokHmtMi8f49hz/PgUa0SgW+QHyta6+YHvKkO6TXwvVPap27PjTZThPxa5r8ps3aaB275lqVvgueNzbwni8VzZXreXcOwrY7rNp85CGdUt9JzpuX1h7DjKSjCgm7IyN05X8O8X5bIDFty+NWlJsrApCiJWqGyw7NHgtzHHwhx7k8jawGV9/HIZCD+lioMUuQIAAA==
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.crates.open|sazonal
+  '26':
+    material: ARROW
+    amount: 1
+    name: <yellow>Voltar às caixas
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.crates.store|back

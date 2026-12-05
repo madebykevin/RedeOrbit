@@ -1,0 +1,65 @@
+{
+  "targets": {"swap": {}, "ptr_a": {}, "ptr_b": {}},
+  "passes": [
+{
+  "vertex_shader": "minecraft:core/screenquad",
+  "fragment_shader": "uiengine:post/pointer_find",
+  "inputs": [{"sampler_name": "In", "target": "minecraft:main"}],
+  "output": "ptr_a"
+},
+{
+  "vertex_shader": "minecraft:core/screenquad",
+  "fragment_shader": "uiengine:post/pointer_grow",
+  "inputs": [{"sampler_name": "In", "target": "ptr_a"}],
+  "output": "ptr_b"
+},
+{
+  "vertex_shader": "minecraft:core/screenquad",
+  "fragment_shader": "uiengine:post/pointer_fill",
+  "inputs": [{"sampler_name": "In", "target": "ptr_b"}],
+  "output": "minecraft:main"
+},
+{
+  "vertex_shader": "minecraft:core/screenquad",
+  "fragment_shader": "minecraft:post/box_blur",
+  "inputs": [{"sampler_name": "In", "target": "minecraft:main", "bilinear": true}],
+  "output": "swap",
+  "uniforms": {"BlurConfig": [{"name": "BlurDir", "type": "vec2", "value": [1.0, 0.0]}, {"name": "Radius", "type": "float", "value": 0.0}]}
+},
+{
+  "vertex_shader": "minecraft:core/screenquad",
+  "fragment_shader": "minecraft:post/box_blur",
+  "inputs": [{"sampler_name": "In", "target": "swap", "bilinear": true}],
+  "output": "minecraft:main",
+  "uniforms": {"BlurConfig": [{"name": "BlurDir", "type": "vec2", "value": [0.0, 1.0]}, {"name": "Radius", "type": "float", "value": 0.0}]}
+},
+{
+  "vertex_shader": "minecraft:core/screenquad",
+  "fragment_shader": "minecraft:post/box_blur",
+  "inputs": [{"sampler_name": "In", "target": "minecraft:main", "bilinear": true}],
+  "output": "swap",
+  "uniforms": {"BlurConfig": [{"name": "BlurDir", "type": "vec2", "value": [1.0, 0.0]}, {"name": "Radius", "type": "float", "value": 0.0}]}
+},
+{
+  "vertex_shader": "minecraft:core/screenquad",
+  "fragment_shader": "minecraft:post/box_blur",
+  "inputs": [{"sampler_name": "In", "target": "swap", "bilinear": true}],
+  "output": "minecraft:main",
+  "uniforms": {"BlurConfig": [{"name": "BlurDir", "type": "vec2", "value": [0.0, 1.0]}, {"name": "Radius", "type": "float", "value": 0.0}]}
+},
+{
+  "vertex_shader": "minecraft:core/screenquad",
+  "fragment_shader": "minecraft:post/box_blur",
+  "inputs": [{"sampler_name": "In", "target": "minecraft:main", "bilinear": true}],
+  "output": "swap",
+  "uniforms": {"BlurConfig": [{"name": "BlurDir", "type": "vec2", "value": [1.0, 0.0]}, {"name": "Radius", "type": "float", "value": 0.0}]}
+},
+{
+  "vertex_shader": "minecraft:core/screenquad",
+  "fragment_shader": "minecraft:post/box_blur",
+  "inputs": [{"sampler_name": "In", "target": "swap", "bilinear": true}],
+  "output": "minecraft:main",
+  "uniforms": {"BlurConfig": [{"name": "BlurDir", "type": "vec2", "value": [0.0, 1.0]}, {"name": "Radius", "type": "float", "value": 0.0}]}
+}
+  ]
+}

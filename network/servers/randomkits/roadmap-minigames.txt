@@ -1,0 +1,51 @@
+ROADMAP DE MINIGAMES — REDE ORBIT
+=================================
+
+Estado atual
+------------
+Random Kits: disponível no seletor de minigames.
+
+Ideias para avaliar e desenvolver
+---------------------------------
+
+Combate e sobrevivência
+- SkyWars
+- BedWars
+- Arena PvP
+- TNT Tag
+- Murder Mystery
+- Survival Games
+- Captura a Bandeira
+- Sumo
+- Knockback
+- Duelos
+- Wool Wars
+- Infecção Zumbi
+- Manhunt
+- UHC
+- One in the Chamber
+- Quakecraft
+- Bomb Lobbers
+
+Quebra, construção e festa
+- Spleef
+- Splegg
+- TNT Run
+- Esconde-esconde
+- Prop Hunt
+- Build Battle
+- Bow Spleef
+- Block Party
+
+Movimento e percursos
+- Parkour
+- Dropper
+- DeathRun
+- The Bridge
+- Corrida de Elytra
+- Labirinto
+
+Observação
+----------
+Esta lista reúne propostas, sem ordem ou prazo definidos. Adicionar ao menu
+somente depois que cada modo estiver implementado e pronto para jogar.

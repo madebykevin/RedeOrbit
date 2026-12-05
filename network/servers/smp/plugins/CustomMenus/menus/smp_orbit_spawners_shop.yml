@@ -1,0 +1,116 @@
+id: smp_orbit_spawners_shop
+title: <gradient:#8b35ff:#cf79ff><bold>LOJA DE SPAWNERS - ORBIT</bold></gradient>
+rows: 3
+columns: 9
+scope: global
+appearance:
+  style: VANILLA
+items:
+  '10':
+    material: EGG
+    amount: 1
+    name: <light_purple><bold>Spawner de Galinha</bold>
+    lore:
+    - '<gray>Geração inicial: 1 a cada 30s'
+    - '<gray>Limite: 10000 criaturas'
+    - '<yellow>Preço: <gold>2.5k Lumens Lumens'
+    - <gray>Melhorias até o nível 5
+    - <green>Clique para comprar
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.spawners.buy|chicken
+  '11':
+    material: BONE
+    amount: 1
+    name: <light_purple><bold>Spawner de Esqueleto</bold>
+    lore:
+    - '<gray>Geração inicial: 1 a cada 30s'
+    - '<gray>Limite: 10000 criaturas'
+    - '<yellow>Preço: <gold>7.5k Lumens Lumens'
+    - <gray>Melhorias até o nível 5
+    - <green>Clique para comprar
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.spawners.buy|skeleton
+  '12':
+    material: BLAZE_ROD
+    amount: 1
+    name: <light_purple><bold>Spawner de Blaze</bold>
+    lore:
+    - '<gray>Geração inicial: 1 a cada 30s'
+    - '<gray>Limite: 10000 criaturas'
+    - '<yellow>Preço: <gold>12.5k Lumens Lumens'
+    - <gray>Melhorias até o nível 5
+    - <green>Clique para comprar
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.spawners.buy|blaze
+  '13':
+    material: ROTTEN_FLESH
+    amount: 1
+    name: <light_purple><bold>Spawner de Zumbi</bold>
+    lore:
+    - '<gray>Geração inicial: 1 a cada 30s'
+    - '<gray>Limite: 10000 criaturas'
+    - '<yellow>Preço: <gold>5k Lumens Lumens'
+    - <gray>Melhorias até o nível 5
+    - <green>Clique para comprar
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.spawners.buy|zombie
+  '14':
+    material: BREEZE_ROD
+    amount: 1
+    name: <light_purple><bold>Spawner de Breeze</bold>
+    lore:
+    - '<gray>Geração inicial: 1 a cada 30s'
+    - '<gray>Limite: 10000 criaturas'
+    - '<yellow>Preço: <gold>15k Lumens Lumens'
+    - <gray>Melhorias até o nível 5
+    - <green>Clique para comprar
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.spawners.buy|breeze
+  '15':
+    material: PORKCHOP
+    amount: 1
+    name: <light_purple><bold>Spawner de Porco</bold>
+    lore:
+    - '<gray>Geração inicial: 1 a cada 30s'
+    - '<gray>Limite: 10000 criaturas'
+    - '<yellow>Preço: <gold>3k Lumens Lumens'
+    - <gray>Melhorias até o nível 5
+    - <green>Clique para comprar
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.spawners.buy|pig

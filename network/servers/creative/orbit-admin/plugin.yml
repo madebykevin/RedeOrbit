@@ -1,0 +1,306 @@
+name: OrbitAdmin
+version: 1.8.0
+main: net.redeorbit.admin.OrbitAdmin
+api-version: '26.3'
+softdepend: [LuckPerms, AuthMe, TAB, packetevents, voicechat, PlaceholderAPI, UnlimitedNameTags, CustomMenus, SkinsRestorer]
+commands:
+  discord:
+    description: Envia o convite do Discord com link clicavel
+  admin:
+    description: Painel administrativo da Rede Orbit
+    usage: /admin [item|guardar|motivo <texto>|cancelar|reload]
+    permission: orbitadmin.open
+  gm:
+    description: Altera seu modo de jogo ou o de outro jogador online
+    usage: /gm <modo> [nick] ou /gms|/gmc|/gma|/gmsp [nick]
+    aliases: [gmc, gms, gma, gmsp]
+    permission: orbitadmin.gamemode
+  kick:
+    description: Expulsa jogador com motivo e confirmacao
+    permission: orbitadmin.kick
+  ban:
+    description: Bane jogador com motivo e confirmacao
+    permission: orbitadmin.ban
+  tempban:
+    description: Bane por 1h, 1d ou 7d com motivo e confirmacao
+    permission: orbitadmin.tempban
+  warn:
+    description: Registra uma advertencia para jogador online
+    usage: /warn <jogador> <motivo>
+    permission: orbitadmin.warn
+  advertir:
+    description: Registra uma advertencia para jogador online
+    usage: /advertir <jogador> <motivo>
+    permission: orbitadmin.warn
+    aliases: [aviso]
+  mute:
+    description: Silencia jogador online por tempo limitado
+    usage: /mute <jogador> <duracao> <motivo>
+    permission: orbitadmin.mute
+  silenciar:
+    description: Silencia jogador online por tempo limitado
+    usage: /silenciar <jogador> <duracao> <motivo>
+    permission: orbitadmin.mute
+    aliases: [mutar]
+  unmute:
+    description: Remove o silencio de jogador online
+    usage: /unmute <jogador>
+    permission: orbitadmin.mute
+    aliases: [dessilenciar]
+  unban:
+    description: Desbane jogador com confirmacao
+    aliases: [desbanir]
+    permission: orbitadmin.unban
+  tp:
+    description: Vai ate um jogador online
+    permission: orbitadmin.teleport
+  bring:
+    description: Traz um jogador online
+    aliases: [tphere, puxar]
+    permission: orbitadmin.teleport
+  fly:
+    description: Liga ou desliga seu voo
+    permission: orbitadmin.fly
+  vanish:
+    description: Liga ou desliga seu vanish
+    aliases: [v]
+    permission: orbitadmin.vanish
+  spawn:
+    description: Teleporta ao spawn do mundo atual
+  textura:
+    description: Reenvia o pacote de recursos da Rede Orbit
+  lobby:
+    description: Volta ao lobby central
+    aliases: [hub]
+  setlobby:
+    description: Define o ponto de chegada do lobby
+    permission: orbitlobby.manage
+  modos:
+    description: Seletor de modos da Rede Orbit
+  jogar:
+    description: Entra rapidamente em um modo de jogo
+    usage: /jogar <modo>
+  mundo:
+    description: Cria mundos e dimensões opcionais da Rede Orbit
+    usage: /mundo listar [mundo] | <mundo> setarmodojogo <modo> | sub criar <pai> <nome> <tipo> | vincular <pai> <filho> | deletar <mundo>
+    permission: orbitlobby.manage
+  pvp:
+    description: Ativa ou desativa PvP por mundo
+    usage: /pvp <on|off|status> [mundo]
+    permission: orbitlobby.manage
+  build:
+    description: Ativa ou desativa construção por mundo
+    usage: /build <on|off|status> [mundo]
+    permission: orbitlobby.manage
+  construirlobby:
+    description: Constrói lobby temático da Rede Orbit
+    permission: orbitlobby.manage
+  jogadores:
+    description: Lista os jogadores online visiveis
+    permission: orbitadmin.open
+  rkstats:
+    description: Zera estatísticas de jogador no Random Kits
+    usage: /rkstats reset <jogador> <abates|mortes|streak|todos>
+    permission: orbitadmin.stats.reset
+  bans:
+    description: Lista os banimentos ativos
+    permission: orbitadmin.unban
+  operm:
+    description: Define ou remove permissao do LuckPerms pelo console
+    usage: /operm <user|group> <nome> <permissao> [true|false]
+  dar:
+    description: Entrega itens usando nomes em português ou inglês e seletores simples
+    usage: /dar <jogador|@a|@p|@r|@s> <item> [quantidade]
+  speed:
+    description: Ajusta velocidade de caminhada em percentual
+    aliases: [velocidade]
+    usage: /speed <1-500> [jogador|@a]
+  flyspeed:
+    description: Ajusta velocidade de voo em percentual
+    aliases: [velocidadevoo]
+    usage: /flyspeed <1-500> [jogador|@a]
+  gfly:
+    description: Liga ou desliga voo para um ou mais jogadores
+    usage: /gfly <on|off> [jogador|@a]
+  regra:
+    description: Consulta e altera regras do mundo atual ou informado
+    aliases: [regras]
+    usage: /regra <regra> <valor> [mundo] ou /regra listar
+  fome:
+    description: Liga ou desliga a fome em um mundo
+    usage: /fome <on|off> [mundo]
+  dano:
+    description: Liga ou desliga dano aos jogadores em um mundo
+    usage: /dano <on|off> [mundo]
+  luz:
+    description: Alterna sua visão noturna infinita
+    usage: /luz
+  curar:
+    description: Restaura vida e apaga fogo
+    aliases: [heal]
+    usage: /curar [jogador|@a]
+  comida:
+    description: Restaura fome e saturação
+    aliases: [alimentar, feed]
+    usage: /comida [jogador|@a]
+  hora:
+    description: Ajusta o horário de um mundo
+    usage: /hora <dia|noite|amanhecer|meia-noite> [mundo]
+  clima:
+    description: Ajusta o clima de um mundo
+    usage: /clima <limpo|chuva|trovao> [mundo]
+  worldbarrier:
+    description: Define a borda do mundo atual ao redor da sua posição
+    aliases: [barreira]
+    usage: /worldbarrier <raio-em-blocos|status>
+    permission: orbitadmin.worldrules
+  reparar:
+    description: Repara o item na mão
+    aliases: [repair]
+    usage: /reparar [jogador]
+  encantar:
+    description: Aplica um encantamento ao item na mão
+    aliases: [enchant]
+    usage: /encantar <encantamento> <nível>
+    permission: orbitadmin.enchant
+  bauender:
+    description: Abre baú do Ender próprio ou de outro jogador
+    aliases: [enderchest, ec]
+    usage: /bauender [jogador]
+  orbit:
+    description: Ajuda dos comandos simplificados da Rede Orbit
+    aliases: [orbitajuda]
+    usage: /orbit ajuda [comando]
+  adminmode:
+    description: Alterna entre modo jogador e administrador
+    usage: /adminmode <true|false>
+    permission: orbitadmin.mode
+  staff:
+    description: Gerencia cargos e benefícios seguindo hierarquia Orbit
+    usage: /staff ajuda
+  god:
+    description: Atalho para alternar modo administrador
+    permission: orbitadmin.mode
+  flutuante:
+    description: Cria e personaliza itens flutuantes clicáveis
+    usage: /flutuante ajuda
+    permission: orbitdisplay.manage
+  inventario:
+    description: Inspeciona e edita inventário, armadura, Ender Chest e shulkers de jogador online
+    usage: /inventario <jogador> [ender]
+    permission: orbitadmin.inventory
+  clouds:
+    description: Liga ou desliga nuvens por mundo usando pacote visual
+    usage: /clouds <on|off|status> [mundo]
+    permission: orbitlobby.manage
+  sb:
+    description: Mostra ou esconde a scoreboard apenas neste mundo
+    aliases: [scoreboard]
+    usage: /sb [on|off|toggle]
+  afk:
+    description: Marca ou desmarca seu estado de ausente
+    usage: /afk
+  eters:
+    description: Consulta saldo da moeda global Éteres
+    usage: /eters [saldo [jogador]] ou /eters dar <jogador> <quantidade>
+  g:
+    description: Envia uma mensagem global somente aos jogadores do SMP
+    usage: /g <mensagem>
+    aliases: [global, geral]
+    permission: orbitchat.global
+  tell:
+    description: Envia mensagem privada a jogador do mesmo modo
+    usage: /tell <jogador> <mensagem>
+    aliases: [msg, w, mensagem, sussurrar]
+    permission: orbitchat.private
+  r:
+    description: Responde à última conversa privada
+    usage: /r <mensagem>
+    aliases: [reply, responder]
+    permission: orbitchat.private
+  anunciar:
+    description: Envia anúncio oficial Orbit para rede ou modo
+    usage: /anunciar <mensagem> | /anunciar modo <modo> <mensagem>
+    aliases: [announce, broadcast]
+  anuncios:
+    description: Gerencia anúncios oficiais e automáticos da Orbit
+    usage: /anuncios ajuda
+    permission: orbitchat.announce.manage
+  orbitchat:
+    description: Abre painel de chat e anúncios Orbit no CustomMenus
+    permission: orbitchat.announce.manage
+permissions:
+  orbitlobby.use:
+    default: true
+  orbitlobby.manage:
+    default: op
+  orbitadmin.open:
+    default: op
+  orbitadmin.mode:
+    default: false
+  orbitadmin.gamemode:
+    default: op
+  orbitadmin.teleport:
+    default: op
+  orbitadmin.kick:
+    default: op
+  orbitadmin.ban:
+    default: op
+  orbitadmin.tempban:
+    default: op
+  orbitadmin.unban:
+    default: op
+  orbitadmin.fly:
+    default: op
+  orbitadmin.vanish:
+    default: op
+  orbitadmin.spawn:
+    default: op
+  orbitadmin.protected:
+    default: op
+  orbitadmin.give:
+    default: op
+  orbitadmin.worldrules:
+    default: op
+  orbitadmin.heal:
+    default: op
+  orbitadmin.repair:
+    default: op
+  orbitadmin.enchant:
+    default: op
+  orbitadmin.inventory:
+    default: op
+  orbitadmin.override:
+    default: op
+  orbitadmin.reload:
+    default: op
+  orbitadmin.stats.reset:
+    default: op
+  orbitdisplay.manage:
+    default: op
+  orbitadmin.eters.manage:
+    default: op
+  orbitadmin.warn:
+    default: op
+  orbitadmin.mute:
+    default: op
+  orbitadmin.staff.manage:
+    default: op
+  orbitadmin.partner.manage:
+    default: op
+  orbitadmin.vip.manage:
+    default: op
+  orbitchat.use:
+    default: true
+  orbitchat.global:
+    default: true
+  orbitchat.private:
+    default: true
+  orbitchat.announce.network:
+    default: op
+  orbitchat.announce.mode:
+    default: op
+  orbitchat.announce.manage:
+    default: op
+  orbitchat.settings.manage:
+    default: op

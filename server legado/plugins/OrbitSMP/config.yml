@@ -1,0 +1,214 @@
+economy:
+  enabled: true
+  currency-name: Lumen
+  currency-name-plural: Lumens
+  currency-symbol: M$
+  currency-display: name
+  number-locale: pt-BR
+  number-format: '#,##0.##'
+  currency-format: '%amount% %currency%'
+  starting-balance: 0.0
+  max-transfer: 1.0E9
+  history-page-size: 10
+  leaderboard-page-size: 10
+worlds:
+- smp
+- smp_spawn
+- new_smp_spawn
+- smp_nether
+- smp_the_end
+world-rules:
+  smp:
+    pvp: true
+    rtp: true
+    homes: true
+    market: true
+    kits: true
+    explosions: true
+    build: true
+  smp_spawn:
+    pvp: false
+    rtp: false
+    homes: true
+    market: true
+    kits: true
+    explosions: false
+    build: true
+  new_smp_spawn:
+    pvp: false
+    rtp: false
+    homes: true
+    market: true
+    kits: true
+    explosions: false
+    build: true
+  smp_nether:
+    pvp: true
+    rtp: false
+    homes: true
+    market: true
+    kits: true
+    explosions: true
+    build: true
+  smp_the_end:
+    pvp: true
+    rtp: false
+    homes: true
+    market: true
+    kits: true
+    explosions: true
+    build: true
+messages:
+  prefix: '<gradient:#8b35ff:#cf79ff>Orbit SMP</gradient> <dark_gray>»</dark_gray> '
+auction:
+  duration-hours: 72
+  max-duration-hours: 720
+  minimum-price: '1.00'
+  maximum-price: '1000000.00'
+  sale-tax-basis-points: 500
+souls:
+  per-player-kill: 0
+  player-drop-values: [0, 5, 10]
+  mob-drop-values:
+    default: [0, 1, 2]
+    CREEPER: [0, 1, 2]
+  same-pair-cooldown-minutes: 10
+  assist-window-seconds: 90
+clans:
+  friendly-fire: false
+  allies-friendly-fire: false
+trade:
+  enabled: true
+  invite-seconds: 60
+  require-same-world: true
+  block-combat: true
+  block-admin-mode: true
+dragon-raids:
+  enabled: true
+  admin-requires-admin-mode: true
+  scheduling:
+    enabled: true
+    interval-minutes: 180
+    timezone: America/Sao_Paulo
+  announcements:
+    lead-minutes: 5
+  visuals:
+    glacial-pack-enabled: true
+    glacial-pack-url: http://26.28.234.184:25566/Orbit-Dragon-Glacial.zip
+    element-packs:
+      igneo:
+        enabled: true
+        url: http://26.28.234.184:25566/Orbit-Dragon-Igneo.zip
+      toxico:
+        enabled: true
+        url: http://26.28.234.184:25566/Orbit-Dragon-Toxico.zip
+      glacial:
+        enabled: true
+        url: http://26.28.234.184:25566/Orbit-Dragon-Glacial.zip
+      sombrio:
+        enabled: true
+        url: http://26.28.234.184:25566/Orbit-Dragon-Sombrio.zip
+      tempestuoso:
+        enabled: true
+        url: http://26.28.234.184:25566/Orbit-Dragon-Tempestuoso.zip
+  queue:
+    duration-seconds: 60
+    minimum-players: 1
+    maximum-players: 40
+  battle:
+    maximum-duration-minutes: 35
+  scaling:
+    health-per-extra-player: 0.25
+    health-cap: 3.0
+    damage-per-extra-player: 0.1
+    damage-cap: 2.2
+  difficulty:
+    weights:
+      latent: 35
+      threatening: 30
+      lethal: 20
+      apocalyptic: 12
+      cosmic: 3
+    latente:
+      health: 1.0
+    ameacador:
+      health: 1.25
+    letal:
+      health: 1.65
+    apocaliptico:
+      health: 2.0
+    cosmico:
+      health: 2.5
+  world:
+    border-size: 500
+  spawns:
+    radius: 38
+  escape:
+    warning-seconds: 30
+    center-radius: 185
+    dragon-radius: 100
+    ally-radius: 70
+    return-center-radius: 120
+    return-dragon-radius: 75
+    return-ally-radius: 50
+    return-confirm-seconds: 5
+    low-health-ratio: 0.4
+  bridge-chase:
+    enabled: true
+    start-distance: 140
+    blocks-to-detect: 4
+    chain-timeout-seconds: 8
+    cooldown-seconds: 15
+    pursuit-seconds: 30
+  arena:
+    template: arena_orbit_raid
+    paste-y: 48
+    max-template-blocks: 10000000
+    blocks-per-tick: 4000
+  intelligence:
+    enabled: true
+    decisions:
+      interval-ticks: 20
+    phases:
+      fury-at: 0.7
+      despair-at: 0.35
+    abilities:
+      igneo:
+        cooldown-seconds: 27
+        telegraph-ticks: 50
+        radius: 15.0
+        damage: 3.5
+      toxico:
+        cooldown-seconds: 30
+        telegraph-ticks: 60
+        radius: 15.0
+        damage: 2.5
+      glacial:
+        cooldown-seconds: 26
+        telegraph-ticks: 45
+        radius: 15.0
+        damage: 3.0
+      sombrio:
+        cooldown-seconds: 29
+        telegraph-ticks: 55
+        radius: 15.0
+        damage: 3.0
+      tempestuoso:
+        cooldown-seconds: 25
+        telegraph-ticks: 45
+        radius: 15.0
+        damage: 3.5
+    difficulty-scaling:
+      damage-per-player: 0.035
+      player-cap: 1.25
+      radius-per-player: 0.0
+      radius-cap: 0.0
+    arena:
+      temporary-surface-ticks: 100
+    debug:
+      enabled: false
+  abilities:
+    cooldown-seconds: 24
+  next:
+    difficulty: ''
+    element: FIRE

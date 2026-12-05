@@ -1,0 +1,155 @@
+Starting org.bukkit.craftbukkit.Main
+[11:43:14 INFO]: [bootstrap] Running Java 25 (Java HotSpot(TM) 64-Bit Server VM 25.0.1+8-LTS-27; Oracle Corporation null) on Windows 11 10.0 (amd64)
+[11:43:14 INFO]: [bootstrap] Loading Paper 26.3-253-main@63e41db (2026-11-15T17:14:05Z) for Minecraft 26.3
+[11:43:14 INFO]: [PluginInitializerManager] Initializing plugins...
+[11:43:14 INFO]: [PluginInitializerManager] Initialized 9 plugins
+[11:43:14 INFO]: [PluginInitializerManager] Bukkit plugins (9):
+ - LPC (3.7.2), LuckPerms (5.5.71), OrbitAdmin (1.8.0), OrbitAdminProbe (1.0.0), PlaceholderAPI (2.12.3), RandomKits (1.0.0), TAB (6.2.1), packetevents (2.14.0), voicechat (2.6.25)
+[11:43:18 INFO]: [ca.spottedleaf.dataconverter.minecraft.datatypes.MCTypeRegistry] Initialising converters for DataConverter...
+[11:43:19 INFO]: [com.destroystokyo.paper.profile.PaperServicesDiscoveryService] Environment: Environment[discoveryUrl=https://discovery.minecraftservices.com/minecraft/client, name=PROD]
+[11:43:19 INFO]: [ca.spottedleaf.dataconverter.minecraft.datatypes.MCTypeRegistry] Finished initialising converters for DataConverter in 420,3ms
+[11:43:20 INFO]: Loaded 1866 advancements
+[11:43:21 INFO]: Starting minecraft server version 26.3
+[11:43:21 INFO]: Loading properties
+[11:43:21 INFO]: This server is running Paper version 26.3-253-main@63e41db (2026-11-15T17:14:05Z) (Implementing API version 26.3.build.253-stable)
+[11:43:21 INFO]: [spark] This server bundles the spark profiler. For more information please visit https://docs.papermc.io/paper/profiling
+[11:43:21 INFO]: Server Ping Player Sample Count: 12
+[11:43:21 INFO]: Using 4 threads for Netty based IO
+[11:43:21 INFO]: [MoonriseCommon] Paper is using 3 worker threads, 1 I/O threads
+[11:43:21 INFO]: [ca.spottedleaf.moonrise.common.util.FMA] FMA supported: true as determined by performance comparison test
+[11:43:21 INFO]: Default game type: SURVIVAL
+[11:43:21 INFO]: Generating keypair
+[11:43:21 INFO]: Starting Minecraft server on 127.0.0.1:25575
+>   [11:43:21 INFO]: Paper: Using Java compression from Velocity.
+>   [11:43:21 INFO]: Paper: Using Java cipher from Velocity.
+>   [11:43:22 INFO]: [LuckPerms] Loading server plugin LuckPerms v5.5.71
+>   [11:43:23 INFO]: [LuckPerms] Loading configuration...
+>   [11:43:23 INFO]: [PlaceholderAPI] Loading server plugin PlaceholderAPI v2.12.3
+>   [11:43:23 INFO]: [TAB] Loading server plugin TAB v6.2.1
+>   [11:43:23 INFO]: [voicechat] Loading server plugin voicechat v2.6.25
+>   [11:43:23 INFO]: [packetevents] Loading server plugin packetevents v2.14.0
+>   [11:43:23 INFO]: [96m[packetevents] [0mLoading packetevents...
+>   [11:43:25 INFO]: [96m[packetevents] [0mLoading block mappings for V_26_3/23...
+>   [11:43:25 INFO]: [96m[packetevents] [0mFinished loading block mappings for V_26_3/23 in 281.7338ms
+>   [11:43:25 INFO]: [96m[packetevents] [0mLoaded packetevents v2.14.0
+>   [11:43:25 INFO]: [OrbitAdmin] Loading server plugin OrbitAdmin v1.8.0
+>   [11:43:25 INFO]: [RandomKits] Loading server plugin RandomKits v1.0.0
+>   [11:43:25 INFO]: [OrbitAdminProbe] Loading server plugin OrbitAdminProbe v1.0.0
+>   [11:43:25 INFO]: [LPC] Loading server plugin LPC v3.7.2
+>   [11:43:25 INFO]: [LuckPerms] Enabling LuckPerms v5.5.71
+>   [11:43:26 INFO]: [96m       [36m __    [0m
+>   [11:43:26 INFO]: [96m  |    [36m|__)   [32mLuckPerms[0m [96mv5.5.71[0m
+>   [11:43:26 INFO]: [96m  |___ [36m|      [90mRunning on Bukkit - Paper[0m
+>   [11:43:26 INFO]: 
+>   [11:43:26 INFO]: [LuckPerms] Loading storage provider... [H2]
+>   [11:43:26 INFO]: [LuckPerms] Loading internal permission managers...
+>   [11:43:26 INFO]: [LuckPerms] Performing initial data load...
+>   [11:43:27 INFO]: [LuckPerms] Successfully enabled. (took 1208ms)
+>   [11:43:27 INFO]: Preparing level "world"
+>   [11:43:27 INFO]: Loading 0 persistent chunks for level 'minecraft:overworld'...
+>   [11:43:27 INFO]: Preparing spawn area: 100%
+>   [11:43:27 INFO]: Prepared spawn area in 3 ms
+>   [11:43:27 INFO]: Loading 0 persistent chunks for level 'minecraft:the_nether'...
+>   [11:43:27 INFO]: Prepared spawn area in 1 ms
+>   [11:43:27 INFO]: Loading 0 persistent chunks for level 'minecraft:the_end'...
+>   [11:43:27 INFO]: Prepared spawn area in 1 ms
+>   [11:43:27 INFO]: Done preparing level "world" (0.609s)
+>   [11:43:27 INFO]: [PlaceholderAPI] Enabling PlaceholderAPI v2.12.3
+>   [11:43:27 INFO]: [PlaceholderAPI] Fetching available expansion information...
+>   [11:43:27 INFO]: [TAB] Enabling TAB v6.2.1
+>   [11:43:27 INFO]: [TAB] [37mFound NMS implementation: me.neznamy.tab.platforms.bukkit.paper_26_2.NMSImplementationProvider[0m
+>   [11:43:28 INFO]: [TAB] [92mEnabled in 305ms[0m
+>   [11:43:28 INFO]: [voicechat] Enabling voicechat v2.6.25
+>   [11:43:28 INFO]: [voicechat] Initializing compatibility for version 26.3.build.253-stable
+>   [11:43:28 INFO]: [voicechat] Compatibility version 20
+>   [11:43:28 INFO]: [voicechat] Successfully initialized commodore command completion
+>   [11:43:28 INFO]: [PlaceholderAPI] Successfully registered internal expansion: voicechat [2.6.25]
+>   [11:43:28 INFO]: [voicechat] Successfully registered PlaceholderAPI expansion
+>   [11:43:28 INFO]: [packetevents] Enabling packetevents v2.14.0
+>   [11:43:28 INFO]: [96m[packetevents] [0mChecking for updates, please wait...
+>   [11:43:28 INFO]: [OrbitAdmin] Enabling OrbitAdmin v1.8.0
+>   [11:43:28 INFO]: [OrbitAdmin] Servidor HTTP do pacote de recursos desativado pela configuracao.
+>   [11:43:28 INFO]: [OrbitAdmin] Mundo configurado carregado: world (minecraft:overworld)
+>   [11:43:28 INFO]: [OrbitAdmin] Sons de portal desativados no mundo do lobby.
+>   [11:43:28 INFO]: [PlaceholderAPI] Successfully registered internal expansion: orbit [1.8.0]
+>   [11:43:28 INFO]: [OrbitAdmin] Painel e estrela inicializados. Estrela removível; slot 9 protegido contra substituição.
+>   [11:43:28 INFO]: [RandomKits] Enabling RandomKits v1.0.0
+>   [11:43:28 INFO]: [96m[packetevents] [0mYou are running the latest release: 2.14.0
+>   [11:43:28 INFO]: [OrbitAdminProbe] Enabling OrbitAdminProbe v1.0.0
+>   [11:43:28 INFO]: [LPC] Enabling LPC v3.7.2
+>   [11:43:28 INFO]: [spark] Starting background profiler...
+>   [11:43:28 INFO]: [spark] The async-profiler engine is not supported for your os/arch (windows11/amd64), so the built-in Java engine will be used instead.
+>   [11:43:28 INFO]: [PlaceholderAPI] Placeholder expansion registration initializing...
+>   [11:43:28 INFO]: [33m0 placeholder hook(s) registered![0m
+>   [11:43:28 INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
+>   [11:43:29 INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
+>   [11:43:29 INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end
+>   [11:43:29 INFO]: Running delayed init tasks
+>   [11:43:29 INFO]: Done (16.348s)! For help, type "help"
+>   [11:43:29 INFO]: [OrbitAdmin] Hierarquia Orbit aplicada via LuckPerms: cargos separados, permissões administrativas explícitas e herança Default preservada.
+>   [11:43:29 INFO]: [voicechat] Loading plugins
+>   [11:43:29 INFO]: [voicechat] Loaded 1 plugin(s)
+>   [11:43:29 INFO]: [voicechat] Initializing plugins
+>   [11:43:29 INFO]: [voicechat] Initialized 1 plugin(s)
+>   [11:43:29 INFO]: [voicechat] Registering events for 'redeorbit_nameplates'
+>   [11:43:29 INFO]: [voicechat] Voice chat server started at port 24455
+>   [11:43:29 INFO]: *** Currently you are 9 builds behind ***
+>   [11:43:29 INFO]: *** It is highly recommended to download the latest build from https://papermc.io/downloads/paper ***
+>   [11:43:31 INFO]: [OrbitAdminProbe] ADMIN_MODE_PERMISSION_PROBE_PASS
+>   [11:43:31 INFO]: Loading 0 persistent chunks for level 'minecraft:orbit-probe-world'...
+>   [11:43:31 INFO]: Preparing spawn area: 100%
+>   [11:43:31 INFO]: Prepared spawn area in 1 ms
+>   [11:43:31 INFO]: [OrbitAdmin] Promoção anunciada: OrbitPromProbe -> Eclipse
+>   [11:43:33 INFO]: [OrbitAdmin] Promoção anunciada: OrbitPromProbe -> Admin
+> >   [11:43:33 INFO]: [37m[[1m[37m[96mL[36mP[0m[37m][0m [91mErro: Arquivo [31mE:\RedeOrbit\.orbit-test\plugins\LuckPerms\orbit-admin-verificado.json.gz[91m já existe.[0m
+>   [11:43:34 INFO]: [OrbitAdminProbe] ORBIT_PROBE_PASS: 115 verificacoes
+> >   [11:43:36 INFO]: System chat: Stopping the server
+>   [11:43:36 INFO]: Stopping server
+>   [11:43:36 INFO]: [LPC] Disabling LPC v3.7.2
+>   [11:43:36 INFO]: [OrbitAdminProbe] Disabling OrbitAdminProbe v1.0.0
+>   [11:43:36 INFO]: [RandomKits] Disabling RandomKits v1.0.0
+>   [11:43:36 INFO]: [OrbitAdmin] Disabling OrbitAdmin v1.8.0
+>   [11:43:36 INFO]: [packetevents] Disabling packetevents v2.14.0
+>   [11:43:36 INFO]: [voicechat] Disabling voicechat v2.6.25
+>   [11:43:36 INFO]: [TAB] Disabling TAB v6.2.1
+>   [11:43:36 INFO]: [TAB] [92mDisabled in 1ms[0m
+>   [11:43:36 INFO]: [PlaceholderAPI] Disabling PlaceholderAPI v2.12.3
+>   [11:43:36 INFO]: [LuckPerms] Disabling LuckPerms v5.5.71
+>   [11:43:36 INFO]: [LuckPerms] Starting shutdown process...
+>   [11:43:36 INFO]: [LuckPerms] Closing storage...
+>   [11:43:36 INFO]: [LuckPerms] Goodbye!
+>   [11:43:36 INFO]: Saving players
+>   [11:43:36 INFO]: Saving worlds
+>   [11:43:36 INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
+>   [11:43:36 INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'minecraft:overworld'
+>   [11:43:36 INFO]: [ChunkHolderManager] Halted chunk system for world 'minecraft:overworld'
+>   [11:43:36 INFO]: [ChunkHolderManager] Saving all chunkholders for world 'minecraft:overworld'
+>   [11:43:36 INFO]: [ChunkHolderManager] Saved 0 block chunks, 0 entity chunks, 0 poi chunks in world 'minecraft:overworld' in 0,00s
+>   [11:43:36 INFO]: [ChunkHolderManager] Waiting 60s for chunk I/O to halt for world 'minecraft:overworld'
+>   [11:43:36 INFO]: [ChunkHolderManager] Halted I/O scheduler for world 'minecraft:overworld'
+>   [11:43:36 INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
+>   [11:43:36 INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'minecraft:the_nether'
+>   [11:43:36 INFO]: [ChunkHolderManager] Halted chunk system for world 'minecraft:the_nether'
+>   [11:43:36 INFO]: [ChunkHolderManager] Saving all chunkholders for world 'minecraft:the_nether'
+>   [11:43:36 INFO]: [ChunkHolderManager] Saved 0 block chunks, 0 entity chunks, 0 poi chunks in world 'minecraft:the_nether' in 0,00s
+>   [11:43:36 INFO]: [ChunkHolderManager] Waiting 60s for chunk I/O to halt for world 'minecraft:the_nether'
+>   [11:43:36 INFO]: [ChunkHolderManager] Halted I/O scheduler for world 'minecraft:the_nether'
+>   [11:43:36 INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end
+>   [11:43:36 INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'minecraft:the_end'
+>   [11:43:36 INFO]: [ChunkHolderManager] Halted chunk system for world 'minecraft:the_end'
+>   [11:43:36 INFO]: [ChunkHolderManager] Saving all chunkholders for world 'minecraft:the_end'
+>   [11:43:36 INFO]: [ChunkHolderManager] Saved 0 block chunks, 0 entity chunks, 0 poi chunks in world 'minecraft:the_end' in 0,00s
+>   [11:43:36 INFO]: [ChunkHolderManager] Waiting 60s for chunk I/O to halt for world 'minecraft:the_end'
+>   [11:43:36 INFO]: [ChunkHolderManager] Halted I/O scheduler for world 'minecraft:the_end'
+>   [11:43:36 INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:orbit-probe-world
+>   [11:43:36 INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'minecraft:orbit-probe-world'
+>   [11:43:36 INFO]: [ChunkHolderManager] Halted chunk system for world 'minecraft:orbit-probe-world'
+>   [11:43:36 INFO]: [ChunkHolderManager] Saving all chunkholders for world 'minecraft:orbit-probe-world'
+>   [11:43:36 INFO]: [ChunkHolderManager] Saved 0 block chunks, 0 entity chunks, 0 poi chunks in world 'minecraft:orbit-probe-world' in 0,00s
+>   [11:43:36 INFO]: [ChunkHolderManager] Waiting 60s for chunk I/O to halt for world 'minecraft:orbit-probe-world'
+>   [11:43:36 INFO]: [ChunkHolderManager] Halted I/O scheduler for world 'minecraft:orbit-probe-world'
+>   [11:43:36 INFO]: Waiting for all RegionFile I/O tasks to complete...
+>   [11:43:36 INFO]: All RegionFile I/O tasks to complete
+>   [11:43:36 INFO]: [MoonriseCommon] Awaiting termination of worker pool for up to 60s...
+>   [11:43:36 INFO]: [MoonriseCommon] Awaiting termination of I/O pool for up to 60s...
+> 

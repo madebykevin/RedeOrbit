@@ -1,0 +1,31 @@
+{
+    "providers": [
+        {
+            "chars": [
+                "⓪"
+            ],
+            "file": "tags/owner.png",
+            "ascent": 10,
+            "height": 12,
+            "type": "bitmap"
+        },
+        {
+            "chars": [
+                "①"
+            ],
+            "file": "tags/staff.png",
+            "ascent": 10,
+            "height": 12,
+            "type": "bitmap"
+        },
+        {
+            "chars": [
+                "②"
+            ],
+            "file": "tags/admin.png",
+            "ascent": 10,
+            "height": 12,
+            "type": "bitmap"
+        }
+    ]
+}

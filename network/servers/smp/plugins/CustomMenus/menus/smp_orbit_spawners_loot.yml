@@ -1,0 +1,493 @@
+id: smp_orbit_spawners_loot
+title: <gold>ARMAZENAMENTO DE LOOT
+rows: 4
+columns: 9
+scope: global
+appearance:
+  style: VANILLA
+items:
+  '0':
+    material: PAPER
+    amount: 1
+    name: <white>{spawner_loot_name_0}
+    lore:
+    - '<gray>Quantidade: <white>{spawner_loot_amount_0}'
+    - <yellow>Clique para resgatar até uma pilha
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.spawners.lootitem|0
+      - type: CUSTOM
+        value: orbit.spawners.loot|0
+  '1':
+    material: PAPER
+    amount: 1
+    name: <white>{spawner_loot_name_1}
+    lore:
+    - '<gray>Quantidade: <white>{spawner_loot_amount_1}'
+    - <yellow>Clique para resgatar até uma pilha
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.spawners.lootitem|1
+      - type: CUSTOM
+        value: orbit.spawners.loot|1
+  '2':
+    material: PAPER
+    amount: 1
+    name: <white>{spawner_loot_name_2}
+    lore:
+    - '<gray>Quantidade: <white>{spawner_loot_amount_2}'
+    - <yellow>Clique para resgatar até uma pilha
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.spawners.lootitem|2
+      - type: CUSTOM
+        value: orbit.spawners.loot|2
+  '3':
+    material: PAPER
+    amount: 1
+    name: <white>{spawner_loot_name_3}
+    lore:
+    - '<gray>Quantidade: <white>{spawner_loot_amount_3}'
+    - <yellow>Clique para resgatar até uma pilha
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.spawners.lootitem|3
+      - type: CUSTOM
+        value: orbit.spawners.loot|3
+  '4':
+    material: PAPER
+    amount: 1
+    name: <white>{spawner_loot_name_4}
+    lore:
+    - '<gray>Quantidade: <white>{spawner_loot_amount_4}'
+    - <yellow>Clique para resgatar até uma pilha
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.spawners.lootitem|4
+      - type: CUSTOM
+        value: orbit.spawners.loot|4
+  '5':
+    material: PAPER
+    amount: 1
+    name: <white>{spawner_loot_name_5}
+    lore:
+    - '<gray>Quantidade: <white>{spawner_loot_amount_5}'
+    - <yellow>Clique para resgatar até uma pilha
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.spawners.lootitem|5
+      - type: CUSTOM
+        value: orbit.spawners.loot|5
+  '6':
+    material: PAPER
+    amount: 1
+    name: <white>{spawner_loot_name_6}
+    lore:
+    - '<gray>Quantidade: <white>{spawner_loot_amount_6}'
+    - <yellow>Clique para resgatar até uma pilha
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.spawners.lootitem|6
+      - type: CUSTOM
+        value: orbit.spawners.loot|6
+  '7':
+    material: PAPER
+    amount: 1
+    name: <white>{spawner_loot_name_7}
+    lore:
+    - '<gray>Quantidade: <white>{spawner_loot_amount_7}'
+    - <yellow>Clique para resgatar até uma pilha
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.spawners.lootitem|7
+      - type: CUSTOM
+        value: orbit.spawners.loot|7
+  '8':
+    material: PAPER
+    amount: 1
+    name: <white>{spawner_loot_name_8}
+    lore:
+    - '<gray>Quantidade: <white>{spawner_loot_amount_8}'
+    - <yellow>Clique para resgatar até uma pilha
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.spawners.lootitem|8
+      - type: CUSTOM
+        value: orbit.spawners.loot|8
+  '9':
+    material: PAPER
+    amount: 1
+    name: <white>{spawner_loot_name_9}
+    lore:
+    - '<gray>Quantidade: <white>{spawner_loot_amount_9}'
+    - <yellow>Clique para resgatar até uma pilha
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.spawners.lootitem|9
+      - type: CUSTOM
+        value: orbit.spawners.loot|9
+  '10':
+    material: PAPER
+    amount: 1
+    name: <white>{spawner_loot_name_10}
+    lore:
+    - '<gray>Quantidade: <white>{spawner_loot_amount_10}'
+    - <yellow>Clique para resgatar até uma pilha
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.spawners.lootitem|10
+      - type: CUSTOM
+        value: orbit.spawners.loot|10
+  '11':
+    material: PAPER
+    amount: 1
+    name: <white>{spawner_loot_name_11}
+    lore:
+    - '<gray>Quantidade: <white>{spawner_loot_amount_11}'
+    - <yellow>Clique para resgatar até uma pilha
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.spawners.lootitem|11
+      - type: CUSTOM
+        value: orbit.spawners.loot|11
+  '12':
+    material: PAPER
+    amount: 1
+    name: <white>{spawner_loot_name_12}
+    lore:
+    - '<gray>Quantidade: <white>{spawner_loot_amount_12}'
+    - <yellow>Clique para resgatar até uma pilha
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.spawners.lootitem|12
+      - type: CUSTOM
+        value: orbit.spawners.loot|12
+  '13':
+    material: PAPER
+    amount: 1
+    name: <white>{spawner_loot_name_13}
+    lore:
+    - '<gray>Quantidade: <white>{spawner_loot_amount_13}'
+    - <yellow>Clique para resgatar até uma pilha
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.spawners.lootitem|13
+      - type: CUSTOM
+        value: orbit.spawners.loot|13
+  '14':
+    material: PAPER
+    amount: 1
+    name: <white>{spawner_loot_name_14}
+    lore:
+    - '<gray>Quantidade: <white>{spawner_loot_amount_14}'
+    - <yellow>Clique para resgatar até uma pilha
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.spawners.lootitem|14
+      - type: CUSTOM
+        value: orbit.spawners.loot|14
+  '15':
+    material: PAPER
+    amount: 1
+    name: <white>{spawner_loot_name_15}
+    lore:
+    - '<gray>Quantidade: <white>{spawner_loot_amount_15}'
+    - <yellow>Clique para resgatar até uma pilha
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.spawners.lootitem|15
+      - type: CUSTOM
+        value: orbit.spawners.loot|15
+  '16':
+    material: PAPER
+    amount: 1
+    name: <white>{spawner_loot_name_16}
+    lore:
+    - '<gray>Quantidade: <white>{spawner_loot_amount_16}'
+    - <yellow>Clique para resgatar até uma pilha
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.spawners.lootitem|16
+      - type: CUSTOM
+        value: orbit.spawners.loot|16
+  '17':
+    material: PAPER
+    amount: 1
+    name: <white>{spawner_loot_name_17}
+    lore:
+    - '<gray>Quantidade: <white>{spawner_loot_amount_17}'
+    - <yellow>Clique para resgatar até uma pilha
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.spawners.lootitem|17
+      - type: CUSTOM
+        value: orbit.spawners.loot|17
+  '18':
+    material: PAPER
+    amount: 1
+    name: <white>{spawner_loot_name_18}
+    lore:
+    - '<gray>Quantidade: <white>{spawner_loot_amount_18}'
+    - <yellow>Clique para resgatar até uma pilha
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.spawners.lootitem|18
+      - type: CUSTOM
+        value: orbit.spawners.loot|18
+  '19':
+    material: PAPER
+    amount: 1
+    name: <white>{spawner_loot_name_19}
+    lore:
+    - '<gray>Quantidade: <white>{spawner_loot_amount_19}'
+    - <yellow>Clique para resgatar até uma pilha
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.spawners.lootitem|19
+      - type: CUSTOM
+        value: orbit.spawners.loot|19
+  '20':
+    material: PAPER
+    amount: 1
+    name: <white>{spawner_loot_name_20}
+    lore:
+    - '<gray>Quantidade: <white>{spawner_loot_amount_20}'
+    - <yellow>Clique para resgatar até uma pilha
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.spawners.lootitem|20
+      - type: CUSTOM
+        value: orbit.spawners.loot|20
+  '21':
+    material: PAPER
+    amount: 1
+    name: <white>{spawner_loot_name_21}
+    lore:
+    - '<gray>Quantidade: <white>{spawner_loot_amount_21}'
+    - <yellow>Clique para resgatar até uma pilha
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.spawners.lootitem|21
+      - type: CUSTOM
+        value: orbit.spawners.loot|21
+  '22':
+    material: PAPER
+    amount: 1
+    name: <white>{spawner_loot_name_22}
+    lore:
+    - '<gray>Quantidade: <white>{spawner_loot_amount_22}'
+    - <yellow>Clique para resgatar até uma pilha
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.spawners.lootitem|22
+      - type: CUSTOM
+        value: orbit.spawners.loot|22
+  '23':
+    material: PAPER
+    amount: 1
+    name: <white>{spawner_loot_name_23}
+    lore:
+    - '<gray>Quantidade: <white>{spawner_loot_amount_23}'
+    - <yellow>Clique para resgatar até uma pilha
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.spawners.lootitem|23
+      - type: CUSTOM
+        value: orbit.spawners.loot|23
+  '24':
+    material: PAPER
+    amount: 1
+    name: <white>{spawner_loot_name_24}
+    lore:
+    - '<gray>Quantidade: <white>{spawner_loot_amount_24}'
+    - <yellow>Clique para resgatar até uma pilha
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.spawners.lootitem|24
+      - type: CUSTOM
+        value: orbit.spawners.loot|24
+  '25':
+    material: PAPER
+    amount: 1
+    name: <white>{spawner_loot_name_25}
+    lore:
+    - '<gray>Quantidade: <white>{spawner_loot_amount_25}'
+    - <yellow>Clique para resgatar até uma pilha
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.spawners.lootitem|25
+      - type: CUSTOM
+        value: orbit.spawners.loot|25
+  '26':
+    material: PAPER
+    amount: 1
+    name: <white>{spawner_loot_name_26}
+    lore:
+    - '<gray>Quantidade: <white>{spawner_loot_amount_26}'
+    - <yellow>Clique para resgatar até uma pilha
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.spawners.lootitem|26
+      - type: CUSTOM
+        value: orbit.spawners.loot|26
+  '31':
+    material: HOPPER
+    amount: 1
+    name: <gold>Resgatar tudo
+    lore:
+    - <gray>O que não couber permanece guardado
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.spawners.lootall|
+  '35':
+    material: ARROW
+    amount: 1
+    name: <white>Voltar
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.spawners.action|back

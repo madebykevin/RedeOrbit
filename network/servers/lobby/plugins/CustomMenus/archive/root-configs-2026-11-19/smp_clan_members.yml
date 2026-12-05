@@ -1,0 +1,348 @@
+id: smp_clan_members
+title: <dark_purple>Integrantes do clã
+rows: 6
+items:
+  '10':
+    material: PLAYER_HEAD
+    amount: 1
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.clan.member.select|0
+  '11':
+    material: PLAYER_HEAD
+    amount: 1
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.clan.member.select|1
+  '12':
+    material: PLAYER_HEAD
+    amount: 1
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.clan.member.select|2
+  '13':
+    material: PLAYER_HEAD
+    amount: 1
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.clan.member.select|3
+  '14':
+    material: PLAYER_HEAD
+    amount: 1
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.clan.member.select|4
+  '15':
+    material: PLAYER_HEAD
+    amount: 1
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.clan.member.select|5
+  '16':
+    material: PLAYER_HEAD
+    amount: 1
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.clan.member.select|6
+  '19':
+    material: PLAYER_HEAD
+    amount: 1
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.clan.member.select|7
+  '20':
+    material: PLAYER_HEAD
+    amount: 1
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.clan.member.select|8
+  '21':
+    material: PLAYER_HEAD
+    amount: 1
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.clan.member.select|9
+  '22':
+    material: PLAYER_HEAD
+    amount: 1
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.clan.member.select|10
+  '23':
+    material: PLAYER_HEAD
+    amount: 1
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.clan.member.select|11
+  '24':
+    material: PLAYER_HEAD
+    amount: 1
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.clan.member.select|12
+  '25':
+    material: PLAYER_HEAD
+    amount: 1
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.clan.member.select|13
+  '28':
+    material: PLAYER_HEAD
+    amount: 1
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.clan.member.select|14
+  '29':
+    material: PLAYER_HEAD
+    amount: 1
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.clan.member.select|15
+  '30':
+    material: PLAYER_HEAD
+    amount: 1
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.clan.member.select|16
+  '31':
+    material: PLAYER_HEAD
+    amount: 1
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.clan.member.select|17
+  '32':
+    material: PLAYER_HEAD
+    amount: 1
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.clan.member.select|18
+  '33':
+    material: PLAYER_HEAD
+    amount: 1
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.clan.member.select|19
+  '34':
+    material: PLAYER_HEAD
+    amount: 1
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.clan.member.select|20
+  '37':
+    material: PLAYER_HEAD
+    amount: 1
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.clan.member.select|21
+  '38':
+    material: PLAYER_HEAD
+    amount: 1
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.clan.member.select|22
+  '39':
+    material: PLAYER_HEAD
+    amount: 1
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.clan.member.select|23
+  '40':
+    material: PLAYER_HEAD
+    amount: 1
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.clan.member.select|24
+  '41':
+    material: PLAYER_HEAD
+    amount: 1
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.clan.member.select|25
+  '42':
+    material: PLAYER_HEAD
+    amount: 1
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.clan.member.select|26
+  '43':
+    material: PLAYER_HEAD
+    amount: 1
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.clan.member.select|27
+  '45':
+    material: ARROW
+    amount: 1
+    name: <gray>Página anterior
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.clan.member.page|prev
+  '49':
+    material: OAK_DOOR
+    amount: 1
+    name: <red>Voltar ao menu do clã
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.clan|root
+  '53':
+    material: ARROW
+    amount: 1
+    name: <gray>Próxima página
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.clan.member.page|next

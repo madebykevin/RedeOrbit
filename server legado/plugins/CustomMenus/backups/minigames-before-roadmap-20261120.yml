@@ -1,0 +1,235 @@
+id: minigames
+title: '<bold><gradient:#6B00B5:#D580EA>MINIGAMES</gradient></bold>'
+rows: 5
+scope: lobby
+permission: ''
+items:
+  '4':
+    material: FIREWORK_ROCKET
+    amount: 1
+    name: '<bold><gradient:#6B00B5:#D580EA>ESCOLHA SUA PARTIDA</gradient></bold>'
+    lore:
+      - '<gray>32 ideias de minigames para a Rede Orbit.'
+      - '<green>1 disponivel agora.'
+      - '<yellow>Os demais aparecem como Em breve.'
+    glow: true
+  '10':
+    material: NETHERITE_SWORD
+    amount: 1
+    name: '<bold><gradient:#6B00B5:#D580EA>RANDOM KITS</gradient></bold>'
+    lore:
+      - '<gray>Receba armas, blocos e poderes aleatorios.'
+      - '<light_purple>Ganhe experiencia e evolua seu nivel.'
+      - '<aqua>Jogando agora: {orbit_mode_randomkits}'
+      - ''
+      - '<green>Disponivel agora.'
+      - '<yellow>Clique para entrar na arena.'
+    glow: true
+    actions:
+      left:
+        - type: PLAYER_COMMAND
+          value: 'modos ir randomkits'
+  '11':
+    material: FEATHER
+    amount: 1
+    name: '<bold><gradient:#6B00B5:#D580EA>SKYWARS</gradient></bold>'
+    lore: ['<gray>Lute por recursos nas ilhas suspensas.', '<red>Em breve — modo ainda sera desenvolvido.']
+    actions: {left: [{type: MESSAGE, value: '<yellow>SkyWars ainda esta em desenvolvimento.'}]}
+  '12':
+    material: RED_BED
+    amount: 1
+    name: '<bold><gradient:#6B00B5:#D580EA>BEDWARS</gradient></bold>'
+    lore: ['<gray>Defenda sua cama e destrua a dos rivais.', '<red>Em breve — modo ainda sera desenvolvido.']
+    actions: {left: [{type: MESSAGE, value: '<yellow>BedWars ainda esta em desenvolvimento.'}]}
+  '13':
+    material: DIAMOND_SWORD
+    amount: 1
+    name: '<bold><gradient:#6B00B5:#D580EA>ARENA PVP</gradient></bold>'
+    lore: ['<gray>Entre em duelos e arenas de combate.', '<red>Em breve — modo ainda sera desenvolvido.']
+    actions: {left: [{type: MESSAGE, value: '<yellow>Arena PvP ainda esta em desenvolvimento.'}]}
+  '14':
+    material: DIAMOND_SHOVEL
+    amount: 1
+    name: '<bold><gradient:#6B00B5:#D580EA>SPLEEF</gradient></bold>'
+    lore: ['<gray>Quebre o chao e derrube os adversarios.', '<red>Em breve — modo ainda sera desenvolvido.']
+    actions: {left: [{type: MESSAGE, value: '<yellow>Spleef ainda esta em desenvolvimento.'}]}
+  '15':
+    material: EGG
+    amount: 1
+    name: '<bold><gradient:#6B00B5:#D580EA>SPLEGG</gradient></bold>'
+    lore: ['<gray>Dispare ovos para abrir buracos na arena.', '<red>Em breve — modo ainda sera desenvolvido.']
+    actions: {left: [{type: MESSAGE, value: '<yellow>Splegg ainda esta em desenvolvimento.'}]}
+  '16':
+    material: TNT
+    amount: 1
+    name: '<bold><gradient:#6B00B5:#D580EA>TNT RUN</gradient></bold>'
+    lore: ['<gray>Corra sem parar enquanto o chao desaba.', '<red>Em breve — modo ainda sera desenvolvido.']
+    actions: {left: [{type: MESSAGE, value: '<yellow>TNT Run ainda esta em desenvolvimento.'}]}
+  '17':
+    material: TNT_MINECART
+    amount: 1
+    name: '<bold><gradient:#6B00B5:#D580EA>TNT TAG</gradient></bold>'
+    lore: ['<gray>Passe a TNT adiante antes que ela exploda.', '<red>Em breve — modo ainda sera desenvolvido.']
+    actions: {left: [{type: MESSAGE, value: '<yellow>TNT Tag ainda esta em desenvolvimento.'}]}
+  '18':
+    material: SPYGLASS
+    amount: 1
+    name: '<bold><gradient:#6B00B5:#D580EA>ESCONDE-ESCONDE</gradient></bold>'
+    lore: ['<gray>Esconda-se pelo mapa ou encontre todos.', '<red>Em breve — modo ainda sera desenvolvido.']
+    actions: {left: [{type: MESSAGE, value: '<yellow>Esconde-esconde ainda esta em desenvolvimento.'}]}
+  '19':
+    material: CARVED_PUMPKIN
+    amount: 1
+    name: '<bold><gradient:#6B00B5:#D580EA>PROP HUNT</gradient></bold>'
+    lore: ['<gray>Vire um objeto e passe despercebido.', '<red>Em breve — modo ainda sera desenvolvido.']
+    actions: {left: [{type: MESSAGE, value: '<yellow>Prop Hunt ainda esta em desenvolvimento.'}]}
+  '20':
+    material: IRON_SWORD
+    amount: 1
+    name: '<bold><gradient:#6B00B5:#D580EA>MURDER MYSTERY</gradient></bold>'
+    lore: ['<gray>Descubra quem e o assassino antes que seja tarde.', '<red>Em breve — modo ainda sera desenvolvido.']
+    actions: {left: [{type: MESSAGE, value: '<yellow>Murder Mystery ainda esta em desenvolvimento.'}]}
+  '21':
+    material: CHEST
+    amount: 1
+    name: '<bold><gradient:#6B00B5:#D580EA>SURVIVAL GAMES</gradient></bold>'
+    lore: ['<gray>Busque equipamentos e seja o ultimo sobrevivente.', '<red>Em breve — modo ainda sera desenvolvido.']
+    actions: {left: [{type: MESSAGE, value: '<yellow>Survival Games ainda esta em desenvolvimento.'}]}
+  '22':
+    material: BRICKS
+    amount: 1
+    name: '<bold><gradient:#6B00B5:#D580EA>BUILD BATTLE</gradient></bold>'
+    lore: ['<gray>Construa dentro do tema e vote nas construcoes.', '<red>Em breve — modo ainda sera desenvolvido.']
+    actions: {left: [{type: MESSAGE, value: '<yellow>Build Battle ainda esta em desenvolvimento.'}]}
+  '23':
+    material: FEATHER
+    amount: 1
+    name: '<bold><gradient:#6B00B5:#D580EA>PARKOUR</gradient></bold>'
+    lore: ['<gray>Supere percursos de saltos e checkpoints.', '<red>Em breve — modo ainda sera desenvolvido.']
+    actions: {left: [{type: MESSAGE, value: '<yellow>Parkour ainda esta em desenvolvimento.'}]}
+  '24':
+    material: WATER_BUCKET
+    amount: 1
+    name: '<bold><gradient:#6B00B5:#D580EA>DROPPER</gradient></bold>'
+    lore: ['<gray>Caia por obstaculos e aterrisse na agua.', '<red>Em breve — modo ainda sera desenvolvido.']
+    actions: {left: [{type: MESSAGE, value: '<yellow>Dropper ainda esta em desenvolvimento.'}]}
+  '25':
+    material: TRIPWIRE_HOOK
+    amount: 1
+    name: '<bold><gradient:#6B00B5:#D580EA>DEATHRUN</gradient></bold>'
+    lore: ['<gray>Corra enquanto armadilhas tentam deter voce.', '<red>Em breve — modo ainda sera desenvolvido.']
+    actions: {left: [{type: MESSAGE, value: '<yellow>DeathRun ainda esta em desenvolvimento.'}]}
+  '26':
+    material: PRISMARINE_BRICKS
+    amount: 1
+    name: '<bold><gradient:#6B00B5:#D580EA>THE BRIDGE</gradient></bold>'
+    lore: ['<gray>Construa ate a ilha rival e marque pontos.', '<red>Em breve — modo ainda sera desenvolvido.']
+    actions: {left: [{type: MESSAGE, value: '<yellow>The Bridge ainda esta em desenvolvimento.'}]}
+  '27':
+    material: WHITE_BANNER
+    amount: 1
+    name: '<bold><gradient:#6B00B5:#D580EA>CAPTURA A BANDEIRA</gradient></bold>'
+    lore: ['<gray>Invada a base inimiga e traga a bandeira.', '<red>Em breve — modo ainda sera desenvolvido.']
+    actions: {left: [{type: MESSAGE, value: '<yellow>Captura a Bandeira ainda esta em desenvolvimento.'}]}
+  '28':
+    material: SLIME_BLOCK
+    amount: 1
+    name: '<bold><gradient:#6B00B5:#D580EA>SUMO</gradient></bold>'
+    lore: ['<gray>Empurre seu adversario para fora da plataforma.', '<red>Em breve — modo ainda sera desenvolvido.']
+    actions: {left: [{type: MESSAGE, value: '<yellow>Sumo ainda esta em desenvolvimento.'}]}
+  '29':
+    material: STICK
+    amount: 1
+    name: '<bold><gradient:#6B00B5:#D580EA>KNOCKBACK</gradient></bold>'
+    lore: ['<gray>Use o impulso para derrubar os rivais da arena.', '<red>Em breve — modo ainda sera desenvolvido.']
+    actions: {left: [{type: MESSAGE, value: '<yellow>Knockback ainda esta em desenvolvimento.'}]}
+  '30':
+    material: GOLDEN_SWORD
+    amount: 1
+    name: '<bold><gradient:#6B00B5:#D580EA>DUELOS</gradient></bold>'
+    lore: ['<gray>Desafie outro jogador em combates rapidos.', '<red>Em breve — modo ainda sera desenvolvido.']
+    actions: {left: [{type: MESSAGE, value: '<yellow>Duelos ainda esta em desenvolvimento.'}]}
+  '31':
+    material: BOW
+    amount: 1
+    name: '<bold><gradient:#6B00B5:#D580EA>BOW SPLEEF</gradient></bold>'
+    lore: ['<gray>Atire sob os pes dos rivais e sobreviva.', '<red>Em breve — modo ainda sera desenvolvido.']
+    actions: {left: [{type: MESSAGE, value: '<yellow>Bow Spleef ainda esta em desenvolvimento.'}]}
+  '32':
+    material: NOTE_BLOCK
+    amount: 1
+    name: '<bold><gradient:#6B00B5:#D580EA>BLOCK PARTY</gradient></bold>'
+    lore: ['<gray>Encontre a cor certa antes que o tempo acabe.', '<red>Em breve — modo ainda sera desenvolvido.']
+    actions: {left: [{type: MESSAGE, value: '<yellow>Block Party ainda esta em desenvolvimento.'}]}
+  '33':
+    material: WHITE_WOOL
+    amount: 1
+    name: '<bold><gradient:#6B00B5:#D580EA>WOOL WARS</gradient></bold>'
+    lore: ['<gray>Construa, lute e domine a arena em equipes.', '<red>Em breve — modo ainda sera desenvolvido.']
+    actions: {left: [{type: MESSAGE, value: '<yellow>Wool Wars ainda esta em desenvolvimento.'}]}
+  '34':
+    material: ELYTRA
+    amount: 1
+    name: '<bold><gradient:#6B00B5:#D580EA>CORRIDA DE ELYTRA</gradient></bold>'
+    lore: ['<gray>Desvie dos obstaculos e cruze a linha de chegada.', '<red>Em breve — modo ainda sera desenvolvido.']
+    actions: {left: [{type: MESSAGE, value: '<yellow>Corrida de Elytra ainda esta em desenvolvimento.'}]}
+  '35':
+    material: MAP
+    amount: 1
+    name: '<bold><gradient:#6B00B5:#D580EA>LABIRINTO</gradient></bold>'
+    lore: ['<gray>Encontre a saida antes dos outros jogadores.', '<red>Em breve — modo ainda sera desenvolvido.']
+    actions: {left: [{type: MESSAGE, value: '<yellow>Labirinto ainda esta em desenvolvimento.'}]}
+  '36':
+    material: ZOMBIE_HEAD
+    amount: 1
+    name: '<bold><gradient:#6B00B5:#D580EA>INFECCAO ZUMBI</gradient></bold>'
+    lore: ['<gray>Sobreviva ou transforme todos em zumbis.', '<red>Em breve — modo ainda sera desenvolvido.']
+    actions: {left: [{type: MESSAGE, value: '<yellow>Infeccao Zumbi ainda esta em desenvolvimento.'}]}
+  '37':
+    material: COMPASS
+    amount: 1
+    name: '<bold><gradient:#6B00B5:#D580EA>MANHUNT</gradient></bold>'
+    lore: ['<gray>Fuja dos perseguidores e sobreviva ate o fim.', '<red>Em breve — modo ainda sera desenvolvido.']
+    actions: {left: [{type: MESSAGE, value: '<yellow>Manhunt ainda esta em desenvolvimento.'}]}
+  '38':
+    material: GOLDEN_APPLE
+    amount: 1
+    name: '<bold><gradient:#6B00B5:#D580EA>UHC</gradient></bold>'
+    lore: ['<gray>Reuna recursos e sobreviva sem regeneracao natural.', '<red>Em breve — modo ainda sera desenvolvido.']
+    actions: {left: [{type: MESSAGE, value: '<yellow>UHC ainda esta em desenvolvimento.'}]}
+  '39':
+    material: ARROW
+    amount: 1
+    name: '<bold><gradient:#6B00B5:#D580EA>ONE IN THE CHAMBER</gradient></bold>'
+    lore: ['<gray>Uma flecha, uma chance. Acerte primeiro.', '<red>Em breve — modo ainda sera desenvolvido.']
+    actions: {left: [{type: MESSAGE, value: '<yellow>One in the Chamber ainda esta em desenvolvimento.'}]}
+  '40':
+    material: ARROW
+    amount: 1
+    name: '<bold><gradient:#D580EA:#6B00B5>VOLTAR</gradient></bold>'
+    lore: ['<gray>Voltar para a escolha de categorias.']
+    actions:
+      left:
+        - type: BACK
+          value: ''
+  '41':
+    material: IRON_HOE
+    amount: 1
+    name: '<bold><gradient:#6B00B5:#D580EA>QUAKECRAFT</gradient></bold>'
+    lore: ['<gray>Mire rapido e acerte antes dos adversarios.', '<red>Em breve — modo ainda sera desenvolvido.']
+    actions: {left: [{type: MESSAGE, value: '<yellow>Quakecraft ainda esta em desenvolvimento.'}]}
+  '42':
+    material: FIRE_CHARGE
+    amount: 1
+    name: '<bold><gradient:#6B00B5:#D580EA>BOMB LOBBERS</gradient></bold>'
+    lore: ['<gray>Lance bombas e derrube os rivais da arena.', '<red>Em breve — modo ainda sera desenvolvido.']
+    actions: {left: [{type: MESSAGE, value: '<yellow>Bomb Lobbers ainda esta em desenvolvimento.'}]}
+  '44':
+    material: BARRIER
+    amount: 1
+    name: '<bold><red>FECHAR MENU</red></bold>'
+    lore: ['<gray>Voltar ao jogo.']
+    actions:
+      left:
+        - type: CLOSE
+          value: ''

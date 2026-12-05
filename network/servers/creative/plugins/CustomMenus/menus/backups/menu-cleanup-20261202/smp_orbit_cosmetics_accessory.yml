@@ -1,0 +1,132 @@
+id: smp_orbit_cosmetics_accessory
+title: <gradient:#c62828:#e5b751>Cosméticos · accessory</gradient>
+rows: 6
+columns: 9
+scope: smp
+appearance:
+  style: VANILLA
+items:
+  '0':
+    material: CARVED_PUMPKIN
+    amount: 1
+    lore:
+    - <gray>Faixa branca, dobra lateral e pompom nevado.
+    - <gray>Desbloqueio permanente ao obter na caixa.
+    - <yellow>Clique para equipar ou remover.
+    glow: false
+    hidden: false
+    use-held-item: true
+    show-native-info: false
+    held-item: H4sIAAAAAAAA/3WTzY7TMBRGb2c6og0SC2AEy0iIFaNOa+e3u6Rp2CIW3Ua3iZlaTeziONXAy/CquEh1EzHd5ebE57OtfA7ALbzOUOOGqZZLAfDuzwRueAUfGy5YqfCHXpaojqwqDl1z2HNxC3el7IQGgJEDTimbgxRM6HYC7y9ruGZN0ciK1fBFqi3Xy5ZhKwXWj6VsG6Z52T4+SaVksZVNcWT1joudnMKbi6OWijkm5mZyijQTjJ8U/prAWLNnDQ858md0twpFiQ9uJc2TW6NmCmuXuYfTxhpXsCNWcgbWMa1Q7YuTaAp3xqPwlDG6ZODPDs8Z4++oEM6TYyZeYcWWLjhw37uhrtXmFAIb1pfeW+mrT6uARCQ6m0Zfoc8ikpPEMjlgMQ3IyjI1YCnNyPoKW3k+nV9xrr0VJZa5A5b7lHqWVX2WLfyEBi87MxIsaPSyM/OCiF7Olw5YEM5pdsUZhiHNLWsGLA7X3uJKXhL5HrVsM2CryNyMZWzAsph6oWX1gOVx4sWW7fpsPU+Il1rGB4wksXc5nxgwms69/IrTT0N/0buXEYy3sq5G51fw4i9YmS478PZbt615mXb7PdcbrDtm2vnhXw/N15q1y3MJC1P1zy3+PjVzJsziekbmJJj9X00TCH8BEuivyjAEAAA=
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.crates.cosmetics.toggle|gorro_bom_velhinho
+  '1':
+    material: RABBIT_HIDE
+    amount: 1
+    lore:
+    - <gray>Par de galhos castanhos com folhas e nariz rubi.
+    - <gray>Desbloqueio permanente ao obter na caixa.
+    - <yellow>Clique para equipar ou remover.
+    glow: false
+    hidden: false
+    use-held-item: true
+    show-native-info: false
+    held-item: H4sIAAAAAAAA/3XTwW6bMBgH8I823RI27dBt2hVtl53SBBtCciMhOVc99Ioc7AQrBiPbSF3fYE+xh9mLzakUJ57aG+aH/x8y/EOAa/hQEEMemdJctgCf/wzhilP42vCWVYrszEKR7ZabsuaUXcNNJfvWAEAQQljJppMta40ewpfzBm5YUzaSMgE/pbJ7F5oRLVsi7iqpG2Z4pe+qmu8U06XqqRRdPYJP5wAhFQvtjKvhcZ5dwWCvyK8hDAx7MjC5JyqiLNoTUUsdVUQb0r5cySbaSVETHbGoJYo/R6rf8jG4nBEl6lAew0ZwY7MUOc4JnH8UfF+bsutVJ9hp3ru/vzteETitwwcbTQlliwjCy5Oqem1kU7akYZfxty7+/Y9VGmdxdkoKVnBpGZrEubPasxzN48IZ92yJp/HG2c6zAucodqY82yQxws7YpRXTJEepM+0ZShGaO4s8S9IlWjqjnqUzjNZvzMtmKzx5IzPPEoycPXi2ygqcOOs9W88TPHv9XdaT+Rqfz1p6Ns1TvHImPEP5Bp/PuvMsWc6S6cX3C2CwlYIGp1vw6u9Cbf9CuL3vt4JXy/5w4OaRiJ7ZUn17qY992jC9OHWntPX8rsnzsVDj1m4W43gSp+P/GmWnwT/EqJVJ4QMAAA==
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.crates.cosmetics.toggle|chifres_rudolph
+  '2':
+    material: NETHER_STAR
+    amount: 1
+    lore:
+    - <gray>Estrela dourada flutua junto à cabeça, sem emitir luz real.
+    - <gray>Desbloqueio permanente ao obter na caixa.
+    - <yellow>Clique para equipar ou remover.
+    glow: false
+    hidden: false
+    use-held-item: true
+    show-native-info: false
+    held-item: H4sIAAAAAAAA/3XTQY/SQBQH8AfLKlTjYVfjtdGLB8NCpy2FxEOB7tl44No82re7I9NOMzM1ut/AT6E34+fgi1k0DNTAsf11/q996d8BuIBnSzS4IqW5LAGuf/Shy3N4VfCSMoV3ZlaSeSCVaoPqAi4zWZcGADoOOJksKllSaXQfXh4OcENFWsicBLyTas3NTBNqWaK4yaQuyPBM35A2igSmX0hXpHAALw4BQipymhnd/m5ecwW9e4Xf+tAz9NXAh+TfWTeXtcIc3TtRmxrdz82bSXf7081wTdtf+N7VVLhUcMOVK+pHVxGKIdjQQY5qk+6SB3DZBCvcDe1Yfy74/YNJq1pVgvbDn2y/VzxD2F87n1DxHHOaueAcry2rtZFFWmJBx/FXNv7p20XoRV60T+okcGwRG3mxNd2ymE29pTXTsrk/9m6tqZYt/Zh51qhlt4HHfGvi2JbjIGahNWwZCxmbWnNbFoRzNreWtyyc+Cw5kxlNFv7oTGYcBT6ztmrZIlr6wd66298tTKaBPzm90GQ0TfzDsquWjePQX5xeWsLiW//MspNgPgnGRx/Ygd5airyzvwUn/5e8aaMDVx/rteDZvN5suFmhqKmp2Ou/ZWqeNqRn+yalTVnfaHzc1WtYNofF0Bt54fC/fjXT4A/8kiSt7wMAAA==
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.crates.cosmetics.toggle|estrela_vespera
+  '3':
+    material: RABBIT_HIDE
+    amount: 1
+    lore:
+    - <gray>Faixas vermelhas e neve acompanham o tronco.
+    - <gray>Desbloqueio permanente ao obter na caixa.
+    - <yellow>Clique para equipar ou remover.
+    glow: false
+    hidden: false
+    use-held-item: true
+    show-native-info: false
+    held-item: H4sIAAAAAAAA/3WTzY7TMBSFbzsd0QaJBTBiGwmxAnVaO7/dpUm7RiDNNrp1DLWa2BA7o4GX4QnmKebFcJHyJ6Y7X3+55+Re+TgAV/AyQ4N3vNZCSYA3f+YwFQXcVEJyVuM3s6nxcBAmP4qCX8E1U400ADBxwGGq+qEkl0bP4W3fIAyv8koVvISPqra9G81RK4nlLVO64kYwfcuQHTlTZa5Vqe2NUAt41WuUquaOtZnOz5a2gtn3Gn/NYWb4g4FPexQPqN17Xle8PNoTdyW/5y6e/wnlEStXuaZWkqkldBqLAutTfhZawLXVqfHsMek98GeDrcfsC9YIbeXYShRY8I0LznA9rNFGVbnEig9FbzrRF+/TgEQkapUmKQxZRPYk6RiOWEwDknaMjdiWZmTXseOIpZ5PVx3jI7bzUkouaO59Sr2OqSHL1n5Cg46VI0aCNe3nc0fMCyLaz1eMWBCuaHbBLwxDur+gGYc7b92xryOWRL5HL2imkd3MhRmymHphx/SI7ePEiztmhmy3Soi3bdn06XEESRJ72fPL3tHtyusHFCPmb0N/PRhiArODKotJewXPvsHCJtmB15+bQynYtjmdhLnDsuE2nu/+BdF+bbjetCnMbdA/aPx9juZS2uZySVYkWP6fTWsIfwFMpDhfLgQAAA==
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.crates.cosmetics.toggle|cachecol_solsticio
+  '4':
+    material: IRON_NUGGET
+    amount: 1
+    lore:
+    - <gray>Tiara prateada com três flocos azul-gelo.
+    - <gray>Desbloqueio permanente ao obter na caixa.
+    - <yellow>Clique para equipar ou remover.
+    glow: false
+    hidden: false
+    use-held-item: true
+    show-native-info: false
+    held-item: H4sIAAAAAAAA/3WTzYrbMBSFr2cSmrhQSn/osobSTaGZ2FKcn10ce9alDLM1N7YmiMjSIMnQzst039foi1VuiWNBZil9nHOu7HtCgGt4maPFe6YNVxLg7a8JXPEa3jdcskrjg91wrWQp28OB2WsYV6qVFgCCEMJKNY9KMmnNBN4NBJY1ZaNqJuCz0ntuN4ahURLFTaVMwyyvzI3lqLF8EMpdTeHVWS2UZqELuJp0Ye4Eo4PGnxMYWfbDwpe7Thg9arQMa4zcDJHVf36b6L9XhE+t+HpgQs2gd5jWqI9lZzOFsXPR2CUElxPGO9W0DZyO4XfUvMaabSIIh9+lao1VTSmxYUPX173ri0+7NFklq5NTcAdDtiJJkvWMe2xLsiTvGXpsRxdk3jPtsYIWhFzW5fPFiqQ9izyWpDE5z1l7jKYZOc+pPLZcUlL0zHhsvSxo/ExetnLCnt16LF/H9Dyn8NjtekvXl2cp4i2lu55VHiPbnBbP6BbZchEP3hDAaK9EHZyu4OJvr11rQnjzrd0LXmXt8cjtPYqWuSp8+Lf0VbehZnPa+NKV6qPBp64GM+nEYpbMk3Q27IGLgr90q9dRlAMAAA==
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.crates.cosmetics.toggle|tiara_flocos
+  '5':
+    material: GOLD_INGOT
+    amount: 1
+    lore:
+    - <gray>Coroa simétrica dourada com rubis e detalhes de pinheiro.
+    - <gray>Desbloqueio permanente ao obter na caixa.
+    - <yellow>Clique para equipar ou remover.
+    glow: false
+    hidden: false
+    use-held-item: true
+    show-native-info: false
+    held-item: H4sIAAAAAAAA/3WTzY7TMBSFbzodaANCiAGxjYTEsjRxmqbZNT+sEYtuIze+tFaTOLIdBLwBTzHreY6+GC5S0kSa7ux8PudcOzo2wB28SqmmO5SKixrg4XEGE87gfcVrLCT9oaODKFnO64PQd3BfiLbWAGDZYBeiakSNtVaz4XmuscorwbCEz0LuuY4UUiVqWn4phKpQ80KZlRQ0/4mqQUnn8OYqL4VE2yRMZpc0s4PpQdLfM5hq/KUhSi5KR/Hq/KQlL6jDRCspo44Zx5HtnisHHYaalkdUZuE0vD4il2IBveOcUXnKL7ZzuDeukl4SrZ6/LvnhqPOmlU2JXfKL89/G5EG3t79TyRllGDlgw4frDYpWaVHlNa1waP+2t3/5KQm80As7JyuBIQuJ58U9EyO2JbGX9kyOWOKvyPKGLvMzQnpGhyxdrkIS9MwZMS9wyXVONmJ+EJP4hud67ZPshudmnfluz3YjFodG2LHJ+WkE043rXwdVI/Z1s/U3PWuGLHO3vp/0DEeMbFM/e/5Bs1W8XrmDC1ow3ZsyWN0nePa/M9MnG959a/clL+L2dOJ6R8sWTUs+/u+DOa1RRV0ZclM3R9E/l4YsaiMuF97SCxajipgs+AdzdJLLrwMAAA==
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.crates.cosmetics.toggle|coroa_vespera
+  '6':
+    material: LANTERN
+    amount: 1
+    lore:
+    - <gray>Acessório visual dourado e azul; não substitui item segurado.
+    - <gray>Desbloqueio permanente ao obter na caixa.
+    - <yellow>Clique para equipar ou remover.
+    glow: false
+    hidden: false
+    use-held-item: true
+    show-native-info: false
+    held-item: H4sIAAAAAAAA/3WTzW7TQBSFb9pUJEZCQEFsR0JimcY/cZywQHZsViwqFt1aN/ZQjTKeKfODoC/DgkfgEfpiTCoysaV0eee795wjjU4AcA7PSzR4Q5VmUgBc/p7AGWvhVccEbRR+M2uOwlAlzuGikVYYABgFEDSyu5OCCqMn8Oa4zAzt6k62lMMHqbbMrDVFLQXyq0bqjhrW6Kv/iljfSS6n8KLnJRUNnMPZZO/mJhjfKvw1gbGhPw18yhuq9cNfxST5wbRFTlppFbaSUIL3ln8k4uGPJNputWHGMrLPQzS9fVyagZedtqh29V57ChdOWuHednS0xe8WD7bjr6gQDlPgJtZiS9cEAnh7DN9YbWRXC+xoX/SlF332fpNGWZQdlEZfoM+yOIoKz3DA8riISs/EgG2SRTz3zAxYlVRx7Bnts3K+yOLUMzVgURrG2Wm/MkmL+Imc5XKZxJVnZMBWyyoJPWsHrMjcoWdywMpVmKRPaH5e5cnKs+s+q8I8STanNas4L5NjTj5gi2K5CHt3IxhvJW9Hhyc4+e2tq1EAr6/tlrOmsLsdMzfILXX9ePfYBLdtqF4falC7lhGN9/tuzIQ75rNoHqWzQTmcF/wDbMhLo6YDAAA=
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.crates.cosmetics.toggle|lanterna_polo
+  '49':
+    material: ARROW
+    amount: 1
+    name: <yellow>Voltar
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.crates.cosmetics.back|

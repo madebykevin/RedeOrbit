@@ -1,0 +1,4 @@
+{
+  "pack": {"description": "MC GUI", "min_format": 75, "max_format": 97},
+  "overlays": {"entries": [{"directory": "uiengine_none", "min_format": 64, "max_format": 64, "formats": [64, 64]}, {"directory": "uiengine_1_21_11", "min_format": 75, "max_format": 83, "formats": [75, 83]}, {"directory": "uiengine_26_1", "min_format": 84, "max_format": 87, "formats": [84, 87]}, {"directory": "uiengine_26_2", "min_format": 88, "max_format": 96, "formats": [88, 96]}, {"directory": "uiengine_26_3", "min_format": 97, "max_format": 97, "formats": [97, 97]}]}
+}

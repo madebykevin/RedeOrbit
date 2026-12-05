@@ -1,0 +1,125 @@
+title:
+style: dialog
+commandPermission: orbitsmp.quests.use
+document:
+  column:
+    - row:
+        - icon: item:amethyst_shard
+          size: 22
+        - column:
+            - text: Missões semanais
+              style: heading
+              align: left
+              scale: 1
+              w: fit
+            - text: Acompanhe objetivos e resgate suas recompensas
+              style: muted
+              align: left
+              scale: 1
+              w: fit
+          w: grow
+          h: fit
+          gap: 2
+          pad: 0
+          align: start
+          cross: center
+      w: grow
+      h: fit
+      gap: 3
+      pad: 4
+      align: start
+      cross: center
+      surface: well
+      name: Cabeçalho
+    - text: Selecione uma missão para ver objetivos, progresso e recompensa.
+      style: body
+      align: center
+      scale: 1
+      w: grow
+    - column:
+        - button: "%orbitsmp_quest_weekly_1_name%"
+          icon: item:amethyst_shard
+          look: light
+          w: grow
+          onClick:
+            action: run_command
+            value: "[player] missoes abrir weekly 1"
+        - button: "%orbitsmp_quest_weekly_2_name%"
+          icon: item:amethyst_shard
+          look: light
+          w: grow
+          onClick:
+            action: run_command
+            value: "[player] missoes abrir weekly 2"
+        - button: "%orbitsmp_quest_weekly_3_name%"
+          icon: item:amethyst_shard
+          look: light
+          w: grow
+          onClick:
+            action: run_command
+            value: "[player] missoes abrir weekly 3"
+        - button: "%orbitsmp_quest_weekly_4_name%"
+          icon: item:amethyst_shard
+          look: light
+          w: grow
+          onClick:
+            action: run_command
+            value: "[player] missoes abrir weekly 4"
+        - button: "%orbitsmp_quest_weekly_5_name%"
+          icon: item:amethyst_shard
+          look: light
+          w: grow
+          onClick:
+            action: run_command
+            value: "[player] missoes abrir weekly 5"
+      w: grow
+      h: fit
+      gap: 2
+      pad: 4
+      align: start
+      cross: start
+      surface: sheet
+      name: Missões ativas
+    - row:
+        - button: Voltar
+          icon: ui:back
+          look: light
+          w: fit
+          onClick:
+            action: run_command
+            value: "[open] orbit:missions"
+        - button: Fechar
+          icon: ui:exit
+          look: light
+          w: fit
+          onClick:
+            action: close
+            value: ""
+      w: grow
+      h: fit
+      gap: 4
+      pad: 0
+      align: center
+      cross: center
+  w: fit
+  h: fit
+  gap: 4
+  pad: 0
+  align: start
+  cross: start
+  theme:
+    face: "#c6c6c6"
+    accent: "#B273FF"
+contentWidth: 440
+columns: 2
+hideFooter: true
+canCloseWithEscape: true
+pause: true
+showWarning: false
+afterAction: none
+drawButtons: true
+nudge:
+  x: 0
+  y: 0
+buttons: []
+inputs: []

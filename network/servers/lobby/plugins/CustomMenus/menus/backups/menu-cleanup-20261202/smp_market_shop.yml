@@ -1,0 +1,941 @@
+id: smp_market_shop
+title: <dark_purple>Mercado do SMP
+rows: 6
+scope: smp
+items:
+  '0':
+    material: CHEST
+    amount: 1
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.market.product|buy:0:1
+      right:
+      - type: CUSTOM
+        value: orbit.smp.market.product|buy:0:16
+      shift_left:
+      - type: CUSTOM
+        value: orbit.smp.market.product|buy:0:64
+      shift_right:
+      - type: CUSTOM
+        value: orbit.smp.market.product|buy:0:64
+  '1':
+    material: CHEST
+    amount: 1
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.market.product|buy:1:1
+      right:
+      - type: CUSTOM
+        value: orbit.smp.market.product|buy:1:16
+      shift_left:
+      - type: CUSTOM
+        value: orbit.smp.market.product|buy:1:64
+      shift_right:
+      - type: CUSTOM
+        value: orbit.smp.market.product|buy:1:64
+  '2':
+    material: CHEST
+    amount: 1
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.market.product|buy:2:1
+      right:
+      - type: CUSTOM
+        value: orbit.smp.market.product|buy:2:16
+      shift_left:
+      - type: CUSTOM
+        value: orbit.smp.market.product|buy:2:64
+      shift_right:
+      - type: CUSTOM
+        value: orbit.smp.market.product|buy:2:64
+  '3':
+    material: CHEST
+    amount: 1
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.market.product|buy:3:1
+      right:
+      - type: CUSTOM
+        value: orbit.smp.market.product|buy:3:16
+      shift_left:
+      - type: CUSTOM
+        value: orbit.smp.market.product|buy:3:64
+      shift_right:
+      - type: CUSTOM
+        value: orbit.smp.market.product|buy:3:64
+  '4':
+    material: CHEST
+    amount: 1
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.market.product|buy:4:1
+      right:
+      - type: CUSTOM
+        value: orbit.smp.market.product|buy:4:16
+      shift_left:
+      - type: CUSTOM
+        value: orbit.smp.market.product|buy:4:64
+      shift_right:
+      - type: CUSTOM
+        value: orbit.smp.market.product|buy:4:64
+  '5':
+    material: CHEST
+    amount: 1
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.market.product|buy:5:1
+      right:
+      - type: CUSTOM
+        value: orbit.smp.market.product|buy:5:16
+      shift_left:
+      - type: CUSTOM
+        value: orbit.smp.market.product|buy:5:64
+      shift_right:
+      - type: CUSTOM
+        value: orbit.smp.market.product|buy:5:64
+  '6':
+    material: CHEST
+    amount: 1
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.market.product|buy:6:1
+      right:
+      - type: CUSTOM
+        value: orbit.smp.market.product|buy:6:16
+      shift_left:
+      - type: CUSTOM
+        value: orbit.smp.market.product|buy:6:64
+      shift_right:
+      - type: CUSTOM
+        value: orbit.smp.market.product|buy:6:64
+  '7':
+    material: CHEST
+    amount: 1
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.market.product|buy:7:1
+      right:
+      - type: CUSTOM
+        value: orbit.smp.market.product|buy:7:16
+      shift_left:
+      - type: CUSTOM
+        value: orbit.smp.market.product|buy:7:64
+      shift_right:
+      - type: CUSTOM
+        value: orbit.smp.market.product|buy:7:64
+  '8':
+    material: CHEST
+    amount: 1
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.market.product|buy:8:1
+      right:
+      - type: CUSTOM
+        value: orbit.smp.market.product|buy:8:16
+      shift_left:
+      - type: CUSTOM
+        value: orbit.smp.market.product|buy:8:64
+      shift_right:
+      - type: CUSTOM
+        value: orbit.smp.market.product|buy:8:64
+  '9':
+    material: CHEST
+    amount: 1
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.market.product|buy:9:1
+      right:
+      - type: CUSTOM
+        value: orbit.smp.market.product|buy:9:16
+      shift_left:
+      - type: CUSTOM
+        value: orbit.smp.market.product|buy:9:64
+      shift_right:
+      - type: CUSTOM
+        value: orbit.smp.market.product|buy:9:64
+  '10':
+    material: CHEST
+    amount: 1
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.market.product|buy:10:1
+      right:
+      - type: CUSTOM
+        value: orbit.smp.market.product|buy:10:16
+      shift_left:
+      - type: CUSTOM
+        value: orbit.smp.market.product|buy:10:64
+      shift_right:
+      - type: CUSTOM
+        value: orbit.smp.market.product|buy:10:64
+  '11':
+    material: CHEST
+    amount: 1
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.market.product|buy:11:1
+      right:
+      - type: CUSTOM
+        value: orbit.smp.market.product|buy:11:16
+      shift_left:
+      - type: CUSTOM
+        value: orbit.smp.market.product|buy:11:64
+      shift_right:
+      - type: CUSTOM
+        value: orbit.smp.market.product|buy:11:64
+  '12':
+    material: CHEST
+    amount: 1
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.market.product|buy:12:1
+      right:
+      - type: CUSTOM
+        value: orbit.smp.market.product|buy:12:16
+      shift_left:
+      - type: CUSTOM
+        value: orbit.smp.market.product|buy:12:64
+      shift_right:
+      - type: CUSTOM
+        value: orbit.smp.market.product|buy:12:64
+  '13':
+    material: CHEST
+    amount: 1
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.market.product|buy:13:1
+      right:
+      - type: CUSTOM
+        value: orbit.smp.market.product|buy:13:16
+      shift_left:
+      - type: CUSTOM
+        value: orbit.smp.market.product|buy:13:64
+      shift_right:
+      - type: CUSTOM
+        value: orbit.smp.market.product|buy:13:64
+  '14':
+    material: CHEST
+    amount: 1
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.market.product|buy:14:1
+      right:
+      - type: CUSTOM
+        value: orbit.smp.market.product|buy:14:16
+      shift_left:
+      - type: CUSTOM
+        value: orbit.smp.market.product|buy:14:64
+      shift_right:
+      - type: CUSTOM
+        value: orbit.smp.market.product|buy:14:64
+  '15':
+    material: CHEST
+    amount: 1
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.market.product|buy:15:1
+      right:
+      - type: CUSTOM
+        value: orbit.smp.market.product|buy:15:16
+      shift_left:
+      - type: CUSTOM
+        value: orbit.smp.market.product|buy:15:64
+      shift_right:
+      - type: CUSTOM
+        value: orbit.smp.market.product|buy:15:64
+  '16':
+    material: CHEST
+    amount: 1
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.market.product|buy:16:1
+      right:
+      - type: CUSTOM
+        value: orbit.smp.market.product|buy:16:16
+      shift_left:
+      - type: CUSTOM
+        value: orbit.smp.market.product|buy:16:64
+      shift_right:
+      - type: CUSTOM
+        value: orbit.smp.market.product|buy:16:64
+  '17':
+    material: CHEST
+    amount: 1
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.market.product|buy:17:1
+      right:
+      - type: CUSTOM
+        value: orbit.smp.market.product|buy:17:16
+      shift_left:
+      - type: CUSTOM
+        value: orbit.smp.market.product|buy:17:64
+      shift_right:
+      - type: CUSTOM
+        value: orbit.smp.market.product|buy:17:64
+  '18':
+    material: CHEST
+    amount: 1
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.market.product|buy:18:1
+      right:
+      - type: CUSTOM
+        value: orbit.smp.market.product|buy:18:16
+      shift_left:
+      - type: CUSTOM
+        value: orbit.smp.market.product|buy:18:64
+      shift_right:
+      - type: CUSTOM
+        value: orbit.smp.market.product|buy:18:64
+  '19':
+    material: CHEST
+    amount: 1
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.market.product|buy:19:1
+      right:
+      - type: CUSTOM
+        value: orbit.smp.market.product|buy:19:16
+      shift_left:
+      - type: CUSTOM
+        value: orbit.smp.market.product|buy:19:64
+      shift_right:
+      - type: CUSTOM
+        value: orbit.smp.market.product|buy:19:64
+  '20':
+    material: CHEST
+    amount: 1
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.market.product|buy:20:1
+      right:
+      - type: CUSTOM
+        value: orbit.smp.market.product|buy:20:16
+      shift_left:
+      - type: CUSTOM
+        value: orbit.smp.market.product|buy:20:64
+      shift_right:
+      - type: CUSTOM
+        value: orbit.smp.market.product|buy:20:64
+  '21':
+    material: CHEST
+    amount: 1
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.market.product|buy:21:1
+      right:
+      - type: CUSTOM
+        value: orbit.smp.market.product|buy:21:16
+      shift_left:
+      - type: CUSTOM
+        value: orbit.smp.market.product|buy:21:64
+      shift_right:
+      - type: CUSTOM
+        value: orbit.smp.market.product|buy:21:64
+  '22':
+    material: CHEST
+    amount: 1
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.market.product|buy:22:1
+      right:
+      - type: CUSTOM
+        value: orbit.smp.market.product|buy:22:16
+      shift_left:
+      - type: CUSTOM
+        value: orbit.smp.market.product|buy:22:64
+      shift_right:
+      - type: CUSTOM
+        value: orbit.smp.market.product|buy:22:64
+  '23':
+    material: CHEST
+    amount: 1
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.market.product|buy:23:1
+      right:
+      - type: CUSTOM
+        value: orbit.smp.market.product|buy:23:16
+      shift_left:
+      - type: CUSTOM
+        value: orbit.smp.market.product|buy:23:64
+      shift_right:
+      - type: CUSTOM
+        value: orbit.smp.market.product|buy:23:64
+  '24':
+    material: CHEST
+    amount: 1
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.market.product|buy:24:1
+      right:
+      - type: CUSTOM
+        value: orbit.smp.market.product|buy:24:16
+      shift_left:
+      - type: CUSTOM
+        value: orbit.smp.market.product|buy:24:64
+      shift_right:
+      - type: CUSTOM
+        value: orbit.smp.market.product|buy:24:64
+  '25':
+    material: CHEST
+    amount: 1
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.market.product|buy:25:1
+      right:
+      - type: CUSTOM
+        value: orbit.smp.market.product|buy:25:16
+      shift_left:
+      - type: CUSTOM
+        value: orbit.smp.market.product|buy:25:64
+      shift_right:
+      - type: CUSTOM
+        value: orbit.smp.market.product|buy:25:64
+  '26':
+    material: CHEST
+    amount: 1
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.market.product|buy:26:1
+      right:
+      - type: CUSTOM
+        value: orbit.smp.market.product|buy:26:16
+      shift_left:
+      - type: CUSTOM
+        value: orbit.smp.market.product|buy:26:64
+      shift_right:
+      - type: CUSTOM
+        value: orbit.smp.market.product|buy:26:64
+  '27':
+    material: CHEST
+    amount: 1
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.market.product|buy:27:1
+      right:
+      - type: CUSTOM
+        value: orbit.smp.market.product|buy:27:16
+      shift_left:
+      - type: CUSTOM
+        value: orbit.smp.market.product|buy:27:64
+      shift_right:
+      - type: CUSTOM
+        value: orbit.smp.market.product|buy:27:64
+  '28':
+    material: CHEST
+    amount: 1
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.market.product|buy:28:1
+      right:
+      - type: CUSTOM
+        value: orbit.smp.market.product|buy:28:16
+      shift_left:
+      - type: CUSTOM
+        value: orbit.smp.market.product|buy:28:64
+      shift_right:
+      - type: CUSTOM
+        value: orbit.smp.market.product|buy:28:64
+  '29':
+    material: CHEST
+    amount: 1
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.market.product|buy:29:1
+      right:
+      - type: CUSTOM
+        value: orbit.smp.market.product|buy:29:16
+      shift_left:
+      - type: CUSTOM
+        value: orbit.smp.market.product|buy:29:64
+      shift_right:
+      - type: CUSTOM
+        value: orbit.smp.market.product|buy:29:64
+  '30':
+    material: CHEST
+    amount: 1
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.market.product|buy:30:1
+      right:
+      - type: CUSTOM
+        value: orbit.smp.market.product|buy:30:16
+      shift_left:
+      - type: CUSTOM
+        value: orbit.smp.market.product|buy:30:64
+      shift_right:
+      - type: CUSTOM
+        value: orbit.smp.market.product|buy:30:64
+  '31':
+    material: CHEST
+    amount: 1
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.market.product|buy:31:1
+      right:
+      - type: CUSTOM
+        value: orbit.smp.market.product|buy:31:16
+      shift_left:
+      - type: CUSTOM
+        value: orbit.smp.market.product|buy:31:64
+      shift_right:
+      - type: CUSTOM
+        value: orbit.smp.market.product|buy:31:64
+  '32':
+    material: CHEST
+    amount: 1
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.market.product|buy:32:1
+      right:
+      - type: CUSTOM
+        value: orbit.smp.market.product|buy:32:16
+      shift_left:
+      - type: CUSTOM
+        value: orbit.smp.market.product|buy:32:64
+      shift_right:
+      - type: CUSTOM
+        value: orbit.smp.market.product|buy:32:64
+  '33':
+    material: CHEST
+    amount: 1
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.market.product|buy:33:1
+      right:
+      - type: CUSTOM
+        value: orbit.smp.market.product|buy:33:16
+      shift_left:
+      - type: CUSTOM
+        value: orbit.smp.market.product|buy:33:64
+      shift_right:
+      - type: CUSTOM
+        value: orbit.smp.market.product|buy:33:64
+  '34':
+    material: CHEST
+    amount: 1
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.market.product|buy:34:1
+      right:
+      - type: CUSTOM
+        value: orbit.smp.market.product|buy:34:16
+      shift_left:
+      - type: CUSTOM
+        value: orbit.smp.market.product|buy:34:64
+      shift_right:
+      - type: CUSTOM
+        value: orbit.smp.market.product|buy:34:64
+  '35':
+    material: CHEST
+    amount: 1
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.market.product|buy:35:1
+      right:
+      - type: CUSTOM
+        value: orbit.smp.market.product|buy:35:16
+      shift_left:
+      - type: CUSTOM
+        value: orbit.smp.market.product|buy:35:64
+      shift_right:
+      - type: CUSTOM
+        value: orbit.smp.market.product|buy:35:64
+  '36':
+    material: CHEST
+    amount: 1
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.market.product|buy:36:1
+      right:
+      - type: CUSTOM
+        value: orbit.smp.market.product|buy:36:16
+      shift_left:
+      - type: CUSTOM
+        value: orbit.smp.market.product|buy:36:64
+      shift_right:
+      - type: CUSTOM
+        value: orbit.smp.market.product|buy:36:64
+  '37':
+    material: CHEST
+    amount: 1
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.market.product|buy:37:1
+      right:
+      - type: CUSTOM
+        value: orbit.smp.market.product|buy:37:16
+      shift_left:
+      - type: CUSTOM
+        value: orbit.smp.market.product|buy:37:64
+      shift_right:
+      - type: CUSTOM
+        value: orbit.smp.market.product|buy:37:64
+  '38':
+    material: CHEST
+    amount: 1
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.market.product|buy:38:1
+      right:
+      - type: CUSTOM
+        value: orbit.smp.market.product|buy:38:16
+      shift_left:
+      - type: CUSTOM
+        value: orbit.smp.market.product|buy:38:64
+      shift_right:
+      - type: CUSTOM
+        value: orbit.smp.market.product|buy:38:64
+  '39':
+    material: CHEST
+    amount: 1
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.market.product|buy:39:1
+      right:
+      - type: CUSTOM
+        value: orbit.smp.market.product|buy:39:16
+      shift_left:
+      - type: CUSTOM
+        value: orbit.smp.market.product|buy:39:64
+      shift_right:
+      - type: CUSTOM
+        value: orbit.smp.market.product|buy:39:64
+  '40':
+    material: CHEST
+    amount: 1
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.market.product|buy:40:1
+      right:
+      - type: CUSTOM
+        value: orbit.smp.market.product|buy:40:16
+      shift_left:
+      - type: CUSTOM
+        value: orbit.smp.market.product|buy:40:64
+      shift_right:
+      - type: CUSTOM
+        value: orbit.smp.market.product|buy:40:64
+  '41':
+    material: CHEST
+    amount: 1
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.market.product|buy:41:1
+      right:
+      - type: CUSTOM
+        value: orbit.smp.market.product|buy:41:16
+      shift_left:
+      - type: CUSTOM
+        value: orbit.smp.market.product|buy:41:64
+      shift_right:
+      - type: CUSTOM
+        value: orbit.smp.market.product|buy:41:64
+  '42':
+    material: CHEST
+    amount: 1
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.market.product|buy:42:1
+      right:
+      - type: CUSTOM
+        value: orbit.smp.market.product|buy:42:16
+      shift_left:
+      - type: CUSTOM
+        value: orbit.smp.market.product|buy:42:64
+      shift_right:
+      - type: CUSTOM
+        value: orbit.smp.market.product|buy:42:64
+  '43':
+    material: CHEST
+    amount: 1
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.market.product|buy:43:1
+      right:
+      - type: CUSTOM
+        value: orbit.smp.market.product|buy:43:16
+      shift_left:
+      - type: CUSTOM
+        value: orbit.smp.market.product|buy:43:64
+      shift_right:
+      - type: CUSTOM
+        value: orbit.smp.market.product|buy:43:64
+  '44':
+    material: CHEST
+    amount: 1
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.market.product|buy:44:1
+      right:
+      - type: CUSTOM
+        value: orbit.smp.market.product|buy:44:16
+      shift_left:
+      - type: CUSTOM
+        value: orbit.smp.market.product|buy:44:64
+      shift_right:
+      - type: CUSTOM
+        value: orbit.smp.market.product|buy:44:64
+  '45':
+    material: ARROW
+    amount: 1
+    name: <yellow>Página anterior
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.market.ui|previous
+  '49':
+    material: COMPASS
+    amount: 1
+    name: <light_purple>Alternar categoria
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.market.ui|category
+  '53':
+    material: ARROW
+    amount: 1
+    name: <yellow>Próxima página
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.market.ui|next

@@ -1,0 +1,932 @@
+worlds:
+  minecraft_lobby:
+    storage:
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:nether_star
+      count: 1
+      components:
+        minecraft:lore: '[{color:"white",italic:0b,text:"Clique direito para abrir"},{color:"white",italic:0b,text:"/admin
+          guardar — tirar para o x1"},{color:"white",italic:0b,text:"/admin item —
+          recuperar"}]'
+        minecraft:custom_name: '{color:"light_purple",italic:0b,text:"Painel administrativo"}'
+        minecraft:custom_data: '{PublicBukkitValues:{"orbitadmin:admin_star":1b}}'
+      schema_version: 1
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    armor:
+    - null
+    - null
+    - null
+    - null
+    offhand:
+      ==: org.bukkit.inventory.ItemStack
+      id: minecraft:air
+      schema_version: 1
+      DataVersion: 5023
+    ender-chest:
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+  minecraft_randomkits:
+    storage:
+    - null
+    - null
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:written_book
+      count: 1
+      components:
+        minecraft:written_book_content: '{author:"Rede Orbit",pages:[{raw:{extra:[{bold:1b,color:"dark_purple",italic:0b,obfuscated:0b,strikethrough:0b,text:"REGRAS
+          DA ORBIT\n\n",underlined:0b},{bold:0b,color:"black",italic:0b,text:"• Respeite
+          jogadores e equipe.\n\n"},{color:"black",italic:0b,text:"• Não use hacks
+          ou vantagens externas.\n\n"},{color:"black",italic:0b,text:"• Não abuse
+          de bugs ou exploits."}],text:""}},{raw:{extra:[{bold:1b,color:"dark_purple",italic:0b,obfuscated:0b,strikethrough:0b,text:"BOA
+          CONVIVÊNCIA\n\n",underlined:0b},{bold:0b,color:"black",italic:0b,text:"•
+          Evite spam e ofensas no chat.\n\n"},{color:"black",italic:0b,text:"• Siga
+          as regras específicas de cada modo e as orientações da equipe.\n\n"},{color:"black",italic:0b,text:"Divirta-se
+          e bom jogo!"}],text:""}}],title:{raw:"Regras da Rede Orbit"}}'
+        minecraft:lore: '[{color:"white",italic:0b,text:"Clique para consultar as
+          regras da rede"}]'
+        minecraft:custom_name: '{color:"light_purple",italic:0b,text:"Regras"}'
+        minecraft:custom_data: '{PublicBukkitValues:{"orbitadmin:lobby_rules":1b}}'
+      schema_version: 1
+    - null
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:clock
+      count: 1
+      components:
+        minecraft:item_model: '"orbit:controller"'
+        minecraft:lore: '[{color:"white",italic:0b,text:"Clique direito para abrir"},{color:"white",italic:0b,text:"Ou
+          use /modos"}]'
+        minecraft:custom_name: '{color:"light_purple",italic:0b,text:"Selecionar modo"}'
+        minecraft:custom_data: '{PublicBukkitValues:{"orbitadmin:lobby_compass":1b}}'
+      schema_version: 1
+    - null
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:lime_dye
+      count: 1
+      components:
+        minecraft:lore: '[{color:"white",italic:0b,text:"Clique para mostrar os jogadores"}]'
+        minecraft:custom_name: '{color:"green",italic:0b,text:"Jogadores ocultos"}'
+        minecraft:custom_data: '{PublicBukkitValues:{"orbitadmin:lobby_player_visibility":1b}}'
+      schema_version: 1
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    armor:
+    - null
+    - null
+    - null
+    - null
+    offhand:
+      ==: org.bukkit.inventory.ItemStack
+      id: minecraft:air
+      schema_version: 1
+      DataVersion: 5023
+    ender-chest:
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+  minecraft_smp:
+    storage:
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:diamond_sword
+      count: 1
+      components:
+        minecraft:repair_cost: '31'
+        minecraft:enchantments: '{"minecraft:fire_aspect":2,"minecraft:knockback":1,"minecraft:looting":3,"minecraft:mending":1,"minecraft:sharpness":5,"minecraft:unbreaking":3}'
+        minecraft:damage: '5'
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:mace
+      count: 1
+      components:
+        minecraft:enchantments: '{"minecraft:breach":3,"minecraft:unbreaking":3}'
+        minecraft:damage: '18'
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:diamond_axe
+      count: 1
+      components:
+        minecraft:repair_cost: '31'
+        minecraft:enchantments: '{"minecraft:efficiency":5,"minecraft:fortune":3,"minecraft:mending":1,"minecraft:sharpness":5,"minecraft:unbreaking":3}'
+        minecraft:damage: '5'
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:wind_charge
+      count: 32
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:golden_apple
+      count: 48
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:cobweb
+      count: 53
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:diamond_pickaxe
+      count: 1
+      components:
+        minecraft:repair_cost: '15'
+        minecraft:enchantments: '{"minecraft:efficiency":5,"minecraft:fortune":3,"minecraft:mending":1,"minecraft:unbreaking":3}'
+        minecraft:damage: '5'
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:cooked_porkchop
+      count: 59
+      schema_version: 1
+    - null
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:breeze_rod
+      count: 64
+      schema_version: 1
+    - null
+    - null
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:wind_charge
+      count: 45
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:cobweb
+      count: 64
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:cooked_porkchop
+      count: 64
+      schema_version: 1
+    - null
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:purple_shulker_box
+      count: 1
+      components:
+        minecraft:container: '[{item:{components:{"minecraft:potion_contents":{potion:"minecraft:long_fire_resistance"}},id:"minecraft:splash_potion"},slot:0},{item:{components:{"minecraft:potion_contents":{potion:"minecraft:long_fire_resistance"}},id:"minecraft:splash_potion"},slot:1},{item:{components:{"minecraft:potion_contents":{potion:"minecraft:long_fire_resistance"}},id:"minecraft:splash_potion"},slot:2},{item:{components:{"minecraft:potion_contents":{potion:"minecraft:long_fire_resistance"}},id:"minecraft:splash_potion"},slot:3},{item:{components:{"minecraft:potion_contents":{potion:"minecraft:long_fire_resistance"}},id:"minecraft:splash_potion"},slot:4},{item:{components:{"minecraft:potion_contents":{potion:"minecraft:long_fire_resistance"}},id:"minecraft:splash_potion"},slot:5},{item:{components:{"minecraft:potion_contents":{potion:"minecraft:long_fire_resistance"}},id:"minecraft:splash_potion"},slot:6},{item:{components:{"minecraft:potion_contents":{potion:"minecraft:long_fire_resistance"}},id:"minecraft:splash_potion"},slot:7},{item:{components:{"minecraft:potion_contents":{potion:"minecraft:long_fire_resistance"}},id:"minecraft:splash_potion"},slot:8},{item:{components:{"minecraft:potion_contents":{potion:"minecraft:long_fire_resistance"}},id:"minecraft:splash_potion"},slot:9},{item:{components:{"minecraft:potion_contents":{potion:"minecraft:long_fire_resistance"}},id:"minecraft:splash_potion"},slot:10},{item:{components:{"minecraft:potion_contents":{potion:"minecraft:long_fire_resistance"}},id:"minecraft:splash_potion"},slot:11},{item:{components:{"minecraft:potion_contents":{potion:"minecraft:long_fire_resistance"}},id:"minecraft:splash_potion"},slot:12},{item:{components:{"minecraft:potion_contents":{potion:"minecraft:long_fire_resistance"}},id:"minecraft:splash_potion"},slot:13},{item:{components:{"minecraft:potion_contents":{potion:"minecraft:long_fire_resistance"}},id:"minecraft:splash_potion"},slot:14},{item:{components:{"minecraft:potion_contents":{potion:"minecraft:long_fire_resistance"}},id:"minecraft:splash_potion"},slot:15},{item:{components:{"minecraft:potion_contents":{potion:"minecraft:long_fire_resistance"}},id:"minecraft:splash_potion"},slot:16},{item:{components:{"minecraft:potion_contents":{potion:"minecraft:long_fire_resistance"}},id:"minecraft:splash_potion"},slot:20},{item:{components:{"minecraft:potion_contents":{potion:"minecraft:long_fire_resistance"}},id:"minecraft:splash_potion"},slot:21},{item:{components:{"minecraft:potion_contents":{potion:"minecraft:long_fire_resistance"}},id:"minecraft:splash_potion"},slot:22},{item:{components:{"minecraft:potion_contents":{potion:"minecraft:long_fire_resistance"}},id:"minecraft:splash_potion"},slot:24},{item:{components:{"minecraft:potion_contents":{potion:"minecraft:long_fire_resistance"}},id:"minecraft:splash_potion"},slot:26}]'
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:wind_charge
+      count: 22
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:splash_potion
+      count: 1
+      components:
+        minecraft:potion_contents: '{potion:"minecraft:healing"}'
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:splash_potion
+      count: 1
+      components:
+        minecraft:potion_contents: '{potion:"minecraft:healing"}'
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:cobweb
+      count: 64
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:blaze_rod
+      count: 64
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:cobweb
+      count: 64
+      schema_version: 1
+    - null
+    - null
+    - null
+    - null
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:splash_potion
+      count: 1
+      components:
+        minecraft:potion_contents: '{potion:"minecraft:long_fire_resistance"}'
+      schema_version: 1
+    - null
+    - null
+    - null
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:cobweb
+      count: 64
+      schema_version: 1
+    - null
+    - null
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:golden_apple
+      count: 64
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:wind_charge
+      count: 51
+      schema_version: 1
+    armor:
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:diamond_boots
+      count: 1
+      components:
+        minecraft:repair_cost: '15'
+        minecraft:enchantments: '{"minecraft:mending":1,"minecraft:protection":4,"minecraft:thorns":3,"minecraft:unbreaking":3}'
+        minecraft:damage: '168'
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:diamond_leggings
+      count: 1
+      components:
+        minecraft:repair_cost: '31'
+        minecraft:enchantments: '{"minecraft:mending":1,"minecraft:protection":4,"minecraft:swift_sneak":3,"minecraft:thorns":3,"minecraft:unbreaking":3}'
+        minecraft:damage: '177'
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:diamond_chestplate
+      count: 1
+      components:
+        minecraft:repair_cost: '15'
+        minecraft:enchantments: '{"minecraft:mending":1,"minecraft:protection":4,"minecraft:thorns":3,"minecraft:unbreaking":3}'
+        minecraft:damage: '189'
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:diamond_helmet
+      count: 1
+      components:
+        minecraft:repair_cost: '31'
+        minecraft:enchantments: '{"minecraft:mending":1,"minecraft:protection":4,"minecraft:respiration":3,"minecraft:thorns":3,"minecraft:unbreaking":3}'
+        minecraft:damage: '174'
+      schema_version: 1
+    offhand:
+      ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:enchanted_golden_apple
+      count: 12
+      schema_version: 1
+    ender-chest:
+    - null
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:red_shulker_box
+      count: 1
+      components:
+        minecraft:container: '[{item:{components:{"minecraft:potion_contents":{potion:"minecraft:healing"}},id:"minecraft:splash_potion"},slot:0},{item:{components:{"minecraft:potion_contents":{potion:"minecraft:healing"}},id:"minecraft:splash_potion"},slot:1},{item:{components:{"minecraft:potion_contents":{potion:"minecraft:strong_healing"}},id:"minecraft:splash_potion"},slot:2},{item:{components:{"minecraft:potion_contents":{potion:"minecraft:strong_healing"}},id:"minecraft:splash_potion"},slot:3},{item:{components:{"minecraft:potion_contents":{potion:"minecraft:healing"}},id:"minecraft:splash_potion"},slot:4},{item:{components:{"minecraft:potion_contents":{potion:"minecraft:strong_healing"}},id:"minecraft:splash_potion"},slot:5},{item:{components:{"minecraft:potion_contents":{potion:"minecraft:healing"}},id:"minecraft:splash_potion"},slot:6},{item:{components:{"minecraft:potion_contents":{potion:"minecraft:healing"}},id:"minecraft:splash_potion"},slot:7},{item:{components:{"minecraft:potion_contents":{potion:"minecraft:healing"}},id:"minecraft:splash_potion"},slot:8},{item:{components:{"minecraft:potion_contents":{potion:"minecraft:healing"}},id:"minecraft:splash_potion"},slot:9},{item:{components:{"minecraft:potion_contents":{potion:"minecraft:healing"}},id:"minecraft:splash_potion"},slot:10},{item:{components:{"minecraft:potion_contents":{potion:"minecraft:healing"}},id:"minecraft:splash_potion"},slot:11},{item:{components:{"minecraft:potion_contents":{potion:"minecraft:healing"}},id:"minecraft:splash_potion"},slot:12},{item:{components:{"minecraft:potion_contents":{potion:"minecraft:healing"}},id:"minecraft:splash_potion"},slot:14},{item:{components:{"minecraft:potion_contents":{potion:"minecraft:healing"}},id:"minecraft:splash_potion"},slot:15},{item:{components:{"minecraft:potion_contents":{potion:"minecraft:healing"}},id:"minecraft:splash_potion"},slot:16},{item:{components:{"minecraft:potion_contents":{potion:"minecraft:healing"}},id:"minecraft:splash_potion"},slot:17},{item:{components:{"minecraft:potion_contents":{potion:"minecraft:healing"}},id:"minecraft:splash_potion"},slot:18},{item:{components:{"minecraft:potion_contents":{potion:"minecraft:healing"}},id:"minecraft:splash_potion"},slot:19},{item:{components:{"minecraft:potion_contents":{potion:"minecraft:healing"}},id:"minecraft:splash_potion"},slot:20},{item:{components:{"minecraft:potion_contents":{potion:"minecraft:healing"}},id:"minecraft:splash_potion"},slot:21},{item:{components:{"minecraft:potion_contents":{potion:"minecraft:healing"}},id:"minecraft:splash_potion"},slot:23},{item:{components:{"minecraft:potion_contents":{potion:"minecraft:healing"}},id:"minecraft:splash_potion"},slot:25},{item:{components:{"minecraft:potion_contents":{potion:"minecraft:healing"}},id:"minecraft:splash_potion"},slot:26}]'
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:yellow_shulker_box
+      count: 1
+      components:
+        minecraft:container: '[{item:{components:{"minecraft:potion_contents":{potion:"minecraft:strength"}},id:"minecraft:splash_potion"},slot:0},{item:{components:{"minecraft:potion_contents":{potion:"minecraft:long_strength"}},id:"minecraft:splash_potion"},slot:1},{item:{components:{"minecraft:potion_contents":{potion:"minecraft:strong_strength"}},id:"minecraft:splash_potion"},slot:2},{item:{components:{"minecraft:potion_contents":{potion:"minecraft:long_strength"}},id:"minecraft:splash_potion"},slot:4},{item:{components:{"minecraft:potion_contents":{potion:"minecraft:long_strength"}},id:"minecraft:splash_potion"},slot:6},{item:{components:{"minecraft:potion_contents":{potion:"minecraft:long_strength"}},id:"minecraft:splash_potion"},slot:7},{item:{components:{"minecraft:potion_contents":{potion:"minecraft:long_strength"}},id:"minecraft:splash_potion"},slot:8},{item:{components:{"minecraft:potion_contents":{potion:"minecraft:long_strength"}},id:"minecraft:splash_potion"},slot:9},{item:{components:{"minecraft:potion_contents":{potion:"minecraft:long_strength"}},id:"minecraft:splash_potion"},slot:11},{item:{components:{"minecraft:potion_contents":{potion:"minecraft:long_strength"}},id:"minecraft:splash_potion"},slot:12},{item:{components:{"minecraft:potion_contents":{potion:"minecraft:long_strength"}},id:"minecraft:splash_potion"},slot:16},{item:{components:{"minecraft:potion_contents":{potion:"minecraft:long_strength"}},id:"minecraft:splash_potion"},slot:17},{item:{components:{"minecraft:potion_contents":{potion:"minecraft:long_strength"}},id:"minecraft:splash_potion"},slot:18},{item:{components:{"minecraft:potion_contents":{potion:"minecraft:long_strength"}},id:"minecraft:splash_potion"},slot:19},{item:{components:{"minecraft:potion_contents":{potion:"minecraft:long_strength"}},id:"minecraft:splash_potion"},slot:23},{item:{components:{"minecraft:potion_contents":{potion:"minecraft:long_strength"}},id:"minecraft:splash_potion"},slot:25},{item:{components:{"minecraft:potion_contents":{potion:"minecraft:long_strength"}},id:"minecraft:splash_potion"},slot:26}]'
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:light_blue_shulker_box
+      count: 1
+      components:
+        minecraft:container: '[{item:{components:{"minecraft:potion_contents":{potion:"minecraft:long_swiftness"}},id:"minecraft:splash_potion"},slot:0},{item:{components:{"minecraft:potion_contents":{potion:"minecraft:long_swiftness"}},id:"minecraft:splash_potion"},slot:1},{item:{components:{"minecraft:potion_contents":{potion:"minecraft:long_swiftness"}},id:"minecraft:splash_potion"},slot:2},{item:{components:{"minecraft:potion_contents":{potion:"minecraft:swiftness"}},id:"minecraft:splash_potion"},slot:3},{item:{components:{"minecraft:potion_contents":{potion:"minecraft:swiftness"}},id:"minecraft:splash_potion"},slot:4},{item:{components:{"minecraft:potion_contents":{potion:"minecraft:swiftness"}},id:"minecraft:splash_potion"},slot:5},{item:{components:{"minecraft:potion_contents":{potion:"minecraft:swiftness"}},id:"minecraft:splash_potion"},slot:6},{item:{components:{"minecraft:potion_contents":{potion:"minecraft:swiftness"}},id:"minecraft:splash_potion"},slot:7},{item:{components:{"minecraft:potion_contents":{potion:"minecraft:swiftness"}},id:"minecraft:splash_potion"},slot:8},{item:{components:{"minecraft:potion_contents":{potion:"minecraft:swiftness"}},id:"minecraft:splash_potion"},slot:9},{item:{components:{"minecraft:potion_contents":{potion:"minecraft:swiftness"}},id:"minecraft:splash_potion"},slot:10},{item:{components:{"minecraft:potion_contents":{potion:"minecraft:swiftness"}},id:"minecraft:splash_potion"},slot:11},{item:{components:{"minecraft:potion_contents":{potion:"minecraft:strong_swiftness"}},id:"minecraft:splash_potion"},slot:12},{item:{components:{"minecraft:potion_contents":{potion:"minecraft:strong_swiftness"}},id:"minecraft:splash_potion"},slot:13},{item:{components:{"minecraft:potion_contents":{potion:"minecraft:strong_swiftness"}},id:"minecraft:splash_potion"},slot:14},{item:{components:{"minecraft:potion_contents":{potion:"minecraft:strong_swiftness"}},id:"minecraft:splash_potion"},slot:15},{item:{components:{"minecraft:potion_contents":{potion:"minecraft:swiftness"}},id:"minecraft:splash_potion"},slot:16},{item:{components:{"minecraft:potion_contents":{potion:"minecraft:swiftness"}},id:"minecraft:splash_potion"},slot:17},{item:{components:{"minecraft:potion_contents":{potion:"minecraft:swiftness"}},id:"minecraft:splash_potion"},slot:18},{item:{components:{"minecraft:potion_contents":{potion:"minecraft:swiftness"}},id:"minecraft:splash_potion"},slot:20},{item:{components:{"minecraft:potion_contents":{potion:"minecraft:swiftness"}},id:"minecraft:splash_potion"},slot:24},{item:{components:{"minecraft:potion_contents":{potion:"minecraft:swiftness"}},id:"minecraft:splash_potion"},slot:25},{item:{components:{"minecraft:potion_contents":{potion:"minecraft:swiftness"}},id:"minecraft:splash_potion"},slot:26}]'
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:anvil
+      count: 1
+      schema_version: 1
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+  minecraft_survival:
+    storage:
+    - null
+    - null
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:written_book
+      count: 1
+      components:
+        minecraft:written_book_content: '{author:"Rede Orbit",pages:[{raw:{extra:[{bold:1b,color:"dark_purple",italic:0b,obfuscated:0b,strikethrough:0b,text:"REGRAS
+          DA ORBIT\n\n",underlined:0b},{bold:0b,color:"black",italic:0b,text:"• Respeite
+          jogadores e equipe.\n\n"},{color:"black",italic:0b,text:"• Não use hacks
+          ou vantagens externas.\n\n"},{color:"black",italic:0b,text:"• Não abuse
+          de bugs ou exploits."}],text:""}},{raw:{extra:[{bold:1b,color:"dark_purple",italic:0b,obfuscated:0b,strikethrough:0b,text:"BOA
+          CONVIVÊNCIA\n\n",underlined:0b},{bold:0b,color:"black",italic:0b,text:"•
+          Evite spam e ofensas no chat.\n\n"},{color:"black",italic:0b,text:"• Siga
+          as regras específicas de cada modo e as orientações da equipe.\n\n"},{color:"black",italic:0b,text:"Divirta-se
+          e bom jogo!"}],text:""}}],title:{raw:"Regras da Rede Orbit"}}'
+        minecraft:lore: '[{color:"white",italic:0b,text:"Clique para consultar as
+          regras da rede"}]'
+        minecraft:custom_name: '{color:"light_purple",italic:0b,text:"Regras"}'
+        minecraft:custom_data: '{PublicBukkitValues:{"orbitadmin:lobby_rules":1b}}'
+      schema_version: 1
+    - null
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:clock
+      count: 1
+      components:
+        minecraft:item_model: '"orbit:controller"'
+        minecraft:lore: '[{color:"white",italic:0b,text:"Clique direito para abrir"},{color:"white",italic:0b,text:"Ou
+          use /modos"}]'
+        minecraft:custom_name: '{color:"light_purple",italic:0b,text:"Selecionar modo"}'
+        minecraft:custom_data: '{PublicBukkitValues:{"orbitadmin:lobby_compass":1b}}'
+      schema_version: 1
+    - null
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:lime_dye
+      count: 1
+      components:
+        minecraft:lore: '[{color:"white",italic:0b,text:"Clique para mostrar os jogadores"}]'
+        minecraft:custom_name: '{color:"green",italic:0b,text:"Jogadores ocultos"}'
+        minecraft:custom_data: '{PublicBukkitValues:{"orbitadmin:lobby_player_visibility":1b}}'
+      schema_version: 1
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    armor:
+    - null
+    - null
+    - null
+    - null
+    offhand:
+      ==: org.bukkit.inventory.ItemStack
+      id: minecraft:air
+      schema_version: 1
+      DataVersion: 5023
+    ender-chest:
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+  admin-mode:
+    storage:
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:diamond_sword
+      count: 1
+      components:
+        minecraft:repair_cost: '31'
+        minecraft:enchantments: '{"minecraft:fire_aspect":2,"minecraft:knockback":1,"minecraft:looting":3,"minecraft:mending":1,"minecraft:sharpness":5,"minecraft:unbreaking":3}'
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:mace
+      count: 1
+      components:
+        minecraft:repair_cost: '3'
+        minecraft:enchantments: '{"minecraft:density":4,"minecraft:wind_burst":3}'
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:diamond_axe
+      count: 1
+      components:
+        minecraft:repair_cost: '31'
+        minecraft:enchantments: '{"minecraft:efficiency":5,"minecraft:fortune":3,"minecraft:mending":1,"minecraft:sharpness":5,"minecraft:unbreaking":3}'
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:wind_charge
+      count: 64
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:totem_of_undying
+      count: 1
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:golden_apple
+      count: 64
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:enchanted_golden_apple
+      count: 16
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:cooked_porkchop
+      count: 63
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:ender_pearl
+      count: 16
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:cobweb
+      count: 64
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:totem_of_undying
+      count: 1
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:wind_charge
+      count: 59
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:totem_of_undying
+      count: 1
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:totem_of_undying
+      count: 1
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:black_shulker_box
+      count: 1
+      components:
+        minecraft:container: '[{item:{count:64,id:"minecraft:cooked_porkchop"},slot:0},{item:{id:"minecraft:totem_of_undying"},slot:1},{item:{id:"minecraft:totem_of_undying"},slot:2},{item:{id:"minecraft:totem_of_undying"},slot:3},{item:{components:{"minecraft:enchantments":{"minecraft:efficiency":5,"minecraft:fortune":3,"minecraft:mending":1,"minecraft:unbreaking":3},"minecraft:repair_cost":31},id:"minecraft:diamond_shovel"},slot:7},{item:{count:64,id:"minecraft:golden_apple"},slot:11},{item:{count:64,id:"minecraft:blaze_rod"},slot:17},{item:{count:64,id:"minecraft:blaze_rod"},slot:18},{item:{count:7,id:"minecraft:heavy_core"},slot:19},{item:{count:64,id:"minecraft:cobweb"},slot:23}]'
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:totem_of_undying
+      count: 1
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:totem_of_undying
+      count: 1
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:breeze_rod
+      count: 64
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:cobweb
+      count: 64
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:ender_pearl
+      count: 7
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:wind_charge
+      count: 51
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:totem_of_undying
+      count: 1
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:totem_of_undying
+      count: 1
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:totem_of_undying
+      count: 1
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:totem_of_undying
+      count: 1
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:totem_of_undying
+      count: 1
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:breeze_rod
+      count: 64
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:cobweb
+      count: 64
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:ender_pearl
+      count: 16
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:wind_charge
+      count: 64
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:totem_of_undying
+      count: 1
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:totem_of_undying
+      count: 1
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:totem_of_undying
+      count: 1
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:totem_of_undying
+      count: 1
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:totem_of_undying
+      count: 1
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:diamond_pickaxe
+      count: 1
+      components:
+        minecraft:repair_cost: '15'
+        minecraft:enchantments: '{"minecraft:efficiency":5,"minecraft:fortune":3,"minecraft:mending":1,"minecraft:unbreaking":3}'
+      schema_version: 1
+    armor:
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:diamond_boots
+      count: 1
+      components:
+        minecraft:repair_cost: '15'
+        minecraft:enchantments: '{"minecraft:mending":1,"minecraft:protection":4,"minecraft:thorns":3,"minecraft:unbreaking":3}'
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:diamond_leggings
+      count: 1
+      components:
+        minecraft:repair_cost: '31'
+        minecraft:enchantments: '{"minecraft:mending":1,"minecraft:protection":4,"minecraft:swift_sneak":3,"minecraft:thorns":3,"minecraft:unbreaking":3}'
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:diamond_chestplate
+      count: 1
+      components:
+        minecraft:repair_cost: '15'
+        minecraft:enchantments: '{"minecraft:mending":1,"minecraft:protection":4,"minecraft:thorns":3,"minecraft:unbreaking":3}'
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:diamond_helmet
+      count: 1
+      components:
+        minecraft:repair_cost: '31'
+        minecraft:enchantments: '{"minecraft:mending":1,"minecraft:protection":4,"minecraft:respiration":3,"minecraft:thorns":3,"minecraft:unbreaking":3}'
+      schema_version: 1
+    offhand:
+      ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:shield
+      count: 1
+      schema_version: 1
+    ender-chest:
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+  minecraft_creative:
+    storage:
+    - null
+    - null
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:written_book
+      count: 1
+      components:
+        minecraft:written_book_content: '{author:"Rede Orbit",pages:[{raw:{extra:[{bold:1b,color:"dark_purple",italic:0b,obfuscated:0b,strikethrough:0b,text:"REGRAS
+          DA ORBIT\n\n",underlined:0b},{bold:0b,color:"black",italic:0b,text:"• Respeite
+          jogadores e equipe.\n\n"},{color:"black",italic:0b,text:"• Não use hacks
+          ou vantagens externas.\n\n"},{color:"black",italic:0b,text:"• Não abuse
+          de bugs ou exploits."}],text:""}},{raw:{extra:[{bold:1b,color:"dark_purple",italic:0b,obfuscated:0b,strikethrough:0b,text:"BOA
+          CONVIVÊNCIA\n\n",underlined:0b},{bold:0b,color:"black",italic:0b,text:"•
+          Evite spam e ofensas no chat.\n\n"},{color:"black",italic:0b,text:"• Siga
+          as regras específicas de cada modo e as orientações da equipe.\n\n"},{color:"black",italic:0b,text:"Divirta-se
+          e bom jogo!"}],text:""}}],title:{raw:"Regras da Rede Orbit"}}'
+        minecraft:lore: '[{color:"white",italic:0b,text:"Clique para consultar as
+          regras da rede"}]'
+        minecraft:custom_name: '{color:"light_purple",italic:0b,text:"Regras"}'
+        minecraft:custom_data: '{PublicBukkitValues:{"orbitadmin:lobby_rules":1b}}'
+      schema_version: 1
+    - null
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:clock
+      count: 1
+      components:
+        minecraft:item_model: '"orbit:controller"'
+        minecraft:lore: '[{color:"white",italic:0b,text:"Clique direito para abrir"},{color:"white",italic:0b,text:"Ou
+          use /modos"}]'
+        minecraft:custom_name: '{color:"light_purple",italic:0b,text:"Selecionar modo"}'
+        minecraft:custom_data: '{PublicBukkitValues:{"orbitadmin:lobby_compass":1b}}'
+      schema_version: 1
+    - null
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:lime_dye
+      count: 1
+      components:
+        minecraft:lore: '[{color:"white",italic:0b,text:"Clique para mostrar os jogadores"}]'
+        minecraft:custom_name: '{color:"green",italic:0b,text:"Jogadores ocultos"}'
+        minecraft:custom_data: '{PublicBukkitValues:{"orbitadmin:lobby_player_visibility":1b}}'
+      schema_version: 1
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    armor:
+    - null
+    - null
+    - null
+    - null
+    offhand:
+      ==: org.bukkit.inventory.ItemStack
+      id: minecraft:air
+      schema_version: 1
+      DataVersion: 5023
+    ender-chest:
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null

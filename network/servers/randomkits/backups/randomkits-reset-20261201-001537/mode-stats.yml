@@ -1,0 +1,131 @@
+players:
+  19bcb424-3df2-3fe3-a870-03cd251e3391:
+    legacy:
+      kills: 0
+      deaths: 20
+    legacy-initialized: true
+    modes:
+      randomkits:
+        deaths: 82
+        kills: 25
+        current-streak: 0
+        best-streak: 7
+      smp:
+        deaths: 20
+        kills: 2
+    name: Crownlez
+  fdb8e282-dd4a-368b-a9c4-46f0e9fec704:
+    legacy:
+      kills: 0
+      deaths: 0
+    legacy-initialized: true
+    modes:
+      randomkits:
+        deaths: 21
+        kills: 69
+        current-streak: 7
+        best-streak: 24
+      smp:
+        deaths: 29
+        kills: 2
+      skywars:
+        deaths: 1
+    name: Batimam
+  1ec2e18d-d356-3802-9448-dfa8662fe8aa:
+    legacy:
+      kills: 0
+      deaths: 0
+    legacy-initialized: true
+    modes:
+      randomkits:
+        kills: 31
+        deaths: 23
+        current-streak: 0
+        best-streak: 12
+      smp:
+        deaths: 3
+        kills: 1
+    name: Noturn0
+  b8ed745b-01c8-3bef-819c-3a1e302b04eb:
+    legacy:
+      kills: 0
+      deaths: 0
+    legacy-initialized: true
+    modes:
+      survival:
+        deaths: 1
+      smp:
+        deaths: 6
+      randomkits:
+        kills: 0
+        deaths: 0
+        current-streak: 0
+        best-streak: 0
+    name: Vrsky_
+  36edc05a-2af2-3171-a3ac-9c8962177632:
+    legacy:
+      kills: 0
+      deaths: 0
+    legacy-initialized: true
+    modes:
+      randomkits:
+        deaths: 24
+        kills: 8
+        current-streak: 0
+        best-streak: 3
+      smp:
+        deaths: 8
+      survival:
+        deaths: 1
+      skywars:
+        deaths: 1
+    name: SerrHGG
+  55517f24-d6dc-38fb-9f69-496e52ea246a:
+    legacy:
+      kills: 0
+      deaths: 1
+    legacy-initialized: true
+    modes:
+      smp:
+        deaths: 2
+      randomkits:
+        kills: 0
+        deaths: 0
+        current-streak: 0
+        best-streak: 0
+    name: tac0p
+  baad0f59-7da5-339a-bd1e-1ae2d9e17b97:
+    legacy:
+      kills: 0
+      deaths: 0
+    legacy-initialized: true
+    modes:
+      randomkits:
+        deaths: 23
+        current-streak: 0
+        kills: 31
+        best-streak: 7
+      smp:
+        deaths: 1
+    name: leogendaryo
+  b8e2aac4-fe6a-41a1-9a0c-028c3b374e3b:
+    legacy:
+      kills: 1
+      deaths: 3
+    legacy-initialized: true
+    modes:
+      randomkits:
+        deaths: 2
+        current-streak: 0
+    name: Crownlez
+  b408d6e4-aa61-444a-bd2b-0dc9c9d1761d:
+    legacy:
+      kills: 0
+      deaths: 0
+    legacy-initialized: true
+    modes:
+      randomkits:
+        kills: 2
+        current-streak: 2
+        best-streak: 2
+    name: Noturn0

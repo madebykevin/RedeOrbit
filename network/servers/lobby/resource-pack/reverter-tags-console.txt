@@ -1,0 +1,10 @@
+lp group dono meta removeprefix 1900
+lp group gerente meta removeprefix 1850
+lp group admin meta removeprefix 1800
+lp group mod meta removeprefix 1750
+lp group suporte meta removeprefix 1700
+lp group parceiro meta removeprefix 1600
+lp group oblivion meta removeprefix 1500
+lp group quasar meta removeprefix 1400
+lp group astral meta removeprefix 1300
+lp group eclipse meta removeprefix 1200

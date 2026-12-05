@@ -1,0 +1,76 @@
+id: smp_clan_roles
+title: <dark_purple>Cargos e permissões
+rows: 3
+columns: 9
+scope: smp
+appearance:
+  style: VANILLA
+items:
+  '10':
+    material: GOLD_BLOCK
+    amount: 1
+    name: <light_purple>Líder
+    lore:
+    - <yellow>Clique para configurar permissões
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.clan.permissions.role|LEADER
+  '12':
+    material: DIAMOND
+    amount: 1
+    name: <light_purple>Vice-líder
+    lore:
+    - <yellow>Clique para configurar permissões
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.clan.permissions.role|COLEADER
+  '14':
+    material: IRON_INGOT
+    amount: 1
+    name: <light_purple>Oficial
+    lore:
+    - <yellow>Clique para configurar permissões
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.clan.permissions.role|OFFICER
+  '16':
+    material: COBBLESTONE
+    amount: 1
+    name: <light_purple>Membro
+    lore:
+    - <yellow>Clique para configurar permissões
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.clan.permissions.role|MEMBER
+  '22':
+    material: ARROW
+    amount: 1
+    name: <gray>Voltar
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.clan.permissions.back|root

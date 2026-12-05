@@ -1,0 +1,22 @@
+enabled: true
+mode-id: randomkits
+block-restore-per-tick: 150
+fall-protection-seconds: 15
+protect-tile-blocks: true
+arena-reset:
+  enabled: true
+  interval-seconds: 600
+  warning:
+    enabled: true
+    start-seconds: 10
+  completion:
+    enabled: true
+anti-camping:
+  enabled: true
+  warning-seconds: 90
+  grace-seconds: 30
+  damage-interval-seconds: 4
+  initial-damage: 1.0
+  damage-increase: 0.5
+  max-damage: 5.0
+  combat-hit-cooldown-ms: 1500

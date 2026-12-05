@@ -1,0 +1,34 @@
+id: rtk_talentos
+title: <gradient:#A855F7:#E879F9><bold>Seus Talentos</bold></gradient>
+rows: 3
+scope: randomkits
+items:
+  '13':
+    material: NETHER_STAR
+    amount: 1
+    name: <gradient:#A855F7:#E879F9><bold>ABRIR TALENTOS</bold></gradient>
+    lore:
+    - <gray>Configure seus rtk_talentos passivos.
+    - <yellow>Clique para abrir.
+    glow: true
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: randomkits.talents.open
+  '22':
+    material: ARROW
+    amount: 1
+    name: <gray>Voltar
+    lore:
+    - <gray>Retornar aos kits.
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: OPEN_MENU
+        value: rtk_kits

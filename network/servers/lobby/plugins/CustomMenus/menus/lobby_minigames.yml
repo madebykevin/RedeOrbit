@@ -1,0 +1,66 @@
+id: lobby_minigames
+title: <bold><gradient:#6B00B5:#D580EA>MINIGAMES</gradient></bold>
+rows: 4
+columns: 9
+scope: lobby
+appearance:
+  style: CLEAN
+items:
+  '16':
+    material: END_PORTAL_FRAME
+    amount: 1
+    name: <bold><gradient:#E53935:#3F51B5>THE BRIDGE</gradient></bold>
+    lore:
+    - <gold><bold>O QUE TEMOS AQUI?</bold>
+    - <gray>• <red>Partidas 1x1 e 2x2
+    - <gray>• <aqua>PvP com construção
+    - <gray>• <yellow>Marque pontos no portal inimigo
+    - <gray>• <light_purple>Primeiro a fazer 6 pontos vence
+    - ''
+    - <green>Clique para entrar na fila.
+    glow: true
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CONNECT_SERVER
+        value: bridge
+  '13':
+    material: NETHERITE_SWORD
+    amount: 1
+    name: <bold><gradient:#6B00B5:#D580EA>RANDOM KITS</gradient></bold>
+    lore:
+    - <gold><bold>O QUE TEMOS AQUI?</bold>
+    - <gray>• <white>Kits aleatórios
+    - <gray>• <aqua>Voice chat ativado
+    - <gray>• <light_purple>Poderes diversos
+    - <gray>• <green>Construa e destrua a arena
+    - <gray>• <yellow>Talentos
+    - '<aqua>Jogando agora: {orbit_mode_randomkits}'
+    - ''
+    - '{orbit_server_randomkits_status}'
+    - <yellow>Clique para entrar na arena.
+    glow: true
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CONNECT_SERVER
+        value: randomkits
+  '31':
+    material: ARROW
+    amount: 1
+    name: <light_purple><bold>VOLTAR</bold>
+    lore:
+    - <gray>Retornar à escolha de categoria.
+    glow: true
+    hidden: false
+    custom-model-data: 9101
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: BACK
+        value: ''

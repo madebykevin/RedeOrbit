@@ -1,0 +1,28 @@
+# Estatística real do Minecraft: PLAYER_KILLS (jogadores, não criaturas).
+# Por enquanto é a estatística global deste servidor, não um ranking por modo.
+# Edite e aplique com /admin reload. {player} = nick; {kills} = abates.
+enabled: true
+cooldown-seconds: 600
+normal:
+  - '{player} chegou à Orbit. A história continua.'
+  - '{player} está por aqui. Bora fazer história?'
+  - 'A Orbit ganhou mais uma presença: {player}.'
+tiers:
+  combatente:
+    min-kills: 100
+    messages:
+      - '{player} chegou. Já tem história para contar nas arenas.'
+      - '{player} está na área. A experiência veio junto.'
+  veterano:
+    min-kills: 500
+    messages:
+      - '{player} chegou. Quem conhece, já confere a armadura.'
+      - '{player} chegou. Se o chat ficou quieto, deve ser respeito.'
+      - 'A paz estava indo bem... até {player} aparecer.'
+  lenda:
+    min-kills: 1000
+    messages:
+      - '{player} entrou. Isso é um bom sinal ou uma previsão do fim?'
+      - '{player} chegou. {kills} abates na conta e uma reputação que entra primeiro.'
+      - '{player} está online. Hoje a lenda resolveu jogar.'
+      - '{player} entrou. Alguém avisa aos corajosos que o desafio chegou.'

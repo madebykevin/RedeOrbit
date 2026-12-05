@@ -1,0 +1,7 @@
+id: smp_orbit_kits_bedwars
+title: <dark_purple>Kits BEDWARS
+rows: 6
+columns: 9
+scope: global
+appearance:
+  style: VANILLA

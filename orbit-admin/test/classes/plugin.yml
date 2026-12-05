@@ -1,0 +1,5 @@
+name: OrbitAdminProbe
+version: 1.0.0
+main: OrbitAdminProbe
+api-version: '26.3'
+depend: [OrbitAdmin, LuckPerms]

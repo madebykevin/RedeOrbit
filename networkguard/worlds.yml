@@ -1,0 +1,46 @@
+worlds:
+  lobby:
+    profile: lobby
+    rules: {combat: ALLOW, movement: ALLOW, invalid-packets: ALLOW}
+    esp: {players: false, chests: false}
+    xray: {enabled: false, engine: 1}
+  lobby_the_end:
+    profile: lobby
+    rules: {combat: ALLOW, movement: ALLOW, invalid-packets: ALLOW}
+    esp: {players: false, chests: false}
+    xray: {enabled: false, engine: 1}
+  survival:
+    profile: survival
+    rules: {combat: ALLOW, movement: ALLOW, invalid-packets: ALLOW, reach: ALLOW, speed: ALLOW, fly: ALLOW}
+    esp: {players: false, chests: false}
+    xray: {enabled: false, engine: 2}
+  survival_nether:
+    profile: survival
+    rules: {combat: ALLOW, movement: ALLOW, invalid-packets: ALLOW, reach: ALLOW, speed: ALLOW, fly: ALLOW}
+    esp: {players: false, chests: false}
+    xray: {enabled: false, engine: 2}
+  survival_the_end:
+    profile: survival
+    rules: {combat: ALLOW, movement: ALLOW, invalid-packets: ALLOW, reach: ALLOW, speed: ALLOW, fly: ALLOW}
+    esp: {players: false, chests: false}
+    xray: {enabled: false, engine: 2}
+  randomkits:
+    profile: randomkits
+    rules: {combat: ALLOW, movement: ALLOW, invalid-packets: ALLOW, reach: ALLOW, speed: ALLOW, fly: ALLOW}
+    esp: {players: false, chests: false}
+    xray: {enabled: false, engine: 1}
+  smp:
+    profile: survival
+    rules: {combat: ALLOW, movement: ALLOW, invalid-packets: ALLOW, reach: ALLOW, speed: ALLOW, fly: ALLOW}
+    esp: {players: false, chests: false}
+    xray: {enabled: false, engine: 2}
+  smp_nether:
+    profile: survival
+    rules: {combat: ALLOW, movement: ALLOW, invalid-packets: ALLOW, reach: ALLOW, speed: ALLOW, fly: ALLOW}
+    esp: {players: false, chests: false}
+    xray: {enabled: false, engine: 2}
+  smp_the_end:
+    profile: survival
+    rules: {combat: ALLOW, movement: ALLOW, invalid-packets: ALLOW, reach: ALLOW, speed: ALLOW, fly: ALLOW}
+    esp: {players: false, chests: false}
+    xray: {enabled: false, engine: 2}

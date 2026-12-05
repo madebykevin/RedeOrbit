@@ -1,0 +1,93 @@
+{
+  "targets": {"swap": {}, "ov_a": {}, "ov_b": {}, "ov_kept": {"persistent": true}},
+  "passes": [
+{
+  "vertex_shader": "minecraft:core/screenquad",
+  "fragment_shader": "minecraft:post/entity_sobel",
+  "inputs": [{"sampler_name": "In", "target": "minecraft:entity_outline"}],
+  "output": "swap"
+},
+{
+  "vertex_shader": "minecraft:core/screenquad",
+  "fragment_shader": "minecraft:post/entity_outline_box_blur",
+  "inputs": [{"sampler_name": "In", "target": "swap", "bilinear": true}],
+  "output": "minecraft:entity_outline",
+  "uniforms": {"BlurConfig": [{"name": "BlurDir", "type": "vec2", "value": [1.0, 0.0]}, {"name": "Radius", "type": "float", "value": 2.0}]}
+},
+{
+  "vertex_shader": "minecraft:core/screenquad",
+  "fragment_shader": "minecraft:post/entity_outline_box_blur",
+  "inputs": [{"sampler_name": "In", "target": "minecraft:entity_outline", "bilinear": true}],
+  "output": "swap",
+  "uniforms": {"BlurConfig": [{"name": "BlurDir", "type": "vec2", "value": [0.0, 1.0]}, {"name": "Radius", "type": "float", "value": 2.0}]}
+},
+{
+  "vertex_shader": "minecraft:core/screenquad",
+  "fragment_shader": "minecraft:post/blit",
+  "inputs": [{"sampler_name": "In", "target": "swap"}],
+  "uniforms": {"BlitConfig": [{"name": "ColorModulate", "type": "vec4", "value": [1.0, 1.0, 1.0, 1.0]}]},
+  "output": "minecraft:entity_outline"
+},
+{
+  "vertex_shader": "uiengine:post/overlay_take",
+  "fragment_shader": "uiengine:post/overlay_take",
+  "inputs": [{"sampler_name": "In", "target": "minecraft:main"}, {"sampler_name": "Kept", "target": "ov_kept"}],
+  "output": "ov_a",
+  "uniforms": {"OverlayConfig": [{"name": "BlurDir", "type": "vec2", "value": [1.0, 0.0]}, {"name": "Last", "type": "float", "value": 0.0}]}
+},
+{
+  "vertex_shader": "uiengine:post/overlay_blur",
+  "fragment_shader": "uiengine:post/overlay_blur",
+  "inputs": [{"sampler_name": "In", "target": "ov_a"}, {"sampler_name": "Main", "target": "minecraft:main"}],
+  "output": "ov_b",
+  "uniforms": {"OverlayConfig": [{"name": "BlurDir", "type": "vec2", "value": [0.0, 1.0]}, {"name": "Last", "type": "float", "value": 0.0}]}
+},
+{
+  "vertex_shader": "uiengine:post/overlay_blur",
+  "fragment_shader": "uiengine:post/overlay_blur",
+  "inputs": [{"sampler_name": "In", "target": "ov_b"}, {"sampler_name": "Main", "target": "minecraft:main"}],
+  "output": "ov_a",
+  "uniforms": {"OverlayConfig": [{"name": "BlurDir", "type": "vec2", "value": [1.0, 0.0]}, {"name": "Last", "type": "float", "value": 0.0}]}
+},
+{
+  "vertex_shader": "uiengine:post/overlay_blur",
+  "fragment_shader": "uiengine:post/overlay_blur",
+  "inputs": [{"sampler_name": "In", "target": "ov_a"}, {"sampler_name": "Main", "target": "minecraft:main"}],
+  "output": "ov_b",
+  "uniforms": {"OverlayConfig": [{"name": "BlurDir", "type": "vec2", "value": [0.0, 1.0]}, {"name": "Last", "type": "float", "value": 0.0}]}
+},
+{
+  "vertex_shader": "uiengine:post/overlay_blur",
+  "fragment_shader": "uiengine:post/overlay_blur",
+  "inputs": [{"sampler_name": "In", "target": "ov_b"}, {"sampler_name": "Main", "target": "minecraft:main"}],
+  "output": "ov_a",
+  "uniforms": {"OverlayConfig": [{"name": "BlurDir", "type": "vec2", "value": [1.0, 0.0]}, {"name": "Last", "type": "float", "value": 0.0}]}
+},
+{
+  "vertex_shader": "uiengine:post/overlay_blur",
+  "fragment_shader": "uiengine:post/overlay_blur",
+  "inputs": [{"sampler_name": "In", "target": "ov_a"}, {"sampler_name": "Main", "target": "minecraft:main"}],
+  "output": "ov_kept",
+  "uniforms": {"OverlayConfig": [{"name": "BlurDir", "type": "vec2", "value": [0.0, 1.0]}, {"name": "Last", "type": "float", "value": 1.0}]}
+},
+{
+  "vertex_shader": "uiengine:post/overlay_signed_main",
+  "fragment_shader": "uiengine:post/overlay_mask",
+  "inputs": [{"sampler_name": "Main", "target": "minecraft:main"}, {"sampler_name": "MainDepth", "target": "minecraft:main", "use_depth_buffer": true}],
+  "output": "ov_a"
+},
+{
+  "vertex_shader": "uiengine:post/overlay_signed_in",
+  "fragment_shader": "uiengine:post/overlay_compose",
+  "inputs": [{"sampler_name": "In", "target": "ov_a"}, {"sampler_name": "Kept", "target": "ov_kept"}],
+  "output": "minecraft:main"
+},
+{
+  "vertex_shader": "uiengine:post/overlay_signed_in",
+  "fragment_shader": "uiengine:post/overlay_outline",
+  "inputs": [{"sampler_name": "In", "target": "ov_a"}],
+"uniforms": {"OverlayHold1": [{"name": "Hold1", "type": "float", "value": 0.0}], "OverlayHold2": [{"name": "Hold2", "type": "float", "value": 0.0}]},
+  "output": "minecraft:entity_outline"
+}
+  ]
+}

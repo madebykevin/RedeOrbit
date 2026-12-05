@@ -1,0 +1,129 @@
+id: orbit_smp_home
+title: <gradient:#8b35ff:#cf79ff><bold>ORBIT SMP</bold></gradient>
+rows: 3
+columns: 9
+scope: smp
+appearance:
+  style: CLEAN
+items:
+  '10':
+    material: EMERALD
+    amount: 1
+    name: <green>Mercado
+    lore:
+    - <gray>Anúncios de jogadores
+    - <yellow>Clique para abrir
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: PLAYER_COMMAND
+        value: market
+  '11':
+    material: GOLD_INGOT
+    amount: 1
+    name: <gold>Casa de leilões
+    lore:
+    - <gray>Negocie itens com jogadores
+    - <yellow>Clique para abrir
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: PLAYER_COMMAND
+        value: ah
+  '12':
+    material: WHITE_BANNER
+    amount: 1
+    name: <light_purple>Clãs
+    lore:
+    - <gray>Gerencie seu grupo e alianças
+    - <yellow>Clique para abrir
+    glow: false
+    hidden: false
+    use-held-item: true
+    show-native-info: false
+    held-item: H4sIAAAAAAAA/+NiYGBm4HZJLEkMSy0qzszPY2AQns/BwJSZwiCWm5mXmlyUmFZiVZ6RWZIan5SYl5daxMzAmpxfmlfCwMDAyAAAqrIJxT8AAAA=
+    actions:
+      left:
+      - type: PLAYER_COMMAND
+        value: clan
+  '13':
+    material: CHEST
+    amount: 1
+    name: <aqua>Kits
+    lore:
+    - <gray>Veja e resgate seus kits
+    - <yellow>Clique para abrir
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: PLAYER_COMMAND
+        value: kits
+  '14':
+    material: PLAYER_HEAD
+    amount: 1
+    name: <white>Perfil
+    lore:
+    - <gray>Consulte seu perfil e estatísticas
+    - <yellow>Clique para abrir
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: PLAYER_COMMAND
+        value: souls
+  '15':
+    material: NETHER_STAR
+    amount: 1
+    name: <light_purple>Rankings
+    lore:
+    - <gray>Almas, moedas, clãs e sequência
+    - <yellow>Clique para abrir
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: PLAYER_COMMAND
+        value: top
+  '16':
+    material: OAK_DOOR
+    amount: 1
+    name: <yellow>Casas
+    lore:
+    - <gray>Gerencie suas casas
+    - <yellow>Clique para abrir
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: PLAYER_COMMAND
+        value: homes
+  '22':
+    material: CLOCK
+    amount: 1
+    name: <gold>Recompensa diária
+    lore:
+    - <gray>Resgate sua recompensa
+    - <yellow>Clique para abrir
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: PLAYER_COMMAND
+        value: daily

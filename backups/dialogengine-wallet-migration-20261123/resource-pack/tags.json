@@ -1,0 +1,92 @@
+[
+  {
+    "id": "dono",
+    "label": "DONO",
+    "hex": "#A855F7",
+    "glyph": "",
+    "priority": 1900,
+    "width": 25,
+    "height": 8
+  },
+  {
+    "id": "gerente",
+    "label": "GERENTE",
+    "hex": "#00B86B",
+    "glyph": "",
+    "priority": 1850,
+    "width": 39,
+    "height": 8
+  },
+  {
+    "id": "admin",
+    "label": "ADMIN",
+    "hex": "#FF4500",
+    "glyph": "",
+    "priority": 1800,
+    "width": 28,
+    "height": 8
+  },
+  {
+    "id": "mod",
+    "label": "MODERADOR",
+    "hex": "#195BFF",
+    "glyph": "",
+    "priority": 1750,
+    "width": 47,
+    "height": 8
+  },
+  {
+    "id": "suporte",
+    "label": "SUPORTE",
+    "hex": "#FF168A",
+    "glyph": "",
+    "priority": 1700,
+    "width": 39,
+    "height": 8
+  },
+  {
+    "id": "parceiro",
+    "label": "PARCEIRO",
+    "hex": "#FF7799",
+    "glyph": "",
+    "priority": 1600,
+    "width": 41,
+    "height": 8
+  },
+  {
+    "id": "oblivion",
+    "label": "OBLIVION",
+    "hex": "#D9A542",
+    "glyph": "",
+    "priority": 1500,
+    "width": 40,
+    "height": 8
+  },
+  {
+    "id": "quasar",
+    "label": "QUASAR",
+    "hex": "#39B4D0",
+    "glyph": "",
+    "priority": 1400,
+    "width": 34,
+    "height": 8
+  },
+  {
+    "id": "astral",
+    "label": "ASTRAL",
+    "hex": "#9562D8",
+    "glyph": "",
+    "priority": 1300,
+    "width": 34,
+    "height": 8
+  },
+  {
+    "id": "eclipse",
+    "label": "ECLIPSE",
+    "hex": "#DB536B",
+    "glyph": "",
+    "priority": 1200,
+    "width": 37,
+    "height": 8
+  }
+]

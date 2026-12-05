@@ -1,0 +1,76 @@
+categories:
+  blocos: "Blocos"
+  minerios: "Minérios"
+  agricultura: "Agricultura"
+  itens: "Itens"
+products:
+  pedra:
+    material: STONE
+    category: blocos
+    display-name: "<gray>Pedra"
+    lore: ["<dark_gray>Bloco de construção"]
+    buy-price: "1.00"
+    sell-price: "0.10"
+    max-buy: 64
+    stock: -1
+    enabled: true
+  pedregulho:
+    material: COBBLESTONE
+    category: blocos
+    display-name: "<gray>Pedregulho"
+    lore: ["<dark_gray>Bloco de construção"]
+    buy-price: "0.50"
+    sell-price: "0.05"
+    max-buy: 64
+    stock: -1
+    enabled: true
+  tronco_carvalho:
+    material: OAK_LOG
+    category: blocos
+    display-name: "<#b27842>Tronco de carvalho"
+    lore: ["<dark_gray>Madeira para construção"]
+    buy-price: "2.00"
+    sell-price: "0.20"
+    max-buy: 64
+    stock: -1
+    enabled: true
+  carvao:
+    material: COAL
+    category: minerios
+    display-name: "<gray>Carvão"
+    lore: ["<dark_gray>Combustível e recurso"]
+    buy-price: "4.00"
+    sell-price: "0.50"
+    max-buy: 64
+    stock: -1
+    enabled: true
+  ferro:
+    material: IRON_INGOT
+    category: minerios
+    display-name: "<white>Barra de ferro"
+    lore: ["<dark_gray>Recurso do mundo"]
+    buy-price: "18.00"
+    sell-price: "2.00"
+    max-buy: 32
+    stock: -1
+    enabled: true
+  trigo:
+    material: WHEAT
+    category: agricultura
+    display-name: "<gold>Trigo"
+    lore: ["<dark_gray>Produto agrícola"]
+    buy-price: "1.50"
+    sell-price: "0.20"
+    max-buy: 64
+    stock: -1
+    enabled: true
+  pao:
+    material: BREAD
+    category: itens
+    display-name: "<gold>Pão"
+    lore: ["<dark_gray>Alimento"]
+    buy-price: "3.00"
+    sell-price: "0.00"
+    max-buy: 32
+    stock: -1
+    enabled: true

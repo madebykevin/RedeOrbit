@@ -1,0 +1,5 @@
+name: OrbitIdentityMigration
+version: 1.0.0
+main: net.redeorbit.migration.OfflineIdentityMigration
+api-version: '26.3'
+softdepend: [LuckPerms]

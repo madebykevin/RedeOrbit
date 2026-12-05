@@ -1,0 +1,15 @@
+arenas:
+  principal:
+    world: randomkits
+    bounds:
+      min-x: -40
+      min-y: -40
+      min-z: -40
+      max-x: 56
+      max-y: -11
+      max-z: 56
+    reset:
+      interval-seconds: 600
+      next-at: 1796060664996
+      paused: false
+      in-progress: false

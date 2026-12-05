@@ -1,0 +1,13 @@
+# MOTD mostrado na lista de servidores. Edite texto, cores e velocidade sem tocar em server.properties.
+enabled: true
+animation:
+  enabled: true
+  frame-ms: 180
+title:
+  text: "✦ REDE ORBIT ✦"
+  colors: ["#7B2CFF", "#D7B5FF", "#FFFFFF", "#D7B5FF", "#7B2CFF"]
+  bold: true
+subtitle:
+  text: "SMP  ✦  RANDOM KITS  ✦  SANDBOX  •  SUA ÓRBITA, SEU JOGO"
+  colors: ["#E8D7FF", "#A970FF", "#FFFFFF", "#A970FF", "#E8D7FF"]
+  bold: false

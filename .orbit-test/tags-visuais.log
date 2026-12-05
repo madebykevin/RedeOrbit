@@ -1,0 +1,204 @@
+Starting org.bukkit.craftbukkit.Main
+[13:30:58 INFO]: [bootstrap] Running Java 25 (Java HotSpot(TM) 64-Bit Server VM 25.0.1+8-LTS-27; Oracle Corporation null) on Windows 11 10.0 (amd64)
+[13:30:58 INFO]: [bootstrap] Loading Paper 26.3-253-main@63e41db (2026-11-15T17:14:05Z) for Minecraft 26.3
+[13:30:58 INFO]: [PluginInitializerManager] Initializing plugins...
+[13:30:59 INFO]: [PluginInitializerManager] Initialized 4 plugins
+[13:30:59 INFO]: [PluginInitializerManager] Bukkit plugins (4):
+ - LPC (3.7.2), LuckPerms (5.5.71), OrbitAdmin (1.0.0), TAB (6.2.1)
+[13:31:03 INFO]: [ca.spottedleaf.dataconverter.minecraft.datatypes.MCTypeRegistry] Initialising converters for DataConverter...
+[13:31:03 INFO]: [com.destroystokyo.paper.profile.PaperServicesDiscoveryService] Environment: Environment[discoveryUrl=https://discovery.minecraftservices.com/minecraft/client, name=PROD]
+[13:31:04 INFO]: [ca.spottedleaf.dataconverter.minecraft.datatypes.MCTypeRegistry] Finished initialising converters for DataConverter in 550,3ms
+[13:31:06 INFO]: Loaded 1866 advancements
+[13:31:06 INFO]: Starting minecraft server version 26.3
+[13:31:06 INFO]: Loading properties
+[13:31:06 INFO]: This server is running Paper version 26.3-253-main@63e41db (2026-11-15T17:14:05Z) (Implementing API version 26.3.build.253-stable)
+[13:31:06 INFO]: [spark] This server bundles the spark profiler. For more information please visit https://docs.papermc.io/paper/profiling
+[13:31:06 INFO]: Server Ping Player Sample Count: 12
+[13:31:06 INFO]: Using 4 threads for Netty based IO
+[13:31:06 INFO]: [ca.spottedleaf.moonrise.common.util.FMA] FMA supported: true as determined by performance comparison test
+[13:31:06 INFO]: [MoonriseCommon] Paper is using 3 worker threads, 1 I/O threads
+[13:31:07 INFO]: Default game type: SURVIVAL
+[13:31:07 INFO]: Generating keypair
+[13:31:07 INFO]: Starting Minecraft server on 127.0.0.1:25575
+>   [13:31:07 INFO]: Paper: Using Java compression from Velocity.
+>   [13:31:07 INFO]: Paper: Using Java cipher from Velocity.
+>   [13:31:07 INFO]: [LuckPerms] Loading server plugin LuckPerms v5.5.71
+>   [13:31:07 INFO]: [LuckPerms] Loading configuration...
+>   [13:31:07 INFO]: [TAB] Loading server plugin TAB v6.2.1
+>   [13:31:07 INFO]: [OrbitAdmin] Loading server plugin OrbitAdmin v1.0.0
+>   [13:31:07 INFO]: [LPC] Loading server plugin LPC v3.7.2
+>   [13:31:07 INFO]: [LuckPerms] Enabling LuckPerms v5.5.71
+>   [13:31:07 INFO]: [96m       [36m __    [0m
+>   [13:31:07 INFO]: [96m  |    [36m|__)   [32mLuckPerms[0m [96mv5.5.71[0m
+>   [13:31:07 INFO]: [96m  |___ [36m|      [90mRunning on Bukkit - Paper[0m
+>   [13:31:07 INFO]: 
+>   [13:31:07 INFO]: [LuckPerms] Loading storage provider... [H2]
+>   [13:31:08 INFO]: [LuckPerms] Loading internal permission managers...
+>   [13:31:08 INFO]: [LuckPerms] Performing initial data load...
+>   [13:31:08 INFO]: [LuckPerms] Successfully enabled. (took 1031ms)
+>   [13:31:08 INFO]: Preparing level "world"
+>   [13:31:09 INFO]: Loading 0 persistent chunks for level 'minecraft:overworld'...
+>   [13:31:09 INFO]: Preparing spawn area: 100%
+>   [13:31:09 INFO]: Prepared spawn area in 4 ms
+>   [13:31:09 INFO]: Loading 0 persistent chunks for level 'minecraft:the_nether'...
+>   [13:31:09 INFO]: Preparing spawn area: 100%
+>   [13:31:09 INFO]: Prepared spawn area in 1 ms
+>   [13:31:09 INFO]: Loading 0 persistent chunks for level 'minecraft:the_end'...
+>   [13:31:09 INFO]: Prepared spawn area in 1 ms
+>   [13:31:09 INFO]: Done preparing level "world" (0.724s)
+>   [13:31:09 INFO]: [TAB] Enabling TAB v6.2.1
+>   [13:31:09 INFO]: [TAB] [37mFound NMS implementation: me.neznamy.tab.platforms.bukkit.paper_26_2.NMSImplementationProvider[0m
+>   [13:31:10 INFO]: [TAB] [92mEnabled in 453ms[0m
+>   [13:31:10 INFO]: [OrbitAdmin] Enabling OrbitAdmin v1.0.0
+>   [13:31:10 INFO]: [OrbitAdmin] Painel e estrela inicializados. Estrela removível; slot 9 protegido contra substituição.
+>   [13:31:10 INFO]: [LPC] Enabling LPC v3.7.2
+>   [13:31:10 INFO]: [spark] Starting background profiler...
+>   [13:31:10 INFO]: [spark] The async-profiler engine is not supported for your os/arch (windows11/amd64), so the built-in Java engine will be used instead.
+>   [13:31:10 INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
+>   [13:31:10 INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
+>   [13:31:10 INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end
+>   [13:31:10 INFO]: Running delayed init tasks
+>   [13:31:10 INFO]: [37m[[1m[37m[96mL[36mP[0m[37m][0m [37mOutro comando está sendo executado, aguarde terminar...[0m
+>   [13:31:10 INFO]: [37m[[1m[37m[96mL[36mP[0m[37m][0m [37mOutro comando está sendo executado, aguarde terminar...[0m
+>   [13:31:10 INFO]: [37m[[1m[37m[96mL[36mP[0m[37m][0m [37mOutro comando está sendo executado, aguarde terminar...[0m
+>   [13:31:10 INFO]: [37m[[1m[37m[96mL[36mP[0m[37m][0m [37mOutro comando está sendo executado, aguarde terminar...[0m
+>   [13:31:10 INFO]: [37m[[1m[37m[96mL[36mP[0m[37m][0m [37mOutro comando está sendo executado, aguarde terminar...[0m
+>   [13:31:10 INFO]: [37m[[1m[37m[96mL[36mP[0m[37m][0m [37mOutro comando está sendo executado, aguarde terminar...[0m
+>   [13:31:10 INFO]: [37m[[1m[37m[96mL[36mP[0m[37m][0m [37mOutro comando está sendo executado, aguarde terminar...[0m
+>   [13:31:10 INFO]: [37m[[1m[37m[96mL[36mP[0m[37m][0m [37mOutro comando está sendo executado, aguarde terminar...[0m
+>   [13:31:10 INFO]: [37m[[1m[37m[96mL[36mP[0m[37m][0m [37mOutro comando está sendo executado, aguarde terminar...[0m
+>   [13:31:10 INFO]: [37m[[1m[37m[96mL[36mP[0m[37m][0m [37mOutro comando está sendo executado, aguarde terminar...[0m
+>   [13:31:10 INFO]: [37m[[1m[37m[96mL[36mP[0m[37m][0m [37mOutro comando está sendo executado, aguarde terminar...[0m
+>   [13:31:10 INFO]: [37m[[1m[37m[96mL[36mP[0m[37m][0m [37mOutro comando está sendo executado, aguarde terminar...[0m
+>   [13:31:10 INFO]: [37m[[1m[37m[96mL[36mP[0m[37m][0m [37mOutro comando está sendo executado, aguarde terminar...[0m
+>   [13:31:10 INFO]: [37m[[1m[37m[96mL[36mP[0m[37m][0m [37mOutro comando está sendo executado, aguarde terminar...[0m
+>   [13:31:10 INFO]: [37m[[1m[37m[96mL[36mP[0m[37m][0m [37mOutro comando está sendo executado, aguarde terminar...[0m
+>   [13:31:10 INFO]: [37m[[1m[37m[96mL[36mP[0m[37m][0m [37mOutro comando está sendo executado, aguarde terminar...[0m
+>   [13:31:10 INFO]: [37m[[1m[37m[96mL[36mP[0m[37m][0m [37mOutro comando está sendo executado, aguarde terminar...[0m
+>   [13:31:10 INFO]: [37m[[1m[37m[96mL[36mP[0m[37m][0m [37mOutro comando está sendo executado, aguarde terminar...[0m
+>   [13:31:10 INFO]: [37m[[1m[37m[96mL[36mP[0m[37m][0m [37mOutro comando está sendo executado, aguarde terminar...[0m
+>   [13:31:10 INFO]: [37m[[1m[37m[96mL[36mP[0m[37m][0m [37mOutro comando está sendo executado, aguarde terminar...[0m
+>   [13:31:10 INFO]: [37m[[1m[37m[96mL[36mP[0m[37m][0m [37mOutro comando está sendo executado, aguarde terminar...[0m
+>   [13:31:10 INFO]: [37m[[1m[37m[96mL[36mP[0m[37m][0m [37mOutro comando está sendo executado, aguarde terminar...[0m
+>   [13:31:10 INFO]: [37m[[1m[37m[96mL[36mP[0m[37m][0m [37mOutro comando está sendo executado, aguarde terminar...[0m
+>   [13:31:10 INFO]: [37m[[1m[37m[96mL[36mP[0m[37m][0m [37mOutro comando está sendo executado, aguarde terminar...[0m
+>   [13:31:10 INFO]: Done (13.083s)! For help, type "help"
+> >   [13:31:10 INFO]: [37m[[1m[37m[96mL[36mP[0m[37m][0m [92mDefinir [96morbitadmin.open[92m a [96mtrue[92m para [96mdono[92m no contexto [93mglobal[92m.[0m
+>   [13:31:10 INFO]: [37m[[1m[37m[96mL[36mP[0m[37m][0m [37mOutro comando está sendo executado, aguarde terminar...[0m
+>   [13:31:10 INFO]: [37m[[1m[37m[96mL[36mP[0m[37m][0m [92mDefinir [96morbitadmin.kick[92m a [96mtrue[92m para [96mdono[92m no contexto [93mglobal[92m.[0m
+>   [13:31:10 INFO]: [37m[[1m[37m[96mL[36mP[0m[37m][0m [92mDefinir [96morbitadmin.protected[92m a [96mtrue[92m para [96mdono[92m no contexto [93mglobal[92m.[0m
+>   [13:31:10 INFO]: [37m[[1m[37m[96mL[36mP[0m[37m][0m [92mDefinir [96morbitadmin.gamemode[92m a [96mtrue[92m para [96mdono[92m no contexto [93mglobal[92m.[0m
+>   [13:31:10 INFO]: [37m[[1m[37m[96mL[36mP[0m[37m][0m [92mDefinir [96morbitadmin.teleport[92m a [96mtrue[92m para [96mdono[92m no contexto [93mglobal[92m.[0m
+>   [13:31:10 INFO]: [37m[[1m[37m[96mL[36mP[0m[37m][0m [92mDefinir [96morbitadmin.ban[92m a [96mtrue[92m para [96mdono[92m no contexto [93mglobal[92m.[0m
+>   [13:31:10 INFO]: [37m[[1m[37m[96mL[36mP[0m[37m][0m [92mDefinir [96morbitadmin.unban[92m a [96mtrue[92m para [96mdono[92m no contexto [93mglobal[92m.[0m
+>   [13:31:10 INFO]: [37m[[1m[37m[96mL[36mP[0m[37m][0m [92mDefinir [96morbitadmin.fly[92m a [96mtrue[92m para [96mdono[92m no contexto [93mglobal[92m.[0m
+>   [13:31:10 INFO]: [37m[[1m[37m[96mL[36mP[0m[37m][0m [92mDefinir [96morbitadmin.vanish[92m a [96mtrue[92m para [96mdono[92m no contexto [93mglobal[92m.[0m
+>   [13:31:10 INFO]: [37m[[1m[37m[96mL[36mP[0m[37m][0m [92mDefinir [96morbitadmin.spawn[92m a [96mtrue[92m para [96mdono[92m no contexto [93mglobal[92m.[0m
+>   [13:31:10 INFO]: [37m[[1m[37m[96mL[36mP[0m[37m][0m [92mDefinir [96morbitadmin.override[92m a [96mtrue[92m para [96mdono[92m no contexto [93mglobal[92m.[0m
+>   [13:31:10 INFO]: [37m[[1m[37m[96mL[36mP[0m[37m][0m [92mDefinir [96morbitadmin.reload[92m a [96mtrue[92m para [96mdono[92m no contexto [93mglobal[92m.[0m
+>   [13:31:10 INFO]: [37m[[1m[37m[96mL[36mP[0m[37m][0m [92mDefinir [96morbitadmin.open[92m a [96mtrue[92m para [96madmin[92m no contexto [93mglobal[92m.[0m
+>   [13:31:10 INFO]: [37m[[1m[37m[96mL[36mP[0m[37m][0m [92mDefinir [96morbitadmin.kick[92m a [96mtrue[92m para [96madmin[92m no contexto [93mglobal[92m.[0m
+>   [13:31:10 INFO]: [37m[[1m[37m[96mL[36mP[0m[37m][0m [92mDefinir [96morbitadmin.protected[92m a [96mtrue[92m para [96madmin[92m no contexto [93mglobal[92m.[0m
+>   [13:31:10 INFO]: [37m[[1m[37m[96mL[36mP[0m[37m][0m [92mDefinir [96morbitadmin.gamemode[92m a [96mtrue[92m para [96madmin[92m no contexto [93mglobal[92m.[0m
+>   [13:31:10 INFO]: [37m[[1m[37m[96mL[36mP[0m[37m][0m [92mDefinir [96morbitadmin.teleport[92m a [96mtrue[92m para [96madmin[92m no contexto [93mglobal[92m.[0m
+>   [13:31:10 INFO]: [37m[[1m[37m[96mL[36mP[0m[37m][0m [92mDefinir [96morbitadmin.ban[92m a [96mtrue[92m para [96madmin[92m no contexto [93mglobal[92m.[0m
+>   [13:31:10 INFO]: [37m[[1m[37m[96mL[36mP[0m[37m][0m [92mDefinir [96morbitadmin.unban[92m a [96mtrue[92m para [96madmin[92m no contexto [93mglobal[92m.[0m
+>   [13:31:10 INFO]: [37m[[1m[37m[96mL[36mP[0m[37m][0m [92mDefinir [96morbitadmin.fly[92m a [96mtrue[92m para [96madmin[92m no contexto [93mglobal[92m.[0m
+>   [13:31:10 INFO]: [37m[[1m[37m[96mL[36mP[0m[37m][0m [92mDefinir [96morbitadmin.vanish[92m a [96mtrue[92m para [96madmin[92m no contexto [93mglobal[92m.[0m
+>   [13:31:10 INFO]: [37m[[1m[37m[96mL[36mP[0m[37m][0m [92mDefinir [96morbitadmin.spawn[92m a [96mtrue[92m para [96madmin[92m no contexto [93mglobal[92m.[0m
+>   [13:31:10 INFO]: [37m[[1m[37m[96mL[36mP[0m[37m][0m [92mDefinir [96morbitadmin.open[92m a [96mtrue[92m para [96msuporte[92m no contexto [93mglobal[92m.[0m
+>   [13:31:10 INFO]: [37m[[1m[37m[96mL[36mP[0m[37m][0m [92mDefinir [96morbitadmin.kick[92m a [96mtrue[92m para [96msuporte[92m no contexto [93mglobal[92m.[0m
+>   [13:31:10 INFO]: [37m[[1m[37m[96mL[36mP[0m[37m][0m [92mDefinir [96morbitadmin.protected[92m a [96mtrue[92m para [96msuporte[92m no contexto [93mglobal[92m.[0m
+>   [13:31:10 INFO]: [37m[[1m[37m[96mL[36mP[0m[37m][0m [97m[96m(Importar) -> [97mIniciando processo de importação.[0m
+>   [13:31:10 INFO]: [37m[[1m[37m[96mL[36mP[0m[37m][0m [97m[96m(Importar) -> [97mReading data....[0m
+>   [13:31:10 INFO]: [37m[[1m[37m[96mL[36mP[0m[37m][0m [97m[96m(Importar) -> [97mWaiting for initial update task to complete....[0m
+>   [13:31:10 INFO]: [37m[[1m[37m[96mL[36mP[0m[37m][0m [97m[96m(Importar) -> [97mSetting up data processor....[0m
+>   [13:31:10 INFO]: [37m[[1m[37m[96mL[36mP[0m[37m][0m [97m[96m(Importar) -> [97mAll data entries have been processed and scheduled for import - now waiting for the execution to complete..[0m
+>   [13:31:10 INFO]: [37m[[1m[37m[96mL[36mP[0m[37m][0m [37m[96m(Importar)[37m [1m[92mCONCLUÍDO[0m[37m - demorou [96m0.02[37m segundos.[0m
+> >   [13:31:13 INFO]: [37m[[1m[37m[96mL[36mP[0m[37m][0m [96mPrefixos de dono[0m
+>   [13:31:13 INFO]: [37m[[1m[37m[96mL[36mP[0m[37m][0m [96m->[0m [96m1900[97m - '? [35m[97m'[0m [90m([37mherdado de [92msi mesmo[37m)[90m [0m
+>   [13:31:13 INFO]: [37m[[1m[37m[96mL[36mP[0m[37m][0m [96m->[0m [96m900[97m - '[35m[Dono] [97m'[0m [90m([37mherdado de [92msi mesmo[37m)[90m [0m
+>   [13:31:13 INFO]: [37m[[1m[37m[96mL[36mP[0m[37m][0m [96m->[0m [96m1[97m - ''[0m [90m([37mherdado de [92mdefault[37m)[90m [0m
+>   [13:31:13 INFO]: [37m[[1m[37m[96mL[36mP[0m[37m][0m [96mdono não tem sufixos.[0m
+>   [13:31:13 INFO]: [37m[[1m[37m[96mL[36mP[0m[37m][0m [96mdono não tem meta.[0m
+> >   [13:31:13 INFO]: [37m[[1m[37m[96mL[36mP[0m[37m][0m [96mPrefixos de admin[0m
+>   [13:31:13 INFO]: [37m[[1m[37m[96mL[36mP[0m[37m][0m [96m->[0m [96m1800[97m - '? [31m[97m'[0m [90m([37mherdado de [92msi mesmo[37m)[90m [0m
+>   [13:31:13 INFO]: [37m[[1m[37m[96mL[36mP[0m[37m][0m [96m->[0m [96m800[97m - '[31m[Admin] [97m'[0m [90m([37mherdado de [92msi mesmo[37m)[90m [0m
+>   [13:31:13 INFO]: [37m[[1m[37m[96mL[36mP[0m[37m][0m [96m->[0m [96m1[97m - ''[0m [90m([37mherdado de [92mdefault[37m)[90m [0m
+>   [13:31:13 INFO]: [37m[[1m[37m[96mL[36mP[0m[37m][0m [96madmin não tem sufixos.[0m
+>   [13:31:13 INFO]: [37m[[1m[37m[96mL[36mP[0m[37m][0m [96madmin não tem meta.[0m
+> >   [13:31:13 INFO]: [37m[[1m[37m[96mL[36mP[0m[37m][0m [96mPrefixos de suporte[0m
+>   [13:31:13 INFO]: [37m[[1m[37m[96mL[36mP[0m[37m][0m [96m->[0m [96m1700[97m - '? [93m[97m'[0m [90m([37mherdado de [92msi mesmo[37m)[90m [0m
+>   [13:31:13 INFO]: [37m[[1m[37m[96mL[36mP[0m[37m][0m [96m->[0m [96m700[97m - '[93m[Suporte] [97m'[0m [90m([37mherdado de [92msi mesmo[37m)[90m [0m
+>   [13:31:13 INFO]: [37m[[1m[37m[96mL[36mP[0m[37m][0m [96m->[0m [96m1[97m - ''[0m [90m([37mherdado de [92mdefault[37m)[90m [0m
+>   [13:31:13 INFO]: [37m[[1m[37m[96mL[36mP[0m[37m][0m [96msuporte não tem sufixos.[0m
+>   [13:31:13 INFO]: [37m[[1m[37m[96mL[36mP[0m[37m][0m [96msuporte não tem meta.[0m
+> >   [13:31:14 INFO]: [37m[[1m[37m[96mL[36mP[0m[37m][0m [96mPrefixos de parceiro[0m
+>   [13:31:14 INFO]: [37m[[1m[37m[96mL[36mP[0m[37m][0m [96m->[0m [96m1600[97m - '? [91m[97m'[0m [90m([37mherdado de [92msi mesmo[37m)[90m [0m
+>   [13:31:14 INFO]: [37m[[1m[37m[96mL[36mP[0m[37m][0m [96m->[0m [96m600[97m - '[91m[Parceiro] [97m'[0m [90m([37mherdado de [92msi mesmo[37m)[90m [0m
+>   [13:31:14 INFO]: [37m[[1m[37m[96mL[36mP[0m[37m][0m [96m->[0m [96m1[97m - ''[0m [90m([37mherdado de [92mdefault[37m)[90m [0m
+>   [13:31:14 INFO]: [37m[[1m[37m[96mL[36mP[0m[37m][0m [96mparceiro não tem sufixos.[0m
+>   [13:31:14 INFO]: [37m[[1m[37m[96mL[36mP[0m[37m][0m [96mparceiro não tem meta.[0m
+> >   [13:31:14 INFO]: [37m[[1m[37m[96mL[36mP[0m[37m][0m [96mPrefixos de shine[0m
+>   [13:31:14 INFO]: [37m[[1m[37m[96mL[36mP[0m[37m][0m [96m->[0m [96m1500[97m - '? '[0m [90m([37mherdado de [92msi mesmo[37m)[90m [0m
+>   [13:31:14 INFO]: [37m[[1m[37m[96mL[36mP[0m[37m][0m [96m->[0m [96m500[97m - '[Shine] '[0m [90m([37mherdado de [92msi mesmo[37m)[90m [0m
+>   [13:31:14 INFO]: [37m[[1m[37m[96mL[36mP[0m[37m][0m [96m->[0m [96m1[97m - ''[0m [90m([37mherdado de [92mdefault[37m)[90m [0m
+>   [13:31:14 INFO]: [37m[[1m[37m[96mL[36mP[0m[37m][0m [96mshine não tem sufixos.[0m
+>   [13:31:14 INFO]: [37m[[1m[37m[96mL[36mP[0m[37m][0m [96mshine não tem meta.[0m
+> >   [13:31:14 INFO]: [37m[[1m[37m[96mL[36mP[0m[37m][0m [96mPrefixos de overlord[0m
+>   [13:31:14 INFO]: [37m[[1m[37m[96mL[36mP[0m[37m][0m [96m->[0m [96m1400[97m - '? [30m[97m'[0m [90m([37mherdado de [92msi mesmo[37m)[90m [0m
+>   [13:31:14 INFO]: [37m[[1m[37m[96mL[36mP[0m[37m][0m [96m->[0m [96m400[97m - '[30m[Overlord] [97m'[0m [90m([37mherdado de [92msi mesmo[37m)[90m [0m
+>   [13:31:14 INFO]: [37m[[1m[37m[96mL[36mP[0m[37m][0m [96m->[0m [96m1[97m - ''[0m [90m([37mherdado de [92mdefault[37m)[90m [0m
+>   [13:31:14 INFO]: [37m[[1m[37m[96mL[36mP[0m[37m][0m [96moverlord não tem sufixos.[0m
+>   [13:31:14 INFO]: [37m[[1m[37m[96mL[36mP[0m[37m][0m [96moverlord não tem meta.[0m
+> >   [13:31:14 INFO]: [37m[[1m[37m[96mL[36mP[0m[37m][0m [96mPrefixos de pro[0m
+>   [13:31:14 INFO]: [37m[[1m[37m[96mL[36mP[0m[37m][0m [96m->[0m [96m1300[97m - '? [94m[97m'[0m [90m([37mherdado de [92msi mesmo[37m)[90m [0m
+>   [13:31:14 INFO]: [37m[[1m[37m[96mL[36mP[0m[37m][0m [96m->[0m [96m300[97m - '[94m[Pro] [97m'[0m [90m([37mherdado de [92msi mesmo[37m)[90m [0m
+>   [13:31:14 INFO]: [37m[[1m[37m[96mL[36mP[0m[37m][0m [96m->[0m [96m1[97m - ''[0m [90m([37mherdado de [92mdefault[37m)[90m [0m
+>   [13:31:14 INFO]: [37m[[1m[37m[96mL[36mP[0m[37m][0m [96mpro não tem sufixos.[0m
+>   [13:31:14 INFO]: [37m[[1m[37m[96mL[36mP[0m[37m][0m [96mpro não tem meta.[0m
+> >   [13:31:15 INFO]: [37m[[1m[37m[96mL[36mP[0m[37m][0m [96mPrefixos de vip[0m
+>   [13:31:15 INFO]: [37m[[1m[37m[96mL[36mP[0m[37m][0m [96m->[0m [96m1200[97m - '? [92m[97m'[0m [90m([37mherdado de [92msi mesmo[37m)[90m [0m
+>   [13:31:15 INFO]: [37m[[1m[37m[96mL[36mP[0m[37m][0m [96m->[0m [96m200[97m - '[92m[Vip] [97m'[0m [90m([37mherdado de [92msi mesmo[37m)[90m [0m
+>   [13:31:15 INFO]: [37m[[1m[37m[96mL[36mP[0m[37m][0m [96m->[0m [96m1[97m - ''[0m [90m([37mherdado de [92mdefault[37m)[90m [0m
+>   [13:31:15 INFO]: [37m[[1m[37m[96mL[36mP[0m[37m][0m [96mvip não tem sufixos.[0m
+>   [13:31:15 INFO]: [37m[[1m[37m[96mL[36mP[0m[37m][0m [96mvip não tem meta.[0m
+> >   [13:31:15 INFO]: [37m[[1m[37m[96mL[36mP[0m[37m][0m [91mErro: Arquivo [31mC:\Users\ionbr\OneDrive\Documentos\Kevin\RedeOrbit\.orbit-test\plugins\LuckPerms\orbit-tags-verificado.json.gz[91m já existe.[0m
+> >   [13:31:16 INFO]: System chat: Stopping the server
+>   [13:31:16 INFO]: Stopping server
+>   [13:31:16 INFO]: [LPC] Disabling LPC v3.7.2
+>   [13:31:16 INFO]: [OrbitAdmin] Disabling OrbitAdmin v1.0.0
+>   [13:31:16 INFO]: [TAB] Disabling TAB v6.2.1
+>   [13:31:16 INFO]: [TAB] [92mDisabled in 0ms[0m
+>   [13:31:16 INFO]: [LuckPerms] Disabling LuckPerms v5.5.71
+>   [13:31:16 INFO]: [LuckPerms] Starting shutdown process...
+>   [13:31:16 INFO]: [LuckPerms] Closing storage...
+>   [13:31:16 INFO]: [LuckPerms] Goodbye!
+>   [13:31:16 INFO]: Saving players
+>   [13:31:16 INFO]: Saving worlds
+>   [13:31:16 INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
+>   [13:31:16 INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'minecraft:overworld'
+>   [13:31:16 INFO]: [ChunkHolderManager] Halted chunk system for world 'minecraft:overworld'
+>   [13:31:16 INFO]: [ChunkHolderManager] Saving all chunkholders for world 'minecraft:overworld'
+>   [13:31:16 INFO]: [ChunkHolderManager] Saved 0 block chunks, 0 entity chunks, 0 poi chunks in world 'minecraft:overworld' in 0,00s
+>   [13:31:16 INFO]: [ChunkHolderManager] Waiting 60s for chunk I/O to halt for world 'minecraft:overworld'
+>   [13:31:16 INFO]: [ChunkHolderManager] Halted I/O scheduler for world 'minecraft:overworld'
+>   [13:31:16 INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
+>   [13:31:16 INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'minecraft:the_nether'
+>   [13:31:16 INFO]: [ChunkHolderManager] Halted chunk system for world 'minecraft:the_nether'
+>   [13:31:16 INFO]: [ChunkHolderManager] Saving all chunkholders for world 'minecraft:the_nether'
+>   [13:31:16 INFO]: [ChunkHolderManager] Saved 0 block chunks, 0 entity chunks, 0 poi chunks in world 'minecraft:the_nether' in 0,00s
+>   [13:31:16 INFO]: [ChunkHolderManager] Waiting 60s for chunk I/O to halt for world 'minecraft:the_nether'
+>   [13:31:16 INFO]: [ChunkHolderManager] Halted I/O scheduler for world 'minecraft:the_nether'
+>   [13:31:16 INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end
+>   [13:31:16 INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'minecraft:the_end'
+>   [13:31:16 INFO]: [ChunkHolderManager] Halted chunk system for world 'minecraft:the_end'
+>   [13:31:16 INFO]: [ChunkHolderManager] Saving all chunkholders for world 'minecraft:the_end'
+>   [13:31:16 INFO]: [ChunkHolderManager] Saved 0 block chunks, 0 entity chunks, 0 poi chunks in world 'minecraft:the_end' in 0,00s
+>   [13:31:16 INFO]: [ChunkHolderManager] Waiting 60s for chunk I/O to halt for world 'minecraft:the_end'
+>   [13:31:16 INFO]: [ChunkHolderManager] Halted I/O scheduler for world 'minecraft:the_end'
+>   [13:31:16 INFO]: Waiting for all RegionFile I/O tasks to complete...
+>   [13:31:16 INFO]: All RegionFile I/O tasks to complete
+>   [13:31:16 INFO]: [MoonriseCommon] Awaiting termination of worker pool for up to 60s...
+>   [13:31:16 INFO]: [MoonriseCommon] Awaiting termination of I/O pool for up to 60s...
+> 

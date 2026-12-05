@@ -1,0 +1,209 @@
+id: smp_clans
+title: <dark_purple>{smp_clan_name}</dark_purple>
+rows: 6
+scope: smp
+items:
+  '10':
+    material: AMETHYST_SHARD
+    amount: 1
+    name: <light_purple>Informações e membros
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.clan.nav|info
+  '11':
+    material: ENDER_EYE
+    amount: 1
+    name: <green>Base do clã
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.clan.nav|base_menu
+  '12':
+    material: COMPASS
+    amount: 1
+    name: <yellow>Definir base aqui
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.clan|setbase
+  '14':
+    material: NETHER_STAR
+    amount: 1
+    name: <gold>Cargos e permissões
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.clan.nav|roles
+  '15':
+    material: PLAYER_HEAD
+    amount: 1
+    glow: false
+    hidden: false
+    use-held-item: true
+    show-native-info: false
+    held-item: H4sIAAAAAAAA/+NiYGBm4HZJLEkMSy0qzszPY2AQns/BwJSZwiCam5mXmlyUmFZiVZCTWJlaFJ+RmpjCzMCanF+aV8LAwMDIAAAx+ypnPgAAAA==
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.clan|members
+  '16':
+    material: NAME_TAG
+    amount: 1
+    name: <aqua>Convidar jogador
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.clan|invite
+  '22':
+    material: ANVIL
+    amount: 1
+    name: <green>Criar clã
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.clan|create
+  '28':
+    material: CHEST
+    amount: 1
+    name: <green>Depositar moedas
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.clan|deposit
+  '29':
+    material: GOLD_INGOT
+    amount: 1
+    name: <gold>Banco do clã
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.clan.nav|bank
+  '30':
+    material: HOPPER
+    amount: 1
+    name: <yellow>Sacar moedas
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.clan|withdraw
+  '32':
+    material: WRITABLE_BOOK
+    amount: 1
+    name: <aqua>Convites
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.clan.nav|invites
+  '33':
+    material: DIAMOND_SWORD
+    amount: 1
+    name: <yellow>Estatísticas
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.clan.nav|stats
+  '34':
+    material: SHIELD
+    amount: 1
+    name: <red>Relações
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.clan.nav|relations
+  '50':
+    material: LIME_DYE
+    amount: 1
+    name: <green>Aceitar convite
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.clan|accept
+  '51':
+    material: RED_DYE
+    amount: 1
+    name: <red>Recusar convite
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.clan|deny
+  '52':
+    material: COMPARATOR
+    amount: 1
+    name: <gray>Configurações
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.clan.nav|settings
+  '53':
+    material: OAK_DOOR
+    amount: 1
+    name: <red>Sair do clã
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.clan|leave

@@ -1,0 +1,53 @@
+kits:
+  items:
+    IRON_AXE:
+      issued: 2
+    CROSSBOW:
+      issued: 1
+    COBBLESTONE:
+      issued: 1
+    GOLDEN_APPLE:
+      issued: 2
+    BLAZE_POWDER:
+      issued: 1
+    ARROW:
+      issued: 1
+    COOKED_BEEF:
+      issued: 2
+    IRON_PICKAXE:
+      issued: 1
+    GOLDEN_BOOTS:
+      issued: 1
+    LEATHER_LEGGINGS:
+      issued: 1
+    IRON_CHESTPLATE:
+      issued: 1
+    LEATHER_HELMET:
+      issued: 1
+    SHIELD:
+      issued: 2
+    STONE_SWORD:
+      issued: 2
+    SPRUCE_PLANKS:
+      issued: 1
+    PRISMARINE_CRYSTALS:
+      issued: 1
+    IRON_BOOTS:
+      issued: 1
+    DIAMOND_LEGGINGS:
+      issued: 1
+    GOLDEN_CHESTPLATE:
+      issued: 1
+    DIAMOND_HELMET:
+      issued: 1
+  issued: 2
+powers:
+  coracao-da-fenix:
+    issued: 1
+  mordida-do-inverno:
+    issued: 1
+results:
+  deaths: 0
+  kills: 0
+anti-farm:
+  pair-last-xp: {}

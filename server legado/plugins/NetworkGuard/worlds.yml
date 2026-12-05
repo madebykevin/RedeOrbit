@@ -1,0 +1,577 @@
+worlds:
+  lobby:
+    profile: lobby
+    rules:
+      combat: ALLOW
+      movement: BLOCK
+      invalid-packets: BLOCK
+      reach: ALLOW
+      speed: ALLOW
+      fly: ALLOW
+    esp:
+      players: false
+      chests: false
+    xray:
+      enabled: false
+      engine: 1
+  lobby_the_end:
+    profile: lobby
+    rules:
+      combat: ALLOW
+      movement: ALLOW
+      invalid-packets: ALLOW
+    esp:
+      players: false
+      chests: false
+    xray:
+      enabled: false
+      engine: 1
+  survival:
+    profile: survival
+    rules:
+      combat: ALLOW
+      movement: ALLOW
+      invalid-packets: ALLOW
+      reach: ALLOW
+      speed: ALLOW
+      fly: ALLOW
+    esp:
+      players: false
+      chests: false
+    xray:
+      enabled: false
+      engine: 2
+  survival_nether:
+    profile: survival
+    rules:
+      combat: ALLOW
+      movement: ALLOW
+      invalid-packets: ALLOW
+      reach: ALLOW
+      speed: ALLOW
+      fly: ALLOW
+    esp:
+      players: false
+      chests: false
+    xray:
+      enabled: false
+      engine: 2
+  survival_the_end:
+    profile: survival
+    rules:
+      combat: ALLOW
+      movement: ALLOW
+      invalid-packets: ALLOW
+      reach: ALLOW
+      speed: ALLOW
+      fly: ALLOW
+    esp:
+      players: false
+      chests: false
+    xray:
+      enabled: false
+      engine: 2
+  randomkits:
+    profile: randomkits
+    rules:
+      combat: BLOCK
+      movement: BLOCK
+      invalid-packets: BLOCK
+      reach: BLOCK
+      speed: BLOCK
+      fly: BLOCK
+    esp:
+      players: false
+      chests: false
+    xray:
+      enabled: false
+      engine: 1
+  smp:
+    profile: survival
+    rules:
+      combat: BLOCK
+      movement: BLOCK
+      invalid-packets: BLOCK
+      reach: BLOCK
+      speed: BLOCK
+      fly: BLOCK
+    esp:
+      players: false
+      chests: false
+    xray:
+      enabled: false
+      engine: 2
+  smp_nether:
+    profile: survival
+    rules:
+      combat: BLOCK
+      movement: BLOCK
+      invalid-packets: BLOCK
+      reach: BLOCK
+      speed: BLOCK
+      fly: BLOCK
+    esp:
+      players: false
+      chests: false
+    xray:
+      enabled: false
+      engine: 2
+  smp_the_end:
+    profile: survival
+    rules:
+      combat: BLOCK
+      movement: BLOCK
+      invalid-packets: BLOCK
+      reach: BLOCK
+      speed: BLOCK
+      fly: BLOCK
+    esp:
+      players: false
+      chests: false
+    xray:
+      enabled: false
+      engine: 2
+  world:
+    profile: survival
+    rules:
+      combat: ALLOW
+      movement: ALLOW
+      invalid-packets: ALLOW
+    esp:
+      players: false
+      chests: false
+    xray:
+      enabled: false
+      engine: 1
+  world_nether:
+    profile: survival
+    rules:
+      combat: ALLOW
+      movement: ALLOW
+      invalid-packets: ALLOW
+    esp:
+      players: false
+      chests: false
+    xray:
+      enabled: false
+      engine: 1
+  world_the_end:
+    profile: survival
+    rules:
+      combat: ALLOW
+      movement: ALLOW
+      invalid-packets: ALLOW
+    esp:
+      players: false
+      chests: false
+    xray:
+      enabled: false
+      engine: 1
+  smp_spawn:
+    profile: survival
+    rules:
+      combat: ALLOW
+      movement: ALLOW
+      invalid-packets: ALLOW
+    esp:
+      players: false
+      chests: false
+    xray:
+      enabled: false
+      engine: 1
+  new_smp_spawn:
+    profile: survival
+    rules:
+      combat: ALLOW
+      movement: ALLOW
+      invalid-packets: ALLOW
+    esp:
+      players: false
+      chests: false
+    xray:
+      enabled: false
+      engine: 1
+  creative:
+    profile: survival
+    rules:
+      combat: ALLOW
+      movement: ALLOW
+      invalid-packets: ALLOW
+    esp:
+      players: false
+      chests: false
+    xray:
+      enabled: false
+      engine: 1
+  creative_v2:
+    profile: survival
+    rules:
+      combat: ALLOW
+      movement: ALLOW
+      invalid-packets: ALLOW
+    esp:
+      players: false
+      chests: false
+    xray:
+      enabled: false
+      engine: 1
+  orbit_raid_822c92c8c7564fd7962e8ec3f56243e7:
+    profile: survival
+    rules:
+      combat: ALLOW
+      movement: ALLOW
+      invalid-packets: ALLOW
+    esp:
+      players: false
+      chests: false
+    xray:
+      enabled: false
+      engine: 1
+  orbit_raid_6a6f50e0c39c40038d82fcebf7121376:
+    profile: survival
+    rules:
+      combat: ALLOW
+      movement: ALLOW
+      invalid-packets: ALLOW
+    esp:
+      players: false
+      chests: false
+    xray:
+      enabled: false
+      engine: 1
+  orbit_raid_0a8e775311094b80ac8050018ea3bf64:
+    profile: survival
+    rules:
+      combat: ALLOW
+      movement: ALLOW
+      invalid-packets: ALLOW
+    esp:
+      players: false
+      chests: false
+    xray:
+      enabled: false
+      engine: 1
+  orbit_raid_4d665772a4a2446c80f24f8def5676b2:
+    profile: survival
+    rules:
+      combat: ALLOW
+      movement: ALLOW
+      invalid-packets: ALLOW
+    esp:
+      players: false
+      chests: false
+    xray:
+      enabled: false
+      engine: 1
+  orbit_raid_bd47414d44564906b115ca231ea770d5:
+    profile: survival
+    rules:
+      combat: ALLOW
+      movement: ALLOW
+      invalid-packets: ALLOW
+    esp:
+      players: false
+      chests: false
+    xray:
+      enabled: false
+      engine: 1
+  orbit_raid_5fe024274f92481eaac02e8e601783ca:
+    profile: survival
+    rules:
+      combat: ALLOW
+      movement: ALLOW
+      invalid-packets: ALLOW
+    esp:
+      players: false
+      chests: false
+    xray:
+      enabled: false
+      engine: 1
+  orbit_raid_3c245c67c4174dad89dc04cd55e711b8:
+    profile: survival
+    rules:
+      combat: ALLOW
+      movement: ALLOW
+      invalid-packets: ALLOW
+    esp:
+      players: false
+      chests: false
+    xray:
+      enabled: false
+      engine: 1
+  orbit_raid_dd50eec973c94bc9a48b34598f2e9c94:
+    profile: survival
+    rules:
+      combat: ALLOW
+      movement: ALLOW
+      invalid-packets: ALLOW
+    esp:
+      players: false
+      chests: false
+    xray:
+      enabled: false
+      engine: 1
+  orbit_raid_2ef1fd0ef0f04e25bbb9257a7c3e30b5:
+    profile: survival
+    rules:
+      combat: ALLOW
+      movement: ALLOW
+      invalid-packets: ALLOW
+    esp:
+      players: false
+      chests: false
+    xray:
+      enabled: false
+      engine: 1
+  orbit_raid_0a5a03a9cf2643d69355aa4e6d3fb612:
+    profile: survival
+    rules:
+      combat: ALLOW
+      movement: ALLOW
+      invalid-packets: ALLOW
+    esp:
+      players: false
+      chests: false
+    xray:
+      enabled: false
+      engine: 1
+  orbit_raid_4a7f4d3456174d019ee0a3b06d14a81e:
+    profile: survival
+    rules:
+      combat: ALLOW
+      movement: ALLOW
+      invalid-packets: ALLOW
+    esp:
+      players: false
+      chests: false
+    xray:
+      enabled: false
+      engine: 1
+  orbit_raid_aacf5e8f8001403791a5b71a782e6a1d:
+    profile: survival
+    rules:
+      combat: ALLOW
+      movement: ALLOW
+      invalid-packets: ALLOW
+    esp:
+      players: false
+      chests: false
+    xray:
+      enabled: false
+      engine: 1
+  orbit_raid_5a328c7d8b6042b48f721fba51b9c9dd:
+    profile: survival
+    rules:
+      combat: ALLOW
+      movement: ALLOW
+      invalid-packets: ALLOW
+    esp:
+      players: false
+      chests: false
+    xray:
+      enabled: false
+      engine: 1
+  orbit_raid_769b6992dbb049dfa6f86f7618e33e73:
+    profile: survival
+    rules:
+      combat: ALLOW
+      movement: ALLOW
+      invalid-packets: ALLOW
+    esp:
+      players: false
+      chests: false
+    xray:
+      enabled: false
+      engine: 1
+  orbit_raid_5451a637c3994e56a440c277795db3e0:
+    profile: survival
+    rules:
+      combat: ALLOW
+      movement: ALLOW
+      invalid-packets: ALLOW
+    esp:
+      players: false
+      chests: false
+    xray:
+      enabled: false
+      engine: 1
+  orbit_raid_ccccd85e31a948bf9b81fe921da7b534:
+    profile: survival
+    rules:
+      combat: ALLOW
+      movement: ALLOW
+      invalid-packets: ALLOW
+    esp:
+      players: false
+      chests: false
+    xray:
+      enabled: false
+      engine: 1
+  orbit_raid_a2ce392a49014c08885ade823d4acec8:
+    profile: survival
+    rules:
+      combat: ALLOW
+      movement: ALLOW
+      invalid-packets: ALLOW
+    esp:
+      players: false
+      chests: false
+    xray:
+      enabled: false
+      engine: 1
+  orbit_raid_ad70e230a22d414aaafb41077a2c4ad1:
+    profile: survival
+    rules:
+      combat: ALLOW
+      movement: ALLOW
+      invalid-packets: ALLOW
+    esp:
+      players: false
+      chests: false
+    xray:
+      enabled: false
+      engine: 1
+  orbit_raid_b8ebfa40359c46bbbe0c6c602c121f75:
+    profile: survival
+    rules:
+      combat: ALLOW
+      movement: ALLOW
+      invalid-packets: ALLOW
+    esp:
+      players: false
+      chests: false
+    xray:
+      enabled: false
+      engine: 1
+  orbit_raid_eecf8468190d4ab5bcf33b6c3878d26f:
+    profile: survival
+    rules:
+      combat: ALLOW
+      movement: ALLOW
+      invalid-packets: ALLOW
+    esp:
+      players: false
+      chests: false
+    xray:
+      enabled: false
+      engine: 1
+  orbit_raid_64aed8f5cfff4a56828e539067159ba5:
+    profile: survival
+    rules:
+      combat: ALLOW
+      movement: ALLOW
+      invalid-packets: ALLOW
+    esp:
+      players: false
+      chests: false
+    xray:
+      enabled: false
+      engine: 1
+  orbit_raid_ec58f474fcf347ba821fe4a490fa9a18:
+    profile: survival
+    rules:
+      combat: ALLOW
+      movement: ALLOW
+      invalid-packets: ALLOW
+    esp:
+      players: false
+      chests: false
+    xray:
+      enabled: false
+      engine: 1
+  orbit_raid_396a1f78d8694e68b7d424fe02c76c44:
+    profile: survival
+    rules:
+      combat: ALLOW
+      movement: ALLOW
+      invalid-packets: ALLOW
+    esp:
+      players: false
+      chests: false
+    xray:
+      enabled: false
+      engine: 1
+  orbit_raid_2c3908af3e094aa998b0ee931f77ba7c:
+    profile: survival
+    rules:
+      combat: ALLOW
+      movement: ALLOW
+      invalid-packets: ALLOW
+    esp:
+      players: false
+      chests: false
+    xray:
+      enabled: false
+      engine: 1
+  orbit_raid_4ae6092ec61f4af9b83a78830dc850e2:
+    profile: survival
+    rules:
+      combat: ALLOW
+      movement: ALLOW
+      invalid-packets: ALLOW
+    esp:
+      players: false
+      chests: false
+    xray:
+      enabled: false
+      engine: 1
+  orbit_raid_0bde22e6dcb94b37b079d07ecb6826b2:
+    profile: survival
+    rules:
+      combat: ALLOW
+      movement: ALLOW
+      invalid-packets: ALLOW
+    esp:
+      players: false
+      chests: false
+    xray:
+      enabled: false
+      engine: 1
+  orbit_raid_5033a41f3c454651b1c9e33c5a4c1227:
+    profile: survival
+    rules:
+      combat: ALLOW
+      movement: ALLOW
+      invalid-packets: ALLOW
+    esp:
+      players: false
+      chests: false
+    xray:
+      enabled: false
+      engine: 1
+  orbit_raid_a294ca9358534f57bf6f2c80f87ce862:
+    profile: survival
+    rules:
+      combat: ALLOW
+      movement: ALLOW
+      invalid-packets: ALLOW
+    esp:
+      players: false
+      chests: false
+    xray:
+      enabled: false
+      engine: 1
+  orbit_raid_6ad6a10950264ba0b8edd3913b172fa1:
+    profile: survival
+    rules:
+      combat: ALLOW
+      movement: ALLOW
+      invalid-packets: ALLOW
+    esp:
+      players: false
+      chests: false
+    xray:
+      enabled: false
+      engine: 1
+  orbit_raid_3015772a8d564345a11f547f466229d8:
+    profile: survival
+    rules:
+      combat: ALLOW
+      movement: ALLOW
+      invalid-packets: ALLOW
+    esp:
+      players: false
+      chests: false
+    xray:
+      enabled: false
+      engine: 1

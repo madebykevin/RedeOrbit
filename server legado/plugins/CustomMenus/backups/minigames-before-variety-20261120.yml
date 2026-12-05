@@ -1,0 +1,71 @@
+id: minigames
+title: '<gradient:#ff5555:#ffaa00><bold>MINIGAMES</bold></gradient>'
+rows: 3
+permission: ''
+items:
+  '4':
+    material: FIREWORK_ROCKET
+    amount: 1
+    name: '<gradient:#ff5555:#ffaa00><bold>PARTIDAS RÁPIDAS</bold></gradient>'
+    lore:
+      - '<gray>Escolha uma arena e entre na disputa.'
+  '10':
+    material: NETHERITE_SWORD
+    amount: 1
+    name: '<gradient:#ff5555:#ffbb55><bold>RANDOM KITS</bold></gradient>'
+    lore:
+      - '<gray>Receba armas, blocos e poderes aleatórios.'
+      - '<light_purple>Ganhe experiência e evolua seu nível.'
+      - '<aqua>Jogando agora: {orbit_mode_randomkits}'
+      - ''
+      - '<green>Disponível agora.'
+      - '<yellow>Clique para entrar na arena.'
+    glow: true
+    actions:
+      left:
+        - type: PLAYER_COMMAND
+          value: 'modos ir randomkits'
+  '12':
+    material: FEATHER
+    amount: 1
+    name: '<gradient:#55ffff:#aa55ff><bold>SKYWARS</bold></gradient>'
+    lore:
+      - '<gray>Loot nas ilhas, sobreviva e seja o último.'
+      - '<aqua>Jogando agora: {orbit_mode_skywars}'
+      - '<red>Em breve.'
+  '14':
+    material: RED_BED
+    amount: 1
+    name: '<gradient:#ff5555:#ffaa00><bold>BEDWARS</bold></gradient>'
+    lore:
+      - '<gray>Defenda sua cama e vença as equipes rivais.'
+      - '<aqua>Jogando agora: {orbit_mode_bedwars}'
+      - '<red>Em breve.'
+  '16':
+    material: DIAMOND_SWORD
+    amount: 1
+    name: '<gradient:#aa55ff:#55ffff><bold>ARENA PVP</bold></gradient>'
+    lore:
+      - '<gray>Entre na arena para duelos e combate.'
+      - '<aqua>Jogando agora: {orbit_mode_arenapvp}'
+      - '<red>Em breve.'
+  '22':
+    material: ARROW
+    amount: 1
+    name: '<light_purple><bold>VOLTAR</bold>'
+    lore:
+      - '<gray>Retornar à escolha de categoria.'
+    actions:
+      left:
+        - type: BACK
+          value: ''
+  '26':
+    material: BARRIER
+    amount: 1
+    name: '<red><bold>FECHAR MENU</bold>'
+    lore:
+      - '<gray>Voltar ao jogo.'
+    actions:
+      left:
+        - type: CLOSE
+          value: ''

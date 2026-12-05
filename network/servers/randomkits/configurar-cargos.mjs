@@ -1,0 +1,23 @@
+import fs from 'node:fs';
+import path from 'node:path';
+import {spawn} from 'node:child_process';
+const root=process.cwd(), test=path.join(root,'.orbit-test');
+const ranks=[['dono','Dono','5',900],['admin','Admin','4',800],['suporte','Suporte','e',700],['parceiro','Parceiro','c',600],['oblivion','Oblivion','6',500],['quasar','Quasar','b',400],['astral','Astral','d',300],['eclipse','Eclipse','c',200]];
+let config=fs.readFileSync(path.join(test,'plugins/TAB/config.yml'),'utf8');
+config=config.replace(/header-footer:[\s\S]*?(?=# https:\/\/github.com\/NEZNAMY\/TAB\/wiki\/Feature-guide:-Tablist)/,'header-footer:\n  enabled: true\n  designs:\n    default:\n      header:\n        - "&5&lRede Orbit"\n      footer:\n        - "&7Jogadores online: &f%online%"\n\n');
+config=config.replace('GROUPS:owner,admin,mod,helper,builder,eclipse,default','GROUPS:dono,admin,suporte,parceiro,oblivion,quasar,astral,eclipse,default').replace('playerlist-objective:\n  enabled: true','playerlist-objective:\n  enabled: false').replace('proxy-support:\n  enabled: true','proxy-support:\n  enabled: false');
+fs.writeFileSync(path.join(test,'plugins/TAB/config.yml'),config);
+fs.writeFileSync(path.join(test,'plugins/TAB/groups.yml'),'_DEFAULT_:\n  tabprefix: "%luckperms-prefix%"\n  tagprefix: "%luckperms-prefix%"\n  customtabname: "%player%"\n  tabsuffix: ""\n  tagsuffix: ""\n');
+fs.writeFileSync(path.join(test,'plugins/LPC/config.yml'),'chat-format: "{prefix}{name}&r&7: &f{message}"\ngroup-formats: {}\nclear-chat-message: "&7O chat foi limpo pela equipe."\n');
+const commands=[];
+for(const [id,label,color,weight] of ranks)commands.push(`lp creategroup ${id}`,`lp group ${id} parent add default`,`lp group ${id} setweight ${weight}`,`lp group ${id} meta setprefix ${weight} "&${color}[${label}] &f"`);
+commands.push('lp group default meta setprefix 1 "&f"','lp listgroups','lp export rede-orbit-cargos');
+fs.writeFileSync(path.join(root,'cargos-console.txt'),commands.join('\n')+'\n');
+const verify=process.argv.includes('--verify');
+const log=fs.createWriteStream(path.join(test,verify?'persistence.log':'cargos.log'));
+const p=spawn('java',['-Xms512M','-Xmx1G','-jar','paper.jar','--nogui'],{cwd:test,windowsHide:true,stdio:['pipe','pipe','pipe']});
+let ready=false;const timer=setTimeout(()=>{p.stdin.write('stop\n');process.exitCode=1},180000);
+const sleep=ms=>new Promise(r=>setTimeout(r,ms));
+async function run(){for(const cmd of verify?['lp listgroups',...ranks.map(r=>`lp group ${r[0]} meta info`),'lp group default meta info','plugins']:commands){p.stdin.write(cmd+'\n');await sleep(250)}await sleep(2500);p.stdin.write('stop\n')}
+for(const stream of [p.stdout,p.stderr])stream.on('data',b=>{log.write(b);const s=b.toString();if(/ERROR|WARN|Enabling|Done \(|LP]|Plugins/.test(s))console.log(s.trim());if(s.includes('Done (')&&!ready){ready=true;run()}});
+p.on('exit',code=>{clearTimeout(timer);log.end();console.log('Test exit',code);if(code)process.exitCode=1});

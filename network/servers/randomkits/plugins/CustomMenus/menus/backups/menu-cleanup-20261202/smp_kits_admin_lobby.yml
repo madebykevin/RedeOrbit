@@ -1,0 +1,7 @@
+id: smp_kits_admin_lobby
+title: <dark_purple>Kits LOBBY
+rows: 6
+columns: 9
+scope: smp
+appearance:
+  style: VANILLA

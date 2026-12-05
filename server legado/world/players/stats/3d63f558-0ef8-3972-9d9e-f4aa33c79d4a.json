@@ -1,0 +1,48 @@
+{
+  "stats": {
+    "minecraft:picked_up": {
+      "minecraft:purple_concrete_powder": 1,
+      "minecraft:wheat_seeds": 17,
+      "minecraft:torch": 3
+    },
+    "minecraft:custom": {
+      "minecraft:time_since_rest": 125629,
+      "minecraft:walk_one_cm": 83575,
+      "minecraft:leave_game": 18,
+      "minecraft:damage_taken": 98,
+      "minecraft:damage_dealt": 240,
+      "minecraft:play_time": 125629,
+      "minecraft:jump": 486,
+      "minecraft:time_since_death": 125629,
+      "minecraft:open_barrel": 3,
+      "minecraft:sprint_one_cm": 83020,
+      "minecraft:fall_one_cm": 675,
+      "minecraft:total_world_time": 125629,
+      "minecraft:fly_one_cm": 2591565,
+      "minecraft:crouch_one_cm": 298,
+      "minecraft:sneak_time": 684,
+      "minecraft:player_kills": 1
+    },
+    "minecraft:used": {
+      "minecraft:grass_block": 56,
+      "minecraft:cobbled_deepslate": 1,
+      "minecraft:netherite_sword": 2,
+      "minecraft:bubble_coral_block": 6,
+      "minecraft:stone": 14,
+      "minecraft:diorite_wall": 1,
+      "minecraft:purple_concrete": 3,
+      "minecraft:bone_meal": 66,
+      "minecraft:amethyst_block": 30,
+      "minecraft:purple_stained_glass": 33,
+      "minecraft:purple_concrete_powder": 12,
+      "minecraft:spruce_trapdoor": 3,
+      "minecraft:blackstone": 1,
+      "minecraft:dark_oak_stairs": 4,
+      "minecraft:stone_bricks": 1,
+      "minecraft:polished_andesite_stairs": 2,
+      "minecraft:lantern": 6,
+      "minecraft:obsidian": 10
+    }
+  },
+  "DataVersion": 5023
+}

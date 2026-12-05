@@ -1,0 +1,53 @@
+id: smp_clan_base
+title: <dark_purple>Base do clã
+rows: 3
+scope: global
+items:
+  '11':
+    material: ENDER_EYE
+    amount: 1
+    name: <light_purple>Ir à base
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.clan.nav|base
+  '13':
+    material: COMPASS
+    amount: 1
+    name: <light_purple>Definir base aqui
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.clan.nav|setbase
+  '15':
+    material: BARRIER
+    amount: 1
+    name: <light_purple>Apagar base
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.clan.nav|deletebase
+  '22':
+    material: ARROW
+    amount: 1
+    name: <light_purple>Voltar
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.clan.nav|root

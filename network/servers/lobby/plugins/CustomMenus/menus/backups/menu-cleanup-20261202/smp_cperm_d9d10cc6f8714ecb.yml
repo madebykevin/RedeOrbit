@@ -1,0 +1,70 @@
+id: smp_cperm_d9d10cc6f8714ecb
+title: '<dark_purple>Permissões: Líder'
+rows: 3
+columns: 9
+scope: smp
+appearance:
+  style: VANILLA
+items:
+  '10':
+    material: LIME_STAINED_GLASS_PANE
+    amount: 1
+    name: <green>Convidar jogadores
+    lore:
+    - <green>Sempre liberada
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+  '11':
+    material: LIME_STAINED_GLASS_PANE
+    amount: 1
+    name: <green>Expulsar integrantes
+    lore:
+    - <green>Sempre liberada
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+  '12':
+    material: LIME_STAINED_GLASS_PANE
+    amount: 1
+    name: <green>Alterar cargos
+    lore:
+    - <green>Sempre liberada
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+  '13':
+    material: LIME_STAINED_GLASS_PANE
+    amount: 1
+    name: <green>Declarar aliados
+    lore:
+    - <green>Sempre liberada
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+  '14':
+    material: LIME_STAINED_GLASS_PANE
+    amount: 1
+    name: <green>Declarar rivais
+    lore:
+    - <green>Sempre liberada
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+  '22':
+    material: ARROW
+    amount: 1
+    name: <gray>Voltar aos cargos
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.clan.permissions.back|roles

@@ -1,0 +1,19 @@
+max-sessions: 64
+templates:
+  default:
+    world: bridge_arena_01
+    pos1:
+      x: -89
+      y: 16
+      world: bridge_arena_01
+      z: -323
+    pos2:
+      x: -110
+      y: 27
+      world: bridge_arena_01
+      z: -343
+    spawn:
+      x: -99
+      y: 21
+      world: bridge_arena_01
+      z: -333

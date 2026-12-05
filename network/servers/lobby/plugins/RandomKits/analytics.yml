@@ -1,0 +1,295 @@
+kits:
+  items:
+    STONE_AXE:
+      issued: 199
+      deaths: 113
+      kills: 98
+    IRON_PICKAXE:
+      issued: 92
+      deaths: 45
+      kills: 16
+    COBBLESTONE:
+      issued: 122
+      deaths: 71
+      kills: 30
+    SNOWBALL:
+      issued: 130
+      deaths: 74
+      kills: 49
+    FIREWORK_STAR:
+      issued: 60
+      deaths: 31
+      kills: 21
+    GOLDEN_APPLE:
+      issued: 225
+      deaths: 132
+      kills: 123
+    GOLDEN_BOOTS:
+      issued: 106
+      deaths: 59
+      kills: 29
+    DIAMOND_LEGGINGS:
+      issued: 107
+      deaths: 64
+      kills: 67
+    LEATHER_CHESTPLATE:
+      issued: 103
+      kills: 50
+      deaths: 67
+    LEATHER_HELMET:
+      issued: 95
+      deaths: 54
+      kills: 44
+    STONE_SWORD:
+      issued: 171
+      deaths: 105
+      kills: 73
+    IRON_AXE:
+      issued: 284
+      deaths: 157
+      kills: 129
+    SPRUCE_PLANKS:
+      issued: 114
+      deaths: 60
+      kills: 50
+    WATER_BUCKET:
+      issued: 69
+      deaths: 47
+      kills: 26
+    COOKED_BEEF:
+      issued: 295
+      deaths: 175
+      kills: 154
+    IRON_SWORD:
+      issued: 166
+      deaths: 101
+      kills: 44
+    CROSSBOW:
+      issued: 59
+      deaths: 39
+      kills: 11
+    ANDESITE:
+      issued: 112
+      deaths: 66
+      kills: 65
+    ARROW:
+      issued: 141
+      kills: 48
+      deaths: 80
+    STONE:
+      issued: 97
+      deaths: 62
+      kills: 41
+    PHANTOM_MEMBRANE:
+      issued: 70
+      deaths: 39
+      kills: 40
+    DIAMOND_BOOTS:
+      issued: 112
+      deaths: 73
+      kills: 55
+    LEATHER_LEGGINGS:
+      issued: 108
+      deaths: 59
+      kills: 54
+    SHIELD:
+      issued: 273
+      deaths: 163
+      kills: 143
+    OAK_PLANKS:
+      issued: 108
+      deaths: 61
+      kills: 35
+    COBWEB:
+      issued: 79
+      deaths: 34
+      kills: 34
+    AMETHYST_SHARD:
+      issued: 58
+      deaths: 39
+      kills: 42
+    GOLDEN_LEGGINGS:
+      issued: 94
+      deaths: 52
+      kills: 25
+    GOLDEN_CHESTPLATE:
+      issued: 94
+      kills: 31
+      deaths: 54
+    CHAINMAIL_HELMET:
+      issued: 103
+      deaths: 60
+      kills: 36
+    ROOTED_DIRT:
+      issued: 54
+      kills: 38
+      deaths: 31
+    LEATHER_BOOTS:
+      issued: 112
+      kills: 20
+      deaths: 63
+    GOLDEN_HELMET:
+      issued: 92
+      deaths: 64
+      kills: 46
+    BOW:
+      issued: 57
+      deaths: 31
+      kills: 31
+    PRISMARINE_CRYSTALS:
+      issued: 65
+      deaths: 40
+      kills: 19
+    ENDER_PEARL:
+      issued: 70
+      deaths: 41
+      kills: 15
+    CHAINMAIL_LEGGINGS:
+      issued: 99
+      deaths: 63
+      kills: 35
+    CHAINMAIL_BOOTS:
+      issued: 92
+      deaths: 50
+      kills: 47
+    BLAZE_POWDER:
+      issued: 22
+      deaths: 15
+      kills: 5
+    IRON_HELMET:
+      issued: 111
+      deaths: 65
+      kills: 28
+    GRAY_DYE:
+      issued: 43
+      deaths: 26
+      kills: 11
+    IRON_LEGGINGS:
+      issued: 111
+      deaths: 67
+      kills: 48
+    DIAMOND_CHESTPLATE:
+      issued: 98
+      deaths: 56
+      kills: 67
+    CHAINMAIL_CHESTPLATE:
+      issued: 109
+      deaths: 60
+      kills: 29
+    BRICKS:
+      issued: 54
+      deaths: 31
+      kills: 10
+    IRON_CHESTPLATE:
+      issued: 111
+      deaths: 67
+      kills: 52
+    STONE_PICKAXE:
+      issued: 98
+      deaths: 68
+      kills: 75
+    IRON_BOOTS:
+      issued: 97
+      deaths: 60
+      kills: 78
+    DIAMOND_HELMET:
+      issued: 110
+      deaths: 60
+      kills: 75
+    BLAZE_ROD:
+      issued: 18
+      deaths: 12
+      kills: 5
+    ENDER_EYE:
+      issued: 17
+      deaths: 8
+    LAVA_BUCKET:
+      issued: 52
+      deaths: 27
+      kills: 26
+    DIAMOND_SWORD:
+      issued: 8
+      deaths: 4
+      kills: 12
+    DIAMOND_AXE:
+      issued: 8
+      deaths: 4
+      kills: 12
+    STONE_BRICKS:
+      issued: 8
+      deaths: 4
+      kills: 12
+  issued: 523
+powers:
+  salto-do-cometa:
+    issued: 60
+    attempts: 83
+    activations: 83
+    deaths: 31
+    kills: 21
+  reino-das-aranhas:
+    issued: 54
+    deaths: 30
+    kills: 26
+  passos-do-espectro:
+    issued: 70
+    deaths: 39
+    kills: 40
+    attempts: 30
+    activations: 30
+  correntes-do-abismo:
+    issued: 27
+    kills: 28
+    attempts: 12
+    deaths: 19
+    activations: 9
+  raizes-de-gaia:
+    issued: 54
+    kills: 38
+    deaths: 31
+    attempts: 17
+    activations: 17
+  mordida-do-inverno:
+    issued: 65
+    attempts: 18
+    deaths: 40
+    kills: 19
+    activations: 11
+  coracao-da-fenix:
+    issued: 22
+    deaths: 15
+    attempts: 13
+    activations: 13
+    kills: 5
+  veu-da-fumaca:
+    issued: 43
+    deaths: 26
+    kills: 11
+    attempts: 16
+    activations: 16
+  muralha-instantanea:
+    issued: 54
+    deaths: 31
+    kills: 10
+    attempts: 15
+    activations: 15
+  furia-do-berserker:
+    issued: 18
+    deaths: 12
+    attempts: 8
+    activations: 8
+    kills: 5
+  eco-do-trovao:
+    issued: 31
+    deaths: 20
+    kills: 14
+    attempts: 11
+    activations: 11
+  troca-de-destino:
+    issued: 17
+    deaths: 8
+results:
+  deaths: 306
+  kills: 229
+anti-farm:
+  pair-last-xp: {}

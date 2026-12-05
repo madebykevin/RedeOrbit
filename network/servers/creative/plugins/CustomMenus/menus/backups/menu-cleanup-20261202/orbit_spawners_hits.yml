@@ -1,0 +1,98 @@
+id: orbit_spawners_hits
+title: <yellow>MOBS ELIMINADOS POR GOLPE
+rows: 3
+columns: 9
+scope: global
+appearance:
+  style: VANILLA
+items:
+  '10':
+    material: IRON_SWORD
+    amount: 1
+    name: <yellow>1 por golpe
+    lore:
+    - <gray>Independe da arma
+    - <green>Selecionar
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.spawners.hit|1
+  '11':
+    material: IRON_SWORD
+    amount: 1
+    name: <yellow>5 por golpe
+    lore:
+    - <gray>Independe da arma
+    - <green>Selecionar
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.spawners.hit|5
+  '12':
+    material: IRON_SWORD
+    amount: 1
+    name: <yellow>10 por golpe
+    lore:
+    - <gray>Independe da arma
+    - <green>Selecionar
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.spawners.hit|10
+  '13':
+    material: IRON_SWORD
+    amount: 1
+    name: <yellow>25 por golpe
+    lore:
+    - <gray>Independe da arma
+    - <green>Selecionar
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.spawners.hit|25
+  '14':
+    material: IRON_SWORD
+    amount: 1
+    name: <yellow>64 por golpe
+    lore:
+    - <gray>Independe da arma
+    - <green>Selecionar
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.spawners.hit|64
+  '16':
+    material: NETHER_STAR
+    amount: 1
+    name: <light_purple>Máximo permitido
+    lore:
+    - '<gray>Limite: 64'
+    - <green>Selecionar
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.spawners.hit|max

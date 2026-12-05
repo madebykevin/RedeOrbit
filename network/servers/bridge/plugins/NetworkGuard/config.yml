@@ -1,0 +1,23 @@
+server-id: orbit-paper-01
+enabled: true
+alerts:
+  enabled-by-default: true
+  stack-interval-seconds: 10
+  action-threshold: 10
+violations:
+  enabled: true
+  history-retention-days: 30
+  decay:
+    after-seconds: 30
+    points-per-interval: 1
+    interval-seconds: 5
+  history-limit: 200
+  max-check-vl: 1000
+enforcement:
+  automatic-kicks: false
+  automatic-bans: false
+experimental:
+  player-esp: false
+  chest-esp: false
+mining-monitor:
+  enabled: true

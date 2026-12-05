@@ -1,0 +1,91 @@
+id: smp_orbit_crate_nebulosa
+title: <gradient:#4b1d78:#d580ea><bold>Caixa Nebulosa</bold></gradient>
+rows: 3
+columns: 9
+scope: smp
+appearance:
+  style: VANILLA
+items:
+  '4':
+    material: PURPLE_DYE
+    amount: 1
+    name: <gradient:#4b1d78:#d580ea><bold>Caixa Nebulosa</bold></gradient>
+    lore:
+    - <gray>Recompensas possíveis
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+  '10':
+    material: AMETHYST_SHARD
+    amount: 1
+    name: <gradient:#4b1d78:#d580ea><bold>Kit Chuva de Estrelas</bold></gradient>
+    lore:
+    - <gray>Arsenal leve para explorar a Nebulosa.
+    - '<dark_gray>Raridade: <light_purple>Épica'
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.crates.reward|nebulosa/fragmento
+      - type: CUSTOM
+        value: orbit.crates.reward|nebulosa/kit_nebulosa
+  '11':
+    material: AMETHYST_SHARD
+    amount: 1
+    name: <gradient:#4b1d78:#d580ea><bold>Kit Chuva de Estrelas</bold></gradient>
+    lore:
+    - <gray>Arsenal leve para explorar a Nebulosa.
+    - '<dark_gray>Raridade: <white>Épica'
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.crates.reward|nebulosa/kit_nebulosa
+  '18':
+    material: GOLD_INGOT
+    amount: 1
+    name: <gold>Comprar chave
+    lore:
+    - '<gray>Preço: <white>75 Lumens'
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.crates.buy|nebulosa
+  '22':
+    material: PRISMARINE_CRYSTALS
+    amount: 1
+    name: <green><bold>Abrir caixa</bold>
+    lore:
+    - <gray>Consome uma chave <light_purple><bold>Chave Nebulosa</bold></light_purple>.
+    glow: false
+    hidden: false
+    use-held-item: true
+    show-native-info: true
+    held-item: H4sIAAAAAAAA/22QzUrDQBSFT2yEGKULtSCCkCew++60rsVVt+EmubZD5ifM3JHmaXxVp9Y2G5fnwvkO3y2BGa7fSGjDPihngbvvAheqw5NRlltPn7IavAqGfMp168cgpMMMl62LVgBkJcrWmcFZthIK3E9FJWxq4zrWeHS+UbJKd+Gw7HkMS8tN1C7QFeZTRTvP5YFaHBZSQr71NBbIhfeCh5fGcxUNVWtSe6re/xjPKLGYKG0M4kxtyfCZc6PVdif1EP2gOUPeON1lJ+58vaMvPuP+pXXpTSVuP2KjVfsa+17JhnTk5Lz4tTvKHR3rpIjipJiE8AOMvG+QbAEAAA==
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.crates.open|nebulosa
+  '26':
+    material: ARROW
+    amount: 1
+    name: <yellow>Voltar às caixas
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.crates.store|back

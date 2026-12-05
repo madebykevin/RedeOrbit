@@ -1,0 +1,160 @@
+id: rdk_kit_blazar
+title: <bold><gradient:#FF6A00:#8F1D00>Prévia do kit BLAZAR</gradient></bold>
+rows: 4
+columns: 9
+scope: randomkits
+appearance:
+  style: VANILLA
+items:
+  '0':
+    material: DIAMOND_SWORD
+    amount: 1
+    name: '<white> '
+    glow: false
+    hidden: false
+    use-held-item: true
+    show-native-info: true
+    held-item: H4sIAAAAAAAA/0XLMQoCMRCF4ecGQWK5oHex9gy2MiQjmyJvlsyIx/GqrtUWf/XxZyDhfJeQhw5vRmD+njC1imtv1DLkFbfapBvr0z82asKx2JsB4JCRi/XVqAzPuOyLsizC6H9ImHfwRcZKdd/+aesH86D3qoIAAAA=
+  '1':
+    material: DIAMOND_AXE
+    amount: 1
+    name: '<white> '
+    glow: false
+    hidden: false
+    use-held-item: true
+    show-native-info: true
+    held-item: H4sIAAAAAAAA/0XLMQoCMRCF4adBkFguehhrz2ArQzKyKfJmyYzgbbzqutUWf/XxZyDh8pCQpw5vRmD6nXFsFdfeqGXIO+61STfWl3w14VTswwBwyMjF+mJUhmfc9kFZZmH0DRKmHXyWsVDdt//fCoQcPRqAAAAA
+  '2':
+    material: STONE_BRICKS
+    amount: 32
+    name: '<white> '
+    glow: false
+    hidden: false
+    use-held-item: true
+    show-native-info: true
+    held-item: H4sIAAAAAAAA/+NiYGBm4HZJLEkMSy0qzszPY2AQns/BwJSZwiCWm5mXmlyUmFZiVVySn5can1SUmZxdzMzAmpxfmlfCwMCgwAAAvqHkOD8AAAA=
+  '3':
+    material: LAVA_BUCKET
+    amount: 1
+    name: '<white> '
+    glow: false
+    hidden: false
+    use-held-item: true
+    show-native-info: true
+    held-item: H4sIAAAAAAAA/+NiYGBm4HZJLEkMSy0qzszPY2AQns/BwJSZwiCam5mXmlyUmFZilZNYlhifVJqcnVrCzMCanF+aV8LAwMDIAAAM54wSPgAAAA==
+  '4':
+    material: COBWEB
+    amount: 8
+    name: '<white> '
+    glow: false
+    hidden: false
+    use-held-item: true
+    show-native-info: true
+    held-item: H4sIAAAAAAAA/+NiYGBm4HZJLEkMSy0qzszPY2AQns/BwJSZwiCQm5mXmlyUmFZilZyfVJ6axMzAmpxfmlfCwMDAwQAAg34elzkAAAA=
+  '5':
+    material: COOKED_BEEF
+    amount: 32
+    name: '<white> '
+    glow: false
+    hidden: false
+    use-held-item: true
+    show-native-info: true
+    held-item: H4sIAAAAAAAA/+NiYGBm4HZJLEkMSy0qzszPY2AQns/BwJSZwiCam5mXmlyUmFZilZyfn52aEp+UmprGzMCanF+aV8LAwKDAAABlIBcJPgAAAA==
+  '6':
+    material: BOW
+    amount: 1
+    name: '<white> '
+    glow: false
+    hidden: false
+    use-held-item: true
+    show-native-info: true
+    held-item: H4sIAAAAAAAA/0WLwQ5AMBAFH41EKuIg8THOvsG9akUP3ZVa8Tl+Face5jQzFjBoJqdupnQGYaB/apRhRRsDk09u03GR26DycrECKCysl3gIE+tpMeSQ2O+ONf7CoMvikJvS/368tC0lynQAAAA=
+  '7':
+    material: ARROW
+    amount: 24
+    name: '<white> '
+    glow: false
+    hidden: false
+    use-held-item: true
+    show-native-info: true
+    held-item: H4sIAAAAAAAA/+NiYGBm4HZJLEkMSy0qzszPY2AQns/BwJSZwsCfm5mXmlyUmFZilVhUlF/OzMCanF+aV8LAwCDBAABIloi2OAAAAA==
+  '8':
+    material: GOLDEN_APPLE
+    amount: 2
+    name: '<white> '
+    glow: false
+    hidden: false
+    use-held-item: true
+    show-native-info: true
+    held-item: H4sIAAAAAAAA/+NiYGBm4HZJLEkMSy0qzszPY2AQns/BwJSZwiCWm5mXmlyUmFZilZ6fk5KaF59YUJCTyszAmpxfmlfCwMDAxAAAIsWezT8AAAA=
+  '18':
+    material: DIAMOND_BOOTS
+    amount: 1
+    name: '<white> '
+    glow: false
+    hidden: false
+    use-held-item: true
+    show-native-info: true
+    held-item: H4sIAAAAAAAA/0XOwQrCMBAE0KlBkHhUFH/Fs9/Qa1mTjQ00uyVZv8df1XrJYU6PGcYDDscHGY1cW1YBTp8DdjniWrJwqJTsHjMVlTg9Va057IO+xQAMHj5oWVVYrHlceoUlzCRWNnC4dUhMNnOdEi1Llte24nDuvlY1Dva/guGXLzWp0F2jAAAA
+  '19':
+    material: DIAMOND_LEGGINGS
+    amount: 1
+    name: '<white> '
+    glow: false
+    hidden: false
+    use-held-item: true
+    show-native-info: true
+    held-item: H4sIAAAAAAAA/0WNOw4CMQwF3xIhoVCCKDgKNWegXVmOCZaIvUrMebgqn2aLqUajyUDC/kpBN+lD3YDDe4eNFpybmnCne1yKUnMr81NqVasjYcv+sgAwZWT2triJxcg4rZUYP8ii/UTCcRVL9xCO/w3Tlw++MGKwhgAAAA==
+  '20':
+    material: DIAMOND_CHESTPLATE
+    amount: 1
+    name: '<white> '
+    glow: false
+    hidden: false
+    use-held-item: true
+    show-native-info: true
+    held-item: H4sIAAAAAAAA/0WOMQpCMRAF3zcIEhtBsfIk1p7BVpbNSgJmNyTrebyqfpsUr5lh4EUgYH8jp7v0UUyB42eHTUm41KLCnZ5+TYWqaXpwluHtRS4BW7a3OoAlIrLVZirqI+I8O1HOpF5XEXCYwrN1HWsccJq4dXNh/9/A8tsX7zo9258AAAA=
+  '21':
+    material: DIAMOND_HELMET
+    amount: 1
+    name: '<white> '
+    glow: false
+    hidden: false
+    use-held-item: true
+    show-native-info: true
+    held-item: H4sIAAAAAAAA/0WNQQrCQAxFfx0KMl1WxLO49gxuJWQiHWiSMo3n8arabrp4q8fjZSBheFDQU9pa3YDxe8apFty0mnCjd9xLJXUrr0lmlUjo2T8WALqMzK6Lm1isGdejEeOJLHQTCZdDLM1DOPYXuj8/wfRDF4QAAAA=
+  '22':
+    material: SHIELD
+    amount: 1
+    name: <white> Escudo (mão secundária)
+    glow: false
+    hidden: false
+    use-held-item: true
+    show-native-info: true
+    held-item: H4sIAAAAAAAA/0WMMQ7CMBAEN1iRkGmQQDyGmjfQX5yDnILXyL68J1+FVCmmmtFEIOD0EJen1maFwGU94mAjztmoqcrL720y/YwBfSoLHUAXEVPJ30Klt4jb3irTJPS8iYDrLhYOVWU2vrfBnx+2iLvUfAAAAA==
+  '30':
+    material: LIME_CONCRETE
+    amount: 1
+    name: <bold><green>Confirmar e equipar</green></bold>
+    lore:
+    - <yellow>Substitui seu inventário atual.
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: randomkits.kit.confirm|blazar
+  '32':
+    material: ARROW
+    amount: 1
+    name: <yellow>Voltar aos kits
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: OPEN_MENU
+        value: rdk_kits

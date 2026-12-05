@@ -1,0 +1,23 @@
+max-score: 6
+goal-build-protection-radius: 4.0
+default-return-server: lobby
+rewards:
+  ether-chance: 0.01
+  ether-amount: 1
+waiting:
+  world: bridge_waiting
+  spawn: {}
+  spacing: 16
+  max-sessions: 64
+  templates: {}
+arenas:
+  principal:
+    world: bridge_arena_01
+    min: {}
+    max: {}
+    red:
+      spawn: {}
+      goal: {}
+    blue:
+      spawn: {}
+      goal: {}

@@ -1,0 +1,118 @@
+id: smp_orbit_crates_admin
+title: <gradient:#6b00b5:#d580ea><bold>Administração de Caixas</bold></gradient>
+rows: 6
+columns: 9
+scope: smp
+appearance:
+  style: VANILLA
+items:
+  '10':
+    material: CHEST
+    amount: 1
+    name: <gradient:#ff304f:#ffbf00><bold>Caixa Sazonal</bold></gradient>
+    lore:
+    - '<gray>ID: <white>sazonal'
+    - '<gray>Status: <white>ACTIVE'
+    - <yellow>Clique para gerenciar.
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.crates.admin.open|sazonal
+  '11':
+    material: BLAZE_POWDER
+    amount: 1
+    name: <gradient:#ff6b35:#ffd166><bold>Caixa Supernova</bold></gradient>
+    lore:
+    - '<gray>ID: <white>supernova'
+    - '<gray>Status: <white>ACTIVE'
+    - <yellow>Clique para gerenciar.
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.crates.admin.open|supernova
+  '12':
+    material: CRYING_OBSIDIAN
+    amount: 1
+    name: <gradient:#20202a:#8b5cf6><bold>Caixa Antimatéria</bold></gradient>
+    lore:
+    - '<gray>ID: <white>antimateria'
+    - '<gray>Status: <white>ACTIVE'
+    - <yellow>Clique para gerenciar.
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.crates.admin.open|antimateria
+  '13':
+    material: ENDER_EYE
+    amount: 1
+    name: <gradient:#19152b:#00d5ff><bold>Caixa Singularidade</bold></gradient>
+    lore:
+    - '<gray>ID: <white>singularidade'
+    - '<gray>Status: <white>ACTIVE'
+    - <yellow>Clique para gerenciar.
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.crates.admin.open|singularidade
+  '14':
+    material: PURPLE_DYE
+    amount: 1
+    name: <gradient:#4b1d78:#d580ea><bold>Caixa Nebulosa</bold></gradient>
+    lore:
+    - '<gray>ID: <white>nebulosa'
+    - '<gray>Status: <white>ACTIVE'
+    - <yellow>Clique para gerenciar.
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.crates.admin.open|nebulosa
+  '47':
+    material: CHEST_MINECART
+    amount: 1
+    name: <aqua>Importar definição
+    lore:
+    - <gray>Importa arquivo da pasta exports/.
+    - <gray>Não substitui caixas existentes.
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.crates.admin.import|
+  '49':
+    material: WRITABLE_BOOK
+    amount: 1
+    name: <green>Nova caixa (rascunho)
+    lore:
+    - <gray>Cria uma definição sem prêmios.
+    - <gray>Ela não aparece na loja até ser configurada.
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.crates.admin.create|

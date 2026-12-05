@@ -1,0 +1,77 @@
+# Valores provisórios em Lumens. Ajuste em /plugins/OrbitSMP/spawners.yml ou com /spawner admin preco.
+spawners:
+  enabled: true
+  shop:
+    prices:
+      chicken: 2500.00
+      skeleton: 7500.00
+      blaze: 12500.00
+      zombie: 5000.00
+      breeze: 15000.00
+      pig: 3000.00
+  activation:
+    player-radius: 16
+  stacking:
+    maximum-stored-mobs: 10000
+  combat:
+    default-mobs-per-hit: 1
+    maximum-mobs-per-hit: 64
+    player-cooldown-ms: 250
+  experience:
+    maximum-stored-points: 1000000
+  loot:
+    maximum-items: 10000
+  upgrades:
+    maximum-level: 5
+    intervals:
+      1: 30
+      2: 25
+      3: 20
+      4: 15
+      5: 10
+    costs:
+      2: { emeralds: 10, diamonds: 5 }
+      3: { emeralds: 20, diamonds: 10 }
+      4: { emeralds: 32, diamonds: 16 }
+      5: { emeralds: 48, diamonds: 24 }
+  breaking:
+    require-silk-touch: true
+  species:
+    chicken:
+      intervals: { 1: 30, 2: 25, 3: 20, 4: 15, 5: 10 }
+      xp-min: 1
+      xp-max: 3
+      drops:
+        feather: { chance: 0.8, min: 0, max: 2 }
+        chicken: { chance: 0.8, min: 0, max: 1 }
+    skeleton:
+      intervals: { 1: 30, 2: 25, 3: 20, 4: 15, 5: 10 }
+      xp-min: 5
+      xp-max: 5
+      drops:
+        bone: { chance: 0.75, min: 0, max: 2 }
+        arrow: { chance: 0.75, min: 0, max: 2 }
+    blaze:
+      intervals: { 1: 30, 2: 25, 3: 20, 4: 15, 5: 10 }
+      xp-min: 10
+      xp-max: 10
+      drops:
+        blaze_rod: { chance: 0.5, min: 0, max: 1 }
+    zombie:
+      intervals: { 1: 30, 2: 25, 3: 20, 4: 15, 5: 10 }
+      xp-min: 5
+      xp-max: 5
+      drops:
+        rotten_flesh: { chance: 0.8, min: 0, max: 2 }
+    breeze:
+      intervals: { 1: 30, 2: 25, 3: 20, 4: 15, 5: 10 }
+      xp-min: 10
+      xp-max: 10
+      drops:
+        breeze_rod: { chance: 0.5, min: 0, max: 1 }
+    pig:
+      intervals: { 1: 30, 2: 25, 3: 20, 4: 15, 5: 10 }
+      xp-min: 1
+      xp-max: 3
+      drops:
+        porkchop: { chance: 0.8, min: 0, max: 1 }

@@ -1,0 +1,19 @@
+enabled: true
+cooldown-hours: 24
+max-money: '1000.00'
+rewards:
+  default:
+    permission: ''
+    priority: 0
+    money: '25.00'
+    ethers: 25
+    items:
+      - 'BREAD:3'
+  eclipse:
+    permission: 'orbitsmp.daily.eclipse'
+    priority: 10
+    money: '40.00'
+    ethers: 40
+    items:
+      - 'BREAD:5'
+      - 'GOLD_INGOT:1'

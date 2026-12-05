@@ -1,0 +1,111 @@
+max-enchantment-level: 2
+kit-cooldown-after-death-seconds: 1800
+reroll-cooldown-seconds: 300
+kits:
+  eclipse:
+    permission: orbit.nametag.eclipse
+    items:
+      '1': {material: IRON_SWORD, amount: 1, enchantments: {sharpness: 1}}
+      '2': {material: IRON_AXE, amount: 1}
+      '3': {material: COBBLESTONE, amount: 32}
+      '4': {material: WATER_BUCKET, amount: 1}
+      '5': {material: COBWEB, amount: 4}
+      '6': {material: COOKED_BEEF, amount: 32}
+      '7': {material: BOW, amount: 1, enchantments: {power: 1}}
+      '8': {material: ARROW, amount: 16}
+    armor:
+      boots: {material: CHAINMAIL_BOOTS, enchantments: {protection: 1}}
+      leggings: {material: CHAINMAIL_LEGGINGS}
+      chestplate: {material: IRON_CHESTPLATE}
+      helmet: {material: CHAINMAIL_HELMET}
+    offhand: {material: SHIELD, enchantments: {unbreaking: 1}}
+  astral:
+    permission: orbit.nametag.astral
+    items:
+      '1': {material: DIAMOND_SWORD, amount: 1, enchantments: {sharpness: 1}}
+      '2': {material: IRON_AXE, amount: 1}
+      '3': {material: STONE, amount: 32}
+      '4': {material: WATER_BUCKET, amount: 1}
+      '5': {material: COBWEB, amount: 6}
+      '6': {material: COOKED_BEEF, amount: 32}
+      '7': {material: BOW, amount: 1, enchantments: {power: 1}}
+      '8': {material: ARROW, amount: 24}
+      '9': {material: GOLDEN_APPLE, amount: 1}
+    armor:
+      boots: {material: DIAMOND_BOOTS, enchantments: {protection: 1}}
+      leggings: {material: IRON_LEGGINGS, enchantments: {protection: 1}}
+      chestplate: {material: IRON_CHESTPLATE, enchantments: {protection: 1}}
+      helmet: {material: DIAMOND_HELMET}
+    offhand: {material: SHIELD, enchantments: {unbreaking: 1}}
+  quasar:
+    permission: orbit.nametag.quasar
+    items:
+      '1': {material: DIAMOND_SWORD, amount: 1, enchantments: {sharpness: 2}}
+      '2': {material: DIAMOND_AXE, amount: 1, enchantments: {sharpness: 1}}
+      '3': {material: STONE_BRICKS, amount: 32}
+      '4': {material: LAVA_BUCKET, amount: 1}
+      '5': {material: COBWEB, amount: 8}
+      '6': {material: COOKED_BEEF, amount: 32}
+      '7': {material: CROSSBOW, amount: 1, enchantments: {quick_charge: 1}}
+      '8': {material: ARROW, amount: 24}
+      '9': {material: GOLDEN_APPLE, amount: 2}
+    armor:
+      boots: {material: DIAMOND_BOOTS, enchantments: {protection: 1}}
+      leggings: {material: DIAMOND_LEGGINGS, enchantments: {protection: 1}}
+      chestplate: {material: DIAMOND_CHESTPLATE, enchantments: {protection: 1}}
+      helmet: {material: DIAMOND_HELMET, enchantments: {protection: 1}}
+    offhand: {material: SHIELD, enchantments: {unbreaking: 1}}
+  blazar:
+    permission: orbit.nametag.blazar
+    items:
+      '1': {material: DIAMOND_SWORD, amount: 1, enchantments: {sharpness: 2}}
+      '2': {material: DIAMOND_AXE, amount: 1, enchantments: {sharpness: 1}}
+      '3': {material: STONE_BRICKS, amount: 32}
+      '4': {material: LAVA_BUCKET, amount: 1}
+      '5': {material: COBWEB, amount: 8}
+      '6': {material: COOKED_BEEF, amount: 32}
+      '7': {material: BOW, amount: 1, enchantments: {power: 1}}
+      '8': {material: ARROW, amount: 24}
+      '9': {material: GOLDEN_APPLE, amount: 2}
+    armor:
+      boots: {material: DIAMOND_BOOTS, enchantments: {protection: 1, feather_falling: 1}}
+      leggings: {material: DIAMOND_LEGGINGS, enchantments: {protection: 1}}
+      chestplate: {material: DIAMOND_CHESTPLATE, enchantments: {protection: 1, thorns: 1}}
+      helmet: {material: DIAMOND_HELMET, enchantments: {protection: 1}}
+    offhand: {material: SHIELD, enchantments: {unbreaking: 1}}
+  hypernova:
+    permission: orbit.nametag.hypernova
+    items:
+      '1': {material: DIAMOND_SWORD, amount: 1, enchantments: {sharpness: 2, unbreaking: 1}}
+      '2': {material: DIAMOND_AXE, amount: 1, enchantments: {sharpness: 1}}
+      '3': {material: STONE_BRICKS, amount: 32}
+      '4': {material: LAVA_BUCKET, amount: 1}
+      '5': {material: COBWEB, amount: 9}
+      '6': {material: COOKED_BEEF, amount: 32}
+      '7': {material: CROSSBOW, amount: 1, enchantments: {quick_charge: 1, piercing: 1}}
+      '8': {material: ARROW, amount: 28}
+      '9': {material: GOLDEN_APPLE, amount: 2}
+    armor:
+      boots: {material: DIAMOND_BOOTS, enchantments: {protection: 2, feather_falling: 1}}
+      leggings: {material: DIAMOND_LEGGINGS, enchantments: {protection: 1}}
+      chestplate: {material: DIAMOND_CHESTPLATE, enchantments: {protection: 2}}
+      helmet: {material: DIAMOND_HELMET, enchantments: {protection: 1, respiration: 1}}
+    offhand: {material: SHIELD, enchantments: {unbreaking: 1}}
+  oblivion:
+    permission: orbit.nametag.oblivion
+    items:
+      '1': {material: DIAMOND_SWORD, amount: 1, enchantments: {sharpness: 2, unbreaking: 1}}
+      '2': {material: DIAMOND_AXE, amount: 1, enchantments: {sharpness: 1}}
+      '3': {material: STONE_BRICKS, amount: 32}
+      '4': {material: LAVA_BUCKET, amount: 1}
+      '5': {material: COBWEB, amount: 10}
+      '6': {material: COOKED_BEEF, amount: 32}
+      '7': {material: BOW, amount: 1, enchantments: {power: 2}}
+      '8': {material: ARROW, amount: 32}
+      '9': {material: GOLDEN_APPLE, amount: 2}
+    armor:
+      boots: {material: DIAMOND_BOOTS, enchantments: {protection: 2}}
+      leggings: {material: DIAMOND_LEGGINGS, enchantments: {protection: 2}}
+      chestplate: {material: DIAMOND_CHESTPLATE, enchantments: {protection: 2}}
+      helmet: {material: DIAMOND_HELMET, enchantments: {protection: 2}}
+    offhand: {material: SHIELD, enchantments: {unbreaking: 1}}

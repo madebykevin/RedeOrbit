@@ -1,0 +1,91 @@
+id: smp_orbit_crate_singularidade
+title: <gradient:#19152b:#00d5ff><bold>Caixa Singularidade</bold></gradient>
+rows: 3
+columns: 9
+scope: smp
+appearance:
+  style: VANILLA
+items:
+  '4':
+    material: ENDER_EYE
+    amount: 1
+    name: <gradient:#19152b:#00d5ff><bold>Caixa Singularidade</bold></gradient>
+    lore:
+    - <gray>Recompensas possíveis
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+  '10':
+    material: END_CRYSTAL
+    amount: 1
+    name: <gradient:#19152b:#00d5ff><bold>Kit Horizonte de Eventos</bold></gradient>
+    lore:
+    - <gray>Conjunto raro para atravessar o impossível.
+    - '<dark_gray>Raridade: <red>Mítica'
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.crates.reward|singularidade/fragmento
+      - type: CUSTOM
+        value: orbit.crates.reward|singularidade/kit_singularidade
+  '11':
+    material: END_CRYSTAL
+    amount: 1
+    name: <gradient:#19152b:#00d5ff><bold>Kit Horizonte de Eventos</bold></gradient>
+    lore:
+    - <gray>Conjunto raro para atravessar o impossível.
+    - '<dark_gray>Raridade: <white>Mítica'
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.crates.reward|singularidade/kit_singularidade
+  '18':
+    material: GOLD_INGOT
+    amount: 1
+    name: <gold>Comprar chave
+    lore:
+    - '<gray>Preço: <white>1000 Lumens'
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.crates.buy|singularidade
+  '22':
+    material: HEART_OF_THE_SEA
+    amount: 1
+    name: <green><bold>Abrir caixa</bold>
+    lore:
+    - <gray>Consome uma chave <aqua><bold>Chave Singularidade</bold></aqua>.
+    glow: false
+    hidden: false
+    use-held-item: true
+    show-native-info: true
+    held-item: H4sIAAAAAAAA/23QwUoDMRDG8W9thXVFD9ZeBHGfwN570/oAgtBrmN1Mu2E3iSYTaZ/GVzW1yFrwOIH5hf9UwASXLyS05hCNd8Dsq8SZ0bizxnEbaCPLjimI8hslHavINMF565MTAEWFqvX23Tt2EkvcjltG2CrrNQ948KExsszvwnHR8z4uonHbNFAwmjRf4HrcG3zg6kCXh2/yhOk20L7EVHgnuH9qAtfJUr0is6P67S/0iArzkWpTFG+VI8sjRh+JCkwbP+jiF52tOvrkU+tfSudTVbh5Tc1g2ufU90bWNCTO6fOfyGPjMVXlUlydlOYufANXiBtxdQEAAA==
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.crates.open|singularidade
+  '26':
+    material: ARROW
+    amount: 1
+    name: <yellow>Voltar às caixas
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.crates.store|back

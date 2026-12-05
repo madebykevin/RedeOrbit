@@ -1,0 +1,50 @@
+# Rode no console do servidor, uma vez, com LuckPerms ativo.
+# Exporta backup antes de alterar grupos e membros.
+lp export orbit-backup-antes-cargos-premium
+
+# Atualiza heranças de grupo e permissões atuais, preservando cargos e benefícios.
+lp bulkupdate all update permission group.eclipse "permission == group.vip"
+lp bulkupdate all update permission orbit.nametag.eclipse "permission == orbit.nametag.vip"
+lp bulkupdate all update permission orbitkits.kit.smp.eclipse "permission == orbitkits.kit.smp.vip"
+lp bulkupdate all update permission orbitsmp.kit.eclipse "permission == orbitsmp.kit.vip"
+lp bulkupdate all update permission orbitcreative.claim.extra.eclipse "permission == orbitcreative.claim.extra.vip"
+lp bulkupdate all update permission orbitcreative.we.limit.eclipse "permission == orbitcreative.we.limit.vip"
+lp group vip rename eclipse
+
+lp bulkupdate all update permission group.astral "permission == group.pro"
+lp bulkupdate all update permission orbit.nametag.astral "permission == orbit.nametag.pro"
+lp bulkupdate all update permission orbitkits.kit.smp.astral "permission == orbitkits.kit.smp.pro"
+lp bulkupdate all update permission orbitsmp.kit.astral "permission == orbitsmp.kit.pro"
+lp bulkupdate all update permission orbitcreative.claim.extra.astral "permission == orbitcreative.claim.extra.pro"
+lp bulkupdate all update permission orbitcreative.we.limit.astral "permission == orbitcreative.we.limit.pro"
+lp group pro rename astral
+
+lp bulkupdate all update permission group.quasar "permission == group.overlord"
+lp bulkupdate all update permission orbit.nametag.quasar "permission == orbit.nametag.overlord"
+lp bulkupdate all update permission orbitkits.kit.smp.quasar "permission == orbitkits.kit.smp.overlord"
+lp bulkupdate all update permission orbitsmp.kit.quasar "permission == orbitsmp.kit.overlord"
+lp bulkupdate all update permission orbitcreative.claim.extra.quasar "permission == orbitcreative.claim.extra.overlord"
+lp bulkupdate all update permission orbitcreative.we.limit.quasar "permission == orbitcreative.we.limit.overlord"
+lp group overlord rename quasar
+
+lp bulkupdate all update permission group.oblivion "permission == group.shine"
+lp bulkupdate all update permission orbit.nametag.oblivion "permission == orbit.nametag.shine"
+lp bulkupdate all update permission orbitkits.kit.smp.oblivion "permission == orbitkits.kit.smp.shine"
+lp bulkupdate all update permission orbitsmp.kit.oblivion "permission == orbitsmp.kit.shine"
+lp bulkupdate all update permission orbitcreative.claim.extra.oblivion "permission == orbitcreative.claim.extra.shine"
+lp bulkupdate all update permission orbitcreative.we.limit.oblivion "permission == orbitcreative.we.limit.shine"
+lp group shine rename oblivion
+
+# Aplica prefixes bitmap sem importar nem sobrescrever dados do LuckPerms.
+lp group dono meta setprefix 1900 "&f &x&A&A&0&0&A&A"
+lp group admin meta setprefix 1800 "&f &x&A&A&0&0&0&0"
+lp group mod meta setprefix 1750 "&f &x&5&5&F&F&F&F"
+lp group suporte meta setprefix 1700 "&f &x&F&F&F&F&5&5"
+lp group parceiro meta setprefix 1600 "&f &x&F&F&5&5&5&5"
+lp group oblivion meta setprefix 1500 "&f &x&F&F&B&F&0&0"
+lp group quasar meta setprefix 1400 "&f &x&0&0&D&5&F&F"
+lp group astral meta setprefix 1300 "&f &x&B&4&4&A&F&F"
+lp group eclipse meta setprefix 1200 "&f &x&F&F&3&0&4&F"
+lp sync
+lp listgroups
+lp export orbit-backup-depois-cargos-premium

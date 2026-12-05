@@ -1,0 +1,47 @@
+id: orbit_events_public
+title: <gradient:#8b35ff:#cf79ff><bold>Eventos do SMP</bold></gradient>
+rows: 3
+columns: 9
+scope: global
+appearance:
+  style: VANILLA
+items:
+  '11':
+    material: CLOCK
+    amount: 1
+    name: <light_purple>Evento atual
+    lore:
+    - <gray>Veja o evento ativo agora.
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.events.show|current
+  '13':
+    material: PAPER
+    amount: 1
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.events.show|agenda
+  '15':
+    material: BOOK
+    amount: 1
+    name: <light_purple>Histórico
+    lore:
+    - <gray>Veja eventos encerrados.
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.events.show|history

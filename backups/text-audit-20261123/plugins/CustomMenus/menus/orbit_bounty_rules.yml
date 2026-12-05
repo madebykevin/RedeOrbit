@@ -1,0 +1,56 @@
+id: orbit_bounty_rules
+title: <dark_purple>Regras da caÃ§ada
+rows: 3
+columns: 9
+scope: global
+appearance:
+  style: VANILLA
+items:
+  '10':
+    material: GOLD_INGOT
+    amount: 1
+    name: <gold>Recompensas em custÃ³dia
+    lore:
+    - <gray>O valor Ã© debitado ao contribuir.
+    - <gray>Cancelamentos devolvem aos apoiadores.
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+  '12':
+    material: CROSSBOW
+    amount: 1
+    name: <red>Abates vÃ¡lidos
+    lore:
+    - <gray>Somente PvP vÃ¡lido no SMP.
+    - <gray>Spawn e regiÃµes protegidas nÃ£o valem.
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+  '14':
+    material: ENDER_EYE
+    amount: 1
+    name: <light_purple>CaÃ§ada justa
+    lore:
+    - <gray>Recompensa paga uma vez.
+    - <gray>Abuso pode ir para anÃ¡lise.
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+  '22':
+    material: ARROW
+    amount: 1
+    name: <gray>Voltar
+    lore:
+    - <yellow>Menu de caÃ§adas
+    - <yellow>Clique para abrir
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.bounty.home|

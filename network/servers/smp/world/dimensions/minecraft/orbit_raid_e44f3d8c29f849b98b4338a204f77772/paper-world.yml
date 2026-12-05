@@ -1,0 +1,8 @@
+# This is a world configuration file for Paper.
+# This file may start empty but can be filled with settings to override ones in the config/paper-world-defaults.yml
+# 
+# For more information, see https://docs.papermc.io/paper/reference/configuration/#per-world-configuration
+# 
+# World: minecraft:orbit_raid_e44f3d8c29f849b98b4338a204f77772
+
+_version: 31

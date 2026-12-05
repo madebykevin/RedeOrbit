@@ -1,0 +1,19 @@
+# Alterar textos/cores/ordem: /admin reload. Não cria cargos nem concede permissões.
+enabled: true
+sound-volume: 0.8
+sound-pitch: 1.0
+fade-in-ms: 500
+stay-ms: 3500
+fade-out-ms: 1000
+# Use o branco no símbolo para preservar as cores da textura do resource pack.
+ranks:
+  eclipse: {order: 200, name: Eclipse, color: '#DB536B', glyph: '\uE008'}
+  astral: {order: 300, name: Astral, color: '#9562D8', glyph: '\uE007'}
+  quasar: {order: 400, name: Quasar, color: '#39B4D0', glyph: '\uE006'}
+  oblivion: {order: 500, name: Oblivion, color: '#D9A542', glyph: '\uE005'}
+  parceiro: {order: 600, name: Parceiro, color: '#FF5555', glyph: '\uE004'}
+  suporte: {order: 700, name: Suporte, color: '#FF4DB8', glyph: '\uE003'}
+  mod: {order: 750, name: Moderador, color: '#3485FF', glyph: '\uE029'}
+  admin: {order: 800, name: Admin, color: '#FF7A00', glyph: '\uE002'}
+  gerente: {order: 850, name: Gerente, color: '#00E995', glyph: '\uE02B'}
+  dono: {order: 900, name: Dono, color: '#D45CFF', glyph: '\uE001'}

@@ -1,0 +1,84 @@
+id: aventura
+title: <shadow:#000000:0.8><gradient:#58db9d:#a2e971:#f5ed45><bold>AVENTURA</bold></gradient></shadow>
+rows: 4
+columns: 9
+scope: lobby
+appearance:
+  style: CLEAN
+items:
+  '9':
+    material: GRASS_BLOCK
+    amount: 1
+    name: Skyblock
+    glow: true
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+  '11':
+    material: CRAFTING_TABLE
+    amount: 1
+    name: <gradient:#55ff55:#aaff55><bold>SURVIVAL</bold></gradient>
+    lore:
+    - <gray>Sobreviva e construa em um mundo persistente.
+    - <light_purple>Overworld, Nether e End.
+    - ''
+    - <green>Disponível agora.
+    - <yellow>Clique para explorar.
+    glow: true
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: PLAYER_COMMAND
+        value: modos ir survival
+  '13':
+    material: CAMPFIRE
+    amount: 1
+    name: <bold><gradient:#6B0012:#D58010>Orbit SMP</gradient></bold>
+    glow: true
+    hidden: false
+    use-held-item: true
+    show-native-info: false
+    held-item: H4sIAAAAAAAA/+NiYGBm4HZJLEkMSy0qzszPY2AQns/BwJSZwiCUm5mXmlyUmFZilZyYW5CWWZTKzMCanF+aV8LAwMDIAACZc3jwOwAAAA==
+    actions:
+      left:
+      - type: PLAYER_COMMAND
+        value: modos ir smp
+  '15':
+    material: TNT
+    amount: 1
+    name: <gradient:#ffaa00:#ff5555><bold>FACTIONS</bold></gradient>
+    lore:
+    - <gray>Forme sua facção, conquiste território e lute.
+    - <red>Em breve.
+    glow: true
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+  '17':
+    material: IRON_BARS
+    amount: 1
+    name: <gradient:#aaaaaa:#ffffff><bold>PRISON OP</bold></gradient>
+    lore:
+    - <gray>Minere, evolua e conquiste sua liberdade.
+    - <red>Em breve.
+    glow: true
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+  '31':
+    material: ARROW
+    amount: 1
+    custom-model-data: 9101
+    name: <light_purple><bold>VOLTAR</bold>
+    lore:
+    - <gray>Retornar à escolha de categoria.
+    glow: true
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: BACK
+        value: ''

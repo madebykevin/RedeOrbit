@@ -1,0 +1,457 @@
+id: smp_clan_relations
+title: <dark_purple>Relações entre clãs
+rows: 6
+scope: smp
+items:
+  '10':
+    material: PAPER
+    amount: 1
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.clan.relation.item|0
+      right:
+      - type: CUSTOM
+        value: orbit.smp.clan.relation.decline|0
+  '11':
+    material: PAPER
+    amount: 1
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.clan.relation.item|1
+      right:
+      - type: CUSTOM
+        value: orbit.smp.clan.relation.decline|1
+  '12':
+    material: PAPER
+    amount: 1
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.clan.relation.item|2
+      right:
+      - type: CUSTOM
+        value: orbit.smp.clan.relation.decline|2
+  '13':
+    material: PAPER
+    amount: 1
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.clan.relation.item|3
+      right:
+      - type: CUSTOM
+        value: orbit.smp.clan.relation.decline|3
+  '14':
+    material: PAPER
+    amount: 1
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.clan.relation.item|4
+      right:
+      - type: CUSTOM
+        value: orbit.smp.clan.relation.decline|4
+  '15':
+    material: PAPER
+    amount: 1
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.clan.relation.item|5
+      right:
+      - type: CUSTOM
+        value: orbit.smp.clan.relation.decline|5
+  '16':
+    material: PAPER
+    amount: 1
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.clan.relation.item|6
+      right:
+      - type: CUSTOM
+        value: orbit.smp.clan.relation.decline|6
+  '19':
+    material: PAPER
+    amount: 1
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.clan.relation.item|7
+      right:
+      - type: CUSTOM
+        value: orbit.smp.clan.relation.decline|7
+  '20':
+    material: PAPER
+    amount: 1
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.clan.relation.item|8
+      right:
+      - type: CUSTOM
+        value: orbit.smp.clan.relation.decline|8
+  '21':
+    material: PAPER
+    amount: 1
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.clan.relation.item|9
+      right:
+      - type: CUSTOM
+        value: orbit.smp.clan.relation.decline|9
+  '22':
+    material: PAPER
+    amount: 1
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.clan.relation.item|10
+      right:
+      - type: CUSTOM
+        value: orbit.smp.clan.relation.decline|10
+  '23':
+    material: PAPER
+    amount: 1
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.clan.relation.item|11
+      right:
+      - type: CUSTOM
+        value: orbit.smp.clan.relation.decline|11
+  '24':
+    material: PAPER
+    amount: 1
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.clan.relation.item|12
+      right:
+      - type: CUSTOM
+        value: orbit.smp.clan.relation.decline|12
+  '25':
+    material: PAPER
+    amount: 1
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.clan.relation.item|13
+      right:
+      - type: CUSTOM
+        value: orbit.smp.clan.relation.decline|13
+  '28':
+    material: PAPER
+    amount: 1
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.clan.relation.item|14
+      right:
+      - type: CUSTOM
+        value: orbit.smp.clan.relation.decline|14
+  '29':
+    material: PAPER
+    amount: 1
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.clan.relation.item|15
+      right:
+      - type: CUSTOM
+        value: orbit.smp.clan.relation.decline|15
+  '30':
+    material: PAPER
+    amount: 1
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.clan.relation.item|16
+      right:
+      - type: CUSTOM
+        value: orbit.smp.clan.relation.decline|16
+  '31':
+    material: PAPER
+    amount: 1
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.clan.relation.item|17
+      right:
+      - type: CUSTOM
+        value: orbit.smp.clan.relation.decline|17
+  '32':
+    material: PAPER
+    amount: 1
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.clan.relation.item|18
+      right:
+      - type: CUSTOM
+        value: orbit.smp.clan.relation.decline|18
+  '33':
+    material: PAPER
+    amount: 1
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.clan.relation.item|19
+      right:
+      - type: CUSTOM
+        value: orbit.smp.clan.relation.decline|19
+  '34':
+    material: PAPER
+    amount: 1
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.clan.relation.item|20
+      right:
+      - type: CUSTOM
+        value: orbit.smp.clan.relation.decline|20
+  '37':
+    material: PAPER
+    amount: 1
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.clan.relation.item|21
+      right:
+      - type: CUSTOM
+        value: orbit.smp.clan.relation.decline|21
+  '38':
+    material: PAPER
+    amount: 1
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.clan.relation.item|22
+      right:
+      - type: CUSTOM
+        value: orbit.smp.clan.relation.decline|22
+  '39':
+    material: PAPER
+    amount: 1
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.clan.relation.item|23
+      right:
+      - type: CUSTOM
+        value: orbit.smp.clan.relation.decline|23
+  '40':
+    material: PAPER
+    amount: 1
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.clan.relation.item|24
+      right:
+      - type: CUSTOM
+        value: orbit.smp.clan.relation.decline|24
+  '41':
+    material: PAPER
+    amount: 1
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.clan.relation.item|25
+      right:
+      - type: CUSTOM
+        value: orbit.smp.clan.relation.decline|25
+  '42':
+    material: PAPER
+    amount: 1
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.clan.relation.item|26
+      right:
+      - type: CUSTOM
+        value: orbit.smp.clan.relation.decline|26
+  '43':
+    material: PAPER
+    amount: 1
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.clan.relation.item|27
+      right:
+      - type: CUSTOM
+        value: orbit.smp.clan.relation.decline|27
+  '45':
+    material: ARROW
+    amount: 1
+    name: <gray>Página anterior
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.clan.relation.page|prev
+  '47':
+    material: EMERALD
+    amount: 1
+    name: <green>Criar aliança
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.clan.relation.create|ALLY
+  '49':
+    material: ARROW
+    amount: 1
+    name: <gray>Voltar
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.clan.nav|root
+  '51':
+    material: IRON_SWORD
+    amount: 1
+    name: <red>Marcar rivalidade
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.clan.relation.create|ENEMY
+  '53':
+    material: ARROW
+    amount: 1
+    name: <gray>Próxima página
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.smp.clan.relation.page|next

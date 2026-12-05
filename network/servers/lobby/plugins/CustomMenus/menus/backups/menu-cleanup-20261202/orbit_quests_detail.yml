@@ -1,0 +1,48 @@
+id: orbit_quests_detail
+title: <light_purple>Detalhes da missão
+rows: 3
+columns: 9
+scope: global
+appearance:
+  style: VANILLA
+items:
+  '13':
+    material: PAPER
+    amount: 1
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.quests.detail-item|current
+  '18':
+    material: ARROW
+    amount: 1
+    name: <gray>Voltar
+    lore:
+    - <yellow>Lista de missões
+    - <yellow>Clique para abrir
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.quests.back|
+  '22':
+    material: EMERALD
+    amount: 1
+    name: <green>Resgatar recompensa
+    lore:
+    - <gray>Disponível ao concluir todos objetivos
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.quests.claim|current

@@ -1,0 +1,23 @@
+# Apenas mensagens e entrega inicial; /admin reload recarrega este arquivo.
+give-star-on-first-join: true
+setup-luckperms: false
+confirmation-seconds: 60
+lobby-permissions-installed: true
+voicechat-disabled-worlds:
+- lobby
+setup-plugin-wildcard-admin-permissions: true
+setup-vanilla-admin-commands: true
+setup-default-voicechat-permissions: true
+setup-nametag-permissions: true
+scoreboard-hidden:
+  19bcb424-3df2-3fe3-a870-03cd251e3391: []
+  36edc05a-2af2-3171-a3ac-9c8962177632: []
+  1ec2e18d-d356-3802-9448-dfa8662fe8aa: []
+  fdb8e282-dd4a-368b-a9c4-46f0e9fec704:
+  - smp
+setup-staff-permissions-v2: true
+setup-exclusive-nametag-ranks: true
+setup-rkstats-permission-v1: true
+setup-gerente-nametag: true
+mode-command-guard:
+  plugins: {}

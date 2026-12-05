@@ -1,0 +1,32 @@
+{
+  "providers": [
+    {
+      "id": "orbit-logo-scoreboard",
+      "file": "logo/orbit-wordmark.png",
+      "ascent": 12,
+      "height": 16,
+      "chars": ["E009"]
+    },
+    {
+      "id": "orbit-logo-large",
+      "file": "logo/orbit-wordmark.png",
+      "ascent": 36,
+      "height": 48,
+      "chars": ["E00A"]
+    },
+    {
+      "id": "smp-logo-scoreboard",
+      "file": "logo/smp-banner-bitmap.png",
+      "ascent": 30,
+      "height": 40,
+      "chars": ["E00B"]
+    },
+    {
+      "id": "voice-icon",
+      "file": "icons/voice.png",
+      "ascent": 8,
+      "height": 8,
+      "chars": ["E028"]
+    }
+  ]
+}

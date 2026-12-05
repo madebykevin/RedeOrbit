@@ -1,0 +1,91 @@
+{
+  "targets": {"final": {}, "tr_a": {}, "tr_b": {}, "tr_kept": {"persistent": true}},
+  "passes": [
+{
+  "vertex_shader": "minecraft:core/screenquad",
+  "fragment_shader": "minecraft:post/transparency",
+  "inputs": [
+    {"sampler_name": "Main", "target": "minecraft:main"},
+    {"sampler_name": "MainDepth", "target": "minecraft:main", "use_depth_buffer": true},
+    {"sampler_name": "Translucent", "target": "minecraft:translucent"},
+    {"sampler_name": "TranslucentDepth", "target": "minecraft:translucent", "use_depth_buffer": true},
+    {"sampler_name": "ItemEntity", "target": "minecraft:item_entity"},
+    {"sampler_name": "ItemEntityDepth", "target": "minecraft:item_entity", "use_depth_buffer": true},
+    {"sampler_name": "Particles", "target": "minecraft:particles"},
+    {"sampler_name": "ParticlesDepth", "target": "minecraft:particles", "use_depth_buffer": true},
+    {"sampler_name": "Clouds", "target": "minecraft:clouds"},
+    {"sampler_name": "CloudsDepth", "target": "minecraft:clouds", "use_depth_buffer": true},
+    {"sampler_name": "Weather", "target": "minecraft:weather"},
+    {"sampler_name": "WeatherDepth", "target": "minecraft:weather", "use_depth_buffer": true}
+  ],
+  "output": "final"
+},
+{
+  "vertex_shader": "uiengine:post/overlay_relay",
+  "fragment_shader": "uiengine:post/overlay_relay",
+  "inputs": [{"sampler_name": "Main", "target": "minecraft:main"}],
+  "output": "final"
+},
+{
+  "vertex_shader": "uiengine:post/overlay_take",
+  "fragment_shader": "uiengine:post/overlay_take",
+  "inputs": [{"sampler_name": "In", "target": "final"}, {"sampler_name": "Kept", "target": "tr_kept"}],
+  "output": "tr_a",
+  "uniforms": {"OverlayConfig": [{"name": "BlurDir", "type": "vec2", "value": [1.0, 0.0]}, {"name": "Last", "type": "float", "value": 0.0}]}
+},
+{
+  "vertex_shader": "uiengine:post/overlay_blur",
+  "fragment_shader": "uiengine:post/overlay_blur",
+  "inputs": [{"sampler_name": "In", "target": "tr_a"}, {"sampler_name": "Main", "target": "final"}],
+  "output": "tr_b",
+  "uniforms": {"OverlayConfig": [{"name": "BlurDir", "type": "vec2", "value": [0.0, 1.0]}, {"name": "Last", "type": "float", "value": 0.0}]}
+},
+{
+  "vertex_shader": "uiengine:post/overlay_blur",
+  "fragment_shader": "uiengine:post/overlay_blur",
+  "inputs": [{"sampler_name": "In", "target": "tr_b"}, {"sampler_name": "Main", "target": "final"}],
+  "output": "tr_a",
+  "uniforms": {"OverlayConfig": [{"name": "BlurDir", "type": "vec2", "value": [1.0, 0.0]}, {"name": "Last", "type": "float", "value": 0.0}]}
+},
+{
+  "vertex_shader": "uiengine:post/overlay_blur",
+  "fragment_shader": "uiengine:post/overlay_blur",
+  "inputs": [{"sampler_name": "In", "target": "tr_a"}, {"sampler_name": "Main", "target": "final"}],
+  "output": "tr_b",
+  "uniforms": {"OverlayConfig": [{"name": "BlurDir", "type": "vec2", "value": [0.0, 1.0]}, {"name": "Last", "type": "float", "value": 0.0}]}
+},
+{
+  "vertex_shader": "uiengine:post/overlay_blur",
+  "fragment_shader": "uiengine:post/overlay_blur",
+  "inputs": [{"sampler_name": "In", "target": "tr_b"}, {"sampler_name": "Main", "target": "final"}],
+  "output": "tr_a",
+  "uniforms": {"OverlayConfig": [{"name": "BlurDir", "type": "vec2", "value": [1.0, 0.0]}, {"name": "Last", "type": "float", "value": 0.0}]}
+},
+{
+  "vertex_shader": "uiengine:post/overlay_blur",
+  "fragment_shader": "uiengine:post/overlay_blur",
+  "inputs": [{"sampler_name": "In", "target": "tr_a"}, {"sampler_name": "Main", "target": "final"}],
+  "output": "tr_kept",
+  "uniforms": {"OverlayConfig": [{"name": "BlurDir", "type": "vec2", "value": [0.0, 1.0]}, {"name": "Last", "type": "float", "value": 1.0}]}
+},
+{
+  "vertex_shader": "uiengine:post/overlay_signed_main",
+  "fragment_shader": "uiengine:post/overlay_mask",
+  "inputs": [{"sampler_name": "Main", "target": "final"}, {"sampler_name": "MainDepth", "target": "minecraft:main", "use_depth_buffer": true}],
+  "output": "tr_a"
+},
+{
+  "vertex_shader": "minecraft:core/screenquad",
+  "fragment_shader": "minecraft:post/blit",
+  "inputs": [{"sampler_name": "In", "target": "final"}],
+  "uniforms": {"BlitConfig": [{"name": "ColorModulate", "type": "vec4", "value": [1.0, 1.0, 1.0, 1.0]}]},
+  "output": "minecraft:main"
+},
+{
+  "vertex_shader": "uiengine:post/overlay_signed_in",
+  "fragment_shader": "uiengine:post/overlay_compose",
+  "inputs": [{"sampler_name": "In", "target": "tr_a"}, {"sampler_name": "Kept", "target": "tr_kept"}],
+  "output": "minecraft:main"
+}
+  ]
+}

@@ -1,0 +1,5 @@
+name: OrbitDialogRouter
+version: 1.0.0
+main: net.redeorbit.dialogrouter.OrbitDialogRouter
+api-version: '1.21'
+softdepend: [DialogEngine]

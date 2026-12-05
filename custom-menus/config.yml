@@ -1,0 +1,2 @@
+# Alias só é ativado quando não conflita com comando de plugin instalado.
+command-aliases: []

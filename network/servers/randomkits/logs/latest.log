@@ -1,0 +1,783 @@
+[21:05:41] [ServerMain/INFO]: [bootstrap] Running Java 25 (Java HotSpot(TM) 64-Bit Server VM 25.0.1+8-LTS-27; Oracle Corporation null) on Windows 11 10.0 (amd64)
+[21:05:41] [ServerMain/INFO]: [bootstrap] Loading Paper 26.3-253-main@63e41db (2026-11-15T17:14:05Z) for Minecraft 26.3
+[21:05:41] [ServerMain/INFO]: [PluginInitializerManager] Initializing plugins...
+[21:05:45] [ServerMain/INFO]: [PluginInitializerManager] Initialized 25 plugins
+[21:05:45] [ServerMain/INFO]: [PluginInitializerManager] Paper plugins (3):
+ - FancyHolograms (2.12.0), FancyNpcs (2.12.1), SyncmaticaPaper (0.3.0)
+[21:05:45] [ServerMain/INFO]: [PluginInitializerManager] Bukkit plugins (22):
+ - AuthMe (6.0.1-b2770), CustomMenus (0.1.0), DialogEngine (0.8.1), GrimAC (2.3.75-c6e8b37), LPC (3.7.2), LuckPerms (5.5.71), NetworkGuard (0.1.0), OrbitAdmin (1.8.0), OrbitDialogRouter (1.0.0), OrbitIdentityMigration (1.0.0), PlaceholderAPI (2.12.3), RandomKits (1.0.0), SkinsRestorer (15.12.6), TAB (6.2.1), UnlimitedNameTags (2.0.1), ViaBackwards (5.12.3-SNAPSHOT), ViaVersion (5.12.3-SNAPSHOT), WorldEdit (7.4.6+7648-00664b0), WorldGuard (7.0.21+2424-da30a99), WorldGuardExtraFlagsPlus (4.4.6), packetevents (2.14.0), voicechat (2.6.25)
+[21:05:51] [DataConverter MCTypeRegistry init thread/INFO]: [ca.spottedleaf.dataconverter.minecraft.datatypes.MCTypeRegistry] Initialising converters for DataConverter...
+[21:05:52] [ServerMain/INFO]: [com.destroystokyo.paper.profile.PaperServicesDiscoveryService] Environment: Environment[discoveryUrl=https://discovery.minecraftservices.com/minecraft/client, name=PROD]
+[21:05:52] [DataConverter MCTypeRegistry init thread/INFO]: [ca.spottedleaf.dataconverter.minecraft.datatypes.MCTypeRegistry] Finished initialising converters for DataConverter in 499,4ms
+[21:05:56] [Worker-Main-3/INFO]: Loaded 1866 advancements
+[21:05:57] [Server thread/INFO]: Starting minecraft server version 26.3
+[21:05:57] [Server thread/INFO]: Loading properties
+[21:05:57] [Server thread/INFO]: This server is running Paper version 26.3-253-main@63e41db (2026-11-15T17:14:05Z) (Implementing API version 26.3.build.253-stable)
+[21:05:57] [Server thread/INFO]: [spark] This server bundles the spark profiler. For more information please visit https://docs.papermc.io/paper/profiling
+[21:05:57] [Server thread/INFO]: Server Ping Player Sample Count: 12
+[21:05:57] [Server thread/INFO]: Using 4 threads for Netty based IO
+[21:05:57] [Paper FMA initialiser/INFO]: [ca.spottedleaf.moonrise.common.util.FMA] FMA supported: true as determined by performance comparison test
+[21:05:57] [Server thread/INFO]: [MoonriseCommon] Paper is using 3 worker threads, 1 I/O threads
+[21:05:58] [Server thread/INFO]: Default game type: SURVIVAL
+[21:05:58] [Server thread/INFO]: Generating keypair
+[21:05:58] [Server thread/INFO]: Starting Minecraft server on *:25569
+[21:05:58] [Server thread/INFO]: Paper: Using Java compression from Velocity.
+[21:05:58] [Server thread/INFO]: Paper: Using Java cipher from Velocity.
+[21:05:59] [Server thread/INFO]: [SpigotLibraryLoader] [UnlimitedNameTags] Loading 3 libraries... please wait
+[21:05:59] [Server thread/INFO]: [SpigotLibraryLoader] [UnlimitedNameTags] Loaded library E:\RedeOrbit\network\servers\randomkits\libraries\net\jodah\expiringmap\0.5.11\expiringmap-0.5.11.jar
+[21:05:59] [Server thread/INFO]: [SpigotLibraryLoader] [UnlimitedNameTags] Loaded library E:\RedeOrbit\network\servers\randomkits\libraries\org\apache\commons\commons-jexl3\3.4.0\commons-jexl3-3.4.0.jar
+[21:05:59] [Server thread/INFO]: [SpigotLibraryLoader] [UnlimitedNameTags] Loaded library E:\RedeOrbit\network\servers\randomkits\libraries\commons-logging\commons-logging\1.3.2\commons-logging-1.3.2.jar
+[21:05:59] [Server thread/INFO]: [SpigotLibraryLoader] [UnlimitedNameTags] Loaded library E:\RedeOrbit\network\servers\randomkits\libraries\org\snakeyaml\snakeyaml-engine\2.7\snakeyaml-engine-2.7.jar
+[21:05:59] [Server thread/INFO]: [SpigotLibraryLoader] [AuthMe] Loading 15 libraries... please wait
+[21:06:00] [Server thread/INFO]: [SpigotLibraryLoader] [AuthMe] Loaded library E:\RedeOrbit\network\servers\randomkits\libraries\ch\jalu\injector\1.0\injector-1.0.jar
+[21:06:00] [Server thread/INFO]: [SpigotLibraryLoader] [AuthMe] Loaded library E:\RedeOrbit\network\servers\randomkits\libraries\javax\inject\javax.inject\1\javax.inject-1.jar
+[21:06:00] [Server thread/INFO]: [SpigotLibraryLoader] [AuthMe] Loaded library E:\RedeOrbit\network\servers\randomkits\libraries\javax\annotation\javax.annotation-api\1.3.1\javax.annotation-api-1.3.1.jar
+[21:06:00] [Server thread/INFO]: [SpigotLibraryLoader] [AuthMe] Loaded library E:\RedeOrbit\network\servers\randomkits\libraries\net\ricecode\string-similarity\1.0.0\string-similarity-1.0.0.jar
+[21:06:00] [Server thread/INFO]: [SpigotLibraryLoader] [AuthMe] Loaded library E:\RedeOrbit\network\servers\randomkits\libraries\com\maxmind\geoip2\geoip2\4.3.0\geoip2-4.3.0.jar
+[21:06:00] [Server thread/INFO]: [SpigotLibraryLoader] [AuthMe] Loaded library E:\RedeOrbit\network\servers\randomkits\libraries\com\maxmind\db\maxmind-db\3.1.1\maxmind-db-3.1.1.jar
+[21:06:00] [Server thread/INFO]: [SpigotLibraryLoader] [AuthMe] Loaded library E:\RedeOrbit\network\servers\randomkits\libraries\com\fasterxml\jackson\core\jackson-databind\2.19.0\jackson-databind-2.19.0.jar
+[21:06:00] [Server thread/INFO]: [SpigotLibraryLoader] [AuthMe] Loaded library E:\RedeOrbit\network\servers\randomkits\libraries\com\fasterxml\jackson\datatype\jackson-datatype-jsr310\2.19.0\jackson-datatype-jsr310-2.19.0.jar
+[21:06:00] [Server thread/INFO]: [SpigotLibraryLoader] [AuthMe] Loaded library E:\RedeOrbit\network\servers\randomkits\libraries\com\fasterxml\jackson\core\jackson-core\2.19.0\jackson-core-2.19.0.jar
+[21:06:00] [Server thread/INFO]: [SpigotLibraryLoader] [AuthMe] Loaded library E:\RedeOrbit\network\servers\randomkits\libraries\com\fasterxml\jackson\core\jackson-annotations\2.19.0\jackson-annotations-2.19.0.jar
+[21:06:00] [Server thread/INFO]: [SpigotLibraryLoader] [AuthMe] Loaded library E:\RedeOrbit\network\servers\randomkits\libraries\javatar\javatar\2.5\javatar-2.5.jar
+[21:06:00] [Server thread/INFO]: [SpigotLibraryLoader] [AuthMe] Loaded library E:\RedeOrbit\network\servers\randomkits\libraries\org\apache\commons\commons-email\1.6.0\commons-email-1.6.0.jar
+[21:06:00] [Server thread/INFO]: [SpigotLibraryLoader] [AuthMe] Loaded library E:\RedeOrbit\network\servers\randomkits\libraries\com\sun\mail\jakarta.mail\1.6.7\jakarta.mail-1.6.7.jar
+[21:06:00] [Server thread/INFO]: [SpigotLibraryLoader] [AuthMe] Loaded library E:\RedeOrbit\network\servers\randomkits\libraries\com\sun\activation\jakarta.activation\1.2.1\jakarta.activation-1.2.1.jar
+[21:06:00] [Server thread/INFO]: [SpigotLibraryLoader] [AuthMe] Loaded library E:\RedeOrbit\network\servers\randomkits\libraries\com\zaxxer\HikariCP\7.0.2\HikariCP-7.0.2.jar
+[21:06:00] [Server thread/INFO]: [SpigotLibraryLoader] [AuthMe] Loaded library E:\RedeOrbit\network\servers\randomkits\libraries\org\slf4j\slf4j-api\2.0.17\slf4j-api-2.0.17.jar
+[21:06:00] [Server thread/INFO]: [SpigotLibraryLoader] [AuthMe] Loaded library E:\RedeOrbit\network\servers\randomkits\libraries\org\slf4j\slf4j-simple\2.0.13\slf4j-simple-2.0.13.jar
+[21:06:00] [Server thread/INFO]: [SpigotLibraryLoader] [AuthMe] Loaded library E:\RedeOrbit\network\servers\randomkits\libraries\ch\jalu\datasourcecolumns\0.1.2\datasourcecolumns-0.1.2.jar
+[21:06:00] [Server thread/INFO]: [SpigotLibraryLoader] [AuthMe] Loaded library E:\RedeOrbit\network\servers\randomkits\libraries\com\mysql\mysql-connector-j\9.3.0\mysql-connector-j-9.3.0.jar
+[21:06:00] [Server thread/INFO]: [SpigotLibraryLoader] [AuthMe] Loaded library E:\RedeOrbit\network\servers\randomkits\libraries\com\google\protobuf\protobuf-java\4.29.0\protobuf-java-4.29.0.jar
+[21:06:00] [Server thread/INFO]: [SpigotLibraryLoader] [AuthMe] Loaded library E:\RedeOrbit\network\servers\randomkits\libraries\org\mariadb\jdbc\mariadb-java-client\3.5.7\mariadb-java-client-3.5.7.jar
+[21:06:00] [Server thread/INFO]: [SpigotLibraryLoader] [AuthMe] Loaded library E:\RedeOrbit\network\servers\randomkits\libraries\org\postgresql\postgresql\42.7.11\postgresql-42.7.11.jar
+[21:06:00] [Server thread/INFO]: [SpigotLibraryLoader] [AuthMe] Loaded library E:\RedeOrbit\network\servers\randomkits\libraries\org\bouncycastle\bcprov-jdk18on\1.79\bcprov-jdk18on-1.79.jar
+[21:06:00] [Server thread/INFO]: [SpigotLibraryLoader] [AuthMe] Loaded library E:\RedeOrbit\network\servers\randomkits\libraries\com\warrenstrange\googleauth\1.5.0\googleauth-1.5.0.jar
+[21:06:00] [Server thread/INFO]: [SpigotLibraryLoader] [AuthMe] Loaded library E:\RedeOrbit\network\servers\randomkits\libraries\commons-codec\commons-codec\1.14\commons-codec-1.14.jar
+[21:06:00] [Server thread/INFO]: [SpigotLibraryLoader] [AuthMe] Loaded library E:\RedeOrbit\network\servers\randomkits\libraries\org\apache\httpcomponents\httpclient\4.5.12\httpclient-4.5.12.jar
+[21:06:00] [Server thread/INFO]: [SpigotLibraryLoader] [AuthMe] Loaded library E:\RedeOrbit\network\servers\randomkits\libraries\org\apache\httpcomponents\httpcore\4.4.13\httpcore-4.4.13.jar
+[21:06:00] [Server thread/INFO]: [SpigotLibraryLoader] [AuthMe] Loaded library E:\RedeOrbit\network\servers\randomkits\libraries\commons-logging\commons-logging\1.2\commons-logging-1.2.jar
+[21:06:00] [Server thread/INFO]: [SpigotLibraryLoader] [AuthMe] Loaded library E:\RedeOrbit\network\servers\randomkits\libraries\ch\jalu\configme\1.3.1\configme-1.3.1.jar
+[21:06:00] [Server thread/INFO]: [SpigotLibraryLoader] [AuthMe] Loaded library E:\RedeOrbit\network\servers\randomkits\libraries\org\yaml\snakeyaml\2.0\snakeyaml-2.0.jar
+[21:06:00] [Server thread/INFO]: [SpigotLibraryLoader] [AuthMe] Loaded library E:\RedeOrbit\network\servers\randomkits\libraries\org\bstats\bstats-bukkit\3.1.0\bstats-bukkit-3.1.0.jar
+[21:06:00] [Server thread/INFO]: [SpigotLibraryLoader] [AuthMe] Loaded library E:\RedeOrbit\network\servers\randomkits\libraries\org\bstats\bstats-base\3.1.0\bstats-base-3.1.0.jar
+[21:06:01] [Server thread/INFO]: [ViaVersion] Loading server plugin ViaVersion v5.12.3-SNAPSHOT
+[21:06:01] [Server thread/INFO]: [ViaVersion] ViaVersion 5.12.3-SNAPSHOT is now loaded. Registering protocol transformers and injecting...
+[21:06:02] [Server thread/INFO]: [ViaBackwards] Loading translations...
+[21:06:02] [Server thread/INFO]: [ViaBackwards] Registering protocols...
+[21:06:03] [Server thread/INFO]: [ViaBackwards] Loading server plugin ViaBackwards v5.12.3-SNAPSHOT
+[21:06:03] [Server thread/INFO]: [PlaceholderAPI] Loading server plugin PlaceholderAPI v2.12.3
+[21:06:03] [Server thread/INFO]: [packetevents] Loading server plugin packetevents v2.14.0
+[21:06:04] [Server thread/INFO]: [packetevents] Loading packetevents...
+[21:06:06] [Server thread/INFO]: [packetevents] Loading block mappings for V_26_3/23...
+[21:06:06] [Server thread/INFO]: [packetevents] Finished loading block mappings for V_26_3/23 in 373.6624ms
+[21:06:07] [Server thread/INFO]: [packetevents] Loaded packetevents v2.14.0
+[21:06:07] [Server thread/INFO]: [LuckPerms] Loading server plugin LuckPerms v5.5.71
+[21:06:09] [Server thread/INFO]: [LuckPerms] Loading configuration...
+[21:06:09] [Server thread/INFO]: [FancyNpcs] Loading server plugin FancyNpcs v2.12.1
+[21:06:09] [Server thread/INFO]: [WorldEdit] Loading server plugin WorldEdit v7.4.6+7648-00664b0
+[21:06:10] [Server thread/INFO]: Got request to register class com.sk89q.worldedit.bukkit.BukkitServerInterface with WorldEdit [com.sk89q.worldedit.extension.platform.PlatformManager@55feb8db]
+[21:06:10] [Server thread/INFO]: [UnlimitedNameTags] Loading server plugin UnlimitedNameTags v2.0.1
+[21:06:10] [Server thread/INFO]: [SkinsRestorer] Loading server plugin SkinsRestorer v15.12.6
+[21:06:10] [Server thread/INFO]: [TAB] Loading server plugin TAB v6.2.1
+[21:06:10] [Server thread/INFO]: [voicechat] Loading server plugin voicechat v2.6.25
+[21:06:10] [Server thread/INFO]: [AuthMe] Loading server plugin AuthMe v6.0.1-b2770
+[21:06:10] [Server thread/INFO]: [CustomMenus] Loading server plugin CustomMenus v0.1.0
+[21:06:10] [Server thread/INFO]: [WorldGuard] Loading server plugin WorldGuard v7.0.21+2424-da30a99
+[21:06:10] [Server thread/INFO]: [OrbitAdmin] Loading server plugin OrbitAdmin v1.8.0
+[21:06:10] [Server thread/INFO]: [DialogEngine] Loading server plugin DialogEngine v0.8.1
+[21:06:10] [Server thread/INFO]: [RandomKits] Loading server plugin RandomKits v1.0.0
+[21:06:10] [Server thread/INFO]: [GrimAC] Loading server plugin GrimAC v2.3.75-c6e8b37
+[21:06:10] [Server thread/INFO]: [GrimAC] Loading PacketEvents...
+[21:06:10] [Server thread/INFO]: [packetevents] Loading packetevents...
+[21:06:12] [Server thread/INFO]: [packetevents] Loading block mappings for V_26_3/23...
+[21:06:12] [Server thread/INFO]: [packetevents] Finished loading block mappings for V_26_3/23 in 332.5989ms
+[21:06:13] [Server thread/INFO]: [packetevents] Loaded packetevents v2.14.1+addb80e-SNAPSHOT for GrimAC
+[21:06:13] [Server thread/INFO]: [WorldGuardExtraFlagsPlus] Loading server plugin WorldGuardExtraFlagsPlus v4.4.6
+[21:06:13] [Server thread/INFO]: [SyncmaticaPaper] Loading server plugin SyncmaticaPaper v0.3.0
+[21:06:13] [Server thread/INFO]: [OrbitIdentityMigration] Loading server plugin OrbitIdentityMigration v1.0.0
+[21:06:13] [Server thread/INFO]: [OrbitDialogRouter] Loading server plugin OrbitDialogRouter v1.0.0
+[21:06:13] [Server thread/INFO]: [NetworkGuard] Loading server plugin NetworkGuard v0.1.0
+[21:06:13] [Server thread/INFO]: [LPC] Loading server plugin LPC v3.7.2
+[21:06:13] [Server thread/INFO]: [FancyHolograms] Loading server plugin FancyHolograms v2.12.0
+[21:06:13] [FancyLogger/INFO]: [FancyHolograms] (Server thread) INFO: Successfully loaded FancyHolograms version 2.12.0
+[21:06:13] [Server thread/INFO]: [LuckPerms] Enabling LuckPerms v5.5.71
+[21:06:13] [Server thread/INFO]:         __    
+[21:06:13] [Server thread/INFO]:   |    |__)   LuckPerms v5.5.71
+[21:06:13] [Server thread/INFO]:   |___ |      Running on Bukkit - Paper
+[21:06:13] [Server thread/INFO]: 
+[21:06:14] [Server thread/INFO]: [LuckPerms] Loading storage provider... [MARIADB]
+[21:06:14] [Server thread/INFO]: [me.lucko.luckperms.lib.hikari.HikariDataSource] luckperms-hikari - Starting...
+[21:06:15] [Server thread/INFO]: [me.lucko.luckperms.lib.hikari.HikariDataSource] luckperms-hikari - Start completed.
+[21:06:15] [Server thread/INFO]: [LuckPerms] Loading messaging service... [SQL]
+[21:06:15] [Server thread/INFO]: [LuckPerms] Loading internal permission managers...
+[21:06:15] [Server thread/INFO]: [LuckPerms] Performing initial data load...
+[21:06:15] [Server thread/INFO]: [LuckPerms] Successfully enabled. (took 2272ms)
+[21:06:15] [Server thread/INFO]: [WorldEdit] Enabling WorldEdit v7.4.6+7648-00664b0
+[21:06:15] [Server thread/INFO]: Registering commands with com.sk89q.worldedit.bukkit.BukkitServerInterface
+[21:06:16] [Server thread/INFO]: WEPIF: Using the Bukkit Permissions API.
+[21:06:17] [Server thread/INFO]: Using com.sk89q.worldedit.bukkit.adapter.impl.v26_3.PaperweightAdapter as the Bukkit adapter
+[21:06:17] [Server thread/INFO]: [SkinsRestorer] Enabling SkinsRestorer v15.12.6
+[21:06:17] [Server thread/INFO]: [SkinsRestorer] -------------------------/Warning\-------------------------
+[21:06:17] [Server thread/INFO]: [SkinsRestorer] This plugin is running in PROXY mode!
+[21:06:17] [Server thread/INFO]: [SkinsRestorer] You have to put the same config.yml on all servers and on the proxy.
+[21:06:17] [Server thread/INFO]: [SkinsRestorer] (<proxy>/plugins/SkinsRestorer/)
+[21:06:17] [Server thread/INFO]: [SkinsRestorer] -------------------------\Warning/-------------------------
+[21:06:18] [Server thread/INFO]: [SkinsRestorer] Running on Minecraft 26.3.0.
+[21:06:18] [Server thread/WARN]: [SkinsRestorer] Proxy mode API is enabled (server.proxyMode.api), but database storage is not set up. Configure MySQL or PostgreSQL on all servers and on the proxy and use the same settings.
+[21:06:18] [Server thread/INFO]: [PlaceholderAPI] Successfully registered internal expansion: skinsrestorer [15.12.6]
+[21:06:18] [Server thread/INFO]: [SkinsRestorer] PlaceholderAPI expansion registered!
+[21:06:18] [Server thread/WARN]: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
+[21:06:18] [Server thread/WARN]: The server will make no attempt to authenticate usernames. Beware.
+[21:06:18] [Server thread/WARN]: Whilst this makes it possible to use Velocity, unless access to your server is properly restricted, it also opens up the ability for hackers to connect with any username they choose.
+[21:06:18] [Server thread/WARN]: Please see https://docs.papermc.io/velocity/security for further information.
+[21:06:18] [Server thread/WARN]: To change this, set "online-mode" to "true" in the server.properties file.
+[21:06:18] [Server thread/INFO]: Preparing level "world"
+[21:06:18] [Folia Async Scheduler Thread #0/INFO]: [SkinsRestorer] ----------------------------------------------
+[21:06:18] [Folia Async Scheduler Thread #0/INFO]: [SkinsRestorer]     +===================+
+[21:06:18] [Folia Async Scheduler Thread #0/INFO]: [SkinsRestorer]     |   SkinsRestorer   |
+[21:06:18] [Folia Async Scheduler Thread #0/INFO]: [SkinsRestorer]     |-------------------|
+[21:06:18] [Folia Async Scheduler Thread #0/INFO]: [SkinsRestorer]     |     Proxy Mode    |
+[21:06:18] [Folia Async Scheduler Thread #0/INFO]: [SkinsRestorer]     +===================+
+[21:06:18] [Folia Async Scheduler Thread #0/INFO]: [SkinsRestorer] ----------------------------------------------
+[21:06:18] [Folia Async Scheduler Thread #0/INFO]: [SkinsRestorer]     Version: 15.12.6
+[21:06:18] [Folia Async Scheduler Thread #0/INFO]: [SkinsRestorer]     Commit: c8c321f
+[21:06:18] [Folia Async Scheduler Thread #0/INFO]: [SkinsRestorer]     This is the latest version!
+[21:06:18] [Folia Async Scheduler Thread #0/INFO]: [SkinsRestorer] ----------------------------------------------
+[21:06:18] [Folia Async Scheduler Thread #0/INFO]: [SkinsRestorer] Do you have issues? Read our troubleshooting guide: https://skinsrestorer.net/docs/troubleshooting
+[21:06:18] [Folia Async Scheduler Thread #0/INFO]: [SkinsRestorer] Want to support SkinsRestorer or receive priority support? Become a supporter: https://skinsrestorer.net/pricing
+[21:06:20] [Server thread/INFO]: Loading 0 persistent chunks for level 'minecraft:overworld'...
+[21:06:20] [Server thread/INFO]: Preparing spawn area: 100%
+[21:06:20] [Server thread/INFO]: Prepared spawn area in 3 ms
+[21:06:20] [Server thread/INFO]: Loading 0 persistent chunks for level 'minecraft:the_nether'...
+[21:06:20] [Server thread/INFO]: Prepared spawn area in 1 ms
+[21:06:20] [Server thread/INFO]: Loading 0 persistent chunks for level 'minecraft:the_end'...
+[21:06:20] [Server thread/INFO]: Prepared spawn area in 1 ms
+[21:06:20] [Server thread/INFO]: Done preparing level "world" (1.807s)
+[21:06:20] [Server thread/INFO]: [ViaVersion] Enabling ViaVersion v5.12.3-SNAPSHOT
+[21:06:20] [Server thread/INFO]: [ViaVersion] ViaVersion detected server version: 26.3 (777)
+[21:06:20] [Server thread/WARN]: [ViaVersion] The Vanilla protocol of Minecraft 1.20.5-1.21.4 is easily exploitable. If you don't need to support these versions, consider adding them to block-versions in the ViaVersion config: "1.20.5-1.20.6", "1.21-1.21.1", "1.21.2-1.21.3", "1.21.4"
+[21:06:20] [Server thread/INFO]: [ViaBackwards] Enabling ViaBackwards v5.12.3-SNAPSHOT
+[21:06:20] [Server thread/INFO]: [PlaceholderAPI] Enabling PlaceholderAPI v2.12.3
+[21:06:21] [Server thread/INFO]: [PlaceholderAPI] Fetching available expansion information...
+[21:06:21] [Server thread/INFO]: [packetevents] Enabling packetevents v2.14.0
+[21:06:21] [packetevents-update-check-thread/INFO]: [packetevents] Checking for updates, please wait...
+[21:06:21] [Server thread/INFO]: [FancyNpcs] Enabling FancyNpcs v2.12.1
+[21:06:21] [Server thread/WARN]: [org.mineskin.MineSkinClient] Creating MineSkinClient without API key - Please get an API key from https://account.mineskin.org/keys
+[21:06:21] [packetevents-update-check-thread/INFO]: [packetevents] You are running the latest release: 2.14.0
+[21:06:21] [FancyLogger/INFO]: [FancyNpcs] (Server thread) INFO: FancyNpcs (2.12.1) has been enabled.
+[21:06:21] [Server thread/INFO]: [UnlimitedNameTags] Enabling UnlimitedNameTags v2.0.1
+[21:06:21] [Server thread/INFO]: [UnlimitedNameTags] Paper found, using Paper's tracker
+[21:06:21] [Server thread/INFO]: [UnlimitedNameTags] PacketEvents found, hooking into it
+[21:06:21] [Server thread/INFO]: [PlaceholderAPI] Successfully registered internal expansion: unt [2.0.1]
+[21:06:22] [Server thread/INFO]: [UnlimitedNameTags] ViaVersion found, hooking into it
+[21:06:22] [Server thread/INFO]: [UnlimitedNameTags] API registered
+[21:06:22] [Server thread/INFO]: [UnlimitedNameTags] UnlimitedNameTags has been enabled!
+[21:06:22] [Server thread/INFO]: [TAB] Enabling TAB v6.2.1
+[21:06:22] [Server thread/INFO]: [TAB] Found NMS implementation: me.neznamy.tab.platforms.bukkit.paper_26_2.NMSImplementationProvider
+[21:06:22] [Server thread/INFO]: [TAB] [config.yml] [Hint] Refresh interval of %orbit_killstreak% is same as default interval, therefore there is no need to override it.
+[21:06:22] [Server thread/INFO]: [TAB] Enabled in 230ms
+[21:06:22] [Server thread/INFO]: [voicechat] Enabling voicechat v2.6.25
+[21:06:22] [Server thread/INFO]: [voicechat] Initializing compatibility for version 26.3.build.253-stable
+[21:06:22] [Server thread/INFO]: [voicechat] Compatibility version 20
+[21:06:22] [Server thread/INFO]: [voicechat] Successfully initialized commodore command completion
+[21:06:22] [Server thread/INFO]: [PlaceholderAPI] Successfully registered internal expansion: voicechat [2.6.25]
+[21:06:22] [Server thread/INFO]: [voicechat] Successfully registered PlaceholderAPI expansion
+[21:06:22] [Server thread/INFO]: [voicechat] Successfully added ViaVersion mappings
+[21:06:22] [Server thread/INFO]: [AuthMe] Enabling AuthMe v6.0.1-b2770
+[21:06:23] [Server thread/INFO]: [AuthMe] Connection arguments loaded, Hikari ConnectionPool ready!
+[21:06:23] [Server thread/INFO]: [com.zaxxer.hikari.HikariDataSource] AuthMeMYSQLPool - Starting...
+[21:06:23] [Server thread/INFO]: [com.zaxxer.hikari.pool.HikariPool] AuthMeMYSQLPool - Added connection org.mariadb.jdbc.Connection@17718dfa
+[21:06:23] [Server thread/INFO]: [com.zaxxer.hikari.HikariDataSource] AuthMeMYSQLPool - Start completed.
+[21:06:23] [Server thread/INFO]: [AuthMe] MySQL setup finished
+[21:06:23] [Server thread/INFO]: [AuthMe] Hooked into LuckPerms!
+[21:06:23] [Server thread/INFO]: [AuthMe] AuthMe 6.0.1 build n.2770 successfully enabled!
+[21:06:23] [Server thread/INFO]: [CustomMenus] Enabling CustomMenus v0.1.0
+[21:06:24] [Server thread/INFO]: [CustomMenus] CustomMenus iniciado: 9 menu(s).
+[21:06:24] [Server thread/INFO]: [WorldGuard] Enabling WorldGuard v7.0.21+2424-da30a99
+[21:06:24] [Server thread/INFO]: [WorldGuard] (world) TNT ignition is PERMITTED.
+[21:06:24] [Server thread/INFO]: [WorldGuard] (world) Lighters are PERMITTED.
+[21:06:24] [Server thread/INFO]: [WorldGuard] (world) Lava fire is PERMITTED.
+[21:06:24] [Server thread/INFO]: [WorldGuard] (world) Fire spread is UNRESTRICTED.
+[21:06:24] [Server thread/INFO]: [WorldGuard] Loaded configuration for world 'world'
+[21:06:24] [Server thread/INFO]: [WorldGuard] (world_nether) TNT ignition is PERMITTED.
+[21:06:24] [Server thread/INFO]: [WorldGuard] (world_nether) Lighters are PERMITTED.
+[21:06:24] [Server thread/INFO]: [WorldGuard] (world_nether) Lava fire is PERMITTED.
+[21:06:24] [Server thread/INFO]: [WorldGuard] (world_nether) Fire spread is UNRESTRICTED.
+[21:06:24] [Server thread/INFO]: [WorldGuard] Loaded configuration for world 'world_nether'
+[21:06:24] [Server thread/INFO]: [WorldGuard] (world_the_end) TNT ignition is PERMITTED.
+[21:06:24] [Server thread/INFO]: [WorldGuard] (world_the_end) Lighters are PERMITTED.
+[21:06:24] [Server thread/INFO]: [WorldGuard] (world_the_end) Lava fire is PERMITTED.
+[21:06:24] [Server thread/INFO]: [WorldGuard] (world_the_end) Fire spread is UNRESTRICTED.
+[21:06:24] [Server thread/INFO]: [WorldGuard] Loaded configuration for world 'world_the_end'
+[21:06:24] [Server thread/INFO]: [WorldGuard] Loading region data...
+[21:06:24] [Server thread/INFO]: [OrbitAdmin] Enabling OrbitAdmin v1.8.0
+[21:06:25] [Server thread/INFO]: [OrbitAdmin] Pacote de dragão disponível: http://26.28.234.184:25566/Orbit-Dragon-Glacial.zip
+[21:06:25] [Server thread/INFO]: [OrbitAdmin] Pacote de dragão disponível: http://26.28.234.184:25566/Orbit-Dragon-Tempestuoso.zip
+[21:06:25] [Server thread/INFO]: [OrbitAdmin] Pacote de dragão disponível: http://26.28.234.184:25566/Orbit-Dragon-Sombrio.zip
+[21:06:25] [Server thread/INFO]: [OrbitAdmin] Pacote de dragão disponível: http://26.28.234.184:25566/Orbit-Dragon-Toxico.zip
+[21:06:25] [Server thread/INFO]: [OrbitAdmin] Pacote de dragão disponível: http://26.28.234.184:25566/Orbit-Dragon-Igneo.zip
+[21:06:25] [Server thread/INFO]: [OrbitAdmin] Resource pack disponível em http://26.28.234.184:25669/RedeOrbit-Tags.zip (SHA-1 f88136f53ee3318f65c7bc265e2cbfe0a067a20b)
+[21:06:25] [Server thread/INFO]: Loading 0 persistent chunks for level 'minecraft:randomkits'...
+[21:06:25] [Server thread/INFO]: Preparing spawn area: 100%
+[21:06:25] [Server thread/INFO]: Prepared spawn area in 2 ms
+[21:06:25] [Server thread/INFO]: [WorldGuard] (randomkits) TNT ignition is PERMITTED.
+[21:06:25] [Server thread/INFO]: [WorldGuard] (randomkits) Lighters are PERMITTED.
+[21:06:25] [Server thread/INFO]: [WorldGuard] (randomkits) Lava fire is PERMITTED.
+[21:06:25] [Server thread/INFO]: [WorldGuard] (randomkits) Fire spread is UNRESTRICTED.
+[21:06:25] [Server thread/INFO]: [WorldGuard] Loaded configuration for world 'randomkits'
+[21:06:25] [Server thread/INFO]: [OrbitAdmin] Mundo configurado carregado: randomkits (minecraft:randomkits)
+[21:06:25] [Server thread/INFO]: [OrbitAdmin] Sons de portal desativados no mundo do lobby.
+[21:06:26] [Server thread/INFO]: [PlaceholderAPI] Successfully registered internal expansion: orbit [1.8.0]
+[21:06:26] [Server thread/INFO]: [OrbitAdmin] Painel e estrela inicializados. Estrela removível; slot 9 protegido contra substituição.
+[21:06:26] [Server thread/INFO]: [DialogEngine] Enabling DialogEngine v0.8.1
+[21:06:27] [Server thread/INFO]: [PlaceholderAPI] Successfully registered internal expansion: dialogengine [0.8.1]
+[21:06:27] [Server thread/INFO]:  
+[21:06:27] [Server thread/INFO]: | Dialog Engine 0.8.1 - Minecraft's dialog screens in YAML, with an API.
+[21:06:27] [Server thread/INFO]: | Discord   https://resourcepack.ai/discord
+[21:06:27] [Server thread/INFO]: | Docs      https://resourcepack.ai/docs/dialog-engine
+[21:06:27] [Server thread/INFO]: | Studio    https://studio.resourcepack.ai
+[21:06:27] [Server thread/INFO]: | Designer  https://dialogbuilder.dev
+[21:06:27] [Server thread/INFO]: | 
+[21:06:27] [Server thread/INFO]: | Update    0.8.4 is out, you run 0.8.1: https://www.spigotmc.org/resources/139513/
+[21:06:27] [Server thread/INFO]: | 
+[21:06:27] [Server thread/INFO]: | + Dialogs         29 dialogs, shown through the server's dialog codec
+[21:06:27] [Server thread/INFO]: | + Clicks          Paper's event
+[21:06:27] [Server thread/INFO]: | + PlaceholderAPI  %dialogengine_setting_<name>% and the rest
+[21:06:27] [Server thread/INFO]: | Ready in 1,080 ms
+[21:06:27] [Server thread/INFO]:  
+[21:06:27] [Server thread/INFO]: [RandomKits] Enabling RandomKits v1.0.0
+[21:06:28] [Server thread/ERROR]: Error occurred while enabling RandomKits v1.0.0 (Is it up to date?)
+java.lang.NullPointerException
+	at java.base/java.util.Objects.requireNonNull(Objects.java:220) ~[?:?]
+	at RandomKits-1.0.0.jar//net.redeorbit.randomkits.RandomKits.onEnable(RandomKits.java:147) ~[?:?]
+	at org.bukkit.plugin.java.JavaPlugin.setEnabled(JavaPlugin.java:280) ~[paper-api-26.3.build.253-stable.jar:?]
+	at io.papermc.paper.plugin.manager.PaperPluginInstanceManager.enablePlugin(PaperPluginInstanceManager.java:201) ~[paper-26.3.jar:26.3-253-63e41db]
+	at io.papermc.paper.plugin.manager.PaperPluginManagerImpl.enablePlugin(PaperPluginManagerImpl.java:109) ~[paper-26.3.jar:26.3-253-63e41db]
+	at org.bukkit.plugin.SimplePluginManager.enablePlugin(SimplePluginManager.java:519) ~[paper-api-26.3.build.253-stable.jar:?]
+	at org.bukkit.craftbukkit.CraftServer.enablePlugin(CraftServer.java:616) ~[paper-26.3.jar:26.3-253-63e41db]
+	at org.bukkit.craftbukkit.CraftServer.enablePlugins(CraftServer.java:573) ~[paper-26.3.jar:26.3-253-63e41db]
+	at net.minecraft.server.MinecraftServer.initPostWorld(MinecraftServer.java:642) ~[paper-26.3.jar:26.3-253-63e41db]
+	at net.minecraft.server.dedicated.DedicatedServer.initServer(DedicatedServer.java:343) ~[paper-26.3.jar:26.3-253-63e41db]
+	at net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:1249) ~[paper-26.3.jar:26.3-253-63e41db]
+	at net.minecraft.server.MinecraftServer.lambda$spin$0(MinecraftServer.java:299) ~[paper-26.3.jar:26.3-253-63e41db]
+	at java.base/java.lang.Thread.run(Thread.java:1474) ~[?:?]
+[21:06:28] [Server thread/INFO]: [RandomKits] Disabling RandomKits v1.0.0
+[21:06:28] [Server thread/INFO]: [GrimAC] Enabling GrimAC v2.3.75-c6e8b37
+[21:06:28] [Server thread/INFO]: [GrimAC] Registering packets...
+[21:06:28] [Server thread/INFO]: [GrimAC] Registering an outgoing plugin channel...
+[21:06:28] [Server thread/INFO]: [GrimAC] Registering tick schedulers...
+[21:06:29] [Server thread/INFO]: Grim Version: 2.3.75-c6e8b37
+[21:06:29] [Server thread/INFO]: [grim-datastore] [grim-datastore] SQLite engine 3.49.1 — using modern dialect
+[21:06:29] [Server thread/INFO]: [grim-datastore] [v2-bootstrap] grim:grim_settings (settings): 0 migration(s)
+[21:06:29] [Server thread/INFO]: [grim-datastore] [v2-bootstrap] grim:grim_sessions (sessions): 0 migration(s)
+[21:06:29] [Server thread/INFO]: [grim-datastore] [v2-bootstrap] grim:grim_players (players): 0 migration(s)
+[21:06:29] [Server thread/INFO]: [grim-datastore] [v2-bootstrap] grim:grim_violations (violations): 0 migration(s)
+[21:06:29] [Server thread/INFO]: [grim-datastore] [v2-bootstrap] grim:grim_checks (checks): 0 migration(s)
+[21:06:29] [Server thread/INFO]: [grim-datastore] [v2-bootstrap] grim:server_startups (server_startups): 0 migration(s)
+[21:06:29] [Server thread/INFO]: [grim-datastore] [grim-datastore] v2 cutover complete: 1 v2 backend(s), ac.grim.grimac.internal.storage.core.V2Routes@3d8588cd routes installed, 0 legacy backends
+[21:06:29] [Server thread/INFO]: [grim-datastore] [grim-datastore] storage startup claimed: serverName='ChangeMe' instanceId=8aa0cabb-a870-4597-88d8-79dc07f1d0df startupId=e7da9e60-c053-4789-96e6-ecf6326e6de7 fence=fa33bc92-90c1-4a5d-a2f5-8bb66631ffde.
+[21:06:29] [Server thread/WARN]: [GrimAC] GrimAC has detected that you have installed ViaBackwards on a 1.21.2+ server.
+[21:06:29] [Server thread/WARN]: [GrimAC] This setup is currently unsupported and you will experience issues with older clients using vehicles.
+[21:06:29] [Server thread/INFO]: [GrimAC] LuckPerms detected
+[21:06:29] [Server thread/INFO]: [PlaceholderAPI] Successfully registered internal expansion: grim [2.3.75-c6e8b37]
+[21:06:29] [Server thread/INFO]: [WorldGuardExtraFlagsPlus] Enabling WorldGuardExtraFlagsPlus v4.4.6
+[21:06:29] [Server thread/INFO]: 
+[21:06:29] [Server thread/INFO]: ＴＩＮＳ  ＭＣ  （ｔｉｎｓｗａｒｅ）
+[21:06:29] [Server thread/INFO]: ┓ ┏┏┓┏┓┏┓┏┓
+[21:06:29] [Server thread/INFO]: ┃┃┃┃┓┣ ┣ ┃┃
+[21:06:29] [Server thread/INFO]: ┗┻┛┗┛┗┛┻ ┣┛
+[21:06:29] [Server thread/INFO]: 
+[21:06:29] [Server thread/INFO]: [WorldGuard] Registering session handler dev.tins.worldguardextraflagsplus.wg.handlers.TeleportOnEntryFlagHandler
+[21:06:29] [Server thread/INFO]: [WorldGuard] Registering session handler dev.tins.worldguardextraflagsplus.wg.handlers.TeleportOnExitFlagHandler
+[21:06:29] [Server thread/INFO]: [WorldGuard] Registering session handler dev.tins.worldguardextraflagsplus.wg.handlers.WalkSpeedFlagHandler
+[21:06:29] [Server thread/INFO]: [WorldGuard] Registering session handler dev.tins.worldguardextraflagsplus.wg.handlers.FlySpeedFlagHandler
+[21:06:29] [Server thread/INFO]: [WorldGuard] Registering session handler dev.tins.worldguardextraflagsplus.wg.handlers.FlyFlagHandler
+[21:06:29] [Server thread/INFO]: [WorldGuard] Registering session handler dev.tins.worldguardextraflagsplus.wg.handlers.GlideFlagHandler
+[21:06:29] [Server thread/INFO]: [WorldGuard] Registering session handler dev.tins.worldguardextraflagsplus.wg.handlers.GodmodeFlagHandler
+[21:06:29] [Server thread/INFO]: [WorldGuard] Registering session handler dev.tins.worldguardextraflagsplus.wg.handlers.PlaySoundsFlagHandler
+[21:06:29] [Server thread/INFO]: [WorldGuard] Registering session handler dev.tins.worldguardextraflagsplus.wg.handlers.BlockedEffectsFlagHandler
+[21:06:29] [Server thread/INFO]: [WorldGuard] Registering session handler dev.tins.worldguardextraflagsplus.wg.handlers.GiveEffectsFlagHandler
+[21:06:29] [Server thread/INFO]: [WorldGuard] Registering session handler dev.tins.worldguardextraflagsplus.wg.handlers.CommandOnEntryFlagHandler
+[21:06:29] [Server thread/INFO]: [WorldGuard] Registering session handler dev.tins.worldguardextraflagsplus.wg.handlers.CommandOnExitFlagHandler
+[21:06:29] [Server thread/INFO]: [WorldGuard] Registering session handler dev.tins.worldguardextraflagsplus.wg.handlers.ConsoleCommandOnEntryFlagHandler
+[21:06:29] [Server thread/INFO]: [WorldGuard] Registering session handler dev.tins.worldguardextraflagsplus.wg.handlers.ConsoleCommandOnExitFlagHandler
+[21:06:29] [Server thread/INFO]: [WorldGuard] Registering session handler dev.tins.worldguardextraflagsplus.wg.handlers.EntryLevelFlagHandler
+[21:06:29] [Server thread/INFO]: [WorldGuard] Registering session handler dev.tins.worldguardextraflagsplus.wg.handlers.EntryPermissionFlagHandler
+[21:06:29] [Server thread/INFO]: [WorldGuard] Registering session handler dev.tins.worldguardextraflagsplus.wg.handlers.PlayerCountLimitFlagHandler
+[21:06:29] [Server thread/INFO]: [WorldGuard] Registering session handler dev.tins.worldguardextraflagsplus.wg.handlers.CollisionFlagHandler
+[21:06:29] [Server thread/INFO]: [WorldGuard] Registering session handler dev.tins.worldguardextraflagsplus.wg.handlers.ChamberedEnderPearlFlagHandler
+[21:06:29] [Server thread/INFO]: [SyncmaticaPaper] Enabling SyncmaticaPaper v0.3.0
+[21:06:29] [Server thread/INFO]: [SyncmaticaPaper] Loaded 1 placement(s).
+[21:06:29] [Server thread/INFO]: [SyncmaticaPaper] SyncmaticaPaper enabled (protocol 0.3.20, features CORE
+FEATURE
+MODIFY
+MESSAGE
+QUOTA
+DEBUG
+CORE_EX
+VERSION
+DISPLAY_NAME).
+[21:06:29] [Server thread/INFO]: [OrbitIdentityMigration] Enabling OrbitIdentityMigration v1.0.0
+[21:06:29] [Server thread/INFO]: [OrbitDialogRouter] Enabling OrbitDialogRouter v1.0.0
+[21:06:29] [Server thread/INFO]: [OrbitDialogRouter] OrbitDialogRouter ativo.
+[21:06:29] [Server thread/INFO]: [NetworkGuard] Enabling NetworkGuard v0.1.0
+[21:06:29] [Server thread/WARN]: [NetworkGuard] Could not save worlds.yml to plugins\NetworkGuard\worlds.yml because worlds.yml already exists.
+[21:06:30] [Server thread/WARN]: [NetworkGuard] Deprecated Grim flag string listener registered; use the Supplier<String> verbose handler and call verbose.get() only when text is needed.
+[21:06:30] [Server thread/WARN]: [NetworkGuard] Deprecated Grim command-execute string listener registered; use the Supplier<String> verbose handler and call verbose.get() only when text is needed.
+[21:06:30] [Server thread/INFO]: [NetworkGuard] Integração de eventos GrimAC ativa.
+[21:06:30] [Server thread/INFO]: [NetworkGuard] NetworkGuard carregado; punições automáticas e proteções ESP permanecem desativadas.
+[21:06:30] [Server thread/INFO]: [LPC] Enabling LPC v3.7.2
+[21:06:30] [Server thread/INFO]: [FancyHolograms] Enabling FancyHolograms v2.12.0
+[21:06:30] [FancyLogger/INFO]: [FancyHolograms] (Server thread) INFO: Successfully enabled FancyHolograms version 2.12.0
+[21:06:30] [FancyLogger/INFO]: [VersionFetcher] 2026-12-04 21:06:30 WARN: Could not fetch data from URL: https://api.modrinth.com/v2/project/fancyholograms/version
+[21:06:30] [Server thread/INFO]: [spark] Starting background profiler...
+[21:06:30] [Server thread/INFO]: [spark] The async-profiler engine is not supported for your os/arch (windows11/amd64), so the built-in Java engine will be used instead.
+[21:06:31] [Server thread/INFO]: [PlaceholderAPI] Placeholder expansion registration initializing...
+[21:06:31] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
+[21:06:31] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
+[21:06:31] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end
+[21:06:31] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:randomkits
+[21:06:31] [Server thread/INFO]: Running delayed init tasks
+[21:06:31] [Craft Scheduler Thread - 6 - AuthMe/INFO]: [AuthMe] Downloading GEO IP database, because the old database is older than 30 days or doesn't exist
+[21:06:31] [Craft Scheduler Thread - 6 - AuthMe/WARN]: [AuthMe] No MaxMind credentials found in the configuration file! GeoIp protections will be disabled.
+[21:06:31] [Craft Scheduler Thread - 6 - AuthMe/INFO]: [AuthMe] There is no newer GEO IP database uploaded to MaxMind. Using the old one for now.
+[21:06:31] [Craft Scheduler Thread - 6 - AuthMe/WARN]: [AuthMe] Could not download GeoLiteAPI database [FileNotFoundException]: plugins\AuthMe\GeoLite2-Country.mmdb (O sistema não pode encontrar o arquivo especificado)
+[21:06:31] [Craft Scheduler Thread - 5 - ViaVersion/INFO]: [ViaVersion] Finished mapping loading, shutting down loader executor.
+[21:06:31] [luckperms-worker-7/INFO]: [OrbitAdmin] Hierarquia Orbit aplicada via LuckPerms: cargos separados, permissões administrativas explícitas e herança Default preservada.
+[21:06:31] [Server thread/WARN]: [ViaVersion] There is a newer plugin version available: 5.12.3, you're on: 5.12.3-SNAPSHOT
+[21:06:31] [Server thread/INFO]: Done (53.209s)! For help, type "help"
+[21:06:31] [Craft Scheduler Thread - 8 - GrimAC/INFO]: New GrimAC version found! Version 2.3.75-e42fa43 is available to be downloaded here: https://modrinth.com/plugin/grimac
+[21:06:31] [Server thread/INFO]: [voicechat] Loading plugins
+[21:06:31] [Server thread/INFO]: [voicechat] Loaded 1 plugin(s)
+[21:06:31] [Server thread/INFO]: [voicechat] Initializing plugins
+[21:06:31] [Server thread/INFO]: [voicechat] Initialized 1 plugin(s)
+[21:06:31] [Server thread/INFO]: [voicechat] Registering events for 'redeorbit_nameplates'
+[21:06:31] [Server thread/WARN]: [voicechat] Running in offline mode - Voice chat encryption is not secure!
+[21:06:31] [VoiceChatServerThread/INFO]: [voicechat] Voice chat server started at port 24457
+[21:06:31] [Server thread/INFO]: [PlaceholderAPI] Successfully registered external expansion: luckperms [5.4-R2]
+[21:06:31] [Server thread/INFO]: [PlaceholderAPI] Successfully registered external expansion: player [2.0.9]
+[21:06:31] [Server thread/INFO]: 2 placeholder hook(s) registered!
+[21:06:31] [Paper Async Task Handler Thread - 1/INFO]: *** Currently you are 20 builds behind ***
+[21:06:31] [Paper Async Task Handler Thread - 1/INFO]: *** It is highly recommended to download the latest build from https://papermc.io/downloads/paper ***
+[21:06:36] [FancyLogger/INFO]: [FancyNpcs] (Server thread) INFO: Could not load npc 'c759499d-fc74-4974-922e-d6d020d2ef3b', because the world 'lobby' is not loaded
+[21:06:36] [FancyLogger/INFO]: [FancyNpcs] (Server thread) INFO: Could not load npc '90000000-0000-4000-8000-000000000001', because the world 'lobby_the_end' is not loaded
+[21:06:36] [FancyLogger/INFO]: [FancyNpcs] (Server thread) INFO: Could not load npc '90000000-0000-4000-8000-000000000002', because the world 'lobby_the_end' is not loaded
+[21:06:36] [FancyLogger/INFO]: [FancyNpcs] (Server thread) INFO: Could not load npc '90000000-0000-4000-8000-000000000003', because the world 'lobby_the_end' is not loaded
+[21:06:36] [FancyLogger/INFO]: [FancyNpcs] (Server thread) INFO: Could not load npc '90000000-0000-4000-8000-000000000004', because the world 'lobby_the_end' is not loaded
+[21:06:36] [FancyLogger/INFO]: [FancyNpcs] (Server thread) INFO: Could not load npc '90000000-0000-4000-8000-000000000005', because the world 'lobby_the_end' is not loaded
+[21:06:36] [FancyLogger/INFO]: [FancyNpcs] (Server thread) INFO: Could not load npc '90000000-0000-4000-8000-000000000006', because the world 'lobby_the_end' is not loaded
+[21:06:36] [FancyLogger/INFO]: [FancyNpcs] (Server thread) INFO: Could not load npc '90000000-0000-4000-8000-000000000007', because the world 'lobby_the_end' is not loaded
+[21:06:36] [FancyLogger/INFO]: [FancyNpcs] (Server thread) INFO: Could not load npc '90000000-0000-4000-8000-000000000008', because the world 'lobby_the_end' is not loaded
+[21:06:36] [FancyLogger/INFO]: [FancyNpcs] (Server thread) INFO: Could not load npc '90000000-0000-4000-8000-000000000009', because the world 'lobby_the_end' is not loaded
+[21:06:36] [FancyLogger/INFO]: [FancyNpcs] (Server thread) INFO: Could not load npc 'd41d6ee4-a7c2-40ab-853c-00e3117c0c79', because the world 'lobby' is not loaded
+[21:06:36] [FancyLogger/INFO]: [FancyNpcs] (Server thread) INFO: Could not load npc '5cad14b7-3585-4a4e-be21-315fdc783e7e', because the world 'lobby' is not loaded
+[21:06:36] [FancyLogger/INFO]: [FancyNpcs] (Server thread) INFO: Could not load npc 'eef0b3b0-3597-4259-aa2e-455d43428a10', because the world 'lobby' is not loaded
+[21:06:36] [FancyLogger/INFO]: [FancyNpcs] (Server thread) INFO: Could not load npc 'dca38468-f1d2-4fe1-961a-ddbf21c55da3', because the world 'lobby' is not loaded
+[21:06:36] [FancyLogger/INFO]: [FancyNpcs] (Server thread) INFO: Could not load npc 'e72d594d-05f3-4cb4-b22c-12af134f3866', because the world 'lobby' is not loaded
+[21:07:40] [User Authenticator #0/INFO]: UUID of player Crownlez is 19bcb424-3df2-3fe3-a870-03cd251e3391
+[21:07:40] [Server thread/INFO]: [HorriblePlayerLoginEventHack] You have plugins listening to the PlayerLoginEvent, this will cause re-configuration APIs to be unavailable: [LuckPerms, WorldGuard]
+[21:07:41] [Netty NIO IO #3/INFO]: [packetevents] Loading block mappings for V_1_21_9/20...
+[21:07:42] [Netty NIO IO #3/INFO]: [packetevents] Finished loading block mappings for V_1_21_9/20 in 206.3846ms
+[21:07:44] [Server thread/INFO]: System chat: A Orbit ganhou mais uma presença: Crownlez.
+[21:07:44] [Server thread/INFO]: Crownlez[/127.0.0.1:63823] logged in with entity id 9 at ([minecraft:overworld]-165.384340888192, 167.0, -111.62659861529112)
+[21:07:44] [Server thread/INFO]: [voicechat] Received secret request of Crownlez (20)
+[21:07:44] [Server thread/INFO]: [voicechat] Sent secret to Crownlez
+[21:07:44] [Server thread/WARN]: Crownlez moved too quickly! -165.384340888192,167.0,-111.62659861529112
+[21:07:44] [VoiceChatPacketProcessingThread/INFO]: [voicechat] Successfully authenticated player 19bcb424-3df2-3fe3-a870-03cd251e3391
+[21:07:45] [Server thread/INFO]: [DialogEngine] Another plugin sent Crownlez a resource pack after the drawn dialog pack, so it was sent again, on top of it.
+[21:07:46] [VoiceChatPacketProcessingThread/INFO]: [voicechat] Successfully validated connection of player 19bcb424-3df2-3fe3-a870-03cd251e3391
+[21:07:46] [VoiceChatPacketProcessingThread/INFO]: [voicechat] Player Crownlez (19bcb424-3df2-3fe3-a870-03cd251e3391) successfully connected to voice chat
+[21:08:00] [Server thread/INFO]: Crownlez issued server command: /spawn
+[21:08:13] [Server thread/INFO]: Crownlez issued server command: /modos ir randomkits
+[21:08:17] [Server thread/INFO]: Crownlez lost connection: Disconnected
+[21:08:17] [Server thread/INFO]: [voicechat] Disconnecting client Crownlez
+[21:08:39] [User Authenticator #1/INFO]: UUID of player Crownlez is 19bcb424-3df2-3fe3-a870-03cd251e3391
+[21:08:40] [Server thread/INFO]: Crownlez[/127.0.0.1:65309] logged in with entity id 646 at ([minecraft:overworld]206.09819618227777, 115.53912044239064, 16.56480283461685)
+[21:08:40] [Server thread/INFO]: [voicechat] Received secret request of Crownlez (20)
+[21:08:40] [Server thread/INFO]: [voicechat] Sent secret to Crownlez
+[21:08:40] [Server thread/INFO]: [DialogEngine] Another plugin sent Crownlez a resource pack after the drawn dialog pack, so it was sent again, on top of it.
+[21:08:42] [VoiceChatPacketProcessingThread/INFO]: [voicechat] Successfully authenticated player 19bcb424-3df2-3fe3-a870-03cd251e3391
+[21:08:43] [VoiceChatPacketProcessingThread/INFO]: [voicechat] Successfully validated connection of player 19bcb424-3df2-3fe3-a870-03cd251e3391
+[21:08:43] [VoiceChatPacketProcessingThread/INFO]: [voicechat] Player Crownlez (19bcb424-3df2-3fe3-a870-03cd251e3391) successfully connected to voice chat
+[21:09:08] [Server thread/INFO]: Crownlez issued server command: /mundo tp randomkits
+[21:09:09] [Server thread/INFO]: Nametag refreshed for Crownlez.
+[21:09:17] [Server thread/INFO]: Crownlez issued server command: /mundo deletar world
+[21:09:35] [Server thread/INFO]: Crownlez issued server command: /modos
+[21:09:50] [Syncmatica-Protocol/WARN]: [SyncmaticaPaper] Closing stale Syncmatica exchange for Crownlez after 60000ms idle.
+[21:09:50] [Server thread/INFO]: Crownlez issued server command: /mundo randomkits spawnpoint
+[21:09:57] [Server thread/INFO]: Crownlez lost connection: Disconnected
+[21:09:57] [Server thread/INFO]: [voicechat] Disconnecting client Crownlez
+[21:10:10] [User Authenticator #2/INFO]: UUID of player Crownlez is 19bcb424-3df2-3fe3-a870-03cd251e3391
+[21:10:10] [Server thread/INFO]: Crownlez[/127.0.0.1:59726] logged in with entity id 3565 at ([minecraft:randomkits]9.132606677369179, -2.0, 16.600051052970315)
+[21:10:11] [Server thread/INFO]: [voicechat] Received secret request of Crownlez (20)
+[21:10:11] [Server thread/INFO]: [voicechat] Sent secret to Crownlez
+[21:10:11] [Server thread/INFO]: [DialogEngine] Another plugin sent Crownlez a resource pack after the drawn dialog pack, so it was sent again, on top of it.
+[21:10:12] [VoiceChatPacketProcessingThread/INFO]: [voicechat] Successfully authenticated player 19bcb424-3df2-3fe3-a870-03cd251e3391
+[21:10:13] [VoiceChatPacketProcessingThread/INFO]: [voicechat] Successfully validated connection of player 19bcb424-3df2-3fe3-a870-03cd251e3391
+[21:10:13] [VoiceChatPacketProcessingThread/INFO]: [voicechat] Player Crownlez (19bcb424-3df2-3fe3-a870-03cd251e3391) successfully connected to voice chat
+[21:10:31] [Server thread/INFO]: Crownlez issued server command: /spawn
+[21:10:34] [Server thread/INFO]: Crownlez issued server command: /kill
+[21:10:34] [Server thread/INFO]: System chat: Crownlez was killed
+[21:10:34] [Server thread/INFO]: System chat: [Crownlez: Killed Crownlez]
+[21:10:39] [User Authenticator #3/INFO]: UUID of player Batimam is fdb8e282-dd4a-368b-a9c4-46f0e9fec704
+[21:10:39] [Netty NIO IO #0/INFO]: [packetevents] Loading block mappings for V_26_2/22...
+[21:10:40] [Netty NIO IO #0/INFO]: [packetevents] Finished loading block mappings for V_26_2/22 in 388.9554ms
+[21:10:40] [Server thread/INFO]: System chat: Batimam chegou. Já tem história para contar nas arenas.
+[21:10:40] [Server thread/INFO]: Batimam[/26.155.137.23:60467] logged in with entity id 5129 at ([minecraft:overworld]-131.80292036250964, 81.15802079980287, 66.13431428980324)
+[21:10:40] [Server thread/INFO]: [voicechat] Received secret request of Batimam (20)
+[21:10:40] [Server thread/INFO]: [voicechat] Sent secret to Batimam
+[21:10:41] [VoiceChatPacketProcessingThread/INFO]: [voicechat] Successfully authenticated player fdb8e282-dd4a-368b-a9c4-46f0e9fec704
+[21:10:41] [Server thread/INFO]: [DialogEngine] Another plugin sent Batimam a resource pack after the drawn dialog pack, so it was sent again, on top of it.
+[21:10:42] [VoiceChatPacketProcessingThread/INFO]: [voicechat] Successfully validated connection of player fdb8e282-dd4a-368b-a9c4-46f0e9fec704
+[21:10:42] [VoiceChatPacketProcessingThread/INFO]: [voicechat] Player Batimam (fdb8e282-dd4a-368b-a9c4-46f0e9fec704) successfully connected to voice chat
+[21:10:52] [User Authenticator #4/INFO]: UUID of player Noturn0 is 1ec2e18d-d356-3802-9448-dfa8662fe8aa
+[21:10:53] [Server thread/INFO]: System chat: Noturn0 chegou à Orbit. A história continua.
+[21:10:53] [Server thread/INFO]: Noturn0[/26.255.59.84:60342] logged in with entity id 6201 at ([minecraft:randomkits]-6.434314708374268, -36.0, 8.072350667425958)
+[21:10:54] [Server thread/INFO]: [voicechat] Received secret request of Noturn0 (20)
+[21:10:54] [Server thread/INFO]: [voicechat] Sent secret to Noturn0
+[21:10:54] [Server thread/INFO]: [DialogEngine] Another plugin sent Noturn0 a resource pack after the drawn dialog pack, so it was sent again, on top of it.
+[21:10:54] [Server thread/INFO]: Nametag refreshed for Noturn0.
+[21:10:54] [VoiceChatPacketProcessingThread/INFO]: [voicechat] Successfully authenticated player 1ec2e18d-d356-3802-9448-dfa8662fe8aa
+[21:10:55] [VoiceChatPacketProcessingThread/INFO]: [voicechat] Successfully validated connection of player 1ec2e18d-d356-3802-9448-dfa8662fe8aa
+[21:10:55] [VoiceChatPacketProcessingThread/INFO]: [voicechat] Player Noturn0 (1ec2e18d-d356-3802-9448-dfa8662fe8aa) successfully connected to voice chat
+[21:11:04] [Server thread/INFO]: Crownlez lost connection: Disconnected
+[21:11:04] [Server thread/INFO]: [voicechat] Disconnecting client Crownlez
+[21:11:50] [Syncmatica-Protocol/WARN]: [SyncmaticaPaper] Closing stale Syncmatica exchange for Batimam after 60000ms idle.
+[21:12:10] [Syncmatica-Protocol/WARN]: [SyncmaticaPaper] Closing stale Syncmatica exchange for Noturn0 after 60000ms idle.
+[21:12:23] [Server thread/INFO]: Batimam lost connection: Disconnected
+[21:12:23] [Server thread/INFO]: [voicechat] Disconnecting client Batimam
+[21:15:27] [Server thread/INFO]: Noturn0 issued server command: /adminmode true
+[21:15:27] [Server thread/INFO]: Nametag refreshed for Noturn0.
+[21:15:57] [User Authenticator #5/INFO]: UUID of player Batimam is fdb8e282-dd4a-368b-a9c4-46f0e9fec704
+[21:15:59] [Server thread/INFO]: Batimam[/26.155.137.23:54499] logged in with entity id 19216 at ([minecraft:overworld]-83.26327882674538, 75.52906530947224, 71.76131069391492)
+[21:15:59] [Server thread/INFO]: [voicechat] Received secret request of Batimam (20)
+[21:15:59] [Server thread/INFO]: [voicechat] Sent secret to Batimam
+[21:15:59] [VoiceChatPacketProcessingThread/INFO]: [voicechat] Successfully authenticated player fdb8e282-dd4a-368b-a9c4-46f0e9fec704
+[21:15:59] [Server thread/INFO]: [DialogEngine] Another plugin sent Batimam a resource pack after the drawn dialog pack, so it was sent again, on top of it.
+[21:16:00] [VoiceChatPacketProcessingThread/INFO]: [voicechat] Successfully validated connection of player fdb8e282-dd4a-368b-a9c4-46f0e9fec704
+[21:16:00] [VoiceChatPacketProcessingThread/INFO]: [voicechat] Player Batimam (fdb8e282-dd4a-368b-a9c4-46f0e9fec704) successfully connected to voice chat
+[21:16:19] [Server thread/INFO]: Batimam issued server command: /tp Batimam[
+[21:16:37] [Server thread/INFO]: Batimam issued server command: /kick
+[21:16:45] [Server thread/INFO]: Noturn0 issued server command: /tp batiman
+[21:16:56] [Server thread/INFO]: Batimam issued server command: /spawn
+[21:17:10] [Syncmatica-Protocol/WARN]: [SyncmaticaPaper] Closing stale Syncmatica exchange for Batimam after 60000ms idle.
+[21:19:08] [Server thread/INFO]: Batimam issued server command: /gma
+[21:20:01] [User Authenticator #6/INFO]: UUID of player Crownlez is 19bcb424-3df2-3fe3-a870-03cd251e3391
+[21:20:02] [Server thread/INFO]: System chat: Crownlez está por aqui. Bora fazer história?
+[21:20:02] [Server thread/INFO]: Crownlez[/127.0.0.1:50499] logged in with entity id 31215 at ([minecraft:randomkits]4.138478803622321, -1.5, 4.359516867328498)
+[21:20:02] [Server thread/INFO]: [voicechat] Received secret request of Crownlez (20)
+[21:20:02] [Server thread/INFO]: [voicechat] Sent secret to Crownlez
+[21:20:02] [Server thread/INFO]: [DialogEngine] Another plugin sent Crownlez a resource pack after the drawn dialog pack, so it was sent again, on top of it.
+[21:20:02] [VoiceChatPacketProcessingThread/INFO]: [voicechat] Successfully authenticated player 19bcb424-3df2-3fe3-a870-03cd251e3391
+[21:20:03] [VoiceChatPacketProcessingThread/INFO]: [voicechat] Successfully validated connection of player 19bcb424-3df2-3fe3-a870-03cd251e3391
+[21:20:03] [VoiceChatPacketProcessingThread/INFO]: [voicechat] Player Crownlez (19bcb424-3df2-3fe3-a870-03cd251e3391) successfully connected to voice chat
+[21:20:07] [Server thread/INFO]: Batimam issued server command: /randomkits:random-kits
+[21:20:10] [Server thread/INFO]: System chat: Batimam was doomed to fall by Skeleton
+[21:20:19] [VoiceChatPacketProcessingThread/ERROR]: [voicechat] Dropping voice chat packets! Your Server might be overloaded!
+[21:20:19] [VoiceChatPacketProcessingThread/ERROR]: [voicechat] Packet queue has 108 packets
+[21:20:23] [Paper Watchdog Thread/ERROR]: --- DO NOT REPORT THIS TO PAPER - THIS IS NOT A BUG OR A CRASH  - 26.3-253-63e41db (MC: 26.3) ---
+[21:20:23] [Paper Watchdog Thread/ERROR]: The server has not responded for 10 seconds! Creating thread dump
+[21:20:23] [Paper Watchdog Thread/ERROR]: ------------------------------
+[21:20:23] [Paper Watchdog Thread/ERROR]: Server thread dump (Look for plugins here before reporting to Paper!):
+[21:20:24] [Paper Watchdog Thread/ERROR]: ------------------------------
+[21:20:24] [Paper Watchdog Thread/ERROR]: Current Thread: Server thread
+[21:20:25] [Paper Watchdog Thread/ERROR]: 	PID: 73 | Suspended: false | Native: false | State: RUNNABLE
+[21:20:25] [Paper Watchdog Thread/ERROR]: 	Stack:
+[21:20:26] [Paper Watchdog Thread/ERROR]: 		com.mojang.serialization.DataResult.apply2stable(DataResult.java:112)
+[21:20:26] [Paper Watchdog Thread/ERROR]: 		com.mojang.serialization.codecs.BaseMapCodec.lambda$decode$3(BaseMapCodec.java:49)
+[21:20:26] [Paper Watchdog Thread/ERROR]: 		com.mojang.serialization.codecs.BaseMapCodec$$Lambda/0x0000000031be0d48.apply(Unknown Source)
+[21:20:26] [Paper Watchdog Thread/ERROR]: 		java.base@25.0.1/java.util.stream.ReduceOps$1ReducingSink.accept(ReduceOps.java:80)
+[21:20:26] [Paper Watchdog Thread/ERROR]: 		java.base@25.0.1/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:214)
+[21:20:26] [Paper Watchdog Thread/ERROR]: 		it.unimi.dsi.fastutil.objects.Object2ObjectOpenHashMap$EntrySpliterator.acceptOnIndex(Object2ObjectOpenHashMap.java:907)
+[21:20:26] [Paper Watchdog Thread/ERROR]: 		it.unimi.dsi.fastutil.objects.Object2ObjectOpenHashMap$EntrySpliterator.acceptOnIndex(Object2ObjectOpenHashMap.java:890)
+[21:20:26] [Paper Watchdog Thread/ERROR]: 		it.unimi.dsi.fastutil.objects.Object2ObjectOpenHashMap$MapSpliterator.forEachRemaining(Object2ObjectOpenHashMap.java:834)
+[21:20:26] [Paper Watchdog Thread/ERROR]: 		it.unimi.dsi.fastutil.objects.Object2ObjectOpenHashMap$EntrySpliterator.forEachRemaining(Object2ObjectOpenHashMap.java:890)
+[21:20:26] [Paper Watchdog Thread/ERROR]: 		java.base@25.0.1/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:570)
+[21:20:26] [Paper Watchdog Thread/ERROR]: 		java.base@25.0.1/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:560)
+[21:20:26] [Paper Watchdog Thread/ERROR]: 		java.base@25.0.1/java.util.stream.ReduceOps$ReduceOp.evaluateSequential(ReduceOps.java:921)
+[21:20:26] [Paper Watchdog Thread/ERROR]: 		java.base@25.0.1/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:265)
+[21:20:26] [Paper Watchdog Thread/ERROR]: 		java.base@25.0.1/java.util.stream.ReferencePipeline.reduce(ReferencePipeline.java:703)
+[21:20:26] [Paper Watchdog Thread/ERROR]: 		com.mojang.serialization.codecs.BaseMapCodec.decode(BaseMapCodec.java:30)
+[21:20:26] [Paper Watchdog Thread/ERROR]: 		com.mojang.serialization.codecs.UnboundedMapCodec.lambda$decode$0(UnboundedMapCodec.java:22)
+[21:20:26] [Paper Watchdog Thread/ERROR]: 		com.mojang.serialization.codecs.UnboundedMapCodec$$Lambda/0x0000000031be0498.apply(Unknown Source)
+[21:20:26] [Paper Watchdog Thread/ERROR]: 		com.mojang.serialization.DataResult$Success.flatMap(DataResult.java:201)
+[21:20:26] [Paper Watchdog Thread/ERROR]: 		com.mojang.serialization.codecs.UnboundedMapCodec.decode(UnboundedMapCodec.java:22)
+[21:20:26] [Paper Watchdog Thread/ERROR]: 		com.mojang.serialization.Decoder$2.decode(Decoder.java:63)
+[21:20:26] [Paper Watchdog Thread/ERROR]: 		com.mojang.serialization.Codec$2.decode(Codec.java:74)
+[21:20:26] [Paper Watchdog Thread/ERROR]: 		net.minecraft.util.EncoderCache$2.decode(EncoderCache.java:33)
+[21:20:26] [Paper Watchdog Thread/ERROR]: 		com.mojang.serialization.Decoder.parse(Decoder.java:18)
+[21:20:26] [Paper Watchdog Thread/ERROR]: 		com.mojang.serialization.codecs.DispatchedMapCodec.lambda$parseEntry$6(DispatchedMapCodec.java:59)
+[21:20:26] [Paper Watchdog Thread/ERROR]: 		com.mojang.serialization.codecs.DispatchedMapCodec$$Lambda/0x0000000031e51800.apply(Unknown Source)
+[21:20:26] [Paper Watchdog Thread/ERROR]: 		com.mojang.serialization.DataResult$Success.flatMap(DataResult.java:201)
+[21:20:26] [Paper Watchdog Thread/ERROR]: 		com.mojang.serialization.codecs.DispatchedMapCodec.parseEntry(DispatchedMapCodec.java:59)
+[21:20:26] [Paper Watchdog Thread/ERROR]: 		com.mojang.serialization.codecs.DispatchedMapCodec.lambda$decode$0(DispatchedMapCodec.java:46)
+[21:20:26] [Paper Watchdog Thread/ERROR]: 		com.mojang.serialization.codecs.DispatchedMapCodec$$Lambda/0x0000000031e56058.apply(Unknown Source)
+[21:20:26] [Paper Watchdog Thread/ERROR]: 		java.base@25.0.1/java.util.stream.ReduceOps$1ReducingSink.accept(ReduceOps.java:80)
+[21:20:26] [Paper Watchdog Thread/ERROR]: 		java.base@25.0.1/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:214)
+[21:20:26] [Paper Watchdog Thread/ERROR]: 		it.unimi.dsi.fastutil.objects.Object2ObjectOpenHashMap$EntrySpliterator.acceptOnIndex(Object2ObjectOpenHashMap.java:907)
+[21:20:26] [Paper Watchdog Thread/ERROR]: 		it.unimi.dsi.fastutil.objects.Object2ObjectOpenHashMap$EntrySpliterator.acceptOnIndex(Object2ObjectOpenHashMap.java:890)
+[21:20:26] [Paper Watchdog Thread/ERROR]: 		it.unimi.dsi.fastutil.objects.Object2ObjectOpenHashMap$MapSpliterator.forEachRemaining(Object2ObjectOpenHashMap.java:834)
+[21:20:26] [Paper Watchdog Thread/ERROR]: 		it.unimi.dsi.fastutil.objects.Object2ObjectOpenHashMap$EntrySpliterator.forEachRemaining(Object2ObjectOpenHashMap.java:890)
+[21:20:26] [Paper Watchdog Thread/ERROR]: 		java.base@25.0.1/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:570)
+[21:20:26] [Paper Watchdog Thread/ERROR]: 		java.base@25.0.1/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:560)
+[21:20:26] [Paper Watchdog Thread/ERROR]: 		java.base@25.0.1/java.util.stream.ReduceOps$ReduceOp.evaluateSequential(ReduceOps.java:921)
+[21:20:26] [Paper Watchdog Thread/ERROR]: 		java.base@25.0.1/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:265)
+[21:20:26] [Paper Watchdog Thread/ERROR]: 		java.base@25.0.1/java.util.stream.ReferencePipeline.reduce(ReferencePipeline.java:703)
+[21:20:26] [Paper Watchdog Thread/ERROR]: 		com.mojang.serialization.codecs.DispatchedMapCodec.lambda$decode$5(DispatchedMapCodec.java:44)
+[21:20:26] [Paper Watchdog Thread/ERROR]: 		com.mojang.serialization.codecs.DispatchedMapCodec$$Lambda/0x0000000031e55bc0.apply(Unknown Source)
+[21:20:26] [Paper Watchdog Thread/ERROR]: 		com.mojang.serialization.DataResult$Success.flatMap(DataResult.java:201)
+[21:20:26] [Paper Watchdog Thread/ERROR]: 		com.mojang.serialization.codecs.DispatchedMapCodec.decode(DispatchedMapCodec.java:40)
+[21:20:26] [Paper Watchdog Thread/ERROR]: 		com.mojang.serialization.Decoder$2.decode(Decoder.java:63)
+[21:20:26] [Paper Watchdog Thread/ERROR]: 		com.mojang.serialization.Codec$2.decode(Codec.java:74)
+[21:20:26] [Paper Watchdog Thread/ERROR]: 		com.mojang.serialization.Decoder.parse(Decoder.java:18)
+[21:20:26] [Paper Watchdog Thread/ERROR]: 		com.mojang.serialization.codecs.OptionalFieldCodec.decode(OptionalFieldCodec.java:34)
+[21:20:26] [Paper Watchdog Thread/ERROR]: 		com.mojang.serialization.MapDecoder$4.decode(MapDecoder.java:94)
+[21:20:26] [Paper Watchdog Thread/ERROR]: 		com.mojang.serialization.MapCodec$2.decode(MapCodec.java:78)
+[21:20:26] [Paper Watchdog Thread/ERROR]: 		com.mojang.serialization.codecs.RecordCodecBuilder$Instance$5.decode(RecordCodecBuilder.java:325)
+[21:20:26] [Paper Watchdog Thread/ERROR]: 		com.mojang.serialization.codecs.RecordCodecBuilder$2.decode(RecordCodecBuilder.java:107)
+[21:20:26] [Paper Watchdog Thread/ERROR]: 		com.mojang.serialization.MapDecoder.lambda$compressedDecode$1(MapDecoder.java:52)
+[21:20:26] [Paper Watchdog Thread/ERROR]: 		com.mojang.serialization.MapDecoder$$Lambda/0x0000000031bdd8a0.apply(Unknown Source)
+[21:20:26] [Paper Watchdog Thread/ERROR]: 		com.mojang.serialization.DataResult$Success.flatMap(DataResult.java:201)
+[21:20:26] [Paper Watchdog Thread/ERROR]: 		com.mojang.serialization.MapDecoder.compressedDecode(MapDecoder.java:52)
+[21:20:26] [Paper Watchdog Thread/ERROR]: 		com.mojang.serialization.MapCodec$MapCodecCodec.decode(MapCodec.java:159)
+[21:20:26] [Paper Watchdog Thread/ERROR]: 		com.mojang.serialization.codecs.EitherCodec.decode(EitherCodec.java:14)
+[21:20:26] [Paper Watchdog Thread/ERROR]: 		com.mojang.serialization.Decoder$2.decode(Decoder.java:63)
+[21:20:26] [Paper Watchdog Thread/ERROR]: 		com.mojang.serialization.Codec$2.decode(Codec.java:74)
+[21:20:26] [Paper Watchdog Thread/ERROR]: 		com.mojang.serialization.Decoder.parse(Decoder.java:18)
+[21:20:26] [Paper Watchdog Thread/ERROR]: 		com.mojang.serialization.codecs.FieldDecoder.decode(FieldDecoder.java:29)
+[21:20:26] [Paper Watchdog Thread/ERROR]: 		com.mojang.serialization.MapCodec$2.decode(MapCodec.java:78)
+[21:20:26] [Paper Watchdog Thread/ERROR]: 		com.mojang.serialization.codecs.RecordCodecBuilder$Instance$3.decode(RecordCodecBuilder.java:249)
+[21:20:26] [Paper Watchdog Thread/ERROR]: 		com.mojang.serialization.codecs.RecordCodecBuilder$2.decode(RecordCodecBuilder.java:107)
+[21:20:26] [Paper Watchdog Thread/ERROR]: 		com.mojang.serialization.MapDecoder.lambda$compressedDecode$1(MapDecoder.java:52)
+[21:20:26] [Paper Watchdog Thread/ERROR]: 		com.mojang.serialization.MapDecoder$$Lambda/0x0000000031bdd8a0.apply(Unknown Source)
+[21:20:26] [Paper Watchdog Thread/ERROR]: 		com.mojang.serialization.DataResult$Success.flatMap(DataResult.java:201)
+[21:20:26] [Paper Watchdog Thread/ERROR]: 		com.mojang.serialization.MapDecoder.compressedDecode(MapDecoder.java:52)
+[21:20:26] [Paper Watchdog Thread/ERROR]: 		com.mojang.serialization.MapCodec$MapCodecCodec.decode(MapCodec.java:159)
+[21:20:26] [Paper Watchdog Thread/ERROR]: 		com.mojang.serialization.codecs.ListCodec$DecoderState.accept(ListCodec.java:74)
+[21:20:26] [Paper Watchdog Thread/ERROR]: 		com.mojang.serialization.codecs.ListCodec$$Lambda/0x0000000031bdf140.accept(Unknown Source)
+[21:20:26] [Paper Watchdog Thread/ERROR]: 		java.base@25.0.1/java.lang.Iterable.forEach(Iterable.java:75)
+[21:20:26] [Paper Watchdog Thread/ERROR]: 		net.minecraft.nbt.NbtOps$$Lambda/0x0000000031d9eb48.accept(Unknown Source)
+[21:20:26] [Paper Watchdog Thread/ERROR]: 		com.mojang.serialization.codecs.ListCodec.lambda$decode$2(ListCodec.java:45)
+[21:20:26] [Paper Watchdog Thread/ERROR]: 		com.mojang.serialization.codecs.ListCodec$$Lambda/0x0000000031bdecc8.apply(Unknown Source)
+[21:20:26] [Paper Watchdog Thread/ERROR]: 		com.mojang.serialization.DataResult$Success.flatMap(DataResult.java:201)
+[21:20:26] [Paper Watchdog Thread/ERROR]: 		com.mojang.serialization.codecs.ListCodec.decode(ListCodec.java:43)
+[21:20:26] [Paper Watchdog Thread/ERROR]: 		com.mojang.serialization.Decoder$2.decode(Decoder.java:63)
+[21:20:26] [Paper Watchdog Thread/ERROR]: 		com.mojang.serialization.Codec$2.decode(Codec.java:74)
+[21:20:26] [Paper Watchdog Thread/ERROR]: 		io.papermc.paper.util.sanitizer.OversizedItemComponentSanitizer$DataSanitizationCodec.decode(OversizedItemComponentSanitizer.java:162)
+[21:20:26] [Paper Watchdog Thread/ERROR]: 		net.minecraft.util.EncoderCache$2.decode(EncoderCache.java:33)
+[21:20:26] [Paper Watchdog Thread/ERROR]: 		com.mojang.serialization.Decoder.parse(Decoder.java:18)
+[21:20:26] [Paper Watchdog Thread/ERROR]: 		com.mojang.serialization.codecs.DispatchedMapCodec.lambda$parseEntry$6(DispatchedMapCodec.java:59)
+[21:20:26] [Paper Watchdog Thread/ERROR]: 		com.mojang.serialization.codecs.DispatchedMapCodec$$Lambda/0x0000000031e51800.apply(Unknown Source)
+[21:20:26] [Paper Watchdog Thread/ERROR]: 		com.mojang.serialization.DataResult$Success.flatMap(DataResult.java:201)
+[21:20:26] [Paper Watchdog Thread/ERROR]: 		com.mojang.serialization.codecs.DispatchedMapCodec.parseEntry(DispatchedMapCodec.java:59)
+[21:20:26] [Paper Watchdog Thread/ERROR]: 		com.mojang.serialization.codecs.DispatchedMapCodec.lambda$decode$0(DispatchedMapCodec.java:46)
+[21:20:26] [Paper Watchdog Thread/ERROR]: 		com.mojang.serialization.codecs.DispatchedMapCodec$$Lambda/0x0000000031e56058.apply(Unknown Source)
+[21:20:26] [Paper Watchdog Thread/ERROR]: 		java.base@25.0.1/java.util.stream.ReduceOps$1ReducingSink.accept(ReduceOps.java:80)
+[21:20:26] [Paper Watchdog Thread/ERROR]: 		java.base@25.0.1/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:214)
+[21:20:26] [Paper Watchdog Thread/ERROR]: 		it.unimi.dsi.fastutil.objects.Object2ObjectOpenHashMap$EntrySpliterator.acceptOnIndex(Object2ObjectOpenHashMap.java:907)
+[21:20:26] [Paper Watchdog Thread/ERROR]: 		it.unimi.dsi.fastutil.objects.Object2ObjectOpenHashMap$EntrySpliterator.acceptOnIndex(Object2ObjectOpenHashMap.java:890)
+[21:20:26] [Paper Watchdog Thread/ERROR]: 		it.unimi.dsi.fastutil.objects.Object2ObjectOpenHashMap$MapSpliterator.forEachRemaining(Object2ObjectOpenHashMap.java:834)
+[21:20:26] [Paper Watchdog Thread/ERROR]: 		it.unimi.dsi.fastutil.objects.Object2ObjectOpenHashMap$EntrySpliterator.forEachRemaining(Object2ObjectOpenHashMap.java:890)
+[21:20:26] [Paper Watchdog Thread/ERROR]: 		java.base@25.0.1/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:570)
+[21:20:26] [Paper Watchdog Thread/ERROR]: 		java.base@25.0.1/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:560)
+[21:20:26] [Paper Watchdog Thread/ERROR]: 		java.base@25.0.1/java.util.stream.ReduceOps$ReduceOp.evaluateSequential(ReduceOps.java:921)
+[21:20:26] [Paper Watchdog Thread/ERROR]: 		java.base@25.0.1/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:265)
+[21:20:26] [Paper Watchdog Thread/ERROR]: 		java.base@25.0.1/java.util.stream.ReferencePipeline.reduce(ReferencePipeline.java:703)
+[21:20:26] [Paper Watchdog Thread/ERROR]: 		com.mojang.serialization.codecs.DispatchedMapCodec.lambda$decode$5(DispatchedMapCodec.java:44)
+[21:20:26] [Paper Watchdog Thread/ERROR]: 		com.mojang.serialization.codecs.DispatchedMapCodec$$Lambda/0x0000000031e55bc0.apply(Unknown Source)
+[21:20:26] [Paper Watchdog Thread/ERROR]: 		com.mojang.serialization.DataResult$Success.flatMap(DataResult.java:201)
+[21:20:26] [Paper Watchdog Thread/ERROR]: 		com.mojang.serialization.codecs.DispatchedMapCodec.decode(DispatchedMapCodec.java:40)
+[21:20:26] [Paper Watchdog Thread/ERROR]: 		com.mojang.serialization.Decoder$2.decode(Decoder.java:63)
+[21:20:26] [Paper Watchdog Thread/ERROR]: 		com.mojang.serialization.Codec$2.decode(Codec.java:74)
+[21:20:26] [Paper Watchdog Thread/ERROR]: 		com.mojang.serialization.Decoder.parse(Decoder.java:18)
+[21:20:26] [Paper Watchdog Thread/ERROR]: 		com.mojang.serialization.codecs.OptionalFieldCodec.decode(OptionalFieldCodec.java:34)
+[21:20:26] [Paper Watchdog Thread/ERROR]: 		com.mojang.serialization.MapDecoder$4.decode(MapDecoder.java:94)
+[21:20:26] [Paper Watchdog Thread/ERROR]: 		com.mojang.serialization.MapCodec$2.decode(MapCodec.java:78)
+[21:20:26] [Paper Watchdog Thread/ERROR]: 		com.mojang.serialization.codecs.RecordCodecBuilder$Instance$5.decode(RecordCodecBuilder.java:325)
+[21:20:26] [Paper Watchdog Thread/ERROR]: 		com.mojang.serialization.codecs.RecordCodecBuilder$2.decode(RecordCodecBuilder.java:107)
+[21:20:26] [Paper Watchdog Thread/ERROR]: 		com.mojang.serialization.MapCodec$RecursiveMapCodec.decode(MapCodec.java:113)
+[21:20:26] [Paper Watchdog Thread/ERROR]: 		com.mojang.serialization.MapDecoder.lambda$compressedDecode$1(MapDecoder.java:52)
+[21:20:26] [Paper Watchdog Thread/ERROR]: 		com.mojang.serialization.MapDecoder$$Lambda/0x0000000031bdd8a0.apply(Unknown Source)
+[21:20:26] [Paper Watchdog Thread/ERROR]: 		com.mojang.serialization.DataResult$Success.flatMap(DataResult.java:201)
+[21:20:26] [Paper Watchdog Thread/ERROR]: 		com.mojang.serialization.MapDecoder.compressedDecode(MapDecoder.java:52)
+[21:20:26] [Paper Watchdog Thread/ERROR]: 		com.mojang.serialization.MapCodec$MapCodecCodec.decode(MapCodec.java:159)
+[21:20:27] [Paper Watchdog Thread/ERROR]: 		com.mojang.serialization.Codec$RecursiveCodec.decode(Codec.java:219)
+[21:20:27] [Paper Watchdog Thread/ERROR]: 		com.mojang.serialization.Decoder.parse(Decoder.java:18)
+[21:20:27] [Paper Watchdog Thread/ERROR]: 		io.papermc.paper.util.MCUtil.deserializeItem(MCUtil.java:293)
+[21:20:27] [Paper Watchdog Thread/ERROR]: 		org.bukkit.craftbukkit.util.CraftMagicNumbers.deserializeStack(CraftMagicNumbers.java:500)
+[21:20:27] [Paper Watchdog Thread/ERROR]: 		org.bukkit.inventory.ItemStack.deserialize(ItemStack.java:513)
+[21:20:27] [Paper Watchdog Thread/ERROR]: 		java.base@25.0.1/java.lang.invoke.DirectMethodHandle$Holder.invokeStatic(DirectMethodHandle$Holder)
+[21:20:27] [Paper Watchdog Thread/ERROR]: 		java.base@25.0.1/java.lang.invoke.LambdaForm$MH/0x0000000033b90800.invoke(LambdaForm$MH)
+[21:20:27] [Paper Watchdog Thread/ERROR]: 		java.base@25.0.1/java.lang.invoke.Invokers$Holder.invokeExact_MT(Invokers$Holder)
+[21:20:27] [Paper Watchdog Thread/ERROR]: 		java.base@25.0.1/jdk.internal.reflect.DirectMethodHandleAccessor.invokeImpl(DirectMethodHandleAccessor.java:155)
+[21:20:27] [Paper Watchdog Thread/ERROR]: 		java.base@25.0.1/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+[21:20:27] [Paper Watchdog Thread/ERROR]: 		java.base@25.0.1/java.lang.reflect.Method.invoke(Method.java:565)
+[21:20:27] [Paper Watchdog Thread/ERROR]: 		org.bukkit.configuration.serialization.ConfigurationSerialization.deserializeViaMethod(ConfigurationSerialization.java:87)
+[21:20:27] [Paper Watchdog Thread/ERROR]: 		org.bukkit.configuration.serialization.ConfigurationSerialization.deserialize(ConfigurationSerialization.java:129)
+[21:20:27] [Paper Watchdog Thread/ERROR]: 		org.bukkit.configuration.serialization.ConfigurationSerialization.deserializeObject(ConfigurationSerialization.java:209)
+[21:20:27] [Paper Watchdog Thread/ERROR]: 		org.bukkit.configuration.file.YamlConstructor$ConstructCustomObject.construct(YamlConstructor.java:58)
+[21:20:27] [Paper Watchdog Thread/ERROR]: 		org.yaml.snakeyaml.constructor.BaseConstructor.constructObjectNoCheck(BaseConstructor.java:264)
+[21:20:27] [Paper Watchdog Thread/ERROR]: 		org.yaml.snakeyaml.constructor.BaseConstructor.constructObject(BaseConstructor.java:247)
+[21:20:27] [Paper Watchdog Thread/ERROR]: 		org.yaml.snakeyaml.constructor.BaseConstructor.constructSequenceStep2(BaseConstructor.java:464)
+[21:20:27] [Paper Watchdog Thread/ERROR]: 		org.yaml.snakeyaml.constructor.BaseConstructor.constructSequence(BaseConstructor.java:430)
+[21:20:27] [Paper Watchdog Thread/ERROR]: 		org.yaml.snakeyaml.constructor.SafeConstructor$ConstructYamlSeq.construct(SafeConstructor.java:574)
+[21:20:27] [Paper Watchdog Thread/ERROR]: 		org.yaml.snakeyaml.constructor.BaseConstructor.constructObjectNoCheck(BaseConstructor.java:264)
+[21:20:27] [Paper Watchdog Thread/ERROR]: 		org.yaml.snakeyaml.constructor.BaseConstructor.constructObject(BaseConstructor.java:247)
+[21:20:27] [Paper Watchdog Thread/ERROR]: 		org.bukkit.configuration.file.YamlConstructor.construct(YamlConstructor.java:37)
+[21:20:27] [Paper Watchdog Thread/ERROR]: 		org.bukkit.configuration.file.YamlConfiguration.fromNodeTree(YamlConfiguration.java:164)
+[21:20:27] [Paper Watchdog Thread/ERROR]: 		org.bukkit.configuration.file.YamlConfiguration.fromNodeTree(YamlConfiguration.java:162)
+[21:20:27] [Paper Watchdog Thread/ERROR]: 		org.bukkit.configuration.file.YamlConfiguration.fromNodeTree(YamlConfiguration.java:162)
+[21:20:27] [Paper Watchdog Thread/ERROR]: 		org.bukkit.configuration.file.YamlConfiguration.loadFromString(YamlConfiguration.java:121)
+[21:20:27] [Paper Watchdog Thread/ERROR]: 		org.bukkit.configuration.file.FileConfiguration.load(FileConfiguration.java:160)
+[21:20:27] [Paper Watchdog Thread/ERROR]: 		org.bukkit.configuration.file.FileConfiguration.load(FileConfiguration.java:128)
+[21:20:27] [Paper Watchdog Thread/ERROR]: 		org.bukkit.configuration.file.YamlConfiguration.loadConfiguration(YamlConfiguration.java:310)
+[21:20:27] [Paper Watchdog Thread/ERROR]: 		OrbitAdmin-1.0.0.jar//net.redeorbit.admin.WorldInventories.loadIfPresent(WorldInventories.java:196)
+[21:20:27] [Paper Watchdog Thread/ERROR]: 		OrbitAdmin-1.0.0.jar//net.redeorbit.admin.WorldInventories.changedWorld(WorldInventories.java:119)
+[21:20:27] [Paper Watchdog Thread/ERROR]: 		java.base@25.0.1/java.lang.invoke.LambdaForm$DMH/0x0000000031040c00.invokeSpecial(LambdaForm$DMH)
+[21:20:27] [Paper Watchdog Thread/ERROR]: 		java.base@25.0.1/java.lang.invoke.LambdaForm$MH/0x00000000310a1400.invoke(LambdaForm$MH)
+[21:20:27] [Paper Watchdog Thread/ERROR]: 		java.base@25.0.1/java.lang.invoke.LambdaForm$MH/0x00000000310a1800.invokeExact_MT(LambdaForm$MH)
+[21:20:27] [Paper Watchdog Thread/ERROR]: 		io.papermc.paper.event.executor.MethodHandleEventExecutorTemplate/0x0000000033619400.execute(MethodHandleEventExecutorTemplate.java:44)
+[21:20:27] [Paper Watchdog Thread/ERROR]: 		org.bukkit.plugin.RegisteredListener.callEvent(RegisteredListener.java:71)
+[21:20:27] [Paper Watchdog Thread/ERROR]: 		io.papermc.paper.plugin.manager.PaperEventManager.callEvent(PaperEventManager.java:52)
+[21:20:27] [Paper Watchdog Thread/ERROR]: 		io.papermc.paper.plugin.manager.PaperPluginManagerImpl.callEvent(PaperPluginManagerImpl.java:131)
+[21:20:27] [Paper Watchdog Thread/ERROR]: 		org.bukkit.plugin.SimplePluginManager.callEvent(SimplePluginManager.java:627)
+[21:20:27] [Paper Watchdog Thread/ERROR]: 		org.bukkit.event.Event.callEvent(Event.java:45)
+[21:20:27] [Paper Watchdog Thread/ERROR]: 		net.minecraft.server.players.PlayerList.respawn(PlayerList.java:700)
+[21:20:27] [Paper Watchdog Thread/ERROR]: 		net.minecraft.server.network.ServerGamePacketListenerImpl.handleClientCommand(ServerGamePacketListenerImpl.java:3065)
+[21:20:27] [Paper Watchdog Thread/ERROR]: 		net.minecraft.network.protocol.game.ServerboundClientCommandPacket.handle(ServerboundClientCommandPacket.java:33)
+[21:20:27] [Paper Watchdog Thread/ERROR]: 		net.minecraft.network.protocol.game.ServerboundClientCommandPacket.handle(ServerboundClientCommandPacket.java:8)
+[21:20:27] [Paper Watchdog Thread/ERROR]: 		net.minecraft.network.PacketProcessor$ListenerAndPacket.handle(PacketProcessor.java:97)
+[21:20:27] [Paper Watchdog Thread/ERROR]: 		net.minecraft.network.PacketProcessor.executeSinglePacket(PacketProcessor.java:33)
+[21:20:27] [Paper Watchdog Thread/ERROR]: 		net.minecraft.server.MinecraftServer.runAllTasksAtTickStart(MinecraftServer.java:1177)
+[21:20:27] [Paper Watchdog Thread/ERROR]: 		net.minecraft.server.MinecraftServer.processPacketsAndTick(MinecraftServer.java:1661)
+[21:20:27] [Paper Watchdog Thread/ERROR]: 		net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:1332)
+[21:20:27] [Paper Watchdog Thread/ERROR]: 		net.minecraft.server.MinecraftServer.lambda$spin$0(MinecraftServer.java:299)
+[21:20:27] [Paper Watchdog Thread/ERROR]: 		net.minecraft.server.MinecraftServer$$Lambda/0x0000000031f8e000.run(Unknown Source)
+[21:20:27] [Paper Watchdog Thread/ERROR]: 		java.base@25.0.1/java.lang.Thread.runWith(Thread.java:1487)
+[21:20:27] [Paper Watchdog Thread/ERROR]: 		java.base@25.0.1/java.lang.Thread.run(Thread.java:1474)
+[21:20:27] [Paper Watchdog Thread/ERROR]: ------------------------------
+[21:20:27] [Paper Watchdog Thread/ERROR]: --- DO NOT REPORT THIS TO PAPER - THIS IS NOT A BUG OR A CRASH ---
+[21:20:27] [Paper Watchdog Thread/ERROR]: ------------------------------
+[21:20:28] [Paper Watchdog Thread/ERROR]: --- DO NOT REPORT THIS TO PAPER - THIS IS NOT A BUG OR A CRASH  - 26.3-253-63e41db (MC: 26.3) ---
+[21:20:28] [Paper Watchdog Thread/ERROR]: The server has not responded for 15 seconds! Creating thread dump
+[21:20:28] [Paper Watchdog Thread/ERROR]: ------------------------------
+[21:20:28] [Paper Watchdog Thread/ERROR]: Server thread dump (Look for plugins here before reporting to Paper!):
+[21:20:28] [Paper Watchdog Thread/ERROR]: ------------------------------
+[21:20:28] [Paper Watchdog Thread/ERROR]: Current Thread: Server thread
+[21:20:28] [Paper Watchdog Thread/ERROR]: 	PID: 73 | Suspended: false | Native: false | State: RUNNABLE
+[21:20:28] [Paper Watchdog Thread/ERROR]: 	Stack:
+[21:20:28] [Paper Watchdog Thread/ERROR]: 		com.google.common.collect.ImmutableSet$RegularSetBuilderImpl.hashFloodingDetected(ImmutableSet.java:914)
+[21:20:28] [Paper Watchdog Thread/ERROR]: 		com.google.common.collect.ImmutableSet$RegularSetBuilderImpl.review(ImmutableSet.java:800)
+[21:20:28] [Paper Watchdog Thread/ERROR]: 		com.google.common.collect.ImmutableSet.fromArrayWithExpectedSize(ImmutableSet.java:275)
+[21:20:28] [Paper Watchdog Thread/ERROR]: 		com.google.common.collect.ImmutableSet.copyOf(ImmutableSet.java:213)
+[21:20:28] [Paper Watchdog Thread/ERROR]: 		net.minecraft.server.waypoints.ServerWaypointManager.updateWaypoint(ServerWaypointManager.java:47)
+[21:20:28] [Paper Watchdog Thread/ERROR]: 		net.minecraft.world.entity.Entity.setPosRaw(Entity.java:5203)
+[21:20:28] [Paper Watchdog Thread/ERROR]: 		net.minecraft.world.entity.Entity.setPos(Entity.java:832)
+[21:20:28] [Paper Watchdog Thread/ERROR]: 		net.minecraft.world.entity.Entity.setPos(Entity.java:828)
+[21:20:28] [Paper Watchdog Thread/ERROR]: 		net.minecraft.world.entity.Entity.move(Entity.java:1232)
+[21:20:28] [Paper Watchdog Thread/ERROR]: 		net.minecraft.server.network.ServerGamePacketListenerImpl.handlePlayerPositionChange(ServerGamePacketListenerImpl.java:1643)
+[21:20:28] [Paper Watchdog Thread/ERROR]: 		net.minecraft.server.network.ServerGamePacketListenerImpl.handleMovePlayer(ServerGamePacketListenerImpl.java:1497)
+[21:20:28] [Paper Watchdog Thread/ERROR]: 		net.minecraft.network.protocol.game.ServerboundMovePlayerPacket.handle(ServerboundMovePlayerPacket.java:70)
+[21:20:28] [Paper Watchdog Thread/ERROR]: 		net.minecraft.network.protocol.game.ServerboundMovePlayerPacket$PosRot.handle(ServerboundMovePlayerPacket.java:145)
+[21:20:28] [Paper Watchdog Thread/ERROR]: 		net.minecraft.network.PacketProcessor$ListenerAndPacket.handle(PacketProcessor.java:97)
+[21:20:28] [Paper Watchdog Thread/ERROR]: 		net.minecraft.network.PacketProcessor.executeSinglePacket(PacketProcessor.java:33)
+[21:20:28] [Paper Watchdog Thread/ERROR]: 		net.minecraft.server.MinecraftServer.runAllTasksAtTickStart(MinecraftServer.java:1177)
+[21:20:28] [Paper Watchdog Thread/ERROR]: 		net.minecraft.server.MinecraftServer.processPacketsAndTick(MinecraftServer.java:1661)
+[21:20:28] [Paper Watchdog Thread/ERROR]: 		net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:1332)
+[21:20:28] [Paper Watchdog Thread/ERROR]: 		net.minecraft.server.MinecraftServer.lambda$spin$0(MinecraftServer.java:299)
+[21:20:28] [Paper Watchdog Thread/ERROR]: 		net.minecraft.server.MinecraftServer$$Lambda/0x0000000031f8e000.run(Unknown Source)
+[21:20:28] [Paper Watchdog Thread/ERROR]: 		java.base@25.0.1/java.lang.Thread.runWith(Thread.java:1487)
+[21:20:28] [Paper Watchdog Thread/ERROR]: 		java.base@25.0.1/java.lang.Thread.run(Thread.java:1474)
+[21:20:28] [Paper Watchdog Thread/ERROR]: ------------------------------
+[21:20:28] [Paper Watchdog Thread/ERROR]: --- DO NOT REPORT THIS TO PAPER - THIS IS NOT A BUG OR A CRASH ---
+[21:20:28] [Paper Watchdog Thread/ERROR]: ------------------------------
+[21:20:29] [spark-monitoring-1-thread-3/WARN]: [spark] Timed out waiting for world statistics
+[21:20:29] [Server thread/INFO]: Nametag refreshed for Batimam.
+[21:20:34] [Server thread/INFO]: Batimam lost connection: Disconnected
+[21:20:35] [Server thread/INFO]: [voicechat] Disconnecting client Batimam
+[21:20:58] [Server thread/INFO]: System chat: Stopping the server
+[21:20:58] [Server thread/INFO]: Stopping server
+[21:20:58] [Server thread/INFO]: [FancyHolograms] Disabling FancyHolograms v2.12.0
+[21:20:58] [FancyLogger/INFO]: [FancyHolograms] (Server thread) INFO: Successfully disabled FancyHolograms version 2.12.0
+[21:20:58] [Server thread/INFO]: [LPC] Disabling LPC v3.7.2
+[21:20:58] [Server thread/INFO]: [NetworkGuard] Disabling NetworkGuard v0.1.0
+[21:20:58] [Server thread/INFO]: [OrbitDialogRouter] Disabling OrbitDialogRouter v1.0.0
+[21:20:58] [Server thread/INFO]: [OrbitIdentityMigration] Disabling OrbitIdentityMigration v1.0.0
+[21:20:58] [Server thread/INFO]: [SyncmaticaPaper] Disabling SyncmaticaPaper v0.3.0
+[21:20:59] [Server thread/INFO]: [SyncmaticaPaper] SyncmaticaPaper disabled.
+[21:20:59] [Server thread/INFO]: [WorldGuardExtraFlagsPlus] Disabling WorldGuardExtraFlagsPlus v4.4.6
+[21:20:59] [Server thread/INFO]: [GrimAC] Disabling GrimAC v2.3.75-c6e8b37
+[21:20:59] [Server thread/INFO]: [GrimAC] Terminating PacketEvents...
+[21:20:59] [Server thread/INFO]: [grim-datastore] [grim-datastore] closed 2 still-open session(s) for this server startup
+[21:21:00] [Server thread/INFO]: [DialogEngine] Disabling DialogEngine v0.8.1
+[21:21:00] [Server thread/INFO]: [OrbitAdmin] Disabling OrbitAdmin v1.8.0
+[21:21:00] [Server thread/INFO]: [WorldGuard] Disabling WorldGuard v7.0.21+2424-da30a99
+[21:21:00] [Server thread/INFO]: [WorldGuard] Shutting down executor and cancelling any pending tasks...
+[21:21:00] [Server thread/INFO]: [CustomMenus] Disabling CustomMenus v0.1.0
+[21:21:00] [Server thread/INFO]: [AuthMe] Disabling AuthMe v6.0.1-b2770
+[21:21:00] [Server thread/INFO]: [AuthMe] Waiting for 0 tasks to finish
+[21:21:00] [Server thread/INFO]: [com.zaxxer.hikari.HikariDataSource] AuthMeMYSQLPool - Shutdown initiated...
+[21:21:00] [Server thread/INFO]: [com.zaxxer.hikari.HikariDataSource] AuthMeMYSQLPool - Shutdown completed.
+[21:21:00] [Server thread/INFO]: [AuthMe] AuthMe 6.0.1-b2770 disabled!
+[21:21:00] [Server thread/INFO]: [voicechat] Disabling voicechat v2.6.25
+[21:21:00] [Server thread/INFO]: [TAB] Disabling TAB v6.2.1
+[21:21:00] [Server thread/INFO]: [TAB] Disabled in 1ms
+[21:21:00] [Server thread/INFO]: [SkinsRestorer] Disabling SkinsRestorer v15.12.6
+[21:21:00] [Server thread/INFO]: [UnlimitedNameTags] Disabling UnlimitedNameTags v2.0.1
+[21:21:00] [Server thread/INFO]: [WorldEdit] Disabling WorldEdit v7.4.6+7648-00664b0
+[21:21:01] [Server thread/INFO]: Unregistering com.sk89q.worldedit.bukkit.BukkitServerInterface from WorldEdit
+[21:21:01] [Server thread/INFO]: [FancyNpcs] Disabling FancyNpcs v2.12.1
+[21:21:01] [Server thread/INFO]: [LuckPerms] Disabling LuckPerms v5.5.71
+[21:21:01] [FancyLogger/INFO]: [FancyNpcs] (Server thread) INFO: FancyNpcs has been disabled.
+[21:21:01] [Server thread/INFO]: [PlaceholderAPI] Unregistered placeholder expansion luckperms
+[21:21:01] [Server thread/INFO]: [PlaceholderAPI] Reason: required plugin LuckPerms was disabled.
+[21:21:01] [Server thread/INFO]: [LuckPerms] Starting shutdown process...
+[21:21:01] [Server thread/INFO]: [LuckPerms] Closing messaging service...
+[21:21:01] [Server thread/INFO]: [LuckPerms] Closing storage...
+[21:21:01] [Server thread/INFO]: [me.lucko.luckperms.lib.hikari.HikariDataSource] luckperms-hikari - Shutdown initiated...
+[21:21:01] [Server thread/INFO]: [me.lucko.luckperms.lib.hikari.HikariDataSource] luckperms-hikari - Shutdown completed.
+[21:21:01] [Server thread/INFO]: [LuckPerms] Goodbye!
+[21:21:01] [Server thread/INFO]: [packetevents] Disabling packetevents v2.14.0
+[21:21:01] [Server thread/INFO]: [PlaceholderAPI] Disabling PlaceholderAPI v2.12.3
+[21:21:01] [Server thread/INFO]: [ViaBackwards] Disabling ViaBackwards v5.12.3-SNAPSHOT
+[21:21:01] [Server thread/INFO]: [ViaVersion] Disabling ViaVersion v5.12.3-SNAPSHOT
+[21:21:01] [Server thread/INFO]: [ViaVersion] ViaVersion has been disabled; uninjected the platform and shut down the scheduler.
+[21:21:01] [Server thread/INFO]: Saving players
+[21:21:01] [Server thread/INFO]: Noturn0 lost connection: Disconnected
+[21:21:02] [Server thread/INFO]: System chat: Noturn0 left the game
+[21:21:02] [Server thread/INFO]: Crownlez lost connection: Server closed
+[21:21:02] [Server thread/INFO]: System chat: Crownlez left the game
+[21:21:02] [Server thread/INFO]: Saving worlds
+[21:21:02] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
+[21:21:02] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'minecraft:overworld'
+[21:21:02] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'minecraft:overworld'
+[21:21:02] [Server thread/INFO]: [ChunkHolderManager] Saving all chunkholders for world 'minecraft:overworld'
+[21:21:02] [Server thread/INFO]: [ChunkHolderManager] Saved 0 block chunks, 0 entity chunks, 0 poi chunks in world 'minecraft:overworld' in 0,38s
+[21:21:02] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk I/O to halt for world 'minecraft:overworld'
+[21:21:02] [Server thread/INFO]: [ChunkHolderManager] Halted I/O scheduler for world 'minecraft:overworld'
+[21:21:02] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
+[21:21:03] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'minecraft:the_nether'
+[21:21:03] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'minecraft:the_nether'
+[21:21:03] [Server thread/INFO]: [ChunkHolderManager] Saving all chunkholders for world 'minecraft:the_nether'
+[21:21:03] [Server thread/INFO]: [ChunkHolderManager] Saved 0 block chunks, 0 entity chunks, 0 poi chunks in world 'minecraft:the_nether' in 0,00s
+[21:21:03] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk I/O to halt for world 'minecraft:the_nether'
+[21:21:03] [Server thread/INFO]: [ChunkHolderManager] Halted I/O scheduler for world 'minecraft:the_nether'
+[21:21:03] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end
+[21:21:03] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'minecraft:the_end'
+[21:21:03] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'minecraft:the_end'
+[21:21:03] [Server thread/INFO]: [ChunkHolderManager] Saving all chunkholders for world 'minecraft:the_end'
+[21:21:03] [Server thread/INFO]: [ChunkHolderManager] Saved 0 block chunks, 0 entity chunks, 0 poi chunks in world 'minecraft:the_end' in 0,00s
+[21:21:03] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk I/O to halt for world 'minecraft:the_end'
+[21:21:03] [Server thread/INFO]: [ChunkHolderManager] Halted I/O scheduler for world 'minecraft:the_end'
+[21:21:03] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:randomkits
+[21:21:03] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'minecraft:randomkits'
+[21:21:03] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'minecraft:randomkits'
+[21:21:03] [Server thread/INFO]: [ChunkHolderManager] Saving all chunkholders for world 'minecraft:randomkits'
+[21:21:03] [Server thread/INFO]: [ChunkHolderManager] Saved 84 block chunks, 86 entity chunks, 0 poi chunks in world 'minecraft:randomkits' in 0,41s
+[21:21:03] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk I/O to halt for world 'minecraft:randomkits'
+[21:21:03] [Server thread/INFO]: [ChunkHolderManager] Halted I/O scheduler for world 'minecraft:randomkits'
+[21:21:03] [Server thread/INFO]: Waiting for all RegionFile I/O tasks to complete...
+[21:21:03] [Server thread/INFO]: All RegionFile I/O tasks to complete
+[21:21:03] [Server thread/INFO]: [MoonriseCommon] Awaiting termination of worker pool for up to 60s...
+[21:21:03] [Server thread/INFO]: [MoonriseCommon] Awaiting termination of I/O pool for up to 60s...

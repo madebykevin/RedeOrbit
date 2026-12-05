@@ -1,0 +1,87 @@
+id: modos
+title: <shadow:#000000:0.8><bold><gradient:#6B00B5:#D580EA></gradient></bold></shadow>
+rows: 4
+columns: 9
+scope: lobby
+appearance:
+  style: CLEAN
+items:
+  '11':
+    material: FIREWORK_ROCKET
+    amount: 1
+    custom-model-data: 9201
+    name: <gradient:#ff5555:#ffaa00><bold>MINIGAMES</bold></gradient>
+    lore:
+    - <gray>Partidas rápidas, arenas e competição.
+    - <light_purple>Todo tipo de minigames.
+    - ''
+    - <yellow>Clique para abrir.
+    glow: true
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: OPEN_MENU
+        value: lobby_minigames
+  '13':
+    material: COMPASS
+    amount: 1
+    custom-model-data: 9202
+    name: <gradient:#55ff55:#55ffff><bold>AVENTURA</bold></gradient>
+    lore:
+    - <gray>Mundos para explorar, construir e evoluir.
+    - <light_purple>Survival, SMP, Factions e Prison OP.
+    - ''
+    - <yellow>Clique para abrir.
+    glow: true
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: OPEN_MENU
+        value: lobby_aventura
+  '15':
+    material: GRASS_BLOCK
+    amount: 1
+    custom-model-data: 9203
+    name: <bold><gradient:#6B00B5:#D580EA>SANDBOX</gradient></bold>
+    glow: true
+    hidden: false
+    use-held-item: true
+    show-native-info: false
+    held-item: H4sIAAAAAAAA/+NiYGBm4HZJLEkMSy0qzszPY2AQns/BwJSZwiCam5mXmlyUmFZilV6UWFwcn5STn5zNzMCanF+aV8LAwMDIAAD8b8OIPgAAAA==
+    actions:
+      left:
+      - type: OPEN_MENU
+        value: lobby_sandbox_modos
+  '30':
+    material: EMERALD
+    amount: 1
+    custom-model-data: 9102
+    name: <gradient:#ffaa00:#ffff55><bold>APOIE A REDE ORBIT</bold></gradient>
+    lore:
+    - <white>Ajude a manter o servidor online.
+    - '<yellow>Clique aqui para acessar a Loja!'
+    glow: true
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+  '32':
+    material: BOOK
+    amount: 1
+    custom-model-data: 9103
+    name: <light_purple><bold>DISCORD</bold>
+    lore:
+    - '<gray>Entre na comunidade da Rede Orbit.'
+    - '<yellow>Clique para abrir o convite.'
+    - '<dark_gray>discord.gg/SeVbeaMxku'
+    glow: true
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: OPEN_URL
+        value: https://discord.gg/SeVbeaMxku

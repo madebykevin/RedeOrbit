@@ -1,0 +1,465 @@
+# ShapedPortals — en_US
+#
+# === File editing ===
+# plugins/ShapedPortals/languages/en_US.toml
+# Edit this file directly. Local changes are preserved; missing or invalid entries use built-in English.
+# /shapedportals language server edit en_US
+#
+# === Prefix ===
+# runtime.prefix supplies the styled plugin name for {prefix}. Chat templates add the gray › separator.
+# Remove the leading {prefix}&r &7› &7 from a message to hide its name and separator.
+#
+# === Formatting ===
+# Colors and styles: &0-&f, &k-&r.
+# RGB colors: &#RRGGBB, &xRRGGBB, &x&R&R&G&G&B&B, [RRGGBB].
+# MiniMessage supports custom formatting. Put a backslash before & or [ to display it literally.
+#
+# === Variables ===
+# Keep variable names unchanged and use only the variables belonging to each message.
+#   {added}  Messages added by a language update
+#   {after}  Value after the change
+#   {argument}  Unexpected command argument
+#   {attempts}  Portal creation attempts
+#   {axis}  Portal axis
+#   {before}  Value before the change
+#   {blocks}  Portal interior cells
+#   {category}  Editor category
+#   {cells}  All managed cells
+#   {command}  Command path
+#   {count}  Number of messages
+#   {created}  Created count or creation time
+#   {creator}  Creator identity
+#   {enabled}  Portal creation state
+#   {group}  Message category name
+#   {hot_reload}  Hot-reload state
+#   {id}  Short portal ID
+#   {kept}  Local edits kept by a language update
+#   {key}  Parameter key
+#   {language}  Active language
+#   {line}  Message line number
+#   {locale}  Locale identifier
+#   {matches}  Matching portal count
+#   {materials}  Recorded frame materials
+#   {maximum}  Maximum accepted value
+#   {name}  Full language name
+#   {new}  Installed rendered value
+#   {old}  Previous rendered value
+#   {parameter}  Parameter name
+#   {path}  Local report path
+#   {permission}  Required permission
+#   {personal}  Personal locale when it differs from the server default
+#   {portal}  Portal identifier
+#   {portals}  Managed portal count
+#   {prefix}  Global runtime.prefix value; optional per message
+#   {reason}  Failure reason
+#   {rejected}  Rejected creation attempts
+#   {remaining}  Time until the next language check is allowed
+#   {scheduler}  Scheduler implementation
+#   {seconds}  Confirmation window
+#   {section}  Language editor section
+#   {setting}  Setting name
+#   {status}  Selection marker
+#   {target}  Language selection target
+#   {type}  Parameter type or portal type
+#   {updated}  Messages changed by a language update
+#   {url}  Public report URL
+#   {uuid}  Full portal UUID
+#   {value}  Current, default, or raw value
+#   {variables}  Placeholders valid for the selected message
+#   {version}  Plugin version
+#   {world}  World name
+#   {x}  Anchor coordinates
+#   {y}  Anchor coordinates
+#   {z}  Anchor coordinates
+
+[runtime]
+prefix = "<bold><gradient:#6f35c5:#35135f>ShapedPortals</gradient></bold>"
+player_only = "{prefix}&r &7› &7&cThis command can only be used by a player.&r"
+
+[runtime.permission]
+denied = "{prefix}&r &7› &7&cYou do not have permission to do that.&r"
+
+[runtime.hot_reload]
+success = "{prefix}&r &7› &7&aApplied&7 configuration and language file changes.&r"
+failed = "{prefix}&r &7› &7&cRejected file changes; the last known good settings remain active.&r"
+
+[command.feedback]
+version = "<gradient:#6f35c5:#35135f>{prefix} v{version}</gradient>"
+failed = "{prefix}&r &7› &7&cThe command could not be completed. See the console for details.&r"
+
+[command.feedback.config]
+opened = "{prefix}&r &7› &7&aOpened&7 the complete in-game configuration editor.&r"
+saved = "{prefix}&r &7› &7&f{setting}&r &achanged&7 from &f{old}&r &7to &f{new}&r&7.&r"
+save_failed = "{prefix}&r &7› &7&cCould not apply &f{setting}&r&c: {reason}&r"
+
+[command.feedback.debug]
+started = "{prefix}&r &7› &7&7Capturing server and {prefix} diagnostics…&r"
+busy = "{prefix}&r &7› &7&eA {prefix} diagnostic report is already being created.&r"
+saved = "{prefix}&r &7› &7&aSaved&7 the diagnostic report to &f{path}&r&7.&r"
+uploaded = "{prefix}&r &7› &7&aUploaded&7 the diagnostic report:&r &b&n{url}&r"
+link_hover = "&7Open the public mclo.gs report.&r"
+upload_failed = "{prefix}&r &7› &7&eThe local report was saved, but the mclo.gs upload failed. See the console for details.&r"
+failed = "{prefix}&r &7› &7&cThe diagnostic report could not be created. See the console for details.&r"
+
+[command.status]
+header = "{prefix}&r &7› &7&7Runtime&r"
+config = "{prefix}&r &7› &7&7Creation:&r {enabled} &8|&r &7Language:&r &f{language}&r &8|&r &7Hot reload:&r {hot_reload}"
+portals = "{prefix}&r &7› &7&7Managed portals:&r &f{portals}&r &8|&r &7Interior cells:&r &f{cells}&r"
+attempts = "{prefix}&r &7› &7&7Attempts:&r &f{attempts}&r &8|&r &7Created:&r &a{created}&r &8|&r &7Rejected:&r &c{rejected}&r"
+compatibility = "{prefix}&r &7› &7&7Artifact:&r &fJava 25 / Bukkit 26.1-26.3&r &8|&r &7Scheduler:&r &f{scheduler}&r"
+
+[command.description]
+root = "{prefix} help and administration"
+config = "Open the complete in-game configuration editor"
+language = "Select an available {prefix} language"
+debug = "{prefix} diagnostic tools"
+debug_dump = "Create a comprehensive {prefix} diagnostic report"
+portals = "List every managed portal and its teleport shortcut"
+teleport = "Teleport safely beside a managed portal or list portals when omitted"
+status = "Show managed portal and attempt statistics"
+version = "Show the installed {prefix} version"
+
+[command.parameter]
+locale = "Available language locale"
+page = "One-based portal list page"
+portal = "Portal UUID, unique prefix, or list"
+upload = "Upload the report when public uploads are enabled"
+
+[portal.notice]
+nether_created = "{prefix}&r &7› &7&aCreated&7 a shaped Nether portal with &f{blocks}&7 interior blocks.&r"
+end_created = "{prefix}&r &7› &7&aCreated&7 a shaped End portal with &f{blocks}&7 interior blocks.&r"
+
+[portal.title]
+nether_created = "&5&lNether Portal Created&r"
+end_created = "&5&lEnd Portal Created&r"
+
+[portal.failure]
+cross_region = "{prefix}&r &7› &7&cThat frame cannot become a shaped portal: &fthe shape crosses independently owned Folia regions&r&c.&r"
+too_large = "{prefix}&r &7› &7&cThat frame cannot become a shaped portal: &fthe interior exceeds the configured block limit&r&c.&r"
+too_wide = "{prefix}&r &7› &7&cThat frame cannot become a shaped portal: &fthe interior exceeds the configured width limit&r&c.&r"
+too_tall = "{prefix}&r &7› &7&cThat frame cannot become a shaped portal: &fthe interior exceeds the configured height limit&r&c.&r"
+too_small = "{prefix}&r &7› &7&cThat frame cannot become a shaped portal: &fthe interior is smaller than the configured minimum&r&c.&r"
+ambiguous_axis = "{prefix}&r &7› &7&cThat frame cannot become a shaped portal: &fthe frame is valid on both axes&r&c.&r"
+start_blocked = "{prefix}&r &7› &7&cThat frame cannot become a shaped portal: &fthe ignition block is no longer replaceable&r&c.&r"
+open_frame = "{prefix}&r &7› &7&cThat frame cannot become a shaped portal: &fthe frame is open or contains a blocked interior cell&r&c.&r"
+region_unavailable = "{prefix}&r &7› &7&cThat frame cannot become a shaped portal: &fthe owning region was unavailable&r&c.&r"
+wormholes_rejected = "{prefix}&r &7› &7&cThat frame cannot become a shaped portal: &fWormholes rejected portal creation&r&c.&r"
+event_cancelled = "{prefix}&r &7› &7&cThat frame cannot become a shaped portal: &fanother plugin cancelled creation&r&c.&r"
+block_denied = "{prefix}&r &7› &7&cThat frame cannot become a shaped portal: &fanother plugin denied one or more portal blocks&r&c.&r"
+frame_changed = "{prefix}&r &7› &7&cThat frame cannot become a shaped portal: &fthe frame changed during creation&r&c.&r"
+overlapping_portal = "{prefix}&r &7› &7&cThat frame cannot become a shaped portal: &fthe shape overlaps an existing managed portal&r&c.&r"
+world_mutation_failed = "{prefix}&r &7› &7&cThat frame cannot become a shaped portal: &fthe world mutation failed&r&c.&r"
+
+[portal.navigation.list]
+empty = "&eNo managed shaped portals are registered.&r"
+entry = "&d{id}&r &8›&r &f{world}&r &8•&r &7Type:&r &f{type}&r\n&8  ├&r &7Location:&r &f{x}, {y}, {z}&r &8•&r &7Axis:&r &f{axis}&r &8•&r &7Cells:&r &f{blocks}&r\n&8  └&r &7Creator:&r &f{creator}&r &8•&r &7Created:&r &f{created}&r"
+hover = "&7UUID:&r &f{uuid}&r\n&aClick to teleport to this portal.&r"
+frame_policy_note = "&8  ⚠&r &eExisting frame uses &f{materials}&r&e, which cannot create new portals.&r"
+
+[portal.navigation.error]
+not_found = "{prefix}&r &7› &7&cNo managed portal matches &f{portal}&r&c.&r"
+ambiguous = "{prefix}&r &7› &7&cThe prefix &f{portal}&r&c matches {matches} portals. Enter more of the UUID.&r"
+removed = "{prefix}&r &7› &7&cThat portal is no longer registered.&r"
+world_unavailable = "{prefix}&r &7› &7&cThe portal world &f{world}&r&c is currently unavailable.&r"
+destination_unavailable = "{prefix}&r &7› &7&cThe portal destination is temporarily unavailable.&r"
+inactive = "{prefix}&r &7› &7&cThat portal is no longer active. Its integrity check has been queued.&r"
+no_safe_landing = "{prefix}&r &7› &7&cNo safe standing space exists beside that portal.&r"
+
+[portal.navigation.confirm]
+unsafe = "{prefix}&r &7› &7&cNo safe standing space exists beside &f{portal}&r&c. &eClick the same portal again within &f{seconds}&r&e seconds to teleport into it anyway.&r"
+
+[portal.navigation.teleport]
+preparing = "{prefix}&r &7› &7&7Preparing destination for &f{portal}&r&7…&r"
+success = "{prefix}&r &7› &7&aTeleported&7 beside &f{portal}&r&7 in &f{world}&r&7.&r"
+failed = "{prefix}&r &7› &7&cThe portal teleport did not complete. It may have been cancelled by another plugin.&r"
+
+[hud]
+title = "{prefix}&r"
+success = "&aSuccess&r"
+failure = "&cAction failed&r"
+info = "{prefix}&r"
+
+[gui.title]
+root = "{prefix}&r &7› &7Configuration&r"
+category = "{prefix}&r &7› &7{category}"
+
+[gui.category]
+general = "&dGeneral&r"
+portal = "&dPortal Rules&r"
+effects = "&dEffects&r"
+hot_reload = "&dHot Reload&r"
+integrity = "&dIntegrity&r"
+presentation = "&dPresentation&r"
+debug = "&dDiagnostics&r"
+languages = "&dLanguages&r"
+
+[gui.navigation]
+back = "&eBack&r"
+close = "&cClose&r"
+
+[gui.lore]
+state = "&7Current:&r {value}"
+toggle = "&8Click to toggle.&r"
+number = "&8Left +1, right -1, shift ×10, drop to type.&r"
+text = "&8Click to type a new value in chat.&r"
+language = "&8Click to choose an available language or type a locale.&r"
+category = "&8Click to edit every setting in this category.&r"
+
+[gui.prompt]
+request = "{prefix}&r &7› &7&eType a new value for &f{setting}&r&e in chat.&r"
+list = "{prefix}&r &7› &7&7Separate list entries with commas. Type &fnone&r&7 for an empty list.&r"
+cancel = "{prefix}&r &7› &7&7Type &fcancel&r&7 to stop. This prompt expires in 60 seconds.&r"
+cancelled = "{prefix}&r &7› &7&eConfiguration edit cancelled.&r"
+timeout = "{prefix}&r &7› &7&eConfiguration edit expired without changing anything.&r"
+
+[gui.language]
+type = "&7Type a locale name in chat to create or select it.&r"
+option = "{status} &f{locale}&r &8›&r &7{name}&r"
+hover = "&7Click to select &f{locale}&r&7.&r"
+empty = "&eNo available languages were found; type a locale name to create one.&r"
+current = "&7Current Value:&r {value}"
+variables = "&7Current variables / placeholders:&r &f{variables}&r"
+changed = "&f{old}&r &7changed to&r &f{new}&r"
+
+[gui.setting.general]
+enabled = "&dPortal creation&r"
+language = "&dActive language locale&r"
+require_create_permission = "&dRequire creation permission&r"
+failure_feedback = "&dPortal failure feedback&r"
+update_notifications = "&dGitHub update notifications&r"
+
+[gui.setting.metrics]
+enabled = "&dAnonymous bStats metrics&r"
+
+[gui.setting.portal]
+minimum_interior_blocks = "&dNether minimum interior blocks&r"
+maximum_interior_blocks = "&dNether maximum interior blocks&r"
+maximum_width = "&dNether maximum width&r"
+maximum_height = "&dNether maximum height&r"
+frame_materials = "&dNether frame materials&r"
+interior_materials = "&dNether interior materials&r"
+ignition_causes = "&dIgnition causes&r"
+allowed_worlds = "&dAllowed worlds&r"
+denied_worlds = "&dDenied worlds&r"
+deduplication_millis = "&dDeduplication milliseconds&r"
+end_portal_creation = "&dShaped End portal creation&r"
+end_minimum_interior_blocks = "&dEnd minimum interior blocks&r"
+end_maximum_interior_blocks = "&dEnd maximum interior blocks&r"
+end_maximum_width = "&dEnd maximum width&r"
+end_maximum_length = "&dEnd maximum length&r"
+end_interior_materials = "&dEnd interior materials&r"
+
+[gui.setting.effects]
+creation_sound = "&dNether creation sound&r"
+creation_sound_type = "&dNether creation sound type&r"
+creation_sound_volume = "&dNether creation sound volume&r"
+creation_sound_pitch = "&dNether creation sound pitch&r"
+end_creation_sound = "&dEnd creation sound&r"
+end_creation_sound_type = "&dEnd creation sound type&r"
+end_creation_sound_volume = "&dEnd creation sound volume&r"
+end_creation_sound_pitch = "&dEnd creation sound pitch&r"
+
+[gui.setting.hot_reload]
+enabled = "&dHot reload&r"
+poll_interval_millis = "&dPoll interval milliseconds&r"
+cooldown_millis = "&dSave cooldown milliseconds&r"
+notify_operators = "&dNotify operators&r"
+
+[gui.setting.integrity]
+enabled = "&dIntegrity service&r"
+check_interval_ticks = "&dCheck interval ticks&r"
+maximum_checks_per_cycle = "&dMaximum checks per cycle&r"
+
+[gui.setting.presentation]
+splash_screen = "&dStartup splash screen&r"
+command_sounds = "&dCommand sounds&r"
+command_overlays = "&dCommand overlays&r"
+portal_notices = "&dPortal rejection notice channels&r"
+nether_creation_notices = "&dNether creation notice channels&r"
+end_creation_notices = "&dEnd creation notice channels&r"
+overlay_duration_ticks = "&dOverlay duration ticks&r"
+title_fade_in_ticks = "&dTitle fade-in ticks&r"
+title_stay_ticks = "&dTitle stay ticks&r"
+title_fade_out_ticks = "&dTitle fade-out ticks&r"
+
+[gui.setting.debug]
+upload_enabled = "&dUpload debug reports to mclo.gs&r"
+
+[director.help]
+no_subcommands = "No subcommands on this page."
+no_description = "No description provided"
+command_group = "Command group. Click to open."
+category = "Category of Commands"
+no_parameters = "No parameters. Click to prefill command."
+parameters_hover = "Hover over the parameters to learn more."
+
+[director.help.navigation]
+back = "Back"
+page = "Page"
+
+[director.help.navigation.parent]
+hover = "Return to parent command group"
+
+[director.help.navigation.previous]
+hover = "Previous page"
+
+[director.help.navigation.next]
+hover = "Next page"
+
+[director.help.parameter]
+required = "This parameter is required."
+optional = "This parameter is optional."
+default = "Defaults to \"{value}\" if undefined."
+type = "This parameter is of type {type}."
+
+[director.runtime.error]
+invalid_origin = "This command cannot be run from this origin."
+unknown_parameter = "Unknown parameter key: {key}"
+unexpected_argument = "Unexpected argument \"{argument}\". Optional parameters must be keyed, e.g. seed=123"
+unclosed_group = "Missing closing \"]\" for parameter {key}"
+conversion_failed = "Cannot convert \"{value}\" into {type} for {parameter}"
+default_parse_failed = "Cannot parse default value for parameter {parameter}"
+missing_argument = "Missing argument \"{parameter}\" ({type})"
+execution_failed = "Failed to execute command {command}: {reason}"
+
+[language.menu]
+your_language = "Your language"
+reset_your_language = "Reset your language"
+server_default = "Server default"
+edit_messages = "Edit language messages"
+use_server_default = "Use server default"
+current = "Current: {locale}"
+current_with_personal = "Current: {locale} (Yours: {personal})"
+your_description = "Change only the messages you see."
+reset_description = "Use the server default language."
+server_description = "Change the server default language"
+edit_description = "Open the per-language message editor."
+select_description = "Click to select this language."
+remove_personal_description = "Remove your personal language choice."
+no_controls = "No language controls are available to you."
+command = "Command: {command}"
+selected = "selected"
+all-volmit-plugins = "all Volmit plugins"
+
+[language.error]
+stopping = "{prefix}&r &7› &7&cLanguage selection is unavailable while the plugin is stopping."
+editor-player-only = "{prefix}&r &7› &7&cOpen the language editor in game."
+no-providers = "{prefix}&r &7› &7&cNo Volmit language providers are available."
+numeric-page = "{prefix}&r &7› &7&cUse a numeric language page."
+personal-player-only = "{prefix}&r &7› &7&cPlayer language preferences must be selected in game."
+personal-permission = "{prefix}&r &7› &7&cYou do not have permission to select your language."
+plugin-personal-permission = "{prefix}&r &7› &7&cYou do not have permission to select your language for {prefix}."
+plugin-server-permission = "{prefix}&r &7› &7&cYou do not have permission to change the server language for {prefix}."
+server-locale-required = "{prefix}&r &7› &7&cSelect a locale such as en_US for the server default."
+unavailable-for-all = "{prefix}&r &7› &7&cLanguage {locale} is not available for every selected plugin."
+
+[language.usage]
+editor = "{prefix}&r &7› &7&7Usage: /{command} language server edit [locale]"
+selection = "{prefix}&r &7› &7&7Usage: /{command} language self [locale|reset] or server [locale]"
+volmit-selection = "{prefix}&r &7› &7&7Usage: /volmit plugins languages [locale]"
+update = "{prefix}&r &7› &7&7Usage: /{command} language update"
+
+[language.selection]
+preparing = "{prefix}&r &7› &7&7Preparing language {locale} for {target}..."
+save-failed = "{prefix}&r &7› &7&cunable to save the language selection; check the server console."
+english-fallback = "{prefix}&r &7› &7&e{locale} is unavailable; using English (en_US)."
+personal-selected = "{prefix}&r &7› &7&7your language is now {locale}."
+server-selected = "{prefix}&r &7› &7&7server language is now {locale}."
+server-default-selected = "{prefix}&r &7› &7&7your language now uses the server default."
+
+[language.update]
+checking = "{prefix}&r &7› &7&7checking the language repository for changes..."
+unchanged = "{prefix}&r &7› &7&7installed languages already match the repository."
+applied = "{prefix}&r &7› &7&7updated {locale} ({added} added, {updated} changed, {kept} local edits kept)."
+cooldown = "{prefix}&r &7› &7&7the language repository was checked recently; try again in {remaining}."
+locale-failed = "{prefix}&r &7› &7&c{locale} was not updated: {reason}"
+failed = "{prefix}&r &7› &7&clanguage update failed: {reason}"
+
+[language.editor]
+title = "{prefix} › {section}"
+loading = "{prefix}&r &7› &7&7Loading {locale} messages..."
+
+[language.editor.section]
+languages = "Languages"
+search = "Search"
+search-title = "{locale} / Search"
+group-title = "{locale} / {group}"
+
+[language.editor.prompt]
+search = "{prefix}&r &7› &7&7Search message keys or text. Type cancel to return."
+value = "{prefix}&r &7› &7&7Type a new value for {key} in chat."
+current = "{prefix}&r &7› &7&7Current Value: {value}"
+variables = "{prefix}&r &7› &7&7Variables: {variables}"
+guidance = "{prefix}&r &7› &7&7Use \\n for new lines, \\\\ for a backslash, or type cancel to return."
+
+[language.editor.input]
+expired = "{prefix}&r &7› &7&eLanguage editor input expired."
+too-long = "{prefix}&r &7› &7&cEditor input must be at most {maximum} characters."
+unable-to-save = "{prefix}&r &7› &7&cUnable to save: {reason}"
+
+[language.editor.navigation]
+back = "&eBack&r"
+close = "&cClose&r"
+previous-page = "&ePrevious page&r"
+next-page = "&eNext page&r"
+
+[language.editor.search]
+messages = "Search messages"
+messages-lore = "Click to search all messages."
+clear = "Clear search"
+
+[language.editor.message]
+current-value = "&7Current Value:&r"
+variables = "&8{variables}&r"
+edit-plural = "&7Click to edit a plural form.&r"
+edit-lines = "&7Click to edit individual lines.&r"
+edit-chat = "&7Click to edit in chat.&r"
+
+[language.editor.locale]
+open = "&8Click to open this language.&r"
+
+[language.editor.category]
+message-count = "&7{count} messages&r"
+open = "&8Click to open this category.&r"
+
+[language.editor.error]
+no-permission = "{prefix}&r &7› &7&cYou do not have permission to edit {prefix} languages."
+unable-to-edit = "{prefix}&r &7› &7&cUnable to edit: {reason}"
+
+[language.editor.saved]
+summary = "{prefix}&r &7› &7&7Saved {locale}. Language selections are unchanged."
+change = "{prefix}&r &7› &7&7{key}: “{before}” changed to “{after}”."
+
+[language.editor.part]
+line = "Line {line}"
+
+[language.editor.value]
+none = "None"
+empty = "(empty)"
+
+[debug]
+preparing = "{prefix}&r &7› &7&7Preparing {prefix} debug dump..."
+saved = "{prefix}&r &7› &7&7Saved {prefix} debug dump to {path}."
+
+[debug.error]
+missing-permission = "{prefix}&r &7› &7&cMissing permission: {permission}"
+already-preparing = "{prefix}&r &7› &7&cA debug dump is already being prepared for {prefix}."
+already-preparing-short = "{prefix}&r &7› &7&cA debug dump is already being prepared."
+schedule-failed = "{prefix}&r &7› &7&cUnable to schedule the debug dump."
+provider-closed = "{prefix}&r &7› &7&cThe debug provider is closed."
+closed-before-capture = "{prefix}&r &7› &7&cThe debug provider closed before the report was captured."
+writer-schedule-failed = "{prefix}&r &7› &7&cUnable to schedule the debug dump writer."
+capture-failed = "{prefix}&r &7› &7&cUnable to capture the debug dump; check the server console."
+closed-before-write = "{prefix}&r &7› &7&cThe debug provider closed before the report was written."
+write-failed = "{prefix}&r &7› &7&cUnable to write the debug dump; check the server console."
+
+[debug.upload]
+interrupted = "{prefix}&r &7› &7&7Debug dump upload was interrupted; the local report is saved."
+failed = "{prefix}&r &7› &7&cDebug dump upload failed; the local report is saved."
+completed = "{prefix}&r &7› &7&7Uploaded as VolmitSoftware - {prefix} - v{version}."
+
+[debug.action]
+open = "Open: {url}"
+open-description = "Open the uploaded diagnostic report."
+copy-path = "Copy local path"
+copy-path-description = "Copy the local report path."

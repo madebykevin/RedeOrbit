@@ -1,0 +1,17 @@
+# Apenas mensagens e entrega inicial; /admin reload recarrega este arquivo.
+give-star-on-first-join: true
+setup-luckperms: false
+confirmation-seconds: 60
+lobby-permissions-installed: true
+setup-nametag-permissions: true
+setup-plugin-wildcard-admin-permissions: true
+setup-vanilla-admin-commands: true
+setup-default-voicechat-permissions: true
+setup-rkstats-permission-v1: true
+setup-staff-permissions-v2: true
+setup-gerente-nametag: true
+setup-exclusive-nametag-ranks: true
+
+resource-pack-http-port: 0
+mode-command-guard:
+  plugins: {}

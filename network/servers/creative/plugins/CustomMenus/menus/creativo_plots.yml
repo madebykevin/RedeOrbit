@@ -1,0 +1,656 @@
+id: creativo_plots
+title: <dark_purple>Meus terrenos
+rows: 6
+columns: 9
+scope: creative
+appearance:
+  style: VANILLA
+items:
+  '0':
+    material: PAPER
+    amount: 1
+    glow: false
+    hidden: true
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbitcreative.plot.item|0
+      - type: CUSTOM
+        value: orbitcreative.plot.select|0
+  '1':
+    material: PAPER
+    amount: 1
+    glow: false
+    hidden: true
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbitcreative.plot.item|1
+      - type: CUSTOM
+        value: orbitcreative.plot.select|1
+  '2':
+    material: PAPER
+    amount: 1
+    glow: false
+    hidden: true
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbitcreative.plot.item|2
+      - type: CUSTOM
+        value: orbitcreative.plot.select|2
+  '3':
+    material: PAPER
+    amount: 1
+    glow: false
+    hidden: true
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbitcreative.plot.item|3
+      - type: CUSTOM
+        value: orbitcreative.plot.select|3
+  '4':
+    material: PAPER
+    amount: 1
+    glow: false
+    hidden: true
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbitcreative.plot.item|4
+      - type: CUSTOM
+        value: orbitcreative.plot.select|4
+  '5':
+    material: PAPER
+    amount: 1
+    glow: false
+    hidden: true
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbitcreative.plot.item|5
+      - type: CUSTOM
+        value: orbitcreative.plot.select|5
+  '6':
+    material: PAPER
+    amount: 1
+    glow: false
+    hidden: true
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbitcreative.plot.item|6
+      - type: CUSTOM
+        value: orbitcreative.plot.select|6
+  '7':
+    material: PAPER
+    amount: 1
+    glow: false
+    hidden: true
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbitcreative.plot.item|7
+      - type: CUSTOM
+        value: orbitcreative.plot.select|7
+  '8':
+    material: PAPER
+    amount: 1
+    glow: false
+    hidden: true
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbitcreative.plot.item|8
+      - type: CUSTOM
+        value: orbitcreative.plot.select|8
+  '9':
+    material: PAPER
+    amount: 1
+    glow: false
+    hidden: true
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbitcreative.plot.item|9
+      - type: CUSTOM
+        value: orbitcreative.plot.select|9
+  '10':
+    material: PAPER
+    amount: 1
+    glow: false
+    hidden: true
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbitcreative.plot.item|10
+      - type: CUSTOM
+        value: orbitcreative.plot.select|10
+  '11':
+    material: PAPER
+    amount: 1
+    glow: false
+    hidden: true
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbitcreative.plot.item|11
+      - type: CUSTOM
+        value: orbitcreative.plot.select|11
+  '12':
+    material: PAPER
+    amount: 1
+    glow: false
+    hidden: true
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbitcreative.plot.item|12
+      - type: CUSTOM
+        value: orbitcreative.plot.select|12
+  '13':
+    material: PAPER
+    amount: 1
+    glow: false
+    hidden: true
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbitcreative.plot.item|13
+      - type: CUSTOM
+        value: orbitcreative.plot.select|13
+  '14':
+    material: PAPER
+    amount: 1
+    glow: false
+    hidden: true
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbitcreative.plot.item|14
+      - type: CUSTOM
+        value: orbitcreative.plot.select|14
+  '15':
+    material: PAPER
+    amount: 1
+    glow: false
+    hidden: true
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbitcreative.plot.item|15
+      - type: CUSTOM
+        value: orbitcreative.plot.select|15
+  '16':
+    material: PAPER
+    amount: 1
+    glow: false
+    hidden: true
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbitcreative.plot.item|16
+      - type: CUSTOM
+        value: orbitcreative.plot.select|16
+  '17':
+    material: PAPER
+    amount: 1
+    glow: false
+    hidden: true
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbitcreative.plot.item|17
+      - type: CUSTOM
+        value: orbitcreative.plot.select|17
+  '18':
+    material: PAPER
+    amount: 1
+    glow: false
+    hidden: true
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbitcreative.plot.item|18
+      - type: CUSTOM
+        value: orbitcreative.plot.select|18
+  '19':
+    material: PAPER
+    amount: 1
+    glow: false
+    hidden: true
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbitcreative.plot.item|19
+      - type: CUSTOM
+        value: orbitcreative.plot.select|19
+  '20':
+    material: PAPER
+    amount: 1
+    glow: false
+    hidden: true
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbitcreative.plot.item|20
+      - type: CUSTOM
+        value: orbitcreative.plot.select|20
+  '21':
+    material: PAPER
+    amount: 1
+    glow: false
+    hidden: true
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbitcreative.plot.item|21
+      - type: CUSTOM
+        value: orbitcreative.plot.select|21
+  '22':
+    material: PAPER
+    amount: 1
+    glow: false
+    hidden: true
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbitcreative.plot.item|22
+      - type: CUSTOM
+        value: orbitcreative.plot.select|22
+  '23':
+    material: PAPER
+    amount: 1
+    glow: false
+    hidden: true
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbitcreative.plot.item|23
+      - type: CUSTOM
+        value: orbitcreative.plot.select|23
+  '24':
+    material: PAPER
+    amount: 1
+    glow: false
+    hidden: true
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbitcreative.plot.item|24
+      - type: CUSTOM
+        value: orbitcreative.plot.select|24
+  '25':
+    material: PAPER
+    amount: 1
+    glow: false
+    hidden: true
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbitcreative.plot.item|25
+      - type: CUSTOM
+        value: orbitcreative.plot.select|25
+  '26':
+    material: PAPER
+    amount: 1
+    glow: false
+    hidden: true
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbitcreative.plot.item|26
+      - type: CUSTOM
+        value: orbitcreative.plot.select|26
+  '27':
+    material: PAPER
+    amount: 1
+    glow: false
+    hidden: true
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbitcreative.plot.item|27
+      - type: CUSTOM
+        value: orbitcreative.plot.select|27
+  '28':
+    material: PAPER
+    amount: 1
+    glow: false
+    hidden: true
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbitcreative.plot.item|28
+      - type: CUSTOM
+        value: orbitcreative.plot.select|28
+  '29':
+    material: PAPER
+    amount: 1
+    glow: false
+    hidden: true
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbitcreative.plot.item|29
+      - type: CUSTOM
+        value: orbitcreative.plot.select|29
+  '30':
+    material: PAPER
+    amount: 1
+    glow: false
+    hidden: true
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbitcreative.plot.item|30
+      - type: CUSTOM
+        value: orbitcreative.plot.select|30
+  '31':
+    material: PAPER
+    amount: 1
+    glow: false
+    hidden: true
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbitcreative.plot.item|31
+      - type: CUSTOM
+        value: orbitcreative.plot.select|31
+  '32':
+    material: PAPER
+    amount: 1
+    glow: false
+    hidden: true
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbitcreative.plot.item|32
+      - type: CUSTOM
+        value: orbitcreative.plot.select|32
+  '33':
+    material: PAPER
+    amount: 1
+    glow: false
+    hidden: true
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbitcreative.plot.item|33
+      - type: CUSTOM
+        value: orbitcreative.plot.select|33
+  '34':
+    material: PAPER
+    amount: 1
+    glow: false
+    hidden: true
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbitcreative.plot.item|34
+      - type: CUSTOM
+        value: orbitcreative.plot.select|34
+  '35':
+    material: PAPER
+    amount: 1
+    glow: false
+    hidden: true
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbitcreative.plot.item|35
+      - type: CUSTOM
+        value: orbitcreative.plot.select|35
+  '36':
+    material: PAPER
+    amount: 1
+    glow: false
+    hidden: true
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbitcreative.plot.item|36
+      - type: CUSTOM
+        value: orbitcreative.plot.select|36
+  '37':
+    material: PAPER
+    amount: 1
+    glow: false
+    hidden: true
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbitcreative.plot.item|37
+      - type: CUSTOM
+        value: orbitcreative.plot.select|37
+  '38':
+    material: PAPER
+    amount: 1
+    glow: false
+    hidden: true
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbitcreative.plot.item|38
+      - type: CUSTOM
+        value: orbitcreative.plot.select|38
+  '39':
+    material: PAPER
+    amount: 1
+    glow: false
+    hidden: true
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbitcreative.plot.item|39
+      - type: CUSTOM
+        value: orbitcreative.plot.select|39
+  '40':
+    material: PAPER
+    amount: 1
+    glow: false
+    hidden: true
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbitcreative.plot.item|40
+      - type: CUSTOM
+        value: orbitcreative.plot.select|40
+  '41':
+    material: PAPER
+    amount: 1
+    glow: false
+    hidden: true
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbitcreative.plot.item|41
+      - type: CUSTOM
+        value: orbitcreative.plot.select|41
+  '42':
+    material: PAPER
+    amount: 1
+    glow: false
+    hidden: true
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbitcreative.plot.item|42
+      - type: CUSTOM
+        value: orbitcreative.plot.select|42
+  '43':
+    material: PAPER
+    amount: 1
+    glow: false
+    hidden: true
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbitcreative.plot.item|43
+      - type: CUSTOM
+        value: orbitcreative.plot.select|43
+  '44':
+    material: PAPER
+    amount: 1
+    glow: false
+    hidden: true
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbitcreative.plot.item|44
+      - type: CUSTOM
+        value: orbitcreative.plot.select|44
+  '45':
+    material: PAPER
+    amount: 1
+    glow: false
+    hidden: true
+    use-held-item: false
+    show-native-info: false
+  '46':
+    material: PAPER
+    amount: 1
+    glow: false
+    hidden: true
+    use-held-item: false
+    show-native-info: false
+  '47':
+    material: PAPER
+    amount: 1
+    glow: false
+    hidden: true
+    use-held-item: false
+    show-native-info: false
+  '48':
+    material: PAPER
+    amount: 1
+    glow: false
+    hidden: true
+    use-held-item: false
+    show-native-info: false
+  '49':
+    material: PAPER
+    amount: 1
+    glow: false
+    hidden: true
+    use-held-item: false
+    show-native-info: false
+  '50':
+    material: PAPER
+    amount: 1
+    glow: false
+    hidden: true
+    use-held-item: false
+    show-native-info: false
+  '51':
+    material: PAPER
+    amount: 1
+    glow: false
+    hidden: true
+    use-held-item: false
+    show-native-info: false
+  '52':
+    material: PAPER
+    amount: 1
+    glow: false
+    hidden: true
+    use-held-item: false
+    show-native-info: false
+  '53':
+    material: PAPER
+    amount: 1
+    glow: false
+    hidden: true
+    use-held-item: false
+    show-native-info: false

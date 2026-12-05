@@ -1,0 +1,19 @@
+<!doctype html>
+<html>
+<head>
+  <style>
+    body { margin: 0; display: grid; place-items: center; height: 100vh;
+           background: #1b1b18; color: #eceadf; font-family: Minecraft; }
+    .panel { padding: 32px 48px; border-radius: 12px; background: #26261f; text-align: center; }
+    button { margin-top: 16px; padding: 10px 24px; font: inherit; cursor: pointer; }
+    button:hover { background: #4d8dff; color: white; }
+  </style>
+</head>
+<body>
+  <div class="panel">
+    <h1>Hello, {player}</h1>
+    <p>{online} players online.</p>
+    <button data-command="spawn" data-close>Go to spawn</button>
+  </div>
+</body>
+</html>

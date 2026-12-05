@@ -1,0 +1,212 @@
+id: creativo_merge
+title: <dark_purple>Mesclar terrenos
+rows: 3
+columns: 9
+scope: creative
+appearance:
+  style: VANILLA
+items:
+  '0':
+    material: PAPER
+    amount: 1
+    glow: false
+    hidden: true
+    use-held-item: false
+    show-native-info: false
+  '1':
+    material: PAPER
+    amount: 1
+    glow: false
+    hidden: true
+    use-held-item: false
+    show-native-info: false
+  '2':
+    material: PAPER
+    amount: 1
+    glow: false
+    hidden: true
+    use-held-item: false
+    show-native-info: false
+  '3':
+    material: PAPER
+    amount: 1
+    glow: false
+    hidden: true
+    use-held-item: false
+    show-native-info: false
+  '4':
+    material: PAPER
+    amount: 1
+    glow: false
+    hidden: true
+    use-held-item: false
+    show-native-info: false
+  '5':
+    material: PAPER
+    amount: 1
+    glow: false
+    hidden: true
+    use-held-item: false
+    show-native-info: false
+  '6':
+    material: PAPER
+    amount: 1
+    glow: false
+    hidden: true
+    use-held-item: false
+    show-native-info: false
+  '7':
+    material: PAPER
+    amount: 1
+    glow: false
+    hidden: true
+    use-held-item: false
+    show-native-info: false
+  '8':
+    material: PAPER
+    amount: 1
+    glow: false
+    hidden: true
+    use-held-item: false
+    show-native-info: false
+  '9':
+    material: PAPER
+    amount: 1
+    glow: false
+    hidden: true
+    use-held-item: false
+    show-native-info: false
+  '10':
+    material: PAPER
+    amount: 1
+    glow: false
+    hidden: true
+    use-held-item: false
+    show-native-info: false
+  '11':
+    material: PAPER
+    amount: 1
+    glow: false
+    hidden: true
+    use-held-item: false
+    show-native-info: false
+  '12':
+    material: PAPER
+    amount: 1
+    glow: false
+    hidden: true
+    use-held-item: false
+    show-native-info: false
+  '13':
+    material: MAP
+    amount: 1
+    name: <light_purple>Selecionar terrenos
+    lore:
+    - <gray>Digite IDs separados por vírgula
+    - <yellow>Prévia e confirmação obrigatórias
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbitcreative.main|merge
+      - type: CUSTOM
+        value: orbitcreative.merge.start|open
+  '14':
+    material: PAPER
+    amount: 1
+    glow: false
+    hidden: true
+    use-held-item: false
+    show-native-info: false
+  '15':
+    material: PAPER
+    amount: 1
+    glow: false
+    hidden: true
+    use-held-item: false
+    show-native-info: false
+  '16':
+    material: PAPER
+    amount: 1
+    glow: false
+    hidden: true
+    use-held-item: false
+    show-native-info: false
+  '17':
+    material: PAPER
+    amount: 1
+    glow: false
+    hidden: true
+    use-held-item: false
+    show-native-info: false
+  '18':
+    material: PAPER
+    amount: 1
+    glow: false
+    hidden: true
+    use-held-item: false
+    show-native-info: false
+  '19':
+    material: PAPER
+    amount: 1
+    glow: false
+    hidden: true
+    use-held-item: false
+    show-native-info: false
+  '20':
+    material: PAPER
+    amount: 1
+    glow: false
+    hidden: true
+    use-held-item: false
+    show-native-info: false
+  '21':
+    material: PAPER
+    amount: 1
+    glow: false
+    hidden: true
+    use-held-item: false
+    show-native-info: false
+  '22':
+    material: ARROW
+    amount: 1
+    name: <gray>Voltar
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbitcreative.main|back
+  '23':
+    material: PAPER
+    amount: 1
+    glow: false
+    hidden: true
+    use-held-item: false
+    show-native-info: false
+  '24':
+    material: PAPER
+    amount: 1
+    glow: false
+    hidden: true
+    use-held-item: false
+    show-native-info: false
+  '25':
+    material: PAPER
+    amount: 1
+    glow: false
+    hidden: true
+    use-held-item: false
+    show-native-info: false
+  '26':
+    material: PAPER
+    amount: 1
+    glow: false
+    hidden: true
+    use-held-item: false
+    show-native-info: false

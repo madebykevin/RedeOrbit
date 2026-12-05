@@ -1,0 +1,32 @@
+id: sandbox_modos
+title: <shadow:#000000:0.8><gradient:#58db9d:#a2e971:#f5ed45><bold>SANDBOX</bold></gradient></shadow>
+rows: 4
+columns: 9
+scope: lobby
+appearance:
+  style: CLEAN
+items:
+  '13':
+    material: BRICKS
+    amount: 1
+    name: <bold><gradient:#6B0032:#D58022>Criativo</gradient></bold>
+    glow: true
+    hidden: false
+    use-held-item: true
+    show-native-info: false
+    held-item: H4sIAAAAAAAA/+NiYGBm4HZJLEkMSy0qzszPY2AQns/BwJSZwiCQm5mXmlyUmFZilVSUmZxdzMzAmpxfmlfCwMDAyAAADXVk3TkAAAA=
+  '31':
+    material: ARROW
+    amount: 1
+    custom-model-data: 9101
+    name: Voltar
+    glow: true
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: BACK
+        value: ''
+      - type: BACK
+        value: ''

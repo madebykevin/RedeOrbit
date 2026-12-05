@@ -1,0 +1,98 @@
+id: orbit_bounty_main
+title: <gradient:#9b4dff:#e8c4ff><bold>Caçadas Orbit</bold></gradient>
+rows: 3
+columns: 9
+scope: global
+appearance:
+  style: VANILLA
+items:
+  '11':
+    material: CROSSBOW
+    amount: 1
+    name: <red>Procurados
+    lore:
+    - <gray>Veja recompensas ativas
+    - <yellow>Clique para abrir
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.bounty.list|
+  '12':
+    material: GOLD_INGOT
+    amount: 1
+    name: <gold>Ranking
+    lore:
+    - <gray>Maiores recompensas ativas
+    - <yellow>Clique para abrir
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.bounty.list|
+  '14':
+    material: BOOK
+    amount: 1
+    name: <yellow>Como funciona
+    lore:
+    - <gray>Regras e proteções da caçada
+    - <yellow>Clique para abrir
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.bounty.rules|
+  '15':
+    material: GOLD_INGOT
+    amount: 1
+    name: <gold>Minha recompensa
+    lore:
+    - <gray>Conferir valor pela sua cabeça
+    - <yellow>Clique para abrir
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.bounty.my|
+  '16':
+    material: PAPER
+    amount: 1
+    name: <light_purple>Minhas contribuições
+    lore:
+    - <gray>Veja seus Lumens reservados
+    - <yellow>Clique para abrir
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.bounty.contributions|
+  '22':
+    material: BOOK
+    amount: 1
+    name: <yellow>Histórico
+    lore:
+    - <gray>Caçadas recebidas
+    - <yellow>Clique para abrir
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.bounty.history|

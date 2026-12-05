@@ -1,0 +1,115 @@
+title:
+style: dialog
+commandPermission: orbitsmp.quests.use
+document:
+  column:
+    - row:
+        - icon: item:book
+          size: 24
+        - column:
+            - text: "%orbitsmp_quest_current_name%"
+              style: heading
+              align: left
+              scale: 1
+              w: fit
+            - text: "%orbitsmp_quest_current_category%"
+              style: muted
+              align: left
+              scale: 1
+              w: fit
+          w: grow
+          h: fit
+          gap: 2
+          pad: 0
+          align: start
+          cross: center
+      w: grow
+      h: fit
+      gap: 3
+      pad: 4
+      align: start
+      cross: center
+      surface: well
+      name: Missão
+    - column:
+        - text: "%orbitsmp_quest_current_description%"
+          style: body
+          align: left
+          scale: 1
+          w: grow
+        - text: Objetivos
+          style: heading
+          align: left
+          scale: 1
+          w: fit
+        - text: "%orbitsmp_quest_current_objectives%"
+          style: body
+          align: left
+          scale: 1
+          w: grow
+        - text: "Progresso: %orbitsmp_quest_current_progress% / %orbitsmp_quest_current_goal%"
+          style: body
+          align: left
+          scale: 1
+          w: grow
+        - text: "Recompensa: %orbitsmp_quest_current_reward% Lumens"
+          style: body
+          align: left
+          scale: 1
+          w: grow
+        - text: "Estado: %orbitsmp_quest_current_status%"
+          style: heading
+          align: left
+          scale: 1
+          w: grow
+      w: grow
+      h: fit
+      gap: 3
+      pad: 5
+      align: start
+      cross: start
+      surface: sheet
+      name: Progresso e recompensa
+    - row:
+        - button: Resgatar recompensa
+          icon: item:gold_nugget
+          look: light
+          w: grow
+          onClick:
+            action: run_command
+            value: "[player] missoes resgatar current"
+        - button: Voltar à lista
+          icon: ui:back
+          look: light
+          w: fit
+          onClick:
+            action: run_command
+            value: "[player] missoes voltar"
+      w: grow
+      h: fit
+      gap: 4
+      pad: 0
+      align: center
+      cross: center
+  w: fit
+  h: fit
+  gap: 4
+  pad: 0
+  align: start
+  cross: start
+  theme:
+    face: "#c6c6c6"
+    accent: "#B273FF"
+contentWidth: 460
+columns: 2
+hideFooter: true
+canCloseWithEscape: true
+pause: true
+showWarning: false
+afterAction: none
+drawButtons: true
+nudge:
+  x: 0
+  y: 0
+buttons: []
+inputs: []

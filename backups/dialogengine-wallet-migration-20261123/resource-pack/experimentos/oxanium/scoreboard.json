@@ -1,0 +1,16 @@
+﻿{
+  "providers": [
+    {
+      "type": "ttf",
+      "file": "orbit:font/oxanium.ttf",
+      "shift": [0, 0],
+      "size": 9,
+      "oversample": 2.0
+    },
+    {
+      "type": "reference",
+      "id": "minecraft:default"
+    }
+  ]
+}
+

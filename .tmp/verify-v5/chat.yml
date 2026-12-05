@@ -1,0 +1,28 @@
+# Orbit chat settings. Cross-server NETWORK requires a Velocity network bridge;
+# this installation runs one Paper server, so NETWORK currently means this process.
+enabled: true
+smp:
+  local:
+    enabled: true
+    radius: 100.0
+    same-world-only: true
+  global:
+    enabled: true
+private:
+  enabled: true
+  cross-mode: false
+announcements:
+  enabled: true
+  interval-minutes: 10
+  quiet-hours:
+    enabled: false
+    start: '23:00'
+    end: '08:00'
+  last-sent: 0
+  last-index: -1
+  history: []
+  sent-count: 0
+  messages:
+    - 'Explore os modos da Rede Orbit com /modos.'
+    - 'Precisa de ajuda? Converse com a equipe de suporte.'
+    - 'Aproveite sua jornada na Rede Orbit!'
