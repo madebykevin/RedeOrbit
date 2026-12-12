@@ -22,7 +22,7 @@ items:
     - <gray>Sobreviva e construa em um mundo persistente.
     - <light_purple>Overworld, Nether e End.
     - ''
-    - '{orbit_server_smp_status}'
+    - '{papi.orbitnet_smp_estado}'
     - <yellow>Clique para explorar.
     glow: true
     hidden: true
@@ -43,7 +43,7 @@ items:
     - <gray>• <aqua>Mundo explorável
     - <gray>• <yellow>Caçador de recompensas
     - <gray>• <light_purple>Missões e evolução
-    - '{orbit_server_smp_status}'
+    - '{papi.orbitnet_smp_estado}'
     - <yellow>Clique para explorar.
     glow: true
     hidden: false

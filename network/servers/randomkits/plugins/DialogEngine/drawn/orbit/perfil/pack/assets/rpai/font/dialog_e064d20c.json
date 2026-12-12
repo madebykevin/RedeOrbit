@@ -1,0 +1,69 @@
+{
+  "providers": [
+    {
+      "type": "space",
+      "advances": {
+        "": 0,
+        "": 0,
+        "": 0,
+        "": 0,
+        "": 0,
+        "": 0
+      }
+    },
+    {
+      "type": "bitmap",
+      "file": "rpai:font/dialog_e064d20c/dialog_orbit_perfil_background.png",
+      "ascent": 7,
+      "height": 244,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rpai:font/dialog_e064d20c/dialog_orbit_perfil_tile_r0c1.png",
+      "ascent": 7,
+      "height": 244,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rpai:font/dialog_e064d20c/dialog_orbit_perfil_p.minigames.tile_r0c0.png",
+      "ascent": 7,
+      "height": 244,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rpai:font/dialog_e064d20c/dialog_orbit_perfil_p.minigames.tile_r0c1.png",
+      "ascent": 7,
+      "height": 244,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rpai:font/dialog_e064d20c/dialog_orbit_perfil_p.aventura.tile_r0c0.png",
+      "ascent": 7,
+      "height": 211,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rpai:font/dialog_e064d20c/dialog_orbit_perfil_p.aventura.tile_r0c1.png",
+      "ascent": 7,
+      "height": 211,
+      "chars": [
+        ""
+      ]
+    }
+  ]
+}

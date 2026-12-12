@@ -1,0 +1,84 @@
+id: rtk_talentos
+title: <gradient:#A855F7:#E879F9><bold>Seus Talentos</bold></gradient>
+rows: 3
+scope: randomkits
+items:
+  '10':
+    material: BOOK
+    amount: 1
+    name: ''
+    lore: []
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: randomkits.talents.slot|0
+  '12':
+    material: BOOK
+    amount: 1
+    name: ''
+    lore: []
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: randomkits.talents.slot|1
+  '14':
+    material: BOOK
+    amount: 1
+    name: ''
+    lore: []
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: randomkits.talents.slot|2
+  '16':
+    material: BOOK
+    amount: 1
+    name: ''
+    lore: []
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: randomkits.talents.slot|3
+  '22':
+    material: BOOK
+    amount: 1
+    name: ''
+    lore: []
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: randomkits.talents.slot|4
+  '26':
+    material: ARROW
+    amount: 1
+    name: <gray>Voltar
+    lore:
+    - <gray>Retornar aos kits.
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: OPEN_MENU
+        value: rtk_kits

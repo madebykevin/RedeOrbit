@@ -1,0 +1,29 @@
+{
+  "providers": [
+    {
+      "type": "space",
+      "advances": {
+        "": 0,
+        "": 0
+      }
+    },
+    {
+      "type": "bitmap",
+      "file": "rpai:font/dialog_b79e64d2/dialog_orbit_minigames_background.png",
+      "ascent": 7,
+      "height": 181,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rpai:font/dialog_b79e64d2/dialog_orbit_minigames_tile_r0c1.png",
+      "ascent": 7,
+      "height": 181,
+      "chars": [
+        ""
+      ]
+    }
+  ]
+}

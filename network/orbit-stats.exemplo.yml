@@ -1,0 +1,26 @@
+# Configuração única do OrbitStats, lida por todos os servidores.
+# Copie este arquivo para network/orbit-stats.yml e preencha usuario e senha.
+# O arquivo com a senha NÃO deve ser versionado nem copiado para documentação.
+database:
+  host: localhost
+  port: 5432
+  name: orbit            # o banco precisa existir (o administrador cria); as tabelas o plugin cria
+  user: ''
+  password: ''
+flush-seconds: 30        # de quanto em quanto tempo os números são enviados ao banco
+refresh-seconds: 30      # de quanto em quanto tempo o ranking e o pódio são atualizados
+podium:
+  fallback-skin: MHF_Question   # skin das posições vazias (o pódio só age onde existem os NPCs NPC_TopAbates_N, NPC_TopTempo_N e NPC_TopVitorias_N)
+network:                       # estado dos servidores para o draw de modos (%orbitnet_<servidor>_online%, _status, _up, _down)
+  enabled-on: lobby            # só esse servidor consulta as portas
+  servers:
+    smp: 25567
+    creative: 25568
+    randomkits: 25569
+    bridge: 25570
+  categories:                  # %orbitnet_<categoria>_online% soma os servidores listados
+    aventura: [smp]
+    minigames: [randomkits, bridge]
+    sandbox: [creative]
+friends:
+  max: 100                     # limite de amigos por jogador

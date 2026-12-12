@@ -1,0 +1,411 @@
+# A drawn dialog: Studio's dialog editor document, as YAML.
+# Edit it with /de edit, or by hand here and run /de reload: a changed
+# file is redrawn by Studio (resourcepack.ai), which needs the internet.
+# A clickable piece's command can be Dialog Engine actions, e.g.
+#   value: "[console] give {player} diamond; [message] <green>Here you go"
+title: ' '
+hideTitle: true
+tooltipStyle:
+  background: '#292828f2'
+  border: '#101010'
+  borderBottom: '#101010'
+  title: '#b273ff'
+  text: '#aeadad'
+style: dialog
+document:
+  column:
+  - space: 6
+  - text: LOJA DE ÉTERES
+    style: heading
+    align: center
+    scale: 2
+    w: grow
+  - text: '&lSaldo: %orbitloja_balance% Éteres'
+    style: muted
+    color: '#bb46ff'
+    align: center
+    scale: 1
+    w: grow
+  - space: 4
+  - column:
+    - text: BANNER SEMANAL
+      style: muted
+      align: center
+      scale: 1
+      w: grow
+    - text: '%orbitloja_combo_items%'
+      style: body
+      align: center
+      scale: 1
+      w: grow
+    - row:
+      - image: djgxnwser
+        w: fit
+        h: fit
+      - space: 6
+      - image: djgxnwser
+        w: fit
+        h: fit
+      - space: 6
+      - image: djgxnwser
+        w: fit
+        h: fit
+      - space: 6
+      - image: djgxnwser
+        w: fit
+        h: fit
+      w: grow
+      h: fit
+      gap: 4
+      pad: 0
+      align: center
+      cross: center
+    - button: '%orbitloja_combo_label%'
+      color: '#2dbe5b'
+      look: light
+      skin: pill
+      w: grow
+      onClick:
+        action: run_command
+        value: '[player] eterloja combo'
+    w: grow
+    h: fit
+    gap: 4
+    pad: 8
+    align: start
+    cross: start
+    style:
+      fill: '#2a1c3a'
+      fill2: '#140c1f'
+      material: velvet
+      corner: 2
+      border: '#0c0712'
+      borderWidth: 2
+      shadow: true
+      ornament: gold
+    motion:
+      fx: flicker
+      speed: 1
+  - space: 4
+  - text: OFERTAS DO DIA
+    style: muted
+    align: center
+    scale: 1
+    w: grow
+  - text: '%orbitloja_daily_reset%'
+    style: muted
+    align: center
+    scale: 1
+    w: grow
+  - row:
+    - column:
+      - icon: item:diamond_sword
+        size: 32
+        glow: '#b45cff'
+      - text: Cursed Blade
+        style: body
+        align: center
+        scale: 1
+        w: grow
+      - text: Epic
+        style: accent
+        color: '#c27dff'
+        align: center
+        scale: 1
+        w: grow
+      - button: '800'
+        icon: ui:coin
+        look: light
+        w: grow
+        tooltip: |-
+          Cursed Blade
+
+          ⏵ Epic
+
+          Click to buy!
+      w: 96
+      h: fit
+      gap: 2
+      pad: 4
+      align: start
+      cross: center
+      surface: sheet
+    - column:
+      - icon: item:diamond_sword
+        size: 32
+        glow: '#b45cff'
+      - text: Cursed Blade
+        style: body
+        align: center
+        scale: 1
+        w: grow
+      - text: Epic
+        style: accent
+        color: '#c27dff'
+        align: center
+        scale: 1
+        w: grow
+      - button: '800'
+        icon: ui:coin
+        look: light
+        w: grow
+        tooltip: |-
+          Cursed Blade
+
+          ⏵ Epic
+
+          Click to buy!
+      w: 96
+      h: fit
+      gap: 2
+      pad: 4
+      align: start
+      cross: center
+      surface: sheet
+    - column:
+      - icon: item:diamond_sword
+        size: 32
+        glow: '#b45cff'
+      - text: Cursed Blade
+        style: body
+        align: center
+        scale: 1
+        w: grow
+      - text: Epic
+        style: accent
+        color: '#c27dff'
+        align: center
+        scale: 1
+        w: grow
+      - button: '800'
+        icon: ui:coin
+        look: light
+        w: grow
+        tooltip: |-
+          Cursed Blade
+
+          ⏵ Epic
+
+          Click to buy!
+      w: 96
+      h: fit
+      gap: 2
+      pad: 4
+      align: start
+      cross: center
+      surface: sheet
+    w: grow
+    h: fit
+    gap: 4
+    pad: 0
+    align: center
+    cross: center
+  - row:
+    - column:
+      - icon: item:diamond_sword
+        size: 32
+        glow: '#b45cff'
+      - text: Cursed Blade
+        style: body
+        align: center
+        scale: 1
+        w: grow
+      - text: Epic
+        style: accent
+        color: '#c27dff'
+        align: center
+        scale: 1
+        w: grow
+      - button: '800'
+        icon: ui:coin
+        look: light
+        w: grow
+        tooltip: |-
+          Cursed Blade
+
+          ⏵ Epic
+
+          Click to buy!
+      w: 96
+      h: fit
+      gap: 2
+      pad: 4
+      align: start
+      cross: center
+      surface: sheet
+    - column:
+      - icon: item:diamond_sword
+        size: 32
+        glow: '#b45cff'
+      - text: Cursed Blade
+        style: body
+        align: center
+        scale: 1
+        w: grow
+      - text: Epic
+        style: accent
+        color: '#c27dff'
+        align: center
+        scale: 1
+        w: grow
+      - button: '800'
+        icon: ui:coin
+        look: light
+        w: grow
+        tooltip: |-
+          Cursed Blade
+
+          ⏵ Epic
+
+          Click to buy!
+      w: 96
+      h: fit
+      gap: 2
+      pad: 4
+      align: start
+      cross: center
+      surface: sheet
+    - column:
+      - icon: item:diamond_sword
+        size: 32
+        glow: '#b45cff'
+      - text: Cursed Blade
+        style: body
+        align: center
+        scale: 1
+        w: grow
+      - text: Epic
+        style: accent
+        color: '#c27dff'
+        align: center
+        scale: 1
+        w: grow
+      - button: '800'
+        icon: ui:coin
+        look: light
+        w: grow
+        tooltip: |-
+          Cursed Blade
+
+          ⏵ Epic
+
+          Click to buy!
+      w: 96
+      h: fit
+      gap: 2
+      pad: 4
+      align: start
+      cross: center
+      surface: sheet
+    w: grow
+    h: fit
+    gap: 4
+    pad: 0
+    align: center
+    cross: center
+  - button: '%orbitloja_daily_1_label%'
+    color: '#b273ff'
+    look: light
+    skin: pill
+    w: grow
+    onClick:
+      action: run_command
+      value: '[player] eterloja diario 1'
+  - button: '%orbitloja_daily_2_label%'
+    color: '#b273ff'
+    look: light
+    skin: pill
+    w: grow
+    onClick:
+      action: run_command
+      value: '[player] eterloja diario 2'
+  - button: '%orbitloja_daily_3_label%'
+    color: '#b273ff'
+    look: light
+    skin: pill
+    w: grow
+    onClick:
+      action: run_command
+      value: '[player] eterloja diario 3'
+  - button: '%orbitloja_daily_4_label%'
+    color: '#b273ff'
+    look: light
+    skin: pill
+    w: grow
+    onClick:
+      action: run_command
+      value: '[player] eterloja diario 4'
+  - button: '%orbitloja_daily_5_label%'
+    color: '#b273ff'
+    look: light
+    skin: pill
+    w: grow
+    onClick:
+      action: run_command
+      value: '[player] eterloja diario 5'
+  - button: '%orbitloja_daily_6_label%'
+    color: '#b273ff'
+    look: light
+    skin: pill
+    w: grow
+    onClick:
+      action: run_command
+      value: '[player] eterloja diario 6'
+  - space: 4
+  - text: CATEGORIAS
+    style: muted
+    align: center
+    scale: 1
+    w: grow
+  - row:
+    - button: Auras
+      look: light
+      w: grow
+      onClick:
+        action: run_command
+        value: '[player] eterloja cat auras'
+    - button: Skins
+      look: light
+      w: grow
+      onClick:
+        action: run_command
+        value: '[player] eterloja cat skins'
+    w: grow
+    h: fit
+    gap: 2
+    pad: 0
+    align: start
+    cross: center
+  w: fit
+  h: grow
+  gap: 3
+  pad: 4
+  align: start
+  cross: center
+  surface: dark
+  theme:
+    face: '#292828'
+    accent: '#b273ff'
+contentWidth: 360
+columns: 1
+hideFooter: true
+canCloseWithEscape: true
+pause: false
+showWarning: false
+afterAction: seamless
+drawButtons: false
+buttonPlacement: footer
+nudge:
+  x: 0
+  y: 0
+buttons:
+- id: close
+  label: ''
+  width: 48
+  action: none
+  value: ''
+inputs: []
+studioImages:
+- id: djgxnwser
+  name: brand-server-icon
+  png: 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

@@ -36,6 +36,7 @@ public final class CustomMenusPlugin extends JavaPlugin implements CustomMenusAP
         getCommand("menus").setExecutor(controller);
         getCommand("menus").setTabCompleter(controller);
         Bukkit.getPluginManager().registerEvents(new AliasListener(this, controller), this);
+        Bukkit.getPluginManager().registerEvents(new StaffCommandGuard(), this);
         getLogger().info("CustomMenus iniciado: " + store.all().size() + " menu(s).");
     }
 

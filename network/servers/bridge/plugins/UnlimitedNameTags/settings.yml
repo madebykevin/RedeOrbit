@@ -10,7 +10,7 @@ nameTags:
     displayGroups:
     - lines:
       - text:  %orbit_voice_icon%
-      - text: <gradient:#A855F7:#D45CFF:#F0ABFC>%player_name%</gradient>
+      - text: '%orbitbridge_rank_mini%<gradient:#A855F7:#D45CFF:#F0ABFC>%player_name%</gradient>'
       background:
         enabled: false
         color: '#D45CFF'
@@ -25,7 +25,7 @@ nameTags:
     displayGroups:
     - lines:
       - text:  %orbit_voice_icon%
-      - text: <gradient:#00B86B:#00E995:#79FFC3>%player_name%</gradient>
+      - text: '%orbitbridge_rank_mini%<gradient:#00B86B:#00E995:#79FFC3>%player_name%</gradient>'
       background:
         enabled: false
         color: '#00E995'
@@ -40,7 +40,7 @@ nameTags:
     displayGroups:
     - lines:
       - text:  %orbit_voice_icon%
-      - text: <gradient:#FF4500:#FF7A00:#FFB347>%player_name%</gradient>
+      - text: '%orbitbridge_rank_mini%<gradient:#FF4500:#FF7A00:#FFB347>%player_name%</gradient>'
       background:
         enabled: false
         color: '#FF7A00'
@@ -55,7 +55,7 @@ nameTags:
     displayGroups:
     - lines:
       - text:  %orbit_voice_icon%
-      - text: <gradient:#195BFF:#3485FF:#73C5FF>%player_name%</gradient>
+      - text: '%orbitbridge_rank_mini%<gradient:#195BFF:#3485FF:#73C5FF>%player_name%</gradient>'
       background:
         enabled: false
         color: '#3485FF'
@@ -70,7 +70,7 @@ nameTags:
     displayGroups:
     - lines:
       - text:  %orbit_voice_icon%
-      - text: <gradient:#FF168A:#FF4DB8:#FF99D7>%player_name%</gradient>
+      - text: '%orbitbridge_rank_mini%<gradient:#FF168A:#FF4DB8:#FF99D7>%player_name%</gradient>'
       background:
         enabled: false
         color: '#FF4DB8'
@@ -85,7 +85,7 @@ nameTags:
     displayGroups:
     - lines:
       - text:  %orbit_voice_icon%
-      - text: <gradient:#FFAAAA:#CC2222>%player_name%</gradient>
+      - text: '%orbitbridge_rank_mini%<gradient:#FFAAAA:#CC2222>%player_name%</gradient>'
       background:
         enabled: false
         color: '#FF5555'
@@ -100,7 +100,7 @@ nameTags:
     displayGroups:
     - lines:
       - text:  %orbit_voice_icon%
-      - text: <gradient:#AD7929:#D9A542:#F5D17B>%player_name%</gradient>
+      - text: '%orbitbridge_rank_mini%<gradient:#AD7929:#D9A542:#F5D17B>%player_name%</gradient>'
       background:
         enabled: false
         color: '#D9A542'
@@ -115,7 +115,7 @@ nameTags:
     displayGroups:
     - lines:
       - text:  %orbit_voice_icon%
-      - text: <gradient:#073B29:#176B46:#8CE6B0>%player_name%</gradient>
+      - text: '%orbitbridge_rank_mini%<gradient:#073B29:#176B46:#8CE6B0>%player_name%</gradient>'
       background:
         enabled: false
         color: '#176B46'
@@ -130,7 +130,7 @@ nameTags:
     displayGroups:
     - lines:
       - text:  %orbit_voice_icon%
-      - text: <gradient:#A81D68:#F04497:#FFB5D7>%player_name%</gradient>
+      - text: '%orbitbridge_rank_mini%<gradient:#A81D68:#F04497:#FFB5D7>%player_name%</gradient>'
       background:
         enabled: false
         color: '#F04497'
@@ -145,7 +145,7 @@ nameTags:
     displayGroups:
     - lines:
       - text:  %orbit_voice_icon%
-      - text: <gradient:#167F9F:#39B4D0:#81D8E8>%player_name%</gradient>
+      - text: '%orbitbridge_rank_mini%<gradient:#167F9F:#39B4D0:#81D8E8>%player_name%</gradient>'
       background:
         enabled: false
         color: '#39B4D0'
@@ -160,7 +160,7 @@ nameTags:
     displayGroups:
     - lines:
       - text:  %orbit_voice_icon%
-      - text: <gradient:#7043B8:#9562D8:#BF91F0>%player_name%</gradient>
+      - text: '%orbitbridge_rank_mini%<gradient:#7043B8:#9562D8:#BF91F0>%player_name%</gradient>'
       background:
         enabled: false
         color: '#9562D8'
@@ -175,7 +175,7 @@ nameTags:
     displayGroups:
     - lines:
       - text:  %orbit_voice_icon%
-      - text: <gradient:#B83B55:#DB536B:#F28A9B>%player_name%</gradient>
+      - text: '%orbitbridge_rank_mini%<gradient:#B83B55:#DB536B:#F28A9B>%player_name%</gradient>'
       background:
         enabled: false
         color: '#DB536B'
@@ -189,7 +189,7 @@ nameTags:
     displayGroups:
     - lines:
       - text: '%orbit_voice_icon%'
-      - text: <color:#AAAAAA>%player_name%</color>
+      - text: '%orbitbridge_rank_mini%<color:#AAAAAA>%player_name%</color>'
       background:
         enabled: false
         color: '#AAAAAA'

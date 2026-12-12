@@ -1,0 +1,14 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "orbit:vip-blazar"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "orbit:vip-blazar"
+      }
+    ]
+  }
+}

@@ -67,11 +67,9 @@ auction:
   maximum-price: '1000000.00'
   sale-tax-basis-points: 500
 souls:
-  per-player-kill: 0
-  player-drop-values: [0, 5, 10]
-  mob-drop-values:
-    default: [0, 1, 2]
-    CREEPER: [0, 1, 2]
+  player-range: [10, 40]
+  hostile-range: [5, 10]
+  passive-range: [1, 5]
   same-pair-cooldown-minutes: 10
   assist-window-seconds: 90
 clans:
@@ -94,23 +92,23 @@ dragon-raids:
     lead-minutes: 5
   visuals:
     glacial-pack-enabled: true
-    glacial-pack-url: http://26.28.234.184:25566/Orbit-Dragon-Glacial.zip
+    glacial-pack-url: http://26.28.234.184:25667/Orbit-Dragon-Glacial.zip
     element-packs:
       igneo:
         enabled: true
-        url: http://26.28.234.184:25566/Orbit-Dragon-Igneo.zip
+        url: http://26.28.234.184:25667/Orbit-Dragon-Igneo.zip
       toxico:
         enabled: true
-        url: http://26.28.234.184:25566/Orbit-Dragon-Toxico.zip
+        url: http://26.28.234.184:25667/Orbit-Dragon-Toxico.zip
       glacial:
         enabled: true
-        url: http://26.28.234.184:25566/Orbit-Dragon-Glacial.zip
+        url: http://26.28.234.184:25667/Orbit-Dragon-Glacial.zip
       sombrio:
         enabled: true
-        url: http://26.28.234.184:25566/Orbit-Dragon-Sombrio.zip
+        url: http://26.28.234.184:25667/Orbit-Dragon-Sombrio.zip
       tempestuoso:
         enabled: true
-        url: http://26.28.234.184:25566/Orbit-Dragon-Tempestuoso.zip
+        url: http://26.28.234.184:25667/Orbit-Dragon-Tempestuoso.zip
   queue:
     duration-seconds: 60
     minimum-players: 1
@@ -211,4 +209,4 @@ dragon-raids:
     cooldown-seconds: 24
   next:
     difficulty: ''
-    element: FIRE
+    element: ICE

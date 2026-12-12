@@ -63,6 +63,8 @@ public final class OrbitTheBridge extends JavaPlugin implements Listener, Comman
     private final Map<UUID, PostMatch> postMatches = new ConcurrentHashMap<>();
     private final Map<UUID, String> returnServers = new ConcurrentHashMap<>();
     private Location waitingSpawn;
+    private BridgeStats stats;
+    private final Map<UUID, BridgeRanks.Rank> promotions = new ConcurrentHashMap<>();
     private int maxScore;
     private int waitingSpacing;
     private int nextWaitingSlot;
@@ -82,6 +84,7 @@ public final class OrbitTheBridge extends JavaPlugin implements Listener, Comman
         matchmaking = (OrbitMatchmaking) getServer().getPluginManager().getPlugin("OrbitMatchmaking");
         if (matchmaking != null) {
             matchmaking.setStateListener(this::sendBridgeState);
+            matchmaking.setLeaveHandler(this::leaveUniversal);
             matchmaking.registerQueue("bridge", "1v1", 2, "principal", "default",
                     "<light_purple>THE BRIDGE <gray>| Jogadores: <white>%players%<gray>/<white>%needed%",
                     this::startUniversalMatch);
@@ -89,9 +92,13 @@ public final class OrbitTheBridge extends JavaPlugin implements Listener, Comman
                     "<light_purple>THE BRIDGE <gray>| Jogadores: <white>%players%<gray>/<white>%needed%",
                     this::startUniversalMatch);
         }
+        getDataFolder().mkdirs();
+        stats = new BridgeStats(getDataFolder(), getLogger());
         if (Bukkit.getPluginManager().isPluginEnabled("PlaceholderAPI")) {
             new BridgeExpansion(this).register();
+            new BridgeRankExpansion(this).register();
         }
+
         getServer().getMessenger().registerIncomingPluginChannel(this, "orbit:bridge", this::receiveReturnServer);
         getServer().getMessenger().registerIncomingPluginChannel(this, "orbit:bridge-command", this::receiveBridgeCommand);
         getServer().getMessenger().registerOutgoingPluginChannel(this, "orbit:bridge-state");
@@ -211,6 +218,15 @@ public final class OrbitTheBridge extends JavaPlugin implements Listener, Comman
         Bukkit.getScheduler().runTask(this, () -> Bukkit.dispatchCommand(player, "bridge-drawn"));
     }
 
+    /** bridge_queue_<modo>_player_<n>: nome do n-ésimo jogador na fila (vazio se não houver). */
+    private String queuePlayer(String key) {
+        java.util.regex.Matcher m = java.util.regex.Pattern.compile("bridge_queue_(1v1|2v2)_player_([0-9]{1,2})").matcher(key);
+        if (!m.matches() || matchmaking == null) return null;
+        List<String> names = matchmaking.queuedNames("bridge", m.group(1));
+        int index = Integer.parseInt(m.group(2)) - 1;
+        return index >= 0 && index < names.size() ? names.get(index) : "";
+    }
+
     private int queueCount(String mode) {
         if (matchmaking == null) {
             return (int) queued.values().stream().filter(entry -> entry.mode.equals(mode)).count();
@@ -243,6 +259,13 @@ public final class OrbitTheBridge extends JavaPlugin implements Listener, Comman
         msg(player, "<yellow>Você entrou na fila do The Bridge " + mode + ". Aguarde jogadores.");
         updateQueueStatus(mode);
         tryStart(mode);
+    }
+
+    /** Entrada de grupo vinda do Orbit Party. Usa a mesma fila do matchmaking; sem fila paralela. */
+    public boolean joinGroupQueue(java.util.List<Player> group, String mode) {
+        if (matchmaking == null || group == null || group.isEmpty()) return false;
+        for (Player p : group) { if (matches.containsKey(p.getUniqueId())) { msg(p, "<yellow>Você já está em uma partida."); return false; } p.setInvulnerable(false); p.setNoDamageTicks(0); }
+        return matchmaking.joinGroup(group, "bridge", mode);
     }
 
     private void joinQueueInWaitingSession(Player player, String mode) {
@@ -320,6 +343,7 @@ public final class OrbitTheBridge extends JavaPlugin implements Listener, Comman
         }
         List<UUID> players = session.players();
         Match match = new Match(arena, session.queue(), players);
+        match.casual = session.casual();
         arena.busy = true;
         for (int i = 0; i < players.size(); i++) {
             UUID id = players.get(i);
@@ -481,6 +505,7 @@ public final class OrbitTheBridge extends JavaPlugin implements Listener, Comman
 
     private void finish(Match match, String message, boolean returnPlayers, Team winner) {
         if (match.finished) return; match.finished = true; msgAll(match, message);
+        if (match.board != null) { BridgeBoard.close(match.board); match.board = null; }
         if (match.bossBar != null) match.bossBar.removeAll();
         match.arena.busy = false; resetArena(match.arena);
         Map<UUID,String> origins = new HashMap<>();
@@ -492,10 +517,12 @@ public final class OrbitTheBridge extends JavaPlugin implements Listener, Comman
             if (returnPlayers) { sendBridgeState(p, "CLEAR"); }
         }
         if (!returnPlayers) { for (UUID id : match.players) { Player p=Bukkit.getPlayer(id); if (p!=null) connect(p, origins.get(id)); } return; }
+        Map<UUID,Long> earned = rewardWinner(match, winner);
+        recordStats(match, winner, earned);
         PostMatch post = new PostMatch(match.mode, origins, winner, match.teams);
+        post.ethers.putAll(earned); post.red = match.score.get(Team.RED); post.blue = match.score.get(Team.BLUE);
         for (UUID id : match.players) { Player p=Bukkit.getPlayer(id); if (p != null) { post.players.add(id); postMatches.put(id, post); showPostMatch(p, post); } }
         post.task = Bukkit.getScheduler().runTaskLater(this, () -> endPostMatch(post), 200L);
-        rewardWinner(match, winner);
     }
 
     private void showPostMatch(Player player, PostMatch post) {
@@ -503,7 +530,7 @@ public final class OrbitTheBridge extends JavaPlugin implements Listener, Comman
         // e mantém os dois botões visíveis.
         player.setGameMode(GameMode.ADVENTURE); player.setAllowFlight(true); player.setFlying(true); player.setInvulnerable(true);
         boolean won = post.winner != null && post.winner == postTeam(player, post);
-        player.sendTitle(won ? "§aVENCEU" : "§cPERDEU", won ? "§7Boa partida!" : "§7Tente novamente!", 5, 60, 10);
+        announceResult(player, post, won);
         player.getInventory().setItem(0, menuItem(Material.NETHER_STAR, "§aJogar novamente"));
         player.getInventory().setItem(8, menuItem(Material.BARRIER, "§cSair"));
     }
@@ -533,16 +560,96 @@ public final class OrbitTheBridge extends JavaPlugin implements Listener, Comman
         matchmaking.leave(player); connect(player, target); return true;
     }
 
-    private void rewardWinner(Match match, Team winner) {
-        if (winner == null || Math.random() > getConfig().getDouble("rewards.ether-chance", 0.01)) return;
+    /** Sorteia o prêmio de Éter dos vencedores e devolve quanto cada um recebeu (vazio se ninguém ganhou). */
+    private Map<UUID,Long> rewardWinner(Match match, Team winner) {
+        Map<UUID,Long> earned = new HashMap<>();
+        if (match.casual || winner == null || Math.random() > getConfig().getDouble("rewards.ether-chance", 0.01)) return earned;
         long amount=Math.max(1, getConfig().getLong("rewards.ether-amount", 1));
         try {
             Class<?> type=Class.forName("net.redeorbit.admin.EthersService");
             Object service=Bukkit.getServicesManager().load(type);
-            if (service == null) return;
+            if (service == null) return earned;
             java.lang.reflect.Method deposit=type.getMethod("deposit", UUID.class, long.class);
-            for (UUID id : match.players) if (match.teams.get(id)==winner && Boolean.TRUE.equals(deposit.invoke(service,id,amount))) { Player p=Bukkit.getPlayer(id); if(p!=null) msg(p,"<light_purple>Você recebeu "+amount+" Éter por vencer a partida!"); }
+            for (UUID id : match.players) if (match.teams.get(id)==winner && Boolean.TRUE.equals(deposit.invoke(service,id,amount))) earned.put(id, amount);
         } catch (ReflectiveOperationException ignored) { getLogger().warning("Não foi possível carregar o serviço de Éteres."); }
+        return earned;
+    }
+
+    /** Soma a partida nas estatísticas. Sem vencedor (partida encerrada) ninguém ganha vitória nem derrota. */
+    private void recordStats(Match match, Team winner, Map<UUID,Long> earned) {
+        long seconds = Math.max(0, (System.currentTimeMillis() - match.startedAt) / 1000);
+        for (UUID id : match.players) {
+            Player p = Bukkit.getPlayer(id);
+            String name = p != null ? p.getName() : Bukkit.getOfflinePlayer(id).getName();
+            if (name == null) name = id.toString().substring(0, 8);
+            boolean win = winner != null && match.teams.get(id) == winner;
+            BridgeRanks.Rank before = BridgeRanks.of(stats.of(id).wins());
+            BridgeStats.Totals now = stats.record(id, name, win, winner != null && !match.casual, earned.getOrDefault(id, 0L), seconds);
+            BridgeRanks.Rank after = BridgeRanks.of(now.wins());
+            if (after.wins() > before.wins()) promotions.put(id, after);
+            if (winner != null && !match.casual) recordGlobalResult(id, name, win);
+        }
+    }
+
+    /** Soma a vitória ou a derrota nas estatísticas globais da rede (OrbitStats, MariaDB). Sem o plugin, não faz nada. */
+    private void recordGlobalResult(UUID id, String name, boolean win) {
+        var plugin = Bukkit.getPluginManager().getPlugin("OrbitStats");
+        if (plugin == null || !plugin.isEnabled()) return;
+        String method = win ? "recordMinigameWin" : "recordMinigameLoss";
+        try { plugin.getClass().getMethod(method, UUID.class, String.class).invoke(plugin, id, name); }
+        catch (ReflectiveOperationException e) { getLogger().warning("Não consegui registrar o resultado no OrbitStats: " + e.getMessage()); }
+    }
+
+    /** Título, som e resumo no chat do fim da partida. Mostra os Éteres quando o jogador ganhou. */
+    private void announceResult(Player player, PostMatch post, boolean won) {
+        var mini = net.kyori.adventure.text.minimessage.MiniMessage.miniMessage();
+        long ether = post.ethers.getOrDefault(player.getUniqueId(), 0L);
+        Team mine = post.playerTeams.get(player.getUniqueId());
+        int mineScore = mine == Team.BLUE ? post.blue : post.red, theirs = mine == Team.BLUE ? post.red : post.blue;
+        String score = "<gray>Placar <white>" + mineScore + " <gray>x <white>" + theirs;
+        String sub = won && ether > 0 ? score + "  <light_purple>✦ +" + ether + (ether == 1 ? " Éter" : " Éteres") : score;
+        String title = won ? "<gradient:#FFD700:#FFA500><bold>✦ VITÓRIA ✦</bold></gradient>" : "<red><bold>DERROTA</bold>";
+        player.showTitle(net.kyori.adventure.title.Title.title(mini.deserialize(title), mini.deserialize(sub),
+                net.kyori.adventure.title.Title.Times.times(java.time.Duration.ofMillis(250), java.time.Duration.ofSeconds(4), java.time.Duration.ofMillis(750))));
+        if (won) {
+            player.playSound(player.getLocation(), org.bukkit.Sound.UI_TOAST_CHALLENGE_COMPLETE, 1f, 1f);
+            Bukkit.getScheduler().runTaskLater(this, () -> { if (player.isOnline()) player.playSound(player.getLocation(), org.bukkit.Sound.ENTITY_PLAYER_LEVELUP, 1f, 1.2f); }, 12L);
+        } else {
+            player.playSound(player.getLocation(), org.bukkit.Sound.ENTITY_WITHER_HURT, 0.6f, 0.7f);
+            Bukkit.getScheduler().runTaskLater(this, () -> { if (player.isOnline()) player.playSound(player.getLocation(), org.bukkit.Sound.BLOCK_ANVIL_LAND, 0.6f, 0.6f); }, 10L);
+        }
+        BridgeStats.Totals t = stats.of(player.getUniqueId());
+        BridgeRanks.Rank promoted = promotions.remove(player.getUniqueId());
+        msg(player, "<dark_gray>▪ " + (won ? "<gold><bold>VITÓRIA" : "<red><bold>DERROTA") + " <dark_gray>• <gray>Placar <white>" + mineScore + " x " + theirs);
+        if (won && ether > 0) msg(player, "<dark_gray>▪ <light_purple>Você recebeu <white>" + ether + (ether == 1 ? " Éter" : " Éteres") + " <light_purple>por vencer!");
+        if (promoted != null) {
+            msg(player, "<dark_gray>▪ <gold><bold>RANK NOVO! <gray>Você agora é " + promoted.mini() + "<gray>.");
+            player.playSound(player.getLocation(), org.bukkit.Sound.ENTITY_FIREWORK_ROCKET_TWINKLE, 1f, 1f);
+        }
+        msg(player, "<dark_gray>▪ <gray>Vitórias: <green>" + t.wins() + " <dark_gray>• <gray>Derrotas: <red>" + t.losses() + " <dark_gray>• <gray>Tempo: <white>" + BridgeStats.duration(t.playSeconds()));
+    }
+
+    /** %orbitbridge_rank% (prefixo colorido), _rank_name, _wins, _losses, _wins_to_next */
+    private static final class BridgeRankExpansion extends PlaceholderExpansion {
+        private final OrbitTheBridge plugin;
+        BridgeRankExpansion(OrbitTheBridge plugin) { this.plugin = plugin; }
+        @Override public String getIdentifier() { return "orbitbridge"; }
+        @Override public String getAuthor() { return "RedeOrbit"; }
+        @Override public String getVersion() { return plugin.getDescription().getVersion(); }
+        @Override public boolean persist() { return true; }
+        @Override public String onPlaceholderRequest(Player player, String params) {
+            if (player == null) return "";
+            BridgeStats.Totals t = plugin.stats.of(player.getUniqueId());
+            return switch (params.toLowerCase(Locale.ROOT)) {
+                case "rank" -> BridgeRanks.of(t.wins()).tag();
+                case "rank_name" -> BridgeRanks.of(t.wins()).name();
+                case "rank_mini" -> "<" + BridgeRanks.of(t.wins()).color() + ">[" + BridgeRanks.of(t.wins()).name() + "]</" + BridgeRanks.of(t.wins()).color() + "> ";
+                case "wins" -> String.valueOf(t.wins());
+                case "losses" -> String.valueOf(t.losses());
+                case "wins_to_next" -> { BridgeRanks.Rank n = BridgeRanks.next(t.wins()); yield n == null ? "0" : String.valueOf(n.wins() - t.wins()); }
+                default -> null;
+            };
+        }
     }
 
     private void connect(Player player, String server) {
@@ -556,6 +663,13 @@ public final class OrbitTheBridge extends JavaPlugin implements Listener, Comman
     private void updateScore(Match match) {
         if (match.bossBar == null) return;
         int red = match.score.get(Team.RED), blue = match.score.get(Team.BLUE);
+        if (BridgeBoard.available()) {
+            List<Player> viewers = new ArrayList<>(), reds = new ArrayList<>(), blues = new ArrayList<>();
+            for (UUID id : match.players) { Player p = Bukkit.getPlayer(id); if (p == null) continue; viewers.add(p); (match.teams.get(id) == Team.RED ? reds : blues).add(p); }
+            match.board = BridgeBoard.update(match.board, viewers, reds, blues, red, blue, Math.min(1.0, (red + blue) / (double) (maxScore * 2)));
+            match.bossBar.removeAll();
+            return;
+        }
         match.bossBar.setTitle(ChatColor.RED + "VERMELHO " + red + "     " + ChatColor.DARK_GRAY + "|     " + ChatColor.BLUE + "AZUL " + blue);
         match.bossBar.setProgress(Math.min(1.0, Math.max(0.05, (red + blue) / (double) (maxScore * 2))));
     }
@@ -723,16 +837,25 @@ public final class OrbitTheBridge extends JavaPlugin implements Listener, Comman
 
     private static final class BridgeExpansion extends PlaceholderExpansion {
         private final OrbitTheBridge plugin;
-        BridgeExpansion(OrbitTheBridge plugin) { this.plugin = plugin; }
+        /** A expansão "orbit" é do OrbitAdmin (ícone de voz, modo, kills...); registrar outra com o mesmo nome a substituía. As demais chaves vão para ela. */
+        private final PlaceholderExpansion delegate;
+        BridgeExpansion(OrbitTheBridge plugin) {
+            this.plugin = plugin;
+            PlaceholderExpansion existing = null;
+            try { existing = me.clip.placeholderapi.PlaceholderAPIPlugin.getInstance().getLocalExpansionManager().getExpansion("orbit"); } catch (Throwable ignored) { }
+            this.delegate = existing;
+        }
         @Override public String getIdentifier() { return "orbit"; }
+        @Override public boolean persist() { return true; }
         @Override public String getAuthor() { return "RedeOrbit"; }
         @Override public String getVersion() { return plugin.getDescription().getVersion(); }
         @Override public String onPlaceholderRequest(Player player, String params) {
-            return switch (params.toLowerCase(Locale.ROOT)) {
-                case "bridge_queue_1v1" -> String.valueOf(plugin.queueCount("1v1"));
-                case "bridge_queue_2v2" -> String.valueOf(plugin.queueCount("2v2"));
-                default -> null;
-            };
+            String key = params.toLowerCase(Locale.ROOT);
+            if (key.equals("bridge_queue_1v1")) return String.valueOf(plugin.queueCount("1v1"));
+            if (key.equals("bridge_queue_2v2")) return String.valueOf(plugin.queueCount("2v2"));
+            String queued = plugin.queuePlayer(key);
+            if (queued != null) return queued;
+            return delegate == null ? null : delegate.onRequest(player, params);
         }
     }
 
@@ -748,7 +871,7 @@ public final class OrbitTheBridge extends JavaPlugin implements Listener, Comman
     private static final class WaitingTemplate { final String id; final World world; final Location min,max,spawn; WaitingTemplate(String id,World world,Location min,Location max,Location spawn){this.id=id;this.world=world;this.min=min;this.max=max;this.spawn=spawn;} int width(){return Math.abs(max.getBlockX()-min.getBlockX())+1;} int height(){return Math.abs(max.getBlockY()-min.getBlockY())+1;} int depth(){return Math.abs(max.getBlockZ()-min.getBlockZ())+1;} }
     private static final class QueueSession { final String id,mode; final int needed,slot; final Location center; final WaitingTemplate template; final World instanceWorld; final String instanceWorldName; final List<UUID> players=new ArrayList<>(); final Map<String,String> snapshot=new HashMap<>(); BukkitTask task; int countdown; boolean countdownStarted; QueueSession(String id,String mode,int needed,Location center,int slot,WaitingTemplate template,String instanceWorldName){this.id=id;this.mode=mode;this.needed=needed;this.center=center;this.slot=slot;this.template=template;this.instanceWorld=center.getWorld();this.instanceWorldName=instanceWorldName;} }
     private enum Team { RED, BLUE }
-    private static final class Match { final Arena arena; final String mode; final List<UUID> players; final Map<UUID,Team> teams=new HashMap<>(); final Set<String> placedBlocks=new HashSet<>(); final EnumMap<Team,Integer> score=new EnumMap<>(Team.class); BossBar bossBar; boolean scoring,finished; Match(Arena arena,String mode,List<UUID> players){this.arena=arena;this.mode=mode;this.players=new ArrayList<>(players);score.put(Team.RED,0);score.put(Team.BLUE,0);} }
-    private static final class PostMatch { final String mode; final Map<UUID,String> origins; final Team winner; final Map<UUID,Team> playerTeams; final Set<UUID> players=new LinkedHashSet<>(); BukkitTask task; PostMatch(String mode,Map<UUID,String> origins,Team winner,Map<UUID,Team> playerTeams){this.mode=mode;this.origins=origins;this.winner=winner;this.playerTeams=new HashMap<>(playerTeams);} }
+    private static final class Match { final Arena arena; final String mode; final List<UUID> players; final Map<UUID,Team> teams=new HashMap<>(); final Set<String> placedBlocks=new HashSet<>(); final EnumMap<Team,Integer> score=new EnumMap<>(Team.class); BossBar bossBar; Object board; final long startedAt=System.currentTimeMillis(); boolean casual; boolean scoring,finished; Match(Arena arena,String mode,List<UUID> players){this.arena=arena;this.mode=mode;this.players=new ArrayList<>(players);score.put(Team.RED,0);score.put(Team.BLUE,0);} }
+    private static final class PostMatch { final String mode; final Map<UUID,String> origins; final Team winner; final Map<UUID,Team> playerTeams; final Set<UUID> players=new LinkedHashSet<>(); final Map<UUID,Long> ethers=new HashMap<>(); int red,blue; BukkitTask task; PostMatch(String mode,Map<UUID,String> origins,Team winner,Map<UUID,Team> playerTeams){this.mode=mode;this.origins=origins;this.winner=winner;this.playerTeams=new HashMap<>(playerTeams);} }
     private static final class VoidGenerator extends org.bukkit.generator.ChunkGenerator { @Override public void generateNoise(org.bukkit.generator.WorldInfo worldInfo, Random random, int chunkX, int chunkZ, org.bukkit.generator.ChunkGenerator.ChunkData data) { } }
 }

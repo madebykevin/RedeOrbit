@@ -93,7 +93,7 @@ scoreboard:
         - "&#ffbc39⚡ ѕᴛʀᴇᴀᴋ: &r&f%orbit_killstreak%"
         - "&#3994ff🔥 ᴋᴅ: &r&f%orbit_kd%"
         - ""
-        - "      &#d580ea%orbit_ethers% Éᴛᴇʀᴇѕ: &r"
+        - "<gradient:#B273FF:#F0ABFC>éᴛᴇʀѕ: </gradient><gradient:#B273FF:#F0ABFC>%orbit_ethers%</gradient>"
         - ""
     creative:
       title: "\uE00E"

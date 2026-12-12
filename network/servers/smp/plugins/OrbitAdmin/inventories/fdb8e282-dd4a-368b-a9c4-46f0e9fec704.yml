@@ -343,8 +343,8 @@ worlds:
     offhand:
       ==: org.bukkit.inventory.ItemStack
       id: minecraft:air
-      schema_version: 1
       DataVersion: 5023
+      schema_version: 1
     ender-chest:
     - null
     - null
@@ -419,8 +419,8 @@ worlds:
     offhand:
       ==: org.bukkit.inventory.ItemStack
       id: minecraft:air
-      schema_version: 1
       DataVersion: 5023
+      schema_version: 1
     ender-chest:
     - null
     - null
@@ -453,53 +453,116 @@ worlds:
     storage:
     - ==: org.bukkit.inventory.ItemStack
       DataVersion: 5023
-      id: minecraft:stone_sword
+      id: minecraft:netherite_sword
       count: 1
       components:
-        minecraft:damage: '4'
+        minecraft:repair_cost: '7'
+        minecraft:enchantments: '{"minecraft:bane_of_arthropods":4,"minecraft:fire_aspect":2,"minecraft:mending":1,"minecraft:unbreaking":3}'
       schema_version: 1
     - ==: org.bukkit.inventory.ItemStack
       DataVersion: 5023
-      id: minecraft:stone_pickaxe
+      id: minecraft:netherite_spear
       count: 1
       components:
-        minecraft:enchantments: '{"minecraft:unbreaking":1}'
+        minecraft:repair_cost: '1'
+        minecraft:enchantments: '{"minecraft:fire_aspect":2,"minecraft:smite":4,"minecraft:unbreaking":3}'
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:wind_charge
+      count: 22
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:enchanted_golden_apple
+      count: 32
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:mace
+      count: 1
+      components:
+        minecraft:repair_cost: '1'
+        minecraft:enchantments: '{"minecraft:mending":1}'
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:firework_rocket
+      count: 16
+      components:
+        minecraft:fireworks: '{flight_duration:2b}'
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:ender_pearl
+      count: 10
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:glowstone
+      count: 31
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:respawn_anchor
+      count: 32
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:enchanted_book
+      count: 1
+      components:
+        minecraft:stored_enchantments: '{"minecraft:mending":1}'
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:glowstone_dust
+      count: 2
       schema_version: 1
     - null
-    - null
-    - null
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:end_crystal
+      count: 32
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:enchanted_book
+      count: 1
+      components:
+        minecraft:stored_enchantments: '{"minecraft:mending":1}'
+      schema_version: 1
     - null
     - null
     - ==: org.bukkit.inventory.ItemStack
       DataVersion: 5023
-      id: minecraft:barrier
+      id: minecraft:obsidian
+      count: 32
+      schema_version: 1
+    - null
+    - null
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:golden_apple
+      count: 32
+      schema_version: 1
+    - null
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:netherite_pickaxe
       count: 1
+      components:
+        minecraft:repair_cost: '3'
+        minecraft:enchantments: '{"minecraft:efficiency":4,"minecraft:mending":1,"minecraft:unbreaking":3}'
       schema_version: 1
     - ==: org.bukkit.inventory.ItemStack
       DataVersion: 5023
-      id: minecraft:nether_star
+      id: minecraft:netherite_axe
       count: 1
       components:
-        minecraft:lore: '[{color:"white",italic:0b,text:"Clique direito para abrir"},{color:"white",italic:0b,text:"/admin
-          guardar — tirar para o x1"},{color:"white",italic:0b,text:"/admin item —
-          recuperar"}]'
-        minecraft:custom_name: '{color:"light_purple",italic:0b,text:"Painel administrativo"}'
-        minecraft:custom_data: '{PublicBukkitValues:{"orbitadmin:admin_star":1b}}'
+        minecraft:repair_cost: '3'
+        minecraft:enchantments: '{"minecraft:efficiency":5,"minecraft:mending":1,"minecraft:unbreaking":3}'
       schema_version: 1
-    - null
-    - null
-    - null
-    - null
-    - null
-    - null
-    - null
-    - null
-    - null
-    - null
-    - null
-    - null
-    - null
-    - null
     - null
     - null
     - null
@@ -516,39 +579,36 @@ worlds:
     armor:
     - ==: org.bukkit.inventory.ItemStack
       DataVersion: 5023
-      id: minecraft:diamond_boots
+      id: minecraft:netherite_boots
       count: 1
       components:
-        minecraft:enchantments: '{"minecraft:mending":1,"minecraft:protection":1}'
-        minecraft:damage: '7'
+        minecraft:trim: '{material:"minecraft:quartz",pattern:"minecraft:silence"}'
       schema_version: 1
     - ==: org.bukkit.inventory.ItemStack
       DataVersion: 5023
-      id: minecraft:leather_leggings
+      id: minecraft:netherite_leggings
       count: 1
       components:
-        minecraft:enchantments: '{"minecraft:binding_curse":1,"minecraft:protection":1}'
-        minecraft:damage: '7'
+        minecraft:trim: '{material:"minecraft:quartz",pattern:"minecraft:silence"}'
       schema_version: 1
     - ==: org.bukkit.inventory.ItemStack
       DataVersion: 5023
-      id: minecraft:golden_chestplate
+      id: minecraft:netherite_chestplate
       count: 1
       components:
-        minecraft:damage: '7'
+        minecraft:trim: '{material:"minecraft:quartz",pattern:"minecraft:silence"}'
       schema_version: 1
     - ==: org.bukkit.inventory.ItemStack
       DataVersion: 5023
-      id: minecraft:iron_helmet
+      id: minecraft:netherite_helmet
       count: 1
       components:
-        minecraft:damage: '7'
+        minecraft:trim: '{material:"minecraft:quartz",pattern:"minecraft:silence"}'
       schema_version: 1
     offhand:
       ==: org.bukkit.inventory.ItemStack
+      id: minecraft:air
       DataVersion: 5023
-      id: minecraft:shield
-      count: 1
       schema_version: 1
     ender-chest:
     - ==: org.bukkit.inventory.ItemStack
@@ -740,52 +800,215 @@ worlds:
       schema_version: 1
   minecraft_smp:
     storage:
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:bow
+      count: 1
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:netherite_sword
+      count: 1
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:netherite_axe
+      count: 1
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:enchanted_golden_apple
+      count: 31
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:totem_of_undying
+      count: 1
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:totem_of_undying
+      count: 1
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:nether_star
+      count: 1
+      components:
+        minecraft:lore: '[{color:"white",italic:0b,text:"Clique direito para abrir"},{color:"white",italic:0b,text:"/admin
+          guardar — tirar para o x1"},{color:"white",italic:0b,text:"/admin item —
+          recuperar"}]'
+        minecraft:custom_name: '{color:"light_purple",italic:0b,text:"Painel administrativo"}'
+        minecraft:custom_data: '{PublicBukkitValues:{"orbitadmin:admin_star":1b}}'
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:white_bed
+      count: 1
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:white_bed
+      count: 1
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:white_bed
+      count: 1
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:white_bed
+      count: 1
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:white_bed
+      count: 1
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:white_bed
+      count: 1
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:white_bed
+      count: 1
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:white_bed
+      count: 1
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:white_bed
+      count: 1
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:spectral_arrow
+      count: 64
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:white_bed
+      count: 1
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:white_bed
+      count: 1
+      schema_version: 1
     - null
-    - null
-    - null
-    - null
-    - null
-    - null
-    - null
-    - null
-    - null
-    - null
-    - null
-    - null
-    - null
-    - null
-    - null
-    - null
-    - null
-    - null
-    - null
-    - null
-    - null
-    - null
-    - null
-    - null
-    - null
-    - null
-    - null
-    - null
-    - null
-    - null
-    - null
-    - null
-    - null
-    - null
-    - null
-    - null
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:white_bed
+      count: 1
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:white_bed
+      count: 1
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:white_bed
+      count: 1
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:white_bed
+      count: 1
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:white_bed
+      count: 1
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:white_bed
+      count: 1
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:white_bed
+      count: 1
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:white_bed
+      count: 1
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:white_bed
+      count: 1
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:white_bed
+      count: 1
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:white_bed
+      count: 1
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:white_bed
+      count: 1
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:spectral_arrow
+      count: 64
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:white_bed
+      count: 1
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:white_bed
+      count: 1
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:white_bed
+      count: 1
+      schema_version: 1
     armor:
-    - null
-    - null
-    - null
-    - null
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:netherite_boots
+      count: 1
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:netherite_leggings
+      count: 1
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:netherite_chestplate
+      count: 1
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:netherite_helmet
+      count: 1
+      schema_version: 1
     offhand:
       ==: org.bukkit.inventory.ItemStack
-      id: minecraft:air
-      schema_version: 1
       DataVersion: 5023
+      id: minecraft:shield
+      count: 1
+      schema_version: 1
     ender-chest:
     - null
     - null
@@ -860,8 +1083,8 @@ worlds:
     offhand:
       ==: org.bukkit.inventory.ItemStack
       id: minecraft:air
-      schema_version: 1
       DataVersion: 5023
+      schema_version: 1
     ender-chest:
     - null
     - null

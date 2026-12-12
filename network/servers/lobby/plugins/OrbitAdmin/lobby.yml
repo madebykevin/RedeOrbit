@@ -7,6 +7,7 @@ proxy-routing:
     smp: smp
     creative: creative
     randomkits: randomkits
+    bridge: bridge
     skywars: skywars-01
     bedwars: bedwars-01
     arenapvp: arenapvp-01
@@ -36,6 +37,10 @@ modes:
   creative:
     name: Orbit Creative
     icon: GRASS_BLOCK
+    enabled: true
+  bridge:
+    name: The Bridge
+    icon: END_PORTAL_FRAME
     enabled: true
   skywars:
     name: SkyWars
@@ -67,3 +72,5 @@ world-hierarchy:
     environment: NORMAL
 player-visibility:
   b8e2aac4-fe6a-41a1-9a0c-028c3b374e3b: false
+  19bcb424-3df2-3fe3-a870-03cd251e3391: false
+  1ec2e18d-d356-3802-9448-dfa8662fe8aa: false

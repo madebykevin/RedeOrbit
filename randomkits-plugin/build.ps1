@@ -14,7 +14,7 @@ New-Item -ItemType Directory -Path $classes -Force | Out-Null
 $classpath = (Get-ChildItem -LiteralPath (Join-Path $root 'libraries') -Recurse -Filter '*.jar').FullName -join ';'
 $menuApi = Join-Path $root 'custom-menus/build/CustomMenus-0.1.0.jar'
 if (Test-Path -LiteralPath $menuApi) { $classpath += ';' + $menuApi }
-$luckPermsApi = Get-ChildItem -LiteralPath (Join-Path $root 'plugins') -Filter 'LuckPerms-Bukkit-*.jar' | Select-Object -First 1 -ExpandProperty FullName
+$luckPermsApi = Get-ChildItem -LiteralPath (Join-Path $root 'plugins'), (Join-Path $root 'network/dist') -Filter 'LuckPerms-Bukkit-*.jar' -ErrorAction SilentlyContinue | Select-Object -First 1 -ExpandProperty FullName
 if ($luckPermsApi) { $classpath += ';' + $luckPermsApi }
 $orbitAdminApi = Join-Path $root 'orbit-admin/build/OrbitAdmin-1.0.0.jar'
 if (Test-Path -LiteralPath $orbitAdminApi) { $classpath += ';' + $orbitAdminApi }

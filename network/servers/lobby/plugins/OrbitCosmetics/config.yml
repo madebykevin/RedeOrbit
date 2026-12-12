@@ -1,0 +1,91 @@
+# OrbitCosmetics - loja de Éteres. Preços, combo e ofertas do dia podem ser ajustados aqui.
+# servidor: lobby   # por padrão, o nome da pasta do servidor
+
+emotes:
+  # false: emotes fora da loja (somem do menu, das ofertas e do combo; /emote avisa que não está disponível).
+  ativo: false
+  # Modos de PvP: emote pode esconder a hitbox ou confundir o adversário.
+  servidores-bloqueados: [randomkits, bridge]
+  combate-segundos: 15
+  recarga-segundos: 3
+
+auras:
+  servidores-bloqueados: []
+  # Sprites próprios (item_display com os modelos orbit:aura/<id> do resource pack) além das partículas.
+  sprites: true
+  # false: o dono não vê os sprites da própria aura (só os outros jogadores).
+  sprites-visiveis-para-dono: true
+  # Em primeira pessoa o dono só vê a aura atrás da linha do olhar e a mais de tantos blocos dos olhos (0 desliga a regra). Os outros veem tudo.
+  raio-olhos: 0.8
+  # Quantos ticks à frente os sprites são postos, na direção em que o jogador anda (compensa o atraso). 0 desliga.
+  antecipacao-ticks: 2.0
+
+skins:
+  # true: a skin troca o visual do item (modelos orbit:skin/<id> do resource pack, gerados por resource-pack/gerar-skins.mjs).
+  aplicar-modelo: true
+
+# Banner com 4 itens por menos do que a soma. Itens que o jogador já tem saem da conta.
+# Cada banner fica no ar por "dias" (padrão 14 = 2 semanas), contados a partir de "inicio"; depois vem o próximo
+# da "rotacao" (volta ao primeiro no fim). Mudou a rotação? Rode node orbit-cosmetics/tools/gerar-loja.mjs.
+combo:
+  inicio: '2026-12-08'
+  dias: 14
+  rotacao:
+    - [aurora, anel-orbital, espada-cosmica, picareta-estelar]
+    - [eclipse, runas-arcanas, cometas, machado-nebuloso]
+  # Usado só se a rotação estiver vazia.
+  itens: [aurora, anel-orbital, espada-cosmica, picareta-estelar]
+  desconto-percentual: 25
+
+# Desconto de coleção: cada aura que o jogador já tem tira X% das próximas auras (até o máximo).
+colecao:
+  percentual-por-aura: 3
+  maximo: 30
+
+# Loja rotativa: 6 ofertas que trocam à meia-noite (horário de Brasília), seguindo a lista "rotacao" em ciclo,
+# a partir de combo.inicio. Cada dia tem sua tela desenhada com as imagens dos itens: mudou a rotação, rode
+# node orbit-cosmetics/tools/gerar-loja.mjs e copie os draws para os servidores.
+diario:
+  itens: 6
+  desconto-percentual: 20
+  rotacao:
+    - [vaga-lumes, cristais-de-gelo, nebulosa, halo-celestial, pulso-solar, espada-cosmica]
+    - [brasas-vivas, chuva-de-estrelas, aurora, constelacao, lotus-lunar, machado-nebuloso]
+    - [mare-cristalina, vaga-lumes, cometas, nebulosa, eclipse, picareta-estelar]
+    - [cristais-de-gelo, brasas-vivas, halo-celestial, aurora, runas-arcanas, espada-cosmica]
+    - [chuva-de-estrelas, mare-cristalina, constelacao, cometas, anel-orbital, machado-nebuloso]
+    - [vaga-lumes, brasas-vivas, nebulosa, aurora, asas-celestiais, picareta-estelar]
+    - [mare-cristalina, cristais-de-gelo, constelacao, halo-celestial, lotus-lunar, anel-orbital]
+
+# Preço de cada item em Éteres (padrão do catálogo; apague a linha para voltar ao padrão).
+# Auras por faixa: básicas 350-500, intermediárias 700-900, elaboradas 1400-1800, prestígio 2800-4000.
+precos:
+  acenar: 250
+  reverencia: 300
+  aplauso: 500
+  girar: 600
+  meditar: 900
+  coracao-orbital: 1200
+  danca-estelar: 2000
+  nebulosa-viva: 3500
+  aperto-de-maos: 800
+  danca-sincronizada: 2500
+  aurora: 900
+  nebulosa: 800
+  chuva-de-estrelas: 450
+  anel-orbital: 1600
+  pulso-solar: 1400
+  halo-celestial: 900
+  vaga-lumes: 350
+  lotus-lunar: 1500
+  cometas: 750
+  runas-arcanas: 1800
+  cristais-de-gelo: 500
+  brasas-vivas: 400
+  eclipse: 2800
+  mare-cristalina: 400
+  constelacao: 700
+  asas-celestiais: 4000
+  espada-cosmica: 1500
+  machado-nebuloso: 1800
+  picareta-estelar: 1200

@@ -1,0 +1,49 @@
+{
+  "providers": [
+    {
+      "type": "space",
+      "advances": {
+        "": 0,
+        "": 0,
+        "": 0,
+        "": 0
+      }
+    },
+    {
+      "type": "bitmap",
+      "file": "rpai:font/dialog_09c9fb1f/dialog_orbit_eterloja_auras_background.png",
+      "ascent": 7,
+      "height": 252,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rpai:font/dialog_09c9fb1f/dialog_orbit_eterloja_auras_tile_r0c1.png",
+      "ascent": 7,
+      "height": 252,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rpai:font/dialog_09c9fb1f/dialog_orbit_eterloja_auras_tile_r1c0.png",
+      "ascent": 7,
+      "height": 164,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rpai:font/dialog_09c9fb1f/dialog_orbit_eterloja_auras_tile_r1c1.png",
+      "ascent": 7,
+      "height": 164,
+      "chars": [
+        ""
+      ]
+    }
+  ]
+}

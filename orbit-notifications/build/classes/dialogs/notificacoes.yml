@@ -1,0 +1,69 @@
+# Orbit Notificações - arquivo gerado pelo plugin OrbitNotificacoes: alterações manuais são sobrescritas ao iniciar.
+# O conteúdo vem do banco; aqui só existe o layout simples de diálogo nativo.
+menu:
+  title: "<gradient:#c084fc:#7c3aed><bold>✦ NOTIFICAÇÕES ✦</bold></gradient>"
+  columns: 1
+  after: wait
+  body:
+    - for-each: notif_resumo
+      text: "{row.text}"
+      width: 320
+  buttons:
+    - for-each: notif_lista
+      per-page: 6
+      label: "{row.label}"
+      tooltip: "{row.tip}"
+      width: 320
+      actions:
+        - "[player] notificacoes ver {row.id}"
+    - label: "<gray>← Anterior"
+      if: "{has_prev}"
+      actions: ["[page] prev"]
+    - label: "<gray>Próxima →"
+      if: "{has_next}"
+      actions: ["[page] next"]
+    - label: "<green>Marcar todas como lidas"
+      width: 320
+      actions:
+        - "[player] notificacoes lidas"
+    - label: "<red>Apagar todas"
+      width: 320
+      actions:
+        - "[player] notificacoes limpar"
+  exit:
+    label: "Fechar"
+
+ver:
+  title: "<gradient:#c084fc:#7c3aed><bold>✦ NOTIFICAÇÃO ✦</bold></gradient>"
+  columns: 2
+  after: wait
+  body:
+    - for-each: notif_detalhe
+      text: "{row.titulo}"
+      width: 320
+    - for-each: notif_detalhe
+      text: "{row.texto}"
+      width: 320
+    - for-each: notif_detalhe
+      text: "{row.quando}"
+      width: 320
+  buttons:
+    - for-each: notif_detalhe
+      if: "{row.tem1}"
+      label: "{row.rot1}"
+      actions:
+        - "[player] notificacoes agir {row.id} 1"
+        - "[close]"
+    - for-each: notif_detalhe
+      if: "{row.tem2}"
+      label: "{row.rot2}"
+      actions:
+        - "[player] notificacoes agir {row.id} 2"
+        - "[close]"
+    - label: "<gray>Apagar"
+      actions:
+        - "[player] notificacoes apagar {id}"
+    - label: "<light_purple>← Voltar"
+      actions: ["[open] notificacoes:menu"]
+  exit:
+    label: "Fechar"

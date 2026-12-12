@@ -1,0 +1,257 @@
+# A drawn dialog: Studio's dialog editor document, as YAML.
+# Edit it with /de edit, or by hand here and run /de reload: a changed
+# file is redrawn by Studio (resourcepack.ai), which needs the internet.
+# A clickable piece's command can be Dialog Engine actions, e.g.
+#   value: "[console] give {player} diamond; [message] <green>Here you go"
+title: ' '
+hideTitle: true
+tooltipStyle:
+  background: '#292828f2'
+  border: '#101010'
+  borderBottom: '#101010'
+  title: '#b273ff'
+  text: '#aeadad'
+style: dialog
+document:
+  column:
+  - text: AMIGOS
+    style: heading
+    align: center
+    scale: 1
+    w: grow
+  - text: '%orbitprofile_friend_count% amigos'
+    style: muted
+    align: center
+    scale: 1
+    w: grow
+  - space: 6
+  - row:
+    - button: Amigos
+      look: light
+      w: grow
+      onClick:
+        action: run_command
+        value: '[player] amigo aba amigos'
+    - button: Pedidos
+      selected: true
+      look: light
+      w: grow
+      onClick:
+        action: run_command
+        value: '[player] amigo aba pedidos'
+    - button: Adicionar
+      look: light
+      w: grow
+      onClick:
+        action: run_command
+        value: '[player] amigo aba adicionar'
+    w: grow
+    h: fit
+    gap: 2
+    pad: 0
+    align: start
+    cross: center
+  - text: Nenhum pedido de amizade por enquanto.
+    style: muted
+    align: center
+    scale: 1
+    w: grow
+    when:
+    - value: '{%orbitprofile_req_empty%}'
+      is: '!='
+      to: ''
+  - row:
+    - text: '%orbitprofile_req_1%'
+      style: body
+      align: left
+      scale: 1
+      w: grow
+    - button: Aceitar
+      color: '#2dbe5b'
+      look: light
+      skin: pill
+      w: fit
+      onClick:
+        action: run_command
+        value: '[player] amigo slot aceitar 1'
+    - button: Recusar
+      color: '#ff5361'
+      look: light
+      skin: pill
+      w: fit
+      onClick:
+        action: run_command
+        value: '[player] amigo slot negar 1'
+    w: grow
+    h: fit
+    gap: 3
+    pad: 3
+    align: start
+    cross: center
+    surface: dark
+    name: Pedido 1
+    onClick:
+      action: run_command
+      value: '[player] amigo slot verpedido 1'
+    when:
+    - value: '{%orbitprofile_req_1%}'
+      is: '!='
+      to: ''
+  - row:
+    - text: '%orbitprofile_req_2%'
+      style: body
+      align: left
+      scale: 1
+      w: grow
+    - button: Aceitar
+      color: '#2dbe5b'
+      look: light
+      skin: pill
+      w: fit
+      onClick:
+        action: run_command
+        value: '[player] amigo slot aceitar 2'
+    - button: Recusar
+      color: '#ff5361'
+      look: light
+      skin: pill
+      w: fit
+      onClick:
+        action: run_command
+        value: '[player] amigo slot negar 2'
+    w: grow
+    h: fit
+    gap: 3
+    pad: 3
+    align: start
+    cross: center
+    surface: dark
+    name: Pedido 2
+    onClick:
+      action: run_command
+      value: '[player] amigo slot verpedido 2'
+    when:
+    - value: '{%orbitprofile_req_2%}'
+      is: '!='
+      to: ''
+  - row:
+    - text: '%orbitprofile_req_3%'
+      style: body
+      align: left
+      scale: 1
+      w: grow
+    - button: Aceitar
+      color: '#2dbe5b'
+      look: light
+      skin: pill
+      w: fit
+      onClick:
+        action: run_command
+        value: '[player] amigo slot aceitar 3'
+    - button: Recusar
+      color: '#ff5361'
+      look: light
+      skin: pill
+      w: fit
+      onClick:
+        action: run_command
+        value: '[player] amigo slot negar 3'
+    w: grow
+    h: fit
+    gap: 3
+    pad: 3
+    align: start
+    cross: center
+    surface: dark
+    name: Pedido 3
+    onClick:
+      action: run_command
+      value: '[player] amigo slot verpedido 3'
+    when:
+    - value: '{%orbitprofile_req_3%}'
+      is: '!='
+      to: ''
+  - row:
+    - button: ''
+      icon: ui:caret-left
+      color: '#b273ff'
+      look: light
+      skin: pill
+      w: fit
+      onClick:
+        action: run_command
+        value: '[player] amigo slot pagina pedidos ant'
+    - text: '%orbitprofile_req_page%/%orbitprofile_req_pages%'
+      style: muted
+      align: center
+      scale: 1
+      w: 61
+    - button: ''
+      icon: ui:caret-right
+      color: '#b273ff'
+      look: light
+      skin: pill
+      w: fit
+      onClick:
+        action: run_command
+        value: '[player] amigo slot pagina pedidos prox'
+    w: grow
+    h: fit
+    gap: 3
+    pad: 0
+    align: center
+    cross: center
+  - row:
+    - button: Meu perfil
+      icon: ui:back
+      color: '#b273ff'
+      look: light
+      skin: pill
+      w: grow
+      onClick:
+        action: run_command
+        value: '[player] perfil'
+    - button: Fechar
+      icon: ui:cross
+      color: '#ff5361'
+      look: light
+      skin: pill
+      w: grow
+      onClick:
+        action: close
+        value: ''
+    w: grow
+    h: fit
+    gap: 3
+    pad: 0
+    align: start
+    cross: center
+  w: grow
+  h: fit
+  gap: 3
+  pad: 4
+  align: start
+  cross: center
+  surface: dark
+  theme:
+    face: '#16152e'
+    accent: '#b98bff'
+contentWidth: 320
+columns: 1
+hideFooter: true
+canCloseWithEscape: true
+pause: false
+showWarning: false
+afterAction: seamless
+drawButtons: false
+buttonPlacement: footer
+nudge:
+  x: 0
+  y: 0
+buttons:
+- id: close
+  label: Fechar
+  width: 200
+  action: none
+  value: ''
+inputs: []

@@ -1,0 +1,298 @@
+id: eterloja_skins
+title: '<shadow:#000000:0.8><bold><gradient:#6B00B5:#D580EA>SKINS DE ARMAS E ARMADURAS</gradient></bold></shadow>'
+rows: 6
+columns: 9
+scope: global
+appearance:
+  style: CLEAN
+items:
+  '11':
+    material: DIAMOND_SWORD
+    item-model: orbit:skin/espada-cosmica
+    amount: 1
+    name: '<white>%orbitloja_skin_1_label%'
+    lore:
+    - '<gray>%orbitloja_skin_1_desclines%'
+    - ''
+    - '<yellow>Clique esquerdo: comprar ou usar'
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: PLAYER_COMMAND
+        value: eterloja item skin 1
+  '19':
+    material: DIAMOND_AXE
+    item-model: orbit:skin/machado-nebuloso
+    amount: 1
+    name: '<white>%orbitloja_skin_2_label%'
+    lore:
+    - '<gray>%orbitloja_skin_2_desclines%'
+    - ''
+    - '<yellow>Clique esquerdo: comprar ou usar'
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: PLAYER_COMMAND
+        value: eterloja item skin 2
+  '23':
+    material: DIAMOND_PICKAXE
+    item-model: orbit:skin/picareta-estelar
+    amount: 1
+    name: '<white>%orbitloja_skin_3_label%'
+    lore:
+    - '<gray>%orbitloja_skin_3_desclines%'
+    - ''
+    - '<yellow>Clique esquerdo: comprar ou usar'
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: PLAYER_COMMAND
+        value: eterloja item skin 3
+  '12':
+    material: GOLDEN_SWORD
+    item-model: orbit:skin/lamina-supernova
+    amount: 1
+    name: '<white>%orbitloja_skin_4_label%'
+    lore:
+    - '<gray>%orbitloja_skin_4_desclines%'
+    - ''
+    - '<yellow>Clique esquerdo: comprar ou usar'
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: PLAYER_COMMAND
+        value: eterloja item skin 4
+  '13':
+    material: NETHERITE_SWORD
+    item-model: orbit:skin/gume-buraco-negro
+    amount: 1
+    name: '<white>%orbitloja_skin_5_label%'
+    lore:
+    - '<gray>%orbitloja_skin_5_desclines%'
+    - ''
+    - '<yellow>Clique esquerdo: comprar ou usar'
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: PLAYER_COMMAND
+        value: eterloja item skin 5
+  '14':
+    material: IRON_SWORD
+    item-model: orbit:skin/sabre-aurora
+    amount: 1
+    name: '<white>%orbitloja_skin_6_label%'
+    lore:
+    - '<gray>%orbitloja_skin_6_desclines%'
+    - ''
+    - '<yellow>Clique esquerdo: comprar ou usar'
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: PLAYER_COMMAND
+        value: eterloja item skin 6
+  '15':
+    material: NETHERITE_SWORD
+    item-model: orbit:skin/espada-eclipse
+    amount: 1
+    name: '<white>%orbitloja_skin_7_label%'
+    lore:
+    - '<gray>%orbitloja_skin_7_desclines%'
+    - ''
+    - '<yellow>Clique esquerdo: comprar ou usar'
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: PLAYER_COMMAND
+        value: eterloja item skin 7
+  '20':
+    material: NETHERITE_AXE
+    item-model: orbit:skin/machado-meteoro
+    amount: 1
+    name: '<white>%orbitloja_skin_8_label%'
+    lore:
+    - '<gray>%orbitloja_skin_8_desclines%'
+    - ''
+    - '<yellow>Clique esquerdo: comprar ou usar'
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: PLAYER_COMMAND
+        value: eterloja item skin 8
+  '21':
+    material: IRON_AXE
+    item-model: orbit:skin/machado-europa
+    amount: 1
+    name: '<white>%orbitloja_skin_9_label%'
+    lore:
+    - '<gray>%orbitloja_skin_9_desclines%'
+    - ''
+    - '<yellow>Clique esquerdo: comprar ou usar'
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: PLAYER_COMMAND
+        value: eterloja item skin 9
+  '24':
+    material: STONE_PICKAXE
+    item-model: orbit:skin/picareta-asteroide
+    amount: 1
+    name: '<white>%orbitloja_skin_10_label%'
+    lore:
+    - '<gray>%orbitloja_skin_10_desclines%'
+    - ''
+    - '<yellow>Clique esquerdo: comprar ou usar'
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: PLAYER_COMMAND
+        value: eterloja item skin 10
+  '25':
+    material: NETHERITE_PICKAXE
+    item-model: orbit:skin/picareta-quasar
+    amount: 1
+    name: '<white>%orbitloja_skin_11_label%'
+    lore:
+    - '<gray>%orbitloja_skin_11_desclines%'
+    - ''
+    - '<yellow>Clique esquerdo: comprar ou usar'
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: PLAYER_COMMAND
+        value: eterloja item skin 11
+  '30':
+    material: BOW
+    item-model: orbit:skin/arco-constelacao
+    amount: 1
+    name: '<white>%orbitloja_skin_12_label%'
+    lore:
+    - '<gray>%orbitloja_skin_12_desclines%'
+    - ''
+    - '<yellow>Clique esquerdo: comprar ou usar'
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: PLAYER_COMMAND
+        value: eterloja item skin 12
+  '32':
+    material: MACE
+    item-model: orbit:skin/maca-pulsar
+    amount: 1
+    name: '<white>%orbitloja_skin_13_label%'
+    lore:
+    - '<gray>%orbitloja_skin_13_desclines%'
+    - ''
+    - '<yellow>Clique esquerdo: comprar ou usar'
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: PLAYER_COMMAND
+        value: eterloja item skin 13
+  '38':
+    material: DIAMOND_CHESTPLATE
+    item-model: orbit:skin/armadura-nebulosa
+    amount: 1
+    name: '<white>%orbitloja_skin_14_label%'
+    lore:
+    - '<gray>%orbitloja_skin_14_desclines%'
+    - ''
+    - '<yellow>Clique esquerdo: comprar ou usar'
+    - '<gray>(vai para as peças vestidas)'
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: PLAYER_COMMAND
+        value: eterloja item skin 14
+  '40':
+    material: IRON_CHESTPLATE
+    item-model: orbit:skin/armadura-astronauta
+    amount: 1
+    name: '<white>%orbitloja_skin_15_label%'
+    lore:
+    - '<gray>%orbitloja_skin_15_desclines%'
+    - ''
+    - '<yellow>Clique esquerdo: comprar ou usar'
+    - '<gray>(vai para as peças vestidas)'
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: PLAYER_COMMAND
+        value: eterloja item skin 15
+  '42':
+    material: NETHERITE_CHESTPLATE
+    item-model: orbit:skin/armadura-supernova
+    amount: 1
+    name: '<white>%orbitloja_skin_16_label%'
+    lore:
+    - '<gray>%orbitloja_skin_16_desclines%'
+    - ''
+    - '<yellow>Clique esquerdo: comprar ou usar'
+    - '<gray>(vai para as peças vestidas)'
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: PLAYER_COMMAND
+        value: eterloja item skin 16
+  '4':
+    material: NETHER_STAR
+    amount: 1
+    name: '<white><bold>Saldo: %orbitloja_balance% Éteres'
+    lore:
+    - '<gray>Segure a arma (ou vista a'
+    - '<gray>armadura) e clique na skin.'
+    - ''
+    - '<gray>Armas: espadas, machados,'
+    - '<gray>picaretas, arco e maça.'
+    - '<gray>Armaduras: vale para o conjunto.'
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: PLAYER_COMMAND
+        value: eterloja saldo
+  '49':
+    material: ARROW
+    amount: 1
+    name: '<red><bold>Voltar'
+    lore:
+    - '<gray>Volta à loja'
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: PLAYER_COMMAND
+        value: eterloja

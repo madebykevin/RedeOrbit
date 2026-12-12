@@ -1,0 +1,261 @@
+# A drawn dialog: Studio's dialog editor document, as YAML.
+# Edit it with /de edit, or by hand here and run /de reload: a changed
+# file is redrawn by Studio (resourcepack.ai), which needs the internet.
+# A clickable piece's command can be Dialog Engine actions, e.g.
+#   value: "[console] give {player} diamond; [message] <green>Here you go"
+title: ' '
+hideTitle: true
+tooltipStyle:
+  background: '#050506f2'
+  border: '#a877ff'
+  borderBottom: '#543c80'
+  title: '#cfb4ff'
+  text: '#b2b2b8'
+style: dialog
+document:
+  column:
+  - column:
+    - text: MODOS DE JOGO
+      style: heading
+      align: center
+      scale: 2
+      w: grow
+    w: grow
+    h: 27
+    gap: 2
+    pad: 2
+    align: start
+    cross: start
+    surface: dark
+    style:
+      fill: '#66288c'
+      fill2: '#1d1948'
+      corner: 3
+      bevel: true
+      shadow: true
+  - row:
+    - column:
+      - row:
+        - icon: img:d9hlv2poi
+          size: 16
+        - text: DISCORD
+          style: heading
+          align: center
+          scale: 1
+          w: grow
+        w: grow
+        h: fit
+        gap: 4
+        pad: 0
+        align: start
+        cross: center
+      w: grow
+      h: 3
+      gap: 1
+      pad: 2
+      align: start
+      cross: start
+      surface: dark
+      style:
+        fill: '#391a8c'
+        fill2: '#174961'
+        corner: 3
+        bevel: true
+        shadow: true
+      click: true
+      onClick:
+        action: open_url
+        value: https://discord.gg/SeVbeaMxku
+    - column:
+      - row:
+        - icon: img:do6mtx3tl
+          size: 16
+        - text: LOJA
+          style: heading
+          color: '#ffe6cc'
+          align: center
+          scale: 1
+          w: grow
+        w: grow
+        h: fit
+        gap: 4
+        pad: 0
+        align: start
+        cross: center
+      w: grow
+      h: fit
+      gap: 3
+      pad: 2
+      align: start
+      cross: start
+      surface: dark
+      style:
+        fill: '#8c7c21'
+        fill2: '#544d0a'
+        corner: 3
+        bevel: true
+        shadow: true
+      click: true
+      onClick:
+        action: open_url
+        value: https://www.redeorbit.com.br/loja
+    w: grow
+    h: fit
+    gap: 4
+    pad: 0
+    align: center
+    cross: center
+  - row:
+    - column:
+      - image: d99ko6twx
+        w: fit
+        h: fit
+      - space: 6
+      - text: AVENTURA
+        style: body
+        align: center
+        scale: 1
+        bold: true
+        w: grow
+      - text: '&a&lOnline: %orbitnet_aventura_online%'
+        style: muted
+        align: center
+        scale: 1
+        w: fit
+      - button: Acessar
+        icon: ui:search
+        color: '#7a3dff'
+        look: light
+        skin: pill
+        w: grow
+        onClick:
+          action: run_command
+          value: '[open] orbit:aventura'
+      w: 90
+      h: fit
+      gap: 2
+      pad: 5
+      align: center
+      cross: center
+      surface: dark
+    - column:
+      - image: d6wmu3v2z
+        w: fit
+        h: fit
+      - space: 6
+      - text: MINI-GAMES
+        style: body
+        align: center
+        scale: 1
+        bold: true
+        w: grow
+      - text: '&a&lOnline: %orbitnet_minigames_online%'
+        style: muted
+        align: center
+        scale: 1
+        w: fit
+      - button: Acessar
+        icon: ui:search
+        color: '#7a3dff'
+        look: light
+        skin: pill
+        w: grow
+        onClick:
+          action: run_command
+          value: '[open] orbit:minigames'
+      w: 90
+      h: fit
+      gap: 2
+      pad: 5
+      align: center
+      cross: center
+      surface: dark
+    - column:
+      - image: di289qmo6
+        w: fit
+        h: fit
+      - space: 6
+      - text: SANDBOX
+        style: body
+        align: center
+        scale: 1
+        bold: true
+        w: grow
+      - text: '&a&lOnline: %orbitnet_sandbox_online%'
+        style: muted
+        align: center
+        scale: 1
+        w: fit
+      - button: Acessar
+        icon: ui:search
+        color: '#7a3dff'
+        look: light
+        skin: pill
+        w: grow
+        onClick:
+          action: run_command
+          value: '[open] orbit:sandbox'
+      w: 90
+      h: fit
+      gap: 2
+      pad: 5
+      align: center
+      cross: center
+      surface: dark
+    w: grow
+    h: fit
+    gap: 4
+    pad: 0
+    align: center
+    cross: center
+  - button: Fechar
+    icon: ui:cross
+    color: '#ff5b53'
+    look: light
+    skin: pill
+    w: fit
+    onClick:
+      action: close
+      value: ''
+  w: grow
+  h: fit
+  gap: 8
+  pad: 6
+  align: center
+  cross: center
+  theme: deepslate
+contentWidth: 300
+columns: 1
+hideFooter: true
+canCloseWithEscape: true
+pause: true
+showWarning: false
+afterAction: seamless
+drawButtons: false
+buttonPlacement: footer
+nudge:
+  x: 0
+  y: 0
+buttons:
+- id: close
+  label: Close
+  width: 200
+  action: none
+  value: ''
+inputs: []
+studioImages:
+- id: d99ko6twx
+  name: aventura_icon
+  png: iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAEtUlEQVR4AcXBX6jfdR3H8efv9/p+38Quxgm6OmCIcc5OVGz2U6qbhJasEUIhBaMLQZSNFEmQAm92o2hCrLmzDGQgSJLJKB1mjlqUgkfwwCDcPItAFM6uBsfzvfnSvp/3q+937MChXJ4/cXo8RqwzPTUxO2B5ZXHEdSOum56aeM9N32QnLH34R5ZXFkf0RvSmpyb+0s372Ul/e/9PLK8sjkbTUxNPPvcN/h8W/3GOil4tPtHps4e5uuuz1IcOs97dH36G7RjTC5mQCZmQOX32MCETMiETMocO/pKPEzIhEzIhEzIhEzIhEzIhc/rsYUImZEImZAYVvajMevfc9QxRsSFRmY24565niIr/UNELmY26/8qnGTz7ux9y/3d+Qchsx5heyIRMyIRMyIRMyIRMyITMIGRC5oG7TxIyIRMyIRMyIRMyz575OiETMiETMiETMiETMoOKXsjcyLHfPMjD359nTcj8N8d+NeGatuHkr7/M4OEfLHIjY3q1TC1Ty9QytUwtU8v8+NAJaplaZlDL1DK1TC1Ty9QytcyxU7PQNtA20DbQNtA2HDs1Sy1Ty9QytUwtM6johcxGhcwNtQ03EjIfZ0wvBCEIQQhCEIIQhCAEj754nKtXax598TghCEEIQhCCx57YDW0DbQNtA20DbQNtA23DY0/sJgQhCEGIa8b0QiZkQiZkQiZkQiZkHnnhOOs98sJxQiZkQiZknjz6EbSr0K5CuwrtKrSr0K5Cu8qTRz8iZEImZEJmMKYXMiETMiETMiETMg89/zRrbvv8t1nz0PNPEzIhEzIhQ9tA20Db8MDRL0LbQNtA2xAyIRMyIRMygzG9kAmZkAmZkAmZI8+dYM1k7iB2Mpk7yJojz50gZEImZOZP7oK24cjjt1Oy48jjt0PbMH9yFyETMiETMiEzGNOrK1NXpq5MXZnzV+a499Q8a27dc4B0kk7Sya17DrDm3lPz1JWpK3P+yhz3PXUHXSl0pdCVwn1P3cH5K3PUlakrU1emrkxdmcGYXsiETMgsXJ7hrxdeZs2+2TuxEzuxEzuxk32zd7LmZ3++xMLlGUp2lOwo2VGyo2THX959mZIdC5dnCJmQCZmQGYzphUzInPvgFt68eAY7Geyd2Y+d2Imd2Imd2Imd7J3Zz8BO3rx4hi47uuzosqPLjjcuvIJdeOPCK3TZce6DWwiZkAmZwWh6auKff+82fnvpZt6+9Drb9ZXZAwwWlv7Av/vqnm8x+O7s+wx+9NI7jOmFYGHpNezETuzETuzETuzETuzETuzETuzETuzETuxkYek13nrvVeyCXbALdsEuvPXeq3Sl8NLFmwhxzZheyNgFu2AX7IJdsAt2wS7YBbtgF+yCXbALdsEu2AW7UEpHZpKZZCaZSWaSmWQmby/9npIdITOo6NUy6eR/wU4+ScmOWmZQ0QsZO9muzGQj3vn768TX9jKo6IWMnWxHZmEzQmZQ0QuZdLJVmR2bFTKDil5Uxk62yk42KyozqOiFjJ1sVWZhs0JmUNGrBelkq+xks2pxzYje9NTEV92yVaX8k836VLWb5ZXF0YjrpqcmPv+TL7AT9v30XZZXFkf0RqwzPTUxO2B5ZXHEdf8CTKCyV9FxALUAAAAASUVORK5CYII=
+- id: d6wmu3v2z
+  name: minigames_icon
+  png: iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAEUElEQVR4AcXBf6jddR3H8ef3esDtQGXCySFcHJdJW7L+GP1xEEv8r6gFw+qS3bAtuK7wB3Zl4j9zChmFC8ZC7WIu6xosFKEaxKDGsl1OMgYpywXjMpvI9Ii1grvt/eLzfvX9xg6cDvc6kbr38agY0ml3zQroL/YqLqu4rNPu+vZP/IGV8MJfPkN/sVdRu4pap931tk2/wyQmMYlJTGISk5jEJCYxiUlMYhKTmMQkJjGJSUxiEpOYxCQm2dS5k7+d//2eRb3xSNVpd/3Fjb9lNfzq1GdpUcsMVkuLWlqslha1tFgtY9SKRbEoFsWiWBSLYlEsikWxKBbFolgUi2JRLIpFsSgWxaJYFItiUSyKxc/+fAPFolgUi2LRGKOWFmmRFmlx7/c2kBZpkRZpkRZpkRZpkRZpkRZpkRZpkRZpkRZpkRZp8dXNr5EWaZEWadFoUUuLYT988BWGHXlzklG3XX+QYUfenGTUbdcf5Epa1DLFco6em2Lh7AlGTYxv4dZ1czSOnpti4ewJRk2Mb+HWdXO8lxa1tBj10lvbGYgQSzl6boqBCLGUo+emaHz6ugMspeq0u755/PsMm3/7Ll557Y/8L31y0y3c/LEfM2z+7IO0qKXFqEsSwya3zjBw8Nd7eS83/OubNF7/0E8YNv/2XXQ7P2LYGLW0SIu06PXv5tjxw0SICBEhJrfO0Ni4cQuNya0zRIgIESEiRISIEBFiIEJEiAhx7Phhjh0/TK9/N2mRFo0xammRFi+/cz9H5g8RISJEhIgQS4kQESJCRIjHeut4rLeOCHGy2s/Jaj8R4sZdD3PjroeJEBHiyPwhXn7nftKi0aJWUgxEiFFPPrubb935KKdOnaDx5LO7mZt9if/yqTtoRIilRIhhJUWjRS0tBkJiKfuefoiBkBi18+N/pRGCR699gcbud2/nTw99h/+QGJYWjRa1tHj1/Hd5/tBzXIrg/fjclzcz7FIEoy5FsJTnDz3Hlz7/NeAaqk6765s60zRO/vMH/OLFn/L/dse2b3DTh3dxsj9Li1pxMBAhVkJx0GhRS4uBCHEl01//NsuZ/fkTvB9p0ag67a43fPQrDJxenGX/M/tYzj077mNDe5rlnF6cZf8z+1jOPTvuY0N7msbpv/+SqtPueuKabQxbuHCAgb1PPc7MzgcYmFi7nStZuHCAgb1PPc7MzgcYmFi7nYGFf7xI1Wl3vf4jX2A5Zy7OsX7NFB/UmYtzrF8zxVLOnP8NLWrFYjnjV09SLD6o8asnKRbLGaOWFmmRFmmRFmmRFmmRFmmRFmmRFmmRFmmRFmmRFmmRFmmRFmmRFmnxxNN7SIu0SItGi1parITpHbsY1aKWGayWqxb1xiOm2rO2dR0mMYlJTGISk5jEJCYxiUlMYhKTmMQkJjGJSUxiEpOYxCQmMYlJ+heO01/sVRWXddpdX7tmMyvh3Yuv0l/sVdQqhnTaXbMC+ou9isv+DXyxB0FavDOmAAAAAElFTkSuQmCC
+- id: di289qmo6
+  name: sandbox_icon
+  png: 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
+- id: d9hlv2poi
+  name: sr2b82c4c5f42aws3
+  png: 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
+- id: do6mtx3tl
+  name: viw6l1wjdh3d1
+  png: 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

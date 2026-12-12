@@ -1,7 +1,7 @@
 language: default # Language to use for translatable messages.
 skip_invisible_npcs: true # Whether invisible NPCs should not be sent to the player.
 disable_interaction_cooldown_message: false # Whether interaction cooldown messages are disabled.
-mute_version_notification: false # Whether version notifications are muted.
+mute_version_notification: true # Whether version notifications are muted.
 enable_autosave: true # Whether autosave is enabled.
 autosave_interval: 15 # The interval at which autosave is performed in minutes.
 npc_update_interval: 60 # The interval at which the NPC is updated (in seconds). Only if the skin or displayName is a placeholder.

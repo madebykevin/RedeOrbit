@@ -1,0 +1,579 @@
+# A drawn dialog: Studio's dialog editor document, as YAML.
+# Edit it with /de edit, or by hand here and run /de reload: a changed
+# file is redrawn by Studio (resourcepack.ai), which needs the internet.
+# A clickable piece's command can be Dialog Engine actions, e.g.
+#   value: "[console] give {player} diamond; [message] <green>Here you go"
+title: ' '
+hideTitle: true
+tooltipStyle:
+  background: '#050506f2'
+  border: '#a877ff'
+  borderBottom: '#543c80'
+  title: '#cfb4ff'
+  text: '#b2b2b8'
+style: dialog
+document:
+  column:
+  - row:
+    - column:
+      - text: '%orbitprofile_name%'
+        style: heading
+        align: left
+        scale: 1
+        w: grow
+      - text: '%orbitprofile_rank%'
+        style: muted
+        align: left
+        scale: 1
+        w: fit
+        looks:
+        - when:
+          - value: '{level}'
+            is: '>='
+            to: '4'
+          color: '#ff5555'
+      - row:
+        - text: '%orbitprofile_status_colored%'
+          style: body
+          color: '#ff5555'
+          align: left
+          scale: 1
+          w: grow
+          looks:
+          - when:
+            - value: '{%orbitprofile_online_num%}'
+              is: '>='
+              to: '1'
+            color: '#55ff55'
+        w: grow
+        h: fit
+        gap: 4
+        pad: 0
+        align: start
+        cross: center
+      - text: 'Membro desde: %orbitprofile_since%'
+        style: muted
+        align: left
+        scale: 1
+        w: grow
+      - text: 'Tempo total de jogo: %orbitprofile_playtime%'
+        style: muted
+        align: left
+        scale: 1
+        w: grow
+      w: 286
+      h: grow
+      gap: 1
+      pad: 0
+      align: start
+      cross: start
+    - icon: head:{target}
+      size: 32
+    w: grow
+    h: fit
+    gap: 5
+    pad: 4
+    align: start
+    cross: center
+    surface: dark
+    name: Cabeçalho
+  - button: '%orbitprofile_action_label%'
+    icon: ui:users
+    color: '#b273ff'
+    look: light
+    skin: pill
+    w: grow
+    onClick:
+      action: run_command
+      value: '[player] amigo alvo acao'
+  - button: '%orbitprofile_party_label%'
+    icon: ui:users
+    color: '#b273ff'
+    look: light
+    skin: pill
+    w: grow
+    onClick:
+      action: run_command
+      value: '[player] amigo alvo party'
+  - space: 8
+  - text: '&lESTATÍSTICAS'
+    style: muted
+    align: center
+    scale: 1
+    w: grow
+  - row:
+    - button: Geral
+      selected: true
+      look: light
+      w: grow
+      onClick:
+        action: page
+        value: geral
+    - button: Minigames
+      look: light
+      w: grow
+      onClick:
+        action: page
+        value: minigames
+    - button: Aventura
+      look: light
+      w: grow
+      onClick:
+        action: page
+        value: aventura
+    w: grow
+    h: fit
+    gap: 2
+    pad: 0
+    align: start
+    cross: center
+  - row:
+    - column:
+      - text: Abates
+        style: muted
+        align: center
+        scale: 1
+        w: grow
+      - text: '%orbitprofile_kills%'
+        style: heading
+        align: center
+        scale: 1
+        w: grow
+      w: 110
+      h: fit
+      gap: 2
+      pad: 3
+      align: start
+      cross: center
+      surface: dark
+    - column:
+      - text: Mortes
+        style: muted
+        align: center
+        scale: 1
+        w: grow
+      - text: '%orbitprofile_deaths%'
+        style: heading
+        align: center
+        scale: 1
+        w: grow
+      w: 110
+      h: fit
+      gap: 2
+      pad: 3
+      align: start
+      cross: center
+      surface: dark
+    - column:
+      - text: K/D
+        style: muted
+        align: center
+        scale: 1
+        w: grow
+      - text: '%orbitprofile_kd%'
+        style: heading
+        align: center
+        scale: 1
+        w: fit
+      w: 110
+      h: fit
+      gap: 2
+      pad: 3
+      align: start
+      cross: center
+      surface: dark
+    w: grow
+    h: fit
+    gap: 3
+    pad: 0
+    align: center
+    cross: center
+    name: Combate
+  - row:
+    - column:
+      - text: Vitórias
+        style: muted
+        align: center
+        scale: 1
+        w: grow
+      - text: '%orbitprofile_wins%'
+        style: heading
+        align: center
+        scale: 1
+        w: grow
+      w: grow
+      h: fit
+      gap: 2
+      pad: 3
+      align: start
+      cross: center
+      surface: dark
+    - column:
+      - text: Derrotas
+        style: muted
+        align: center
+        scale: 1
+        w: grow
+      - text: '%orbitprofile_losses%'
+        style: heading
+        align: center
+        scale: 1
+        w: grow
+      w: grow
+      h: fit
+      gap: 2
+      pad: 3
+      align: start
+      cross: center
+      surface: dark
+    w: grow
+    h: fit
+    gap: 3
+    pad: 0
+    align: start
+    cross: center
+    name: Minigames
+  - button: '%orbitprofile_back_label%'
+    icon: ui:cross
+    color: '#ff5361'
+    look: light
+    skin: pill
+    w: fit
+    onClick:
+      action: run_command
+      value: '[player] amigo alvo voltar'
+  w: fit
+  h: grow
+  gap: 3
+  pad: 4
+  align: start
+  cross: center
+  surface: dark
+  theme:
+    face: '#1e1e24'
+    accent: '#a877ff'
+pages:
+- id: geral
+  name: Geral
+- id: minigames
+  name: Minigames
+  document:
+    column:
+    - row:
+      - column:
+        - text: '%orbitprofile_name%'
+          style: heading
+          align: left
+          scale: 1
+          w: grow
+        - text: '%orbitprofile_rank%'
+          style: muted
+          align: left
+          scale: 1
+          w: fit
+        - row:
+          - text: '&7%orbitprofile_status_colored%'
+            style: muted
+            align: left
+            scale: 1
+            w: grow
+          w: grow
+          h: fit
+          gap: 4
+          pad: 0
+          align: start
+          cross: center
+        - text: 'Membro desde: %orbitprofile_since%'
+          style: muted
+          align: left
+          scale: 1
+          w: grow
+        - text: 'Tempo total de jogo: %orbitprofile_playtime%'
+          style: muted
+          align: left
+          scale: 1
+          w: grow
+        w: 286
+        h: fit
+        gap: 1
+        pad: 0
+        align: start
+        cross: start
+      - icon: head:{target}
+        size: 32
+      w: grow
+      h: fit
+      gap: 5
+      pad: 4
+      align: start
+      cross: center
+      surface: dark
+      name: Cabeçalho
+    - button: '%orbitprofile_action_label%'
+      icon: ui:users
+      color: '#b273ff'
+      look: light
+      skin: pill
+      w: grow
+      onClick:
+        action: run_command
+        value: '[player] amigo alvo acao'
+    - button: '%orbitprofile_party_label%'
+      icon: ui:users
+      color: '#b273ff'
+      look: light
+      skin: pill
+      w: grow
+      onClick:
+        action: run_command
+        value: '[player] amigo alvo party'
+    - space: 8
+    - text: '&lESTATÍSTICAS'
+      style: muted
+      align: center
+      scale: 1
+      w: grow
+    - row:
+      - button: Geral
+        selected: true
+        look: light
+        w: grow
+        onClick:
+          action: page
+          value: geral
+      - button: Minigames
+        look: light
+        w: grow
+        onClick:
+          action: page
+          value: minigames
+      - button: Aventura
+        look: light
+        w: grow
+        onClick:
+          action: page
+          value: aventura
+      w: grow
+      h: fit
+      gap: 2
+      pad: 0
+      align: start
+      cross: center
+    - column:
+      - text: '&lRandom Kits'
+        style: body
+        align: center
+        scale: 1
+        w: grow
+      - text: '%orbitprofile_mode_randomkits_line%'
+        style: muted
+        align: left
+        scale: 1
+        w: grow
+      w: grow
+      h: fit
+      gap: 2
+      pad: 3
+      align: start
+      cross: start
+      surface: dark
+      name: Random Kits
+    - column:
+      - text: '&lThe Bridge'
+        style: body
+        align: center
+        scale: 1
+        w: grow
+      - text: '%orbitprofile_mode_bridge_line%'
+        style: muted
+        align: left
+        scale: 1
+        w: grow
+      w: grow
+      h: fit
+      gap: 2
+      pad: 3
+      align: start
+      cross: start
+      surface: dark
+      name: The Bridge
+    - button: '%orbitprofile_back_label%'
+      icon: ui:cross
+      color: '#ff5361'
+      look: light
+      skin: pill
+      w: fit
+      onClick:
+        action: run_command
+        value: '[player] amigo alvo voltar'
+    w: fit
+    h: grow
+    gap: 3
+    pad: 4
+    align: start
+    cross: center
+    surface: dark
+    theme:
+      face: '#1e1e24'
+      accent: '#a877ff'
+- id: aventura
+  name: Aventura
+  document:
+    column:
+    - row:
+      - column:
+        - text: '%orbitprofile_name%'
+          style: heading
+          align: left
+          scale: 1
+          w: grow
+        - text: '%orbitprofile_rank%'
+          style: muted
+          align: left
+          scale: 1
+          w: fit
+        - row:
+          - text: '&7%orbitprofile_status_colored%'
+            style: muted
+            align: left
+            scale: 1
+            w: grow
+          w: grow
+          h: fit
+          gap: 4
+          pad: 0
+          align: start
+          cross: center
+        - text: 'Membro desde: %orbitprofile_since%'
+          style: muted
+          align: left
+          scale: 1
+          w: grow
+        - text: 'Tempo total de jogo: %orbitprofile_playtime%'
+          style: muted
+          align: left
+          scale: 1
+          w: grow
+        w: 286
+        h: fit
+        gap: 1
+        pad: 0
+        align: start
+        cross: start
+      - icon: head:{target}
+        size: 32
+      w: grow
+      h: fit
+      gap: 5
+      pad: 4
+      align: start
+      cross: center
+      surface: dark
+      name: Cabeçalho
+    - button: '%orbitprofile_action_label%'
+      icon: ui:users
+      color: '#b273ff'
+      look: light
+      skin: pill
+      w: grow
+      onClick:
+        action: run_command
+        value: '[player] amigo alvo acao'
+    - button: '%orbitprofile_party_label%'
+      icon: ui:users
+      color: '#b273ff'
+      look: light
+      skin: pill
+      w: grow
+      onClick:
+        action: run_command
+        value: '[player] amigo alvo party'
+    - space: 8
+    - text: '&lESTATÍSTICAS'
+      style: muted
+      align: center
+      scale: 1
+      w: grow
+    - row:
+      - button: Geral
+        selected: true
+        look: light
+        w: grow
+        onClick:
+          action: page
+          value: geral
+      - button: Minigames
+        look: light
+        w: grow
+        onClick:
+          action: page
+          value: minigames
+      - button: Aventura
+        look: light
+        w: grow
+        onClick:
+          action: page
+          value: aventura
+      w: grow
+      h: fit
+      gap: 2
+      pad: 0
+      align: start
+      cross: center
+    - column:
+      - text: '&lSMP'
+        style: body
+        align: center
+        scale: 1
+        w: grow
+      - text: '%orbitprofile_mode_smp_line%'
+        style: muted
+        align: left
+        scale: 1
+        w: grow
+      w: grow
+      h: fit
+      gap: 2
+      pad: 3
+      align: start
+      cross: start
+      surface: dark
+      name: SMP - Saturno
+    - button: '%orbitprofile_back_label%'
+      icon: ui:cross
+      color: '#ff5361'
+      look: light
+      skin: pill
+      w: fit
+      onClick:
+        action: run_command
+        value: '[player] amigo alvo voltar'
+    w: fit
+    h: grow
+    gap: 3
+    pad: 4
+    align: center
+    cross: center
+    surface: dark
+    theme:
+      face: '#1e1e24'
+      accent: '#a877ff'
+contentWidth: 360
+columns: 1
+hideFooter: true
+canCloseWithEscape: true
+pause: false
+showWarning: false
+afterAction: seamless
+drawButtons: false
+buttonPlacement: footer
+nudge:
+  x: 0
+  y: 0
+buttons:
+- id: close
+  label: ''
+  width: 48
+  action: none
+  value: ''
+inputs: []

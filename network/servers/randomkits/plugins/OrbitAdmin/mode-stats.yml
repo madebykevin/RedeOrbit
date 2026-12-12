@@ -16,16 +16,32 @@ players:
     legacy-initialized: true
     modes:
       randomkits:
-        deaths: 1
+        deaths: 37
         current-streak: 0
+        kills: 14
+        best-streak: 3
     name: Crownlez
   fdb8e282-dd4a-368b-a9c4-46f0e9fec704:
     legacy:
       kills: 125
       deaths: 93
     legacy-initialized: true
+    modes:
+      randomkits:
+        deaths: 25
+        current-streak: 4
+        kills: 23
+        best-streak: 6
+    name: Batimam
   1ec2e18d-d356-3802-9448-dfa8662fe8aa:
     legacy:
       kills: 54
       deaths: 91
     legacy-initialized: true
+    modes:
+      randomkits:
+        kills: 19
+        current-streak: 0
+        best-streak: 6
+        deaths: 17
+    name: Noturn0

@@ -1,62 +1,98 @@
-[00:28:03] [main/INFO] [com.velocitypowered.proxy.VelocityServer]: Booting up Velocity 4.3.1...
-[00:28:03] [main/INFO] [com.velocitypowered.proxy.network.ConnectionManager]: Connections will use NIO channels, Java compression, Java ciphers
-[00:28:03] [main/WARN] [com.velocitypowered.proxy.config.VelocityConfiguration]: The proxy is running in offline mode! This is a security risk and you will NOT receive any support!
-[00:28:03] [main/INFO] [com.velocitypowered.proxy.VelocityServer]: Loading localizations...
-[00:28:03] [main/INFO] [com.velocitypowered.proxy.VelocityServer]: Loading plugins...
-[00:28:04] [main/INFO] [com.velocitypowered.proxy.plugin.VelocityPluginManager]: Loaded plugin aquawhitelist 0.0.1 by BlackDev
-[00:28:05] [main/INFO] [com.velocitypowered.proxy.plugin.VelocityPluginManager]: Loaded plugin luckperms 5.5.71 by Luck
-[00:28:05] [main/INFO] [com.velocitypowered.proxy.plugin.VelocityPluginManager]: Loaded plugin orbitproxycommands 1.0.0 by RedeOrbit
-[00:28:05] [main/INFO] [com.velocitypowered.proxy.plugin.VelocityPluginManager]: Loaded plugin skinsrestorer 15.12.6 by knat, AlexProgrammerDE, Blackfire62, McLive
-[00:28:05] [main/INFO] [com.velocitypowered.proxy.VelocityServer]: Loaded 5 plugins
-[00:28:05] [LuckPerms - Task Executor #0/INFO] [luckperms]: Loading configuration...
-[00:28:06] [LuckPerms - Task Executor #0/INFO] [com.velocitypowered.proxy.console.VelocityConsole]:         __    
-[00:28:06] [LuckPerms - Task Executor #0/INFO] [com.velocitypowered.proxy.console.VelocityConsole]:   |    |__)   LuckPerms v5.5.71
-[00:28:06] [LuckPerms - Task Executor #0/INFO] [com.velocitypowered.proxy.console.VelocityConsole]:   |___ |      Running on Velocity
-[00:28:06] [LuckPerms - Task Executor #0/INFO] [com.velocitypowered.proxy.console.VelocityConsole]: 
-[00:28:06] [LuckPerms - Task Executor #0/INFO] [luckperms]: Loading storage provider... [MARIADB]
-[00:28:06] [LuckPerms - Task Executor #0/INFO] [me.lucko.luckperms.lib.hikari.HikariDataSource]: luckperms-hikari - Starting...
-[00:28:06] [LuckPerms - Task Executor #0/INFO] [me.lucko.luckperms.lib.hikari.HikariDataSource]: luckperms-hikari - Start completed.
-[00:28:07] [LuckPerms - Task Executor #0/INFO] [luckperms]: Loading messaging service... [SQL]
-[00:28:07] [LuckPerms - Task Executor #0/INFO] [luckperms]: Loading internal permission managers...
-[00:28:07] [LuckPerms - Task Executor #0/INFO] [luckperms]: Performing initial data load...
-[00:28:07] [LuckPerms - Task Executor #0/INFO] [luckperms]: Successfully enabled. (took 2086ms)
-[00:28:07] [LuckPerms - Task Executor #0/INFO] [aquawhitelist]: [AQUA-WHITELIST] Config loaded from E:\RedeOrbit\velocity\plugins\aquawhitelist\config.yml
-[00:28:07] [LuckPerms - Task Executor #0/INFO] [aquawhitelist]: [AQUA-WHITELIST] Command registered.
-[00:28:07] [LuckPerms - Task Executor #0/INFO] [orbitproxycommands]: Comandos de conexão Orbit registrados: [hub, lobby, smp, random-kits, bridge, criativo, creative, randomkits]
-[00:28:08] [LuckPerms - Task Executor #0/INFO] [skinsrestorer]: Connected to MySQL!
-[00:28:09] [Netty NIO Boss #0/INFO] [com.velocitypowered.proxy.network.ConnectionManager]: Listening on /[0:0:0:0:0:0:0:0]:25565
-[00:28:09] [main/INFO] [com.velocitypowered.proxy.Velocity]: Done (7,43s)!
-[00:28:09] [SkinsRestorer - Task Executor #0/INFO] [skinsrestorer]: ----------------------------------------------
-[00:28:09] [SkinsRestorer - Task Executor #0/INFO] [skinsrestorer]:     +===================+
-[00:28:09] [SkinsRestorer - Task Executor #0/INFO] [skinsrestorer]:     |   SkinsRestorer   |
-[00:28:09] [SkinsRestorer - Task Executor #0/INFO] [skinsrestorer]:     |-------------------|
-[00:28:09] [SkinsRestorer - Task Executor #0/INFO] [skinsrestorer]:     +===================+
-[00:28:09] [SkinsRestorer - Task Executor #0/INFO] [skinsrestorer]: ----------------------------------------------
-[00:28:09] [SkinsRestorer - Task Executor #0/INFO] [skinsrestorer]:     Version: 15.12.6
-[00:28:09] [SkinsRestorer - Task Executor #0/INFO] [skinsrestorer]:     Commit: c8c321f
-[00:28:09] [SkinsRestorer - Task Executor #0/INFO] [skinsrestorer]:     This is the latest version!
-[00:28:09] [SkinsRestorer - Task Executor #0/INFO] [skinsrestorer]: ----------------------------------------------
-[00:28:09] [SkinsRestorer - Task Executor #0/INFO] [skinsrestorer]: Do you have issues? Read our troubleshooting guide: https://skinsrestorer.net/docs/troubleshooting
-[00:28:09] [SkinsRestorer - Task Executor #0/INFO] [skinsrestorer]: Want to support SkinsRestorer or receive priority support? Become a supporter: https://skinsrestorer.net/pricing
-[00:28:36] [Netty NIO Worker #0/INFO] [com.velocitypowered.proxy.connection.client.AuthSessionHandler]: [connected player] Crownlez (/127.0.0.1:53195) has connected
-[00:28:36] [Netty NIO Worker #0/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [server connection] Crownlez -> lobby has connected
-[00:28:54] [Orbit Proxy Commands - Task Executor #0/INFO] [orbitproxycommands]: Seletor Bridge solicitado por Crownlez (enviado=true)
-[00:30:12] [Orbit Proxy Commands - Task Executor #1/INFO] [orbitproxycommands]: Seletor Bridge solicitado por Crownlez (enviado=true)
-[00:30:15] [Orbit Proxy Commands - Task Executor #1/INFO] [orbitproxycommands]: Seletor Bridge solicitado por Crownlez (enviado=true)
-[00:30:57] [Orbit Proxy Commands - Task Executor #1/INFO] [orbitproxycommands]: Seletor Bridge solicitado por Crownlez (enviado=true)
-[00:32:09] [Orbit Proxy Commands - Task Executor #2/INFO] [orbitproxycommands]: Seletor Bridge solicitado por Crownlez (enviado=true)
-[00:32:29] [Orbit Proxy Commands - Task Executor #2/INFO] [orbitproxycommands]: Seletor Bridge solicitado por Crownlez (enviado=true)
-[00:32:47] [Orbit Proxy Commands - Task Executor #2/INFO] [orbitproxycommands]: Seletor Bridge solicitado por Crownlez (enviado=true)
-[00:33:01] [Orbit Proxy Commands - Task Executor #2/INFO] [orbitproxycommands]: Seletor Bridge solicitado por Crownlez (enviado=true)
-[00:35:28] [Orbit Proxy Commands - Task Executor #3/INFO] [orbitproxycommands]: Seletor Bridge solicitado por Crownlez (enviado=true)
-[00:37:13] [Netty NIO Worker #0/INFO] [com.velocitypowered.proxy.connection.client.ConnectedPlayer]: [connected player] Crownlez (/127.0.0.1:53195): kicked from server lobby: Server closed
-[00:37:13] [Netty NIO Worker #0/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [server connection] Crownlez -> lobby has disconnected
-[00:37:13] [Netty NIO Worker #0/INFO] [com.velocitypowered.proxy.connection.client.ConnectedPlayer]: [connected player] Crownlez (/127.0.0.1:53195) has disconnected: You were kicked from lobby: Server closed
-[00:37:16] [Thread-1/INFO] [com.velocitypowered.proxy.VelocityServer]: Shutting down the proxy...
-[00:37:16] [Thread-1/INFO] [com.velocitypowered.proxy.network.ConnectionManager]: Closing endpoint /0.0.0.0:25565
-[00:37:16] [LuckPerms - Task Executor #13/INFO] [luckperms]: Starting shutdown process...
-[00:37:16] [LuckPerms - Task Executor #13/INFO] [luckperms]: Closing messaging service...
-[00:37:16] [LuckPerms - Task Executor #13/INFO] [luckperms]: Closing storage...
-[00:37:16] [LuckPerms - Task Executor #13/INFO] [me.lucko.luckperms.lib.hikari.HikariDataSource]: luckperms-hikari - Shutdown initiated...
-[00:37:16] [LuckPerms - Task Executor #13/INFO] [me.lucko.luckperms.lib.hikari.HikariDataSource]: luckperms-hikari - Shutdown completed.
-[00:37:16] [LuckPerms - Task Executor #13/INFO] [luckperms]: Goodbye!
+[21:38:24] [main/INFO] [com.velocitypowered.proxy.VelocityServer]: Booting up Velocity 4.3.1...
+[21:38:25] [main/INFO] [com.velocitypowered.proxy.network.ConnectionManager]: Connections will use NIO channels, Java compression, Java ciphers
+[21:38:25] [main/WARN] [com.velocitypowered.proxy.config.VelocityConfiguration]: The proxy is running in offline mode! This is a security risk and you will NOT receive any support!
+[21:38:25] [main/INFO] [com.velocitypowered.proxy.VelocityServer]: Loading localizations...
+[21:38:25] [main/INFO] [com.velocitypowered.proxy.VelocityServer]: Loading plugins...
+[21:38:26] [main/INFO] [com.velocitypowered.proxy.plugin.VelocityPluginManager]: Loaded plugin aquawhitelist 0.0.1 by BlackDev
+[21:38:26] [main/INFO] [com.velocitypowered.proxy.plugin.VelocityPluginManager]: Loaded plugin fastlogin 1.12-SNAPSHOT-65a379c by games647, https://github.com/games647/FastLogin/graphs/contributors
+[21:38:26] [main/INFO] [com.velocitypowered.proxy.plugin.VelocityPluginManager]: Loaded plugin luckperms 5.5.71 by Luck
+[21:38:26] [main/INFO] [com.velocitypowered.proxy.plugin.VelocityPluginManager]: Loaded plugin orbitparty 1.0.0 by Rede Orbit
+[21:38:26] [main/INFO] [com.velocitypowered.proxy.plugin.VelocityPluginManager]: Loaded plugin orbitproxycommands 1.0.0 by RedeOrbit
+[21:38:26] [main/INFO] [com.velocitypowered.proxy.plugin.VelocityPluginManager]: Loaded plugin skinsrestorer 15.12.6 by knat, AlexProgrammerDE, Blackfire62, McLive
+[21:38:27] [main/INFO] [com.velocitypowered.proxy.VelocityServer]: Loaded 7 plugins
+[21:38:27] [LuckPerms - Task Executor #0/INFO] [luckperms]: Loading configuration...
+[21:38:27] [LuckPerms - Task Executor #0/INFO] [com.velocitypowered.proxy.console.VelocityConsole]:         __    
+[21:38:27] [LuckPerms - Task Executor #0/INFO] [com.velocitypowered.proxy.console.VelocityConsole]:   |    |__)   LuckPerms v5.5.71
+[21:38:27] [LuckPerms - Task Executor #0/INFO] [com.velocitypowered.proxy.console.VelocityConsole]:   |___ |      Running on Velocity
+[21:38:27] [LuckPerms - Task Executor #0/INFO] [com.velocitypowered.proxy.console.VelocityConsole]: 
+[21:38:28] [LuckPerms - Task Executor #0/INFO] [luckperms]: Loading storage provider... [POSTGRESQL]
+[21:38:28] [LuckPerms - Task Executor #0/INFO] [me.lucko.luckperms.lib.hikari.HikariDataSource]: luckperms-hikari - Starting...
+[21:38:28] [LuckPerms - Task Executor #0/INFO] [me.lucko.luckperms.lib.hikari.HikariDataSource]: luckperms-hikari - Start completed.
+[21:38:28] [LuckPerms - Task Executor #0/INFO] [luckperms]: Loading messaging service... [POSTGRESQL]
+[21:38:28] [LuckPerms - Task Executor #0/INFO] [luckperms]: Loading internal permission managers...
+[21:38:28] [LuckPerms - Task Executor #0/INFO] [luckperms]: Performing initial data load...
+[21:38:28] [LuckPerms - Task Executor #0/INFO] [luckperms]: Successfully enabled. (took 1737ms)
+[21:38:29] [LuckPerms - Task Executor #0/INFO] [aquawhitelist]: [AQUA-WHITELIST] Config loaded from E:\RedeOrbit\velocity\plugins\aquawhitelist\config.yml
+[21:38:29] [LuckPerms - Task Executor #0/INFO] [aquawhitelist]: [AQUA-WHITELIST] Command registered.
+[21:38:29] [LuckPerms - Task Executor #0/INFO] [fastlogin]: Using legacy platform scheduler for using an older Java version. Upgrade Java to 21+ for improved performance
+[21:38:29] [LuckPerms - Task Executor #0/INFO] [fastlogin.hikari.HikariDataSource]: fastlogin - Starting...
+[21:38:29] [LuckPerms - Task Executor #0/INFO] [fastlogin.hikari.HikariDataSource]: fastlogin - Start completed.
+[21:38:29] [LuckPerms - Task Executor #0/INFO] [orbitparty]: Orbit Party ativo: 0 Party(s) restaurada(s).
+[21:38:29] [LuckPerms - Task Executor #0/INFO] [orbitproxycommands]: Comandos de conexão Orbit registrados: [creative, randomkits, hub, lobby, smp, random-kits, bridge, criativo]
+[21:38:29] [LuckPerms - Task Executor #0/INFO] [orbitproxycommands]: Aviso de pausa ativo: 90 min seguidos, repete a cada 60 min (enabled=true).
+[21:38:31] [LuckPerms - Task Executor #0/INFO] [skinsrestorer]: Connected to MySQL!
+[21:38:31] [Netty NIO Boss #0/INFO] [com.velocitypowered.proxy.network.ConnectionManager]: Listening on /[0:0:0:0:0:0:0:0]:25565
+[21:38:31] [main/INFO] [com.velocitypowered.proxy.Velocity]: Done (11,81s)!
+[21:38:31] [SkinsRestorer - Task Executor #0/INFO] [skinsrestorer]: ----------------------------------------------
+[21:38:31] [SkinsRestorer - Task Executor #0/INFO] [skinsrestorer]:     +===================+
+[21:38:31] [SkinsRestorer - Task Executor #0/INFO] [skinsrestorer]:     |   SkinsRestorer   |
+[21:38:31] [SkinsRestorer - Task Executor #0/INFO] [skinsrestorer]:     |-------------------|
+[21:38:31] [SkinsRestorer - Task Executor #0/INFO] [skinsrestorer]:     +===================+
+[21:38:31] [SkinsRestorer - Task Executor #0/INFO] [skinsrestorer]: ----------------------------------------------
+[21:38:31] [SkinsRestorer - Task Executor #0/INFO] [skinsrestorer]:     Version: 15.12.6
+[21:38:31] [SkinsRestorer - Task Executor #0/INFO] [skinsrestorer]:     Commit: c8c321f
+[21:38:31] [SkinsRestorer - Task Executor #0/INFO] [skinsrestorer]:     A new version (15.12.7) is available!
+[21:38:31] [SkinsRestorer - Task Executor #0/INFO] [skinsrestorer]:     https://modrinth.com/plugin/skinsrestorer/version/15.12.7
+[21:38:31] [SkinsRestorer - Task Executor #0/INFO] [skinsrestorer]: ----------------------------------------------
+[21:38:31] [SkinsRestorer - Task Executor #0/INFO] [skinsrestorer]: Do you have issues? Read our troubleshooting guide: https://skinsrestorer.net/docs/troubleshooting
+[21:38:31] [SkinsRestorer - Task Executor #0/INFO] [skinsrestorer]: Want to support SkinsRestorer or receive priority support? Become a supporter: https://skinsrestorer.net/pricing
+[21:39:03] [Netty NIO Worker #0/INFO] [fastlogin]: Incoming login request for Crownlez from /127.0.0.1:60961
+[21:39:04] [Netty NIO Worker #0/INFO] [com.velocitypowered.proxy.connection.client.AuthSessionHandler]: [connected player] Crownlez (/127.0.0.1:60961) has connected
+[21:39:04] [Netty NIO Worker #0/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [server connection] Crownlez -> lobby has connected
+[21:39:23] [Netty NIO Worker #16/INFO] [fastlogin]: Incoming login request for Batimam from /26.155.137.23:50619
+[21:39:23] [Netty NIO Worker #16/INFO] [com.velocitypowered.proxy.connection.client.AuthSessionHandler]: [connected player] Batimam (/26.155.137.23:50619) has connected
+[21:39:23] [Netty NIO Worker #16/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [server connection] Batimam -> lobby has connected
+[21:39:59] [LuckPerms - Task Executor #3/INFO] [luckperms]: [Messaging] Received update ping with id: 5e039355-646c-4b8a-b7c4-74cf37215dc7
+[21:40:06] [Netty NIO Worker #16/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [server connection] Batimam -> smp has connected
+[21:40:06] [Netty NIO Worker #16/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [server connection] Batimam -> lobby has disconnected
+[21:40:16] [Netty NIO Worker #0/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [server connection] Crownlez -> smp has connected
+[21:40:16] [Netty NIO Worker #0/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [server connection] Crownlez -> lobby has disconnected
+[21:40:45] [Orbit Proxy Commands - Task Executor #0/INFO] [orbitproxycommands]: Comando /smp recebido de Crownlez: destino=smp, argumentos=bridge
+[21:41:00] [Orbit Proxy Commands - Task Executor #0/INFO] [orbitproxycommands]: Comando /lobby recebido de Crownlez: destino=lobby, argumentos=bridge
+[21:41:00] [Netty NIO Worker #0/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [server connection] Crownlez -> lobby has connected
+[21:41:00] [Netty NIO Worker #0/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [server connection] Crownlez -> smp has disconnected
+[21:41:13] [Netty NIO Worker #0/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [server connection] Crownlez -> smp has connected
+[21:41:13] [Netty NIO Worker #0/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [server connection] Crownlez -> lobby has disconnected
+[21:41:25] [Orbit Proxy Commands - Task Executor #0/INFO] [orbitproxycommands]: Comando /smp recebido de Crownlez: destino=smp, argumentos=bridge
+[21:57:27] [Netty NIO Worker #0/INFO] [com.velocitypowered.proxy.connection.client.ConnectedPlayer]: [connected player] Crownlez (/127.0.0.1:60961): kicked from server smp: Server closed
+[21:57:27] [Netty NIO Worker #16/INFO] [com.velocitypowered.proxy.connection.client.ConnectedPlayer]: [connected player] Batimam (/26.155.137.23:50619): kicked from server smp: Server closed
+[21:57:27] [Netty NIO Worker #0/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [server connection] Crownlez -> smp has disconnected
+[21:57:27] [Netty NIO Worker #16/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [server connection] Batimam -> smp has disconnected
+[21:57:27] [Netty NIO Worker #16/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [server connection] Batimam -> lobby has connected
+[21:57:27] [Netty NIO Worker #0/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [server connection] Crownlez -> lobby has connected
+[21:59:23] [Netty NIO Worker #0/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [server connection] Crownlez -> smp has connected
+[21:59:23] [Netty NIO Worker #0/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [server connection] Crownlez -> lobby has disconnected
+[22:00:15] [Netty NIO Worker #16/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [server connection] Batimam -> smp has connected
+[22:00:15] [Netty NIO Worker #16/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [server connection] Batimam -> lobby has disconnected
+[22:07:55] [Orbit Proxy Commands - Task Executor #6/INFO] [orbitproxycommands]: Comando /smp recebido de Batimam: destino=smp, argumentos=bridge
+[22:20:19] [Netty NIO Worker #16/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [connected player] Batimam (/26.155.137.23:50619) has disconnected
+[22:20:19] [Netty NIO Worker #16/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [server connection] Batimam -> smp has disconnected
+[22:22:16] [Orbit Proxy Commands - Task Executor #8/INFO] [orbitproxycommands]: Comando /smp recebido de Crownlez: destino=smp, argumentos=bridge economy
+[22:39:43] [Netty NIO Worker #0/INFO] [com.velocitypowered.proxy.connection.client.ConnectedPlayer]: [connected player] Crownlez (/127.0.0.1:60961): kicked from server smp: Server closed
+[22:39:43] [Netty NIO Worker #0/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [server connection] Crownlez -> smp has disconnected
+[22:39:43] [Netty NIO Worker #0/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [server connection] Crownlez -> lobby has connected
+[22:41:21] [Netty NIO Worker #0/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [server connection] Crownlez -> smp has connected
+[22:41:21] [Netty NIO Worker #0/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [server connection] Crownlez -> lobby has disconnected
+[23:17:06] [Thread-0/INFO] [com.velocitypowered.proxy.VelocityServer]: Shutting down the proxy...
+[23:17:06] [Thread-0/INFO] [com.velocitypowered.proxy.network.ConnectionManager]: Closing endpoint /0.0.0.0:25565
+[23:17:06] [Netty NIO Worker #0/INFO] [com.velocitypowered.proxy.connection.client.ConnectedPlayer]: [connected player] Crownlez (/127.0.0.1:60961) has disconnected: Proxy shutting down.
+[23:17:06] [Netty NIO Worker #0/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [server connection] Crownlez -> smp has disconnected
+[23:17:06] [FastLoginVelocity - Task Executor #6/INFO] [fastlogin]: Safely shutting down scheduler. This could take up to one minute.
+[23:17:06] [FastLoginVelocity - Task Executor #6/INFO] [fastlogin.hikari.HikariDataSource]: fastlogin - Shutdown initiated...
+[23:17:06] [FastLoginVelocity - Task Executor #6/INFO] [fastlogin.hikari.HikariDataSource]: fastlogin - Shutdown completed.
+[23:17:06] [FastLoginVelocity - Task Executor #6/INFO] [luckperms]: Starting shutdown process...
+[23:17:07] [FastLoginVelocity - Task Executor #6/INFO] [luckperms]: Closing messaging service...
+[23:17:07] [FastLoginVelocity - Task Executor #6/INFO] [luckperms]: Closing storage...
+[23:17:07] [FastLoginVelocity - Task Executor #6/INFO] [me.lucko.luckperms.lib.hikari.HikariDataSource]: luckperms-hikari - Shutdown initiated...
+[23:17:07] [FastLoginVelocity - Task Executor #6/INFO] [me.lucko.luckperms.lib.hikari.HikariDataSource]: luckperms-hikari - Shutdown completed.
+[23:17:07] [FastLoginVelocity - Task Executor #6/INFO] [luckperms]: Goodbye!

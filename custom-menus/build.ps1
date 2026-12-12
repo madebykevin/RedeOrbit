@@ -11,9 +11,11 @@ if (-not $repositoryRoot) { throw 'Não encontrei o validador de integridade tex
 $root = Split-Path $PSScriptRoot -Parent
 $classes = Join-Path $PSScriptRoot 'build/classes'
 New-Item -ItemType Directory -Path $classes -Force | Out-Null
-$classpath = (Get-ChildItem -LiteralPath (Join-Path $root 'libraries') -Recurse -Filter '*.jar').FullName -join ';'
-$packetEvents = Join-Path $root 'plugins/packetevents-spigot-2.14.0.jar'
-if (Test-Path -LiteralPath $packetEvents) { $classpath += ";$packetEvents" }
+$classpath = (Get-ChildItem -LiteralPath (Join-Path $root 'network/servers/smp/libraries') -Recurse -Filter '*.jar').FullName -join ';'
+foreach ($extra in 'packetevents-spigot-2.14.0.jar', 'PlaceholderAPI-2.12.3.jar') {
+    $extraJar = Join-Path $root "network/dist/$extra"
+    if (Test-Path -LiteralPath $extraJar) { $classpath += ";$extraJar" }
+}
 $sources = (Get-ChildItem -LiteralPath (Join-Path $PSScriptRoot 'src') -Recurse -Filter '*.java').FullName
 & javac -encoding UTF-8 -classpath $classpath -d $classes $sources
 if ($LASTEXITCODE -ne 0) { throw 'Falha de compilação do CustomMenus' }
@@ -22,6 +24,4 @@ $jar = Join-Path $PSScriptRoot 'build/CustomMenus-0.1.0.jar'
 New-Item -ItemType Directory -Path (Split-Path $jar -Parent) -Force | Out-Null
 & 'C:\Program Files\Java\jdk-25\bin\jar.exe' --create --file $jar -C $classes .
 if ($LASTEXITCODE -ne 0) { throw 'Falha ao empacotar CustomMenus' }
-$runtimeJar = Join-Path $root 'plugins/CustomMenus-0.1.0.jar'
-Copy-Item -LiteralPath $jar -Destination $runtimeJar -Force
 Write-Output $jar

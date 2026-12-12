@@ -1,0 +1,19 @@
+name: OrbitAjuda
+version: 1.0.0
+main: net.redeorbit.ajuda.OrbitAjuda
+api-version: '1.21'
+description: 'Guia de comandos para jogadores da Rede Orbit (/ajuda e /help): diálogo com assuntos, páginas e pesquisa, e texto no chat para clientes antigos.'
+softdepend: [DialogEngine, ViaVersion, LuckPerms]
+commands:
+  ajuda:
+    description: 'Guia de comandos da Rede Orbit, por assunto ou pesquisa'
+    usage: '/ajuda [assunto|palavra] [página]'
+    aliases: [comandos, guia, cmds, commands]
+    permission: orbitajuda.usar
+permissions:
+  orbitajuda.usar:
+    description: 'Usar o guia de comandos'
+    default: true
+  orbitajuda.admin:
+    description: 'Recarregar o catálogo do guia'
+    default: op

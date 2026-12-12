@@ -1,0 +1,134 @@
+# Orbit Party - painel global. Arquivo gerado pelo plugin OrbitParty: alterações manuais são sobrescritas ao iniciar.
+# Composição: bloco "SUA PARTY" no alto e "JOGADORES ONLINE" logo abaixo (o diálogo nativo não tem duas colunas reais).
+party:
+  title: "<gradient:#c084fc:#7c3aed><bold>✦ ORBIT PARTY ✦</bold></gradient>"
+  columns: 2
+  after: wait
+  body:
+    - "<light_purple><bold>SUA PARTY</bold> <gray>({party_size}/{party_max})"
+    - if: "!{has_party}"
+      text: "<gray>Você ainda não está em uma Party. Convide alguém abaixo e o grupo é criado na hora."
+    - if: "{has_party}"
+      for-each: party_members
+      text: "{row.line}"
+      width: 300
+    - "<aqua><bold>JOGADORES ONLINE</bold> <gray>({online_total} na rede)"
+  inputs:
+    - key: search
+      type: text
+      label: "<gray>Buscar jogador"
+      max-length: 16
+      initial: ""
+      width: 200
+  buttons:
+    - label: "<green>Buscar"
+      tooltip: "Filtra a lista pelo nome digitado"
+      actions:
+        - "[page] first"
+        - "[refresh]"
+    - for-each: party_online
+      per-page: 6
+      label: "{row.label}"
+      tooltip: "Convidar {row.name} para a Party"
+      actions:
+        - "[player] party convidar {row.name}"
+        - "[close]"
+    - label: "<gray>← Anterior"
+      if: "{has_prev}"
+      actions: ["[page] prev"]
+    - label: "<gray>Próxima →"
+      if: "{has_next}"
+      actions: ["[page] next"]
+    - label: "<yellow>Integrantes"
+      if: "{has_party}"
+      tooltip: "Teleporte, seguir e gerenciar integrantes"
+      actions: ["[open] orbitparty:membros"]
+    - label: "<aqua>The Bridge 1v1"
+      if: "{has_party}"
+      tooltip: "Entrar em uma partida casual com um amigo"
+      actions:
+        - "[player] party fila bridge 1v1"
+        - "[close]"
+    - label: "<aqua>The Bridge 2v2"
+      if: "{has_party}"
+      tooltip: "Jogar em dupla, no mesmo time"
+      actions:
+        - "[player] party fila bridge 2v2"
+        - "[close]"
+    - label: "<light_purple>HUD"
+      if: "{has_party}"
+      tooltip: "Mostra ou oculta o resumo da Party"
+      actions:
+        - "[player] party hud"
+    - label: "<red>Sair da Party"
+      if: "{has_party}"
+      actions:
+        - "[player] party sair"
+        - "[close]"
+    - label: "<dark_red>Dissolver"
+      if: "{is_leader}"
+      tooltip: "Remove a Party para todos"
+      actions:
+        - "[open] orbitparty:confirmar_dissolver"
+  exit:
+    label: "Fechar"
+
+membros:
+  title: "<light_purple><bold>Integrantes</bold>"
+  columns: 1
+  body:
+    - "<gray>Escolha um integrante da sua Party."
+  buttons:
+    - for-each: party_others
+      label: "{row.name} <gray>· {row.server}"
+      actions:
+        - "[open] orbitparty:integrante target={row.name}"
+    - label: "<gray>← Voltar"
+      actions: ["[back]"]
+  exit:
+    label: "Fechar"
+
+integrante:
+  title: "<light_purple>{target}"
+  columns: 2
+  body:
+    - "<gray>O que você quer fazer com <white>{target}<gray>?"
+  buttons:
+    - label: "<aqua>Pedir teleporte"
+      tooltip: "{target} precisa aceitar"
+      actions:
+        - "[player] party tp {target}"
+        - "[close]"
+    - label: "<green>Ir até o servidor"
+      tooltip: "Vai para o servidor em que {target} está"
+      actions:
+        - "[player] party seguir {target}"
+        - "[close]"
+    - label: "<gold>Passar liderança"
+      if: "{is_leader}"
+      actions:
+        - "[player] party lider {target}"
+        - "[close]"
+    - label: "<red>Expulsar"
+      if: "{is_leader}"
+      actions:
+        - "[player] party expulsar {target}"
+        - "[close]"
+    - label: "<gray>← Voltar"
+      actions: ["[back]"]
+  exit:
+    label: "Fechar"
+
+confirmar_dissolver:
+  type: confirmation
+  title: "<dark_red>Dissolver a Party?"
+  body:
+    - "<gray>Todos os integrantes serão removidos. Essa ação não pode ser desfeita."
+  confirm:
+    label: "<red>Dissolver"
+    actions:
+      - "[player] party dissolver"
+      - "[close]"
+  cancel:
+    label: "<gray>Cancelar"
+    actions: ["[back]"]

@@ -182,7 +182,7 @@
     },
     {
       "type": "bitmap",
-      "file": "logo/orbit-wordmark-scoreboard.png",
+      "file": "logo/orbit-wordmark.png",
       "ascent": 12,
       "height": 16,
       "chars": [
@@ -210,8 +210,8 @@
     {
       "type": "bitmap",
       "file": "logo/random-kits.png",
-      "ascent": 14,
-      "height": 16,
+      "ascent": 25,
+      "height": 28,
       "chars": [
         ""
       ]

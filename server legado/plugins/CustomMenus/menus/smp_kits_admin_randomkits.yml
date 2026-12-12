@@ -1,7 +1,0 @@
-id: smp_kits_admin_randomkits
-title: <dark_purple>Kits RANDOMKITS
-rows: 6
-columns: 9
-scope: smp
-appearance:
-  style: VANILLA

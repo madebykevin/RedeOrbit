@@ -1,15 +1,64 @@
 worlds:
   minecraft_randomkits:
     storage:
-    - null
-    - null
-    - null
-    - null
-    - null
-    - null
-    - null
-    - null
-    - null
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:stone_axe
+      count: 1
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:stone_axe
+      count: 1
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:oak_planks
+      count: 32
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:lava_bucket
+      count: 1
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:blaze_powder
+      count: 1
+      components:
+        minecraft:lore: '[{color:"gray",text:"Cura 4 corações, regeneração II por
+          5 segundos e escudo de absorção."},{color:"yellow",text:"Ativação: clique
+          direito (ar ou bloco) para usar."}]'
+        minecraft:max_stack_size: '1'
+        minecraft:custom_name: '{color:"light_purple",text:"Coracao Da Fenix"}'
+        minecraft:custom_data: '{PublicBukkitValues:{"randomkits:randomkits_power":"coracao-da-fenix"}}'
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:cooked_beef
+      count: 32
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:iron_axe
+      count: 1
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:bedrock
+      count: 1
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:nether_star
+      count: 1
+      components:
+        minecraft:lore: '[{color:"white",italic:0b,text:"Clique direito para abrir"},{color:"white",italic:0b,text:"/admin
+          guardar — tirar para o x1"},{color:"white",italic:0b,text:"/admin item —
+          recuperar"}]'
+        minecraft:custom_name: '{color:"light_purple",italic:0b,text:"Painel administrativo"}'
+        minecraft:custom_data: '{PublicBukkitValues:{"orbitadmin:admin_star":1b}}'
+      schema_version: 1
     - null
     - null
     - null
@@ -38,15 +87,36 @@ worlds:
     - null
     - null
     armor:
-    - null
-    - null
-    - null
-    - null
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:leather_boots
+      count: 1
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:chainmail_leggings
+      count: 1
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:golden_chestplate
+      count: 1
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:iron_helmet
+      count: 1
+      components:
+        minecraft:enchantments: '{"minecraft:projectile_protection":1,"minecraft:vanishing_curse":1}'
+      schema_version: 1
     offhand:
       ==: org.bukkit.inventory.ItemStack
-      schema_version: 1
-      id: minecraft:air
       DataVersion: 5023
+      id: minecraft:shield
+      count: 1
+      components:
+        minecraft:enchantments: '{"minecraft:vanishing_curse":1}'
+      schema_version: 1
     ender-chest:
     - null
     - null
@@ -130,9 +200,9 @@ worlds:
     - null
     offhand:
       ==: org.bukkit.inventory.ItemStack
-      schema_version: 1
-      id: minecraft:air
       DataVersion: 5023
+      id: minecraft:air
+      schema_version: 1
     ender-chest:
     - null
     - null
@@ -263,9 +333,9 @@ worlds:
       schema_version: 1
     offhand:
       ==: org.bukkit.inventory.ItemStack
-      schema_version: 1
-      id: minecraft:air
       DataVersion: 5023
+      id: minecraft:air
+      schema_version: 1
     ender-chest:
     - ==: org.bukkit.inventory.ItemStack
       DataVersion: 5023
@@ -405,9 +475,9 @@ worlds:
     - null
     offhand:
       ==: org.bukkit.inventory.ItemStack
-      schema_version: 1
-      id: minecraft:air
       DataVersion: 5023
+      id: minecraft:air
+      schema_version: 1
     ender-chest:
     - null
     - null

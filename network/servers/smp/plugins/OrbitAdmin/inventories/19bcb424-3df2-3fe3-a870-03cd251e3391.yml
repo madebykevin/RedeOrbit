@@ -91,9 +91,9 @@ worlds:
     - null
     offhand:
       ==: org.bukkit.inventory.ItemStack
-      DataVersion: 5023
-      schema_version: 1
       id: minecraft:air
+      schema_version: 1
+      DataVersion: 5023
     ender-chest:
     - null
     - null
@@ -297,47 +297,11 @@ worlds:
     storage:
     - null
     - null
-    - ==: org.bukkit.inventory.ItemStack
-      DataVersion: 5023
-      id: minecraft:written_book
-      count: 1
-      components:
-        minecraft:written_book_content: '{author:"Rede Orbit",pages:[{raw:{extra:[{bold:1b,color:"dark_purple",italic:0b,obfuscated:0b,strikethrough:0b,text:"REGRAS
-          DA ORBIT\n\n",underlined:0b},{bold:0b,color:"black",italic:0b,text:"• Respeite
-          jogadores e equipe.\n\n"},{color:"black",italic:0b,text:"• Não use hacks
-          ou vantagens externas.\n\n"},{color:"black",italic:0b,text:"• Não abuse
-          de bugs ou exploits."}],text:""}},{raw:{extra:[{bold:1b,color:"dark_purple",italic:0b,obfuscated:0b,strikethrough:0b,text:"BOA
-          CONVIVÊNCIA\n\n",underlined:0b},{bold:0b,color:"black",italic:0b,text:"•
-          Evite spam e ofensas no chat.\n\n"},{color:"black",italic:0b,text:"• Siga
-          as regras específicas de cada modo e as orientações da equipe.\n\n"},{color:"black",italic:0b,text:"Divirta-se
-          e bom jogo!"}],text:""}}],title:{raw:"Regras da Rede Orbit"}}'
-        minecraft:lore: '[{color:"white",italic:0b,text:"Clique para consultar as
-          regras da rede"}]'
-        minecraft:custom_name: '{color:"light_purple",italic:0b,text:"Regras"}'
-        minecraft:custom_data: '{PublicBukkitValues:{"orbitadmin:lobby_rules":1b}}'
-      schema_version: 1
     - null
-    - ==: org.bukkit.inventory.ItemStack
-      DataVersion: 5023
-      id: minecraft:clock
-      count: 1
-      components:
-        minecraft:item_model: '"orbit:controller"'
-        minecraft:lore: '[{color:"white",italic:0b,text:"Clique direito para abrir"},{color:"white",italic:0b,text:"Ou
-          use /modos"}]'
-        minecraft:custom_name: '{color:"light_purple",italic:0b,text:"Selecionar modo"}'
-        minecraft:custom_data: '{PublicBukkitValues:{"orbitadmin:lobby_compass":1b}}'
-      schema_version: 1
     - null
-    - ==: org.bukkit.inventory.ItemStack
-      DataVersion: 5023
-      id: minecraft:gray_dye
-      count: 1
-      components:
-        minecraft:lore: '[{color:"white",italic:0b,text:"Clique para esconder os jogadores"}]'
-        minecraft:custom_name: '{color:"gray",italic:0b,text:"Jogadores visíveis"}'
-        minecraft:custom_data: '{PublicBukkitValues:{"orbitadmin:lobby_player_visibility":1b}}'
-      schema_version: 1
+    - null
+    - null
+    - null
     - null
     - null
     - null
@@ -374,9 +338,9 @@ worlds:
     - null
     offhand:
       ==: org.bukkit.inventory.ItemStack
-      DataVersion: 5023
-      schema_version: 1
       id: minecraft:air
+      schema_version: 1
+      DataVersion: 5023
     ender-chest:
     - null
     - null
@@ -407,18 +371,114 @@ worlds:
     - null
   minecraft_smp:
     storage:
-    - null
-    - null
-    - null
-    - null
-    - null
-    - null
-    - null
-    - null
-    - null
-    - null
-    - null
-    - null
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:netherite_sword
+      count: 1
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:bow
+      count: 1
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:enchanted_golden_apple
+      count: 32
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:spawner
+      count: 1
+      components:
+        minecraft:lore: '[{color:"gray",text:"Spawner evolutivo do Orbit SMP"},{color:"dark_gray",text:"ID
+          protegido"}]'
+        minecraft:custom_name: '{bold:1b,extra:[{color:"#8B35FF",text:"S"},{color:"#8F39FF",text:"p"},{color:"#933DFF",text:"a"},{color:"#9741FF",text:"w"},{color:"#9B45FF",text:"n"},{color:"#9F49FF",text:"e"},{color:"#A34DFF",text:"r"},{color:"#A751FF",text:"
+          "},{color:"#AB55FF",text:"d"},{color:"#AF59FF",text:"e"},{color:"#B35DFF",text:"
+          "},{color:"#B761FF",text:"G"},{color:"#BB65FF",text:"a"},{color:"#BF69FF",text:"l"},{color:"#C36DFF",text:"i"},{color:"#C771FF",text:"n"},{color:"#CB75FF",text:"h"},{color:"#CF79FF",text:"a"}],text:""}'
+        minecraft:custom_data: '{PublicBukkitValues:{"orbitsmp:spawner-id":"328cc94d-5581-4344-bebd-f52f3fa0c59d"}}'
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:spawner
+      count: 1
+      components:
+        minecraft:lore: '[{color:"gray",text:"Spawner evolutivo do Orbit SMP"},{color:"dark_gray",text:"ID
+          protegido"}]'
+        minecraft:custom_name: '{bold:1b,extra:[{color:"#8B35FF",text:"S"},{color:"#8F39FF",text:"p"},{color:"#923CFF",text:"a"},{color:"#9640FF",text:"w"},{color:"#9943FF",text:"n"},{color:"#9D47FF",text:"e"},{color:"#A04AFF",text:"r"},{color:"#A44EFF",text:"
+          "},{color:"#A852FF",text:"d"},{color:"#AB55FF",text:"e"},{color:"#AF59FF",text:"
+          "},{color:"#B25CFF",text:"E"},{color:"#B660FF",text:"s"},{color:"#BA64FF",text:"q"},{color:"#BD67FF",text:"u"},{color:"#C16BFF",text:"e"},{color:"#C46EFF",text:"l"},{color:"#C872FF",text:"e"},{color:"#CB75FF",text:"t"},{color:"#CF79FF",text:"o"}],text:""}'
+        minecraft:custom_data: '{PublicBukkitValues:{"orbitsmp:spawner-id":"a109fa56-7f41-4e72-af01-beeb4110dfe0"}}'
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:spawner
+      count: 1
+      components:
+        minecraft:lore: '[{color:"gray",text:"Spawner evolutivo do Orbit SMP"},{color:"dark_gray",text:"ID
+          protegido"}]'
+        minecraft:custom_name: '{bold:1b,extra:[{color:"#8B35FF",text:"S"},{color:"#903AFF",text:"p"},{color:"#943EFF",text:"a"},{color:"#9943FF",text:"w"},{color:"#9D47FF",text:"n"},{color:"#A24CFF",text:"e"},{color:"#A650FF",text:"r"},{color:"#AB55FF",text:"
+          "},{color:"#AF59FF",text:"d"},{color:"#B45EFF",text:"e"},{color:"#B862FF",text:"
+          "},{color:"#BD67FF",text:"B"},{color:"#C16BFF",text:"l"},{color:"#C670FF",text:"a"},{color:"#CA74FF",text:"z"},{color:"#CF79FF",text:"e"}],text:""}'
+        minecraft:custom_data: '{PublicBukkitValues:{"orbitsmp:spawner-id":"6796f376-2cc0-4c8b-9aea-49ee97fe7604"}}'
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:spawner
+      count: 1
+      components:
+        minecraft:lore: '[{color:"gray",text:"Spawner evolutivo do Orbit SMP"},{color:"dark_gray",text:"ID
+          protegido"}]'
+        minecraft:custom_name: '{bold:1b,extra:[{color:"#8B35FF",text:"S"},{color:"#903AFF",text:"p"},{color:"#943EFF",text:"a"},{color:"#9943FF",text:"w"},{color:"#9D47FF",text:"n"},{color:"#A24CFF",text:"e"},{color:"#A650FF",text:"r"},{color:"#AB55FF",text:"
+          "},{color:"#AF59FF",text:"d"},{color:"#B45EFF",text:"e"},{color:"#B862FF",text:"
+          "},{color:"#BD67FF",text:"Z"},{color:"#C16BFF",text:"u"},{color:"#C670FF",text:"m"},{color:"#CA74FF",text:"b"},{color:"#CF79FF",text:"i"}],text:""}'
+        minecraft:custom_data: '{PublicBukkitValues:{"orbitsmp:spawner-id":"28688839-6bca-41e1-8b61-12fa9293c560"}}'
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:spawner
+      count: 1
+      components:
+        minecraft:lore: '[{color:"gray",text:"Spawner evolutivo do Orbit SMP"},{color:"dark_gray",text:"ID
+          protegido"}]'
+        minecraft:custom_name: '{bold:1b,extra:[{color:"#8B35FF",text:"S"},{color:"#903AFF",text:"p"},{color:"#943EFF",text:"a"},{color:"#9943FF",text:"w"},{color:"#9D47FF",text:"n"},{color:"#A24CFF",text:"e"},{color:"#A650FF",text:"r"},{color:"#AB55FF",text:"
+          "},{color:"#AF59FF",text:"d"},{color:"#B45EFF",text:"e"},{color:"#B862FF",text:"
+          "},{color:"#BD67FF",text:"P"},{color:"#C16BFF",text:"o"},{color:"#C670FF",text:"r"},{color:"#CA74FF",text:"c"},{color:"#CF79FF",text:"o"}],text:""}'
+        minecraft:custom_data: '{PublicBukkitValues:{"orbitsmp:spawner-id":"2821141b-7cd2-42a4-b653-f0c56066a175"}}'
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:nether_star
+      count: 1
+      components:
+        minecraft:lore: '[{color:"white",italic:0b,text:"Clique direito para abrir"},{color:"white",italic:0b,text:"/admin
+          guardar — tirar para o x1"},{color:"white",italic:0b,text:"/admin item —
+          recuperar"}]'
+        minecraft:custom_name: '{color:"light_purple",italic:0b,text:"Painel administrativo"}'
+        minecraft:custom_data: '{PublicBukkitValues:{"orbitadmin:admin_star":1b}}'
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:spectral_arrow
+      count: 64
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:spectral_arrow
+      count: 64
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:spawner
+      count: 1
+      components:
+        minecraft:lore: '[{color:"gray",text:"Spawner evolutivo do Orbit SMP"},{color:"dark_gray",text:"ID
+          protegido"}]'
+        minecraft:custom_name: '{bold:1b,extra:[{color:"#8B35FF",text:"S"},{color:"#8F39FF",text:"p"},{color:"#943EFF",text:"a"},{color:"#9842FF",text:"w"},{color:"#9C46FF",text:"n"},{color:"#A04AFF",text:"e"},{color:"#A54FFF",text:"r"},{color:"#A953FF",text:"
+          "},{color:"#AD57FF",text:"d"},{color:"#B15BFF",text:"e"},{color:"#B660FF",text:"
+          "},{color:"#BA64FF",text:"B"},{color:"#BE68FF",text:"r"},{color:"#C26CFF",text:"e"},{color:"#C771FF",text:"e"},{color:"#CB75FF",text:"z"},{color:"#CF79FF",text:"e"}],text:""}'
+        minecraft:custom_data: '{PublicBukkitValues:{"orbitsmp:spawner-id":"fc0a4e15-9b95-4781-9b2a-ab1fd1f6da2e"}}'
+      schema_version: 1
     - null
     - null
     - null
@@ -444,15 +504,32 @@ worlds:
     - null
     - null
     armor:
-    - null
-    - null
-    - null
-    - null
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:netherite_boots
+      count: 1
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:netherite_leggings
+      count: 1
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:netherite_chestplate
+      count: 1
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:netherite_helmet
+      count: 1
+      schema_version: 1
     offhand:
       ==: org.bukkit.inventory.ItemStack
       DataVersion: 5023
+      id: minecraft:shield
+      count: 1
       schema_version: 1
-      id: minecraft:air
     ender-chest:
     - null
     - null
@@ -526,9 +603,9 @@ worlds:
     - null
     offhand:
       ==: org.bukkit.inventory.ItemStack
-      DataVersion: 5023
-      schema_version: 1
       id: minecraft:air
+      schema_version: 1
+      DataVersion: 5023
     ender-chest:
     - null
     - null
@@ -602,9 +679,95 @@ worlds:
     - null
     offhand:
       ==: org.bukkit.inventory.ItemStack
-      DataVersion: 5023
-      schema_version: 1
       id: minecraft:air
+      schema_version: 1
+      DataVersion: 5023
+    ender-chest:
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+  minecraft_overworld:
+    storage:
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:nether_star
+      count: 1
+      components:
+        minecraft:lore: '[{color:"white",italic:0b,text:"Clique direito para abrir"},{color:"white",italic:0b,text:"/admin
+          guardar — tirar para o x1"},{color:"white",italic:0b,text:"/admin item —
+          recuperar"}]'
+        minecraft:custom_name: '{color:"light_purple",italic:0b,text:"Painel administrativo"}'
+        minecraft:custom_data: '{PublicBukkitValues:{"orbitadmin:admin_star":1b}}'
+      schema_version: 1
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    armor:
+    - null
+    - null
+    - null
+    - null
+    offhand:
+      ==: org.bukkit.inventory.ItemStack
+      id: minecraft:air
+      schema_version: 1
+      DataVersion: 5023
     ender-chest:
     - null
     - null

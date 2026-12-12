@@ -8,6 +8,7 @@ import com.velocitypowered.api.event.Subscribe;
 import com.velocitypowered.api.event.command.CommandExecuteEvent;
 import com.velocitypowered.api.event.connection.PluginMessageEvent;
 import com.velocitypowered.api.event.proxy.ProxyInitializeEvent;
+import com.velocitypowered.api.plugin.annotation.DataDirectory;
 import com.velocitypowered.api.proxy.Player;
 import com.velocitypowered.api.proxy.ProxyServer;
 import com.velocitypowered.api.proxy.ServerConnection;
@@ -30,6 +31,7 @@ import java.util.concurrent.TimeUnit;
 public final class OrbitProxyCommands {
     private final ProxyServer proxy;
     private final Logger logger;
+    private final RestReminder rest;
     private final MinecraftChannelIdentifier bridgeChannel = MinecraftChannelIdentifier.create("orbit", "bridge");
     private final MinecraftChannelIdentifier bridgeCommandChannel = MinecraftChannelIdentifier.create("orbit", "bridge-command");
     private final MinecraftChannelIdentifier dialogCommandChannel = MinecraftChannelIdentifier.create("orbit", "dialog-command");
@@ -38,9 +40,10 @@ public final class OrbitProxyCommands {
     private final Map<UUID, String> pendingServerTargets = new HashMap<>();
 
     @Inject
-    public OrbitProxyCommands(ProxyServer proxy, Logger logger) {
+    public OrbitProxyCommands(ProxyServer proxy, Logger logger, @DataDirectory java.nio.file.Path dataDirectory) {
         this.proxy = proxy;
         this.logger = logger;
+        this.rest = new RestReminder(this, proxy, logger, dataDirectory);
     }
 
     @Subscribe
@@ -64,6 +67,7 @@ public final class OrbitProxyCommands {
             commands.register(commands.metaBuilder(route.getKey()).plugin(this).build(), new RouteCommand(route.getValue()));
         }
         logger.info("Comandos de conexão Orbit registrados: {}", routes.keySet());
+        rest.start();
     }
 
     @Subscribe

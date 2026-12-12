@@ -1,0 +1,36 @@
+name: OrbitStats
+version: 1.0.0
+main: net.redeorbit.stats.OrbitStats
+api-version: '1.21'
+description: Estatísticas globais da Rede Orbit (abates, mortes, horas, vitórias e derrotas), perfil e amigos no PostgreSQL compartilhado, com pódio de NPCs no lobby.
+softdepend: [PlaceholderAPI, FancyNpcs, SkinsRestorer, DialogEngine, CustomMenus, ViaVersion, LuckPerms, OrbitParty]
+libraries:
+  - org.postgresql:postgresql:42.7.7
+commands:
+  orbitstats:
+    description: Estatísticas globais da rede (ranking, importação e pódio)
+    usage: /orbitstats <top|status|importar|atualizar>
+    aliases: [estatisticas, ostats, rankglobal, stats-orbit]
+    permission: orbitstats.admin
+  perfil:
+    description: Abre o perfil global de um jogador (o seu, se não informar nome)
+    usage: /perfil [jogador]
+    aliases: [profile, perfilorbit, orbitperfil]
+    permission: orbitstats.perfil
+  amigos:
+    description: Abre a lista de amigos
+    usage: /amigos
+    aliases: [friends, listaamigos, listadeamigos]
+    permission: orbitstats.perfil
+  amigo:
+    description: Gerencia amigos (adicionar, remover, aceitar e negar pedidos)
+    usage: /amigo <add|remover|aceitar|negar|lista> [jogador]
+    aliases: [friend, amizade, amg]
+    permission: orbitstats.perfil
+permissions:
+  orbitstats.perfil:
+    description: Usar o perfil e os amigos
+    default: true
+  orbitstats.admin:
+    description: Ver o ranking, importar dados antigos e atualizar o pódio
+    default: op

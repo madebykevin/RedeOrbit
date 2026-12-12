@@ -16,7 +16,7 @@ items:
     - <gray>• <green>Recursos ilimitados
     - <gray>• <light_purple>Grandes projetos
     - <gray>• <yellow>Crie sem limites
-    - '{orbit_server_creative_status}'
+    - '{papi.orbitnet_creative_estado}'
     - <yellow>Clique para entrar.
     glow: true
     hidden: false

@@ -1,0 +1,14 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "orbit:vip-hypernova"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "orbit:vip-hypernova"
+      }
+    ]
+  }
+}

@@ -42,13 +42,15 @@ final class MenuDefinition {
         boolean showNativeInfo;
         ItemStack heldItem;
         Integer customModelData;
+        /** Modelo de item do resource pack (ex.: orbit:skin/espada-cosmica); vazio usa o do material. */
+        String itemModel = "";
         final Map<String, List<MenuAction>> actions = new LinkedHashMap<>();
 
         MenuItem copy() {
             MenuItem result = new MenuItem();
             result.material = material; result.amount = amount; result.name = name;
             result.lore = new ArrayList<>(lore); result.permission = permission; result.world = world;
-            result.glow = glow; result.hidden = hidden; result.customModelData = customModelData;
+            result.glow = glow; result.hidden = hidden; result.customModelData = customModelData; result.itemModel = itemModel;
             result.useHeldItem = useHeldItem; result.showNativeInfo = showNativeInfo;
             result.heldItem = heldItem == null ? null : heldItem.clone();
             actions.forEach((click, list) -> result.actions.put(click, new ArrayList<>(list)));

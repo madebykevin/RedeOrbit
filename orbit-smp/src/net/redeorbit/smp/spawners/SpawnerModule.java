@@ -44,10 +44,14 @@ public final class SpawnerModule implements Listener, CommandExecutor, TabComple
     private static final String LOOT = "orbit_spawners_loot", UPGRADE = "orbit_spawners_upgrade";
     private static final String ADMIN = "orbit_spawners_admin";
     private static final List<EntityType> TYPES = List.of(EntityType.CHICKEN, EntityType.SKELETON, EntityType.BLAZE,
-            EntityType.ZOMBIE, EntityType.BREEZE, EntityType.PIG);
+            EntityType.ZOMBIE, EntityType.BREEZE, EntityType.PIG, EntityType.CAVE_SPIDER);
     private static final Map<EntityType, String> NAMES = Map.of(
             EntityType.CHICKEN,"Galinha",EntityType.SKELETON,"Esqueleto",EntityType.BLAZE,"Blaze",
-            EntityType.ZOMBIE,"Zumbi",EntityType.BREEZE,"Breeze",EntityType.PIG,"Porco");
+            EntityType.ZOMBIE,"Zumbi",EntityType.BREEZE,"Breeze",EntityType.PIG,"Porco",EntityType.CAVE_SPIDER,"Aranha das Cavernas");
+    private static final Map<EntityType, String> COLORS = Map.of(
+            EntityType.CHICKEN,"<#ffe9a8>",EntityType.SKELETON,"<#d9dde3>",EntityType.BLAZE,"<#ff9a1f>",
+            EntityType.ZOMBIE,"<#6fd16f>",EntityType.BREEZE,"<#8fdcff>",EntityType.PIG,"<#ffa6c0>",EntityType.CAVE_SPIDER,"<#2fc7b0>");
+    private static String color(EntityType type){return COLORS.getOrDefault(type,"<light_purple>");}
     private final OrbitSMP plugin;
     private final NamespacedKey itemIdKey, visualIdKey, blockIdKey;
     private final Map<String, Data> records = new ConcurrentHashMap<>();
@@ -187,9 +191,9 @@ public final class SpawnerModule implements Listener, CommandExecutor, TabComple
 
     private void createMenus() throws Exception {
         create(SHOP,"<gradient:#8b35ff:#cf79ff><bold>LOJA DE SPAWNERS - ORBIT</bold></gradient>",3);
-        int[] slots={10,11,12,13,14,15}; String[] mats={"EGG","BONE","BLAZE_ROD","ROTTEN_FLESH","BREEZE_ROD","PORKCHOP"};
+        int[] slots={10,11,12,13,14,15,16}; String[] mats={"EGG","BONE","BLAZE_ROD","ROTTEN_FLESH","BREEZE_ROD","PORKCHOP","FERMENTED_SPIDER_EYE"};
         for(int i=0;i<TYPES.size();i++) { EntityType type=TYPES.get(i); int slot=slots[i]; String key=type.name().toLowerCase(Locale.ROOT);
-            set(SHOP,slot,mats[i],1,"<light_purple><bold>Spawner de "+NAMES.get(type)+"</bold>",List.of("<gray>Geração inicial: 1 a cada "+rate(type,1)+"s","<gray>Limite: "+maxMobs()+" criaturas","<yellow>Preço: "+priceText(type),"<gray>Melhorias até o nível "+maxLevel(),"<green>Clique para comprar"),"orbit.spawners.buy",key);
+            set(SHOP,slot,mats[i],1,color(type)+"<bold>Spawner de "+NAMES.get(type)+"</bold>",List.of("<gray>Geração inicial: 1 a cada "+rate(type,1)+"s","<gray>Limite: "+maxMobs()+" criaturas","<yellow>Preço: "+priceText(type),"<gray>Melhorias até o nível "+maxLevel(),"<green>Clique para comprar"),"orbit.spawners.buy",key);
         }
         create(MANAGER,"<gradient:#8b35ff:#cf79ff><bold>GERENCIADOR DE SPAWNER</bold></gradient>",3);
         set(MANAGER,4,"SPAWNER",1,"<light_purple>Spawner de {spawner_type}",List.of("<gray>Nível: <white>{spawner_level}","<gray>Acumulados: <white>{spawner_mobs}","<gray>Geração: <white>1 / {spawner_rate}","<gray>XP guardado: <white>{spawner_xp}"),null,null);
@@ -274,11 +278,11 @@ public final class SpawnerModule implements Listener, CommandExecutor, TabComple
     private void refreshShop(){
         if(menuApi==null)return;
         try{
-            int[] slots={10,11,12,13,14,15};
-            String[] mats={"EGG","BONE","BLAZE_ROD","ROTTEN_FLESH","BREEZE_ROD","PORKCHOP"};
+            int[] slots={10,11,12,13,14,15,16};
+            String[] mats={"EGG","BONE","BLAZE_ROD","ROTTEN_FLESH","BREEZE_ROD","PORKCHOP","FERMENTED_SPIDER_EYE"};
             for(int i=0;i<TYPES.size();i++){
                 EntityType type=TYPES.get(i);
-                menuCall("setItem",SHOP,slots[i],mats[i],1,"<light_purple><bold>Spawner de "+NAMES.get(type)+"</bold>",List.of("<gray>Geração inicial: 1 a cada "+rate(type,1)+"s","<gray>Limite: "+maxMobs()+" criaturas","<yellow>Preço: "+priceText(type),"<gray>Melhorias até o nível "+maxLevel(),"<green>Clique para comprar"));
+                menuCall("setItem",SHOP,slots[i],mats[i],1,color(type)+"<bold>Spawner de "+NAMES.get(type)+"</bold>",List.of("<gray>Geração inicial: 1 a cada "+rate(type,1)+"s","<gray>Limite: "+maxMobs()+" criaturas","<yellow>Preço: "+priceText(type),"<gray>Melhorias até o nível "+maxLevel(),"<green>Clique para comprar"));
             }
         }catch(Exception ex){plugin.getLogger().warning("Não foi possível atualizar a loja de spawners: "+ex.getMessage());}
     }
@@ -289,9 +293,10 @@ public final class SpawnerModule implements Listener, CommandExecutor, TabComple
 
     private ItemStack createSpawnerItem(Player owner,EntityType type){String id=UUID.randomUUID().toString();Data d=new Data();d.id=id;d.owner=owner.getUniqueId();d.ownerName=owner.getName();d.type=type;d.level=1;d.perHit=Math.max(1,Math.min(maxHit(),config().getInt("combat.default-mobs-per-hit",1)));d.xp=0;d.mobs=0;d.placed=false;d.nextAt=System.currentTimeMillis()+rate(type,1)*1000L;records.put(id,d);mark(d,true);ItemStack item=new ItemStack(Material.SPAWNER);ItemMeta meta=item.getItemMeta();meta.displayName(MM.deserialize("<gradient:#8b35ff:#cf79ff><bold>Spawner de "+NAMES.get(type)+"</bold></gradient>"));meta.lore(List.of(MM.deserialize("<gray>Spawner evolutivo do Orbit SMP"),MM.deserialize("<dark_gray>ID protegido")));meta.getPersistentDataContainer().set(itemIdKey,PersistentDataType.STRING,id);item.setItemMeta(meta);return item;}
 
-    @EventHandler(priority=EventPriority.HIGHEST,ignoreCancelled=true) public void place(BlockPlaceEvent e){ItemStack item=e.getItemInHand();if(item==null||!item.hasItemMeta())return;String id=item.getItemMeta().getPersistentDataContainer().get(itemIdKey,PersistentDataType.STRING);if(id==null)return;Data d=records.get(id);if(d==null||d.placed){e.setCancelled(true);plugin.tell(e.getPlayer(),"<red>Este spawner não é válido ou já foi colocado.");return;}if(!plugin.isSmpWorld(e.getBlock().getWorld().getName())){e.setCancelled(true);plugin.tell(e.getPlayer(),"<red>Use spawners evolutivos somente nos mundos do SMP.");return;}if(!d.owner.equals(e.getPlayer().getUniqueId())&&!d.trusted.contains(e.getPlayer().getUniqueId())){e.setCancelled(true);plugin.tell(e.getPlayer(),"<red>Este spawner pertence a outra pessoa.");return;}Block b=e.getBlockPlaced();d.placed=true;placedByBlock.put(blockKey(b.getWorld().getName(),b.getX(),b.getY(),b.getZ()),d.id);d.world=b.getWorld().getName();d.x=b.getX();d.y=b.getY();d.z=b.getZ();d.nextAt=System.currentTimeMillis()+rate(d.type,d.level)*1000L;mark(d,true);Bukkit.getScheduler().runTask(plugin,()->{if(b.getType()==Material.SPAWNER&&b.getState() instanceof CreatureSpawner cs){cs.setSpawnedType(d.type);cs.setMinSpawnDelay(1_000_000);cs.setMaxSpawnDelay(1_000_000);cs.setRequiredPlayerRange(0);cs.getPersistentDataContainer().set(blockIdKey,PersistentDataType.STRING,d.id);cs.update(true,false);}});}
+    @EventHandler(priority=EventPriority.HIGHEST,ignoreCancelled=true) public void place(BlockPlaceEvent e){ItemStack item=e.getItemInHand();if(item==null||!item.hasItemMeta())return;String id=item.getItemMeta().getPersistentDataContainer().get(itemIdKey,PersistentDataType.STRING);if(id==null)return;Data d=records.get(id);if(d==null||d.placed){e.setCancelled(true);plugin.tell(e.getPlayer(),"<red>Este spawner não é válido ou já foi colocado.");return;}if(!plugin.isSmpWorld(e.getBlock().getWorld().getName())){e.setCancelled(true);plugin.tell(e.getPlayer(),"<red>Use spawners evolutivos somente nos mundos do SMP.");return;}if(!d.owner.equals(e.getPlayer().getUniqueId())&&!d.trusted.contains(e.getPlayer().getUniqueId())){e.setCancelled(true);plugin.tell(e.getPlayer(),"<red>Este spawner pertence a outra pessoa.");return;}Block b=e.getBlockPlaced();d.placed=true;placedByBlock.put(blockKey(b.getWorld().getName(),b.getX(),b.getY(),b.getZ()),d.id);d.world=b.getWorld().getName();d.x=b.getX();d.y=b.getY();d.z=b.getZ();d.nextAt=System.currentTimeMillis()+rate(d.type,d.level)*1000L;mark(d,true);Bukkit.getScheduler().runTask(plugin,()->{if(b.getType()==Material.SPAWNER&&b.getState() instanceof CreatureSpawner cs){cs.setSpawnedType(d.type);cs.setMaxSpawnDelay(1_000_000);cs.setMinSpawnDelay(1_000_000);cs.setRequiredPlayerRange(0);cs.getPersistentDataContainer().set(blockIdKey,PersistentDataType.STRING,d.id);cs.update(true,false);}});}
 
     @EventHandler(priority=EventPriority.HIGHEST) public void interact(PlayerInteractEvent e){if(e.getHand()!=EquipmentSlot.HAND||e.getAction()!=Action.RIGHT_CLICK_BLOCK||e.getClickedBlock()==null||e.getClickedBlock().getType()!=Material.SPAWNER)return;Data d=at(e.getClickedBlock());if(d==null)return;e.setCancelled(true);e.setUseInteractedBlock(Event.Result.DENY);e.setUseItemInHand(Event.Result.DENY);openManager(e.getPlayer(),d);}
+    @EventHandler(priority=EventPriority.HIGHEST) public void clickVisual(PlayerInteractEntityEvent e){String id=e.getRightClicked().getPersistentDataContainer().get(visualIdKey,PersistentDataType.STRING);if(id==null)return;e.setCancelled(true);if(e.getHand()!=EquipmentSlot.HAND)return;openManager(e.getPlayer(),records.get(id));}
     private void openManager(Player p,Data d){if(d==null||!d.placed){plugin.tell(p,"<red>Este spawner não está mais colocado.");return;}if(!canUse(p,d)){plugin.tell(p,"<red>Somente o proprietário ou jogadores autorizados podem usar este spawner.");return;}selected.put(p.getUniqueId(),d.id);if(menuApi==null){info(p,d);return;}try{open(p,MANAGER);}catch(Exception ex){plugin.tell(p,"<red>Não foi possível abrir o gerenciador.");}}
 
     @EventHandler(priority=EventPriority.HIGHEST,ignoreCancelled=true) public void attack(EntityDamageByEntityEvent e){String id=e.getEntity().getPersistentDataContainer().get(visualIdKey,PersistentDataType.STRING);if(id==null)return;e.setCancelled(true);if(!(e.getDamager() instanceof Player p))return;Data d=records.get(id);if(d==null||!d.placed||!p.getWorld().equals(e.getEntity().getWorld())||!plugin.isSmpWorld(p.getWorld().getName()))return;if(!canUse(p,d)){plugin.tell(p,"<red>Você não está autorizado neste spawner.");return;}long now=System.currentTimeMillis();String cooldownKey=p.getUniqueId()+":"+d.id;long last=attackCooldown.getOrDefault(cooldownKey,0L);if(now-last<config().getLong("combat.player-cooldown-ms",250)){return;}attackCooldown.put(cooldownKey,now);int kill=Math.min(Math.min(d.perHit,maxHit()),d.mobs);if(kill<=0){plugin.tell(p,"<yellow>Este spawner ainda não possui criaturas acumuladas.");return;}
@@ -352,7 +357,7 @@ public final class SpawnerModule implements Listener, CommandExecutor, TabComple
         mob.setAI(false);mob.setAware(false);mob.setInvulnerable(true);mob.setSilent(true);mob.setCollidable(false);mob.setGravity(false);mob.setPersistent(false);mob.setRemoveWhenFarAway(false);mob.setCanPickupItems(false);
         entity.getPersistentDataContainer().set(visualIdKey,PersistentDataType.STRING,d.id);updateVisualName(entity,d);d.visual=entity.getUniqueId();
     }
-    private void updateVisualName(Entity entity,Data d){entity.customName(MM.deserialize("<white>× "+d.mobs+" <gray>"+NAMES.get(d.type)));entity.setCustomNameVisible(true);}
+    private void updateVisualName(Entity entity,Data d){entity.customName(MM.deserialize(color(d.type)+"<bold>"+NAMES.get(d.type)+"</bold> <dark_gray>|</dark_gray> <white><bold>× "+d.mobs+"</bold>"));entity.setCustomNameVisible(true);}
 
     private void removeVisual(Data d){if(d.visual==null)return;Entity e=Bukkit.getEntity(d.visual);if(e!=null&&e.isValid())e.remove();d.visual=null;}
 
@@ -365,7 +370,7 @@ public final class SpawnerModule implements Listener, CommandExecutor, TabComple
     private int xpCapacity(){return config().getInt("experience.maximum-stored-points",1000000);}private int lootCapacity(){return config().getInt("loot.maximum-items",10000);}private int activationRadius(){return config().getInt("activation.player-radius",16);}
     private int lootCount(Data d){return d.loot.values().stream().mapToInt(Integer::intValue).sum();}
     private long priceCents(EntityType type){return Math.round(config().getDouble("shop.prices."+type.name().toLowerCase(Locale.ROOT),-1)*100.0);}
-    private String priceText(EntityType type){long cents=priceCents(type);return cents<0?"<red>não configurado":"<gold>"+plugin.formatMoney(cents)+" Lumens";}
+    private String priceText(EntityType type){long cents=priceCents(type);return cents<0?"<red>não configurado":"<gold>"+plugin.formatMoney(cents);}
     private org.bukkit.configuration.ConfigurationSection config(){return spawnerConfig.getConfigurationSection("spawners");}
     private void loadSpawnerConfig(){
         if(!configFile.exists())try{plugin.saveResource("spawners.yml",false);}catch(IllegalArgumentException ignored){}
@@ -382,7 +387,7 @@ public final class SpawnerModule implements Listener, CommandExecutor, TabComple
     private void decodeLoot(String raw,Data d){if(raw==null||raw.isBlank())return;for(String part:raw.split(",")){String[] a=part.split(":");try{Material m=Material.valueOf(a[0]);int n=Integer.parseInt(a[1]);if(m.isItem()&&n>0)d.loot.put(m,n);}catch(Exception ignored){}}}
     private void decodeTrusted(String raw,Data d){if(raw==null||raw.isBlank())return;for(String id:raw.split(","))try{d.trusted.add(UUID.fromString(id));}catch(Exception ignored){}}
 
-    private Data at(Block b){if(b==null||b.getType()!=Material.SPAWNER||!(b.getState() instanceof CreatureSpawner cs))return null;String id=cs.getPersistentDataContainer().get(blockIdKey,PersistentDataType.STRING);if(id==null)return null;Data d=records.get(id);return d!=null&&d.placed&&Objects.equals(d.world,b.getWorld().getName())&&d.x==b.getX()&&d.y==b.getY()&&d.z==b.getZ()?d:null;}
+    private Data at(Block b){if(b==null||b.getType()!=Material.SPAWNER||!(b.getState() instanceof CreatureSpawner cs))return null;String id=cs.getPersistentDataContainer().get(blockIdKey,PersistentDataType.STRING);if(id==null)id=placedByBlock.get(blockKey(b.getWorld().getName(),b.getX(),b.getY(),b.getZ()));if(id==null)return null;Data d=records.get(id);return d!=null&&d.placed&&Objects.equals(d.world,b.getWorld().getName())&&d.x==b.getX()&&d.y==b.getY()&&d.z==b.getZ()?d:null;}
     private String blockKey(String world,int x,int y,int z){return world+":"+x+":"+y+":"+z;}
     private Data targetSpawner(Player p){Block b=p.getTargetBlockExact(6);if(b!=null){Data d=at(b);if(d!=null)return d;}Entity target=p.getTargetEntity(6);if(target!=null){String id=target.getPersistentDataContainer().get(visualIdKey,PersistentDataType.STRING);if(id!=null)return records.get(id);}return null;}
     private Data selectedData(Player p){return records.get(selected.get(p.getUniqueId()));}

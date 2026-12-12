@@ -1,10 +1,10 @@
 displays:
   KITS:
     world: randomkits
-    x: 0.45329379390998975
+    x: 0.21719115399913286
     y: 0.19999999999999996
-    z: 14.482448215643963
-    yaw: -30.896088
+    z: 17.656632634510128
+    yaw: -87.33002
     pitch: 0.0
     item: DIAMOND_SWORD
     texto: <bold><gradient:#14766f:#1bc1b6>KITS</gradient><bold>|Clique para ver
@@ -18,7 +18,7 @@ displays:
     escala-linhas: []
     sombra: true
     fundo: false
-    acao: menus open rtk_kits
+    acao: menus open rdk_kits
     posicionado: true
     posicionamento:
       modo: AUTO
@@ -484,27 +484,27 @@ displays:
       tolerancia: 0.03
       distancia-maxima: 4.5
       texto-clicavel: false
-  smp_geradores:
-    world: new_smp_spawn
-    x: -177.0297171866899
-    y: 17.2
-    z: 76.44379667455966
-    yaw: -179.37334
+  rtk_talentos:
+    world: randomkits
+    x: 15.645656370913809
+    y: 0.19999999999999996
+    z: 17.324742945167095
+    yaw: 61.485046
     pitch: 0.0
-    item: SPAWNER
-    texto: <gradient:#8c8c8c:#121212><bold>ʟᴏᴊᴀ ᴅᴇ ɢᴇʀᴀᴅᴏʀᴇѕ</bold></gradient>
-    escala: 4.5
-    escala-texto: 1.0
+    item: NETHER_STAR
+    texto: <gradient:#5e60db:#8133bc:#55bbde><bold>TALENTOS</bold></gradient>|Clique
+      para ver
+    escala: 3.4
+    escala-texto: 1.7
     girando: true
     graus-por-segundo: 45.0
     flutuando: true
     amplitude-flutuacao: 0.08
-    brilho: true
-    escala-linhas:
-    - 2.0
+    brilho: false
+    escala-linhas: []
     sombra: true
     fundo: false
-    acao: spawnerloja
+    acao: menus open rdk_talentos
     posicionado: true
     posicionamento:
       modo: AUTO
@@ -526,27 +526,27 @@ displays:
       tolerancia: 0.03
       distancia-maxima: 4.5
       texto-clicavel: false
-  rtk_talentos:
-    world: randomkits
-    x: 16.441704480401416
-    y: 0.19999999999999996
-    z: 15.485091700587883
-    yaw: 90.41211
+  smp_geradores:
+    world: new_smp_spawn
+    x: -177.0297171866899
+    y: 17.2
+    z: 76.44379667455966
+    yaw: -179.37334
     pitch: 0.0
-    item: NETHER_STAR
-    texto: <gradient:#a855f7:#e879f9><bold>TALENTOS</bold></gradient>|<gray>Veja seus
-      rtk_talentos</gray>
-    escala: 3.4
-    escala-texto: 1.7
+    item: SPAWNER
+    texto: <gradient:#8c8c8c:#121212><bold>ʟᴏᴊᴀ ᴅᴇ ɢᴇʀᴀᴅᴏʀᴇѕ</bold></gradient>
+    escala: 4.5
+    escala-texto: 1.0
     girando: true
     graus-por-segundo: 45.0
     flutuando: true
     amplitude-flutuacao: 0.08
-    brilho: false
-    escala-linhas: []
+    brilho: true
+    escala-linhas:
+    - 2.0
     sombra: true
     fundo: false
-    acao: rtk_talentos
+    acao: spawnerloja
     posicionado: true
     posicionamento:
       modo: AUTO

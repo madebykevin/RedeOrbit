@@ -1,54 +1,54 @@
 _DEFAULT_:
-  tabprefix: ""
-  tagprefix: ""
+  tabprefix: "%orbitbridge_rank%"
+  tagprefix: "%orbitbridge_rank%"
   customtabname: "%player%"
   tabsuffix: ""
   tagsuffix: ""
 dono:
-  tabprefix: " "
-  tagprefix: " "
+  tabprefix: " %orbitbridge_rank%"
+  tagprefix: " %orbitbridge_rank%"
   customtabname: '<gradient:#A855F7:#D45CFF:#F0ABFC>%player%</gradient>'
 gerente:
-  tabprefix: " "
-  tagprefix: " "
+  tabprefix: " %orbitbridge_rank%"
+  tagprefix: " %orbitbridge_rank%"
   customtabname: '<gradient:#00B86B:#00E995:#79FFC3>%player%</gradient>'
 admin:
-  tabprefix: " "
-  tagprefix: " "
+  tabprefix: " %orbitbridge_rank%"
+  tagprefix: " %orbitbridge_rank%"
   customtabname: '<gradient:#FF4500:#FF7A00:#FFB347>%player%</gradient>'
 mod:
-  tabprefix: " "
-  tagprefix: " "
+  tabprefix: " %orbitbridge_rank%"
+  tagprefix: " %orbitbridge_rank%"
   customtabname: '<gradient:#195BFF:#3485FF:#73C5FF>%player%</gradient>'
 suporte:
-  tabprefix: " "
-  tagprefix: " "
+  tabprefix: " %orbitbridge_rank%"
+  tagprefix: " %orbitbridge_rank%"
   customtabname: '<gradient:#FF168A:#FF4DB8:#FF99D7>%player%</gradient>'
 parceiro:
-  tabprefix: " "
-  tagprefix: " "
+  tabprefix: " %orbitbridge_rank%"
+  tagprefix: " %orbitbridge_rank%"
   customtabname: '<gradient:#FFAAAA:#FF7799:#CC2222>%player%</gradient>'
 eclipse:
-  tabprefix: " "
-  tagprefix: " "
+  tabprefix: " %orbitbridge_rank%"
+  tagprefix: " %orbitbridge_rank%"
   customtabname: '<gradient:#5B0010:#A20E25:#E5394F>%player%</gradient>'
 astral:
-  tabprefix: " "
-  tagprefix: " "
+  tabprefix: " %orbitbridge_rank%"
+  tagprefix: " %orbitbridge_rank%"
   customtabname: '<gradient:#7043B8:#9562D8:#BF91F0>%player%</gradient>'
 quasar:
-  tabprefix: " "
-  tagprefix: " "
+  tabprefix: " %orbitbridge_rank%"
+  tagprefix: " %orbitbridge_rank%"
   customtabname: '<gradient:#167F9F:#39B4D0:#81D8E8>%player%</gradient>'
 blazar:
-  tabprefix: " "
-  tagprefix: " "
+  tabprefix: " %orbitbridge_rank%"
+  tagprefix: " %orbitbridge_rank%"
   customtabname: '<gradient:#A81D68:#F04497:#FFB5D7>%player%</gradient>'
 hypernova:
-  tabprefix: " "
-  tagprefix: " "
+  tabprefix: " %orbitbridge_rank%"
+  tagprefix: " %orbitbridge_rank%"
   customtabname: '<gradient:#073B29:#176B46:#8CE6B0>%player%</gradient>'
 oblivion:
-  tabprefix: " "
-  tagprefix: " "
+  tabprefix: " %orbitbridge_rank%"
+  tagprefix: " %orbitbridge_rank%"
   customtabname: '<gradient:#AD7929:#D9A542:#F5D17B>%player%</gradient>'

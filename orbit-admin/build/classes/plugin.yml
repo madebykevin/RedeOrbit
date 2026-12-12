@@ -2,8 +2,15 @@ name: OrbitAdmin
 version: 1.8.0
 main: net.redeorbit.admin.OrbitAdmin
 api-version: '26.3'
+libraries:
+  - org.postgresql:postgresql:42.7.7
 softdepend: [LuckPerms, AuthMe, TAB, packetevents, voicechat, PlaceholderAPI, UnlimitedNameTags, CustomMenus, SkinsRestorer]
 commands:
+  denunciar:
+    description: Denuncia um jogador suspeito para a equipe
+    usage: /denunciar <jogador> [motivo]
+    aliases: [denuncia, reportar, report]
+    permission: orbitadmin.denunciar
   discord:
     description: Envia o convite do Discord com link clicavel
   admin:
@@ -230,6 +237,15 @@ commands:
     description: Abre painel de chat e anúncios Orbit no CustomMenus
     permission: orbitchat.announce.manage
 permissions:
+  orbitadmin.denunciar:
+    description: Permite denunciar jogadores
+    default: true
+  orbitadmin.suspeitos:
+    description: Abre a lista de suspeitos no /admin
+    default: op
+  orbitadmin.suspeitos.arquivar:
+    description: Arquiva suspeitos da lista
+    default: op
   orbitlobby.use:
     default: true
   orbitlobby.manage:

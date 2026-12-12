@@ -1,0 +1,387 @@
+id: eterloja_auras
+title: '<shadow:#000000:0.8><bold><gradient:#6B00B5:#D580EA>AURAS</gradient></bold></shadow>'
+rows: 6
+columns: 9
+scope: global
+appearance:
+  style: CLEAN
+items:
+  '10':
+    material: BLAZE_POWDER
+    amount: 1
+    name: '<white>%orbitloja_aura_1_label%'
+    lore:
+    - '<gray>%orbitloja_aura_1_desclines%'
+    - ''
+    - '<yellow>Clique esquerdo: comprar ou usar'
+    - '<aqua>Clique direito: prévia de 15 s'
+    - '<gray>(só você vê)'
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: PLAYER_COMMAND
+        value: eterloja item aura 1
+      right:
+      - type: CLOSE
+        value: ''
+      - type: PLAYER_COMMAND
+        value: aura previa 1
+  '11':
+    material: BLAZE_POWDER
+    amount: 1
+    name: '<white>%orbitloja_aura_2_label%'
+    lore:
+    - '<gray>%orbitloja_aura_2_desclines%'
+    - ''
+    - '<yellow>Clique esquerdo: comprar ou usar'
+    - '<aqua>Clique direito: prévia de 15 s'
+    - '<gray>(só você vê)'
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: PLAYER_COMMAND
+        value: eterloja item aura 2
+      right:
+      - type: CLOSE
+        value: ''
+      - type: PLAYER_COMMAND
+        value: aura previa 2
+  '12':
+    material: BLAZE_POWDER
+    amount: 1
+    name: '<white>%orbitloja_aura_3_label%'
+    lore:
+    - '<gray>%orbitloja_aura_3_desclines%'
+    - ''
+    - '<yellow>Clique esquerdo: comprar ou usar'
+    - '<aqua>Clique direito: prévia de 15 s'
+    - '<gray>(só você vê)'
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: PLAYER_COMMAND
+        value: eterloja item aura 3
+      right:
+      - type: CLOSE
+        value: ''
+      - type: PLAYER_COMMAND
+        value: aura previa 3
+  '13':
+    material: BLAZE_POWDER
+    amount: 1
+    name: '<white>%orbitloja_aura_4_label%'
+    lore:
+    - '<gray>%orbitloja_aura_4_desclines%'
+    - ''
+    - '<yellow>Clique esquerdo: comprar ou usar'
+    - '<aqua>Clique direito: prévia de 15 s'
+    - '<gray>(só você vê)'
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: PLAYER_COMMAND
+        value: eterloja item aura 4
+      right:
+      - type: CLOSE
+        value: ''
+      - type: PLAYER_COMMAND
+        value: aura previa 4
+  '14':
+    material: BLAZE_POWDER
+    amount: 1
+    name: '<white>%orbitloja_aura_5_label%'
+    lore:
+    - '<gray>%orbitloja_aura_5_desclines%'
+    - ''
+    - '<yellow>Clique esquerdo: comprar ou usar'
+    - '<aqua>Clique direito: prévia de 15 s'
+    - '<gray>(só você vê)'
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: PLAYER_COMMAND
+        value: eterloja item aura 5
+      right:
+      - type: CLOSE
+        value: ''
+      - type: PLAYER_COMMAND
+        value: aura previa 5
+  '15':
+    material: BLAZE_POWDER
+    amount: 1
+    name: '<white>%orbitloja_aura_6_label%'
+    lore:
+    - '<gray>%orbitloja_aura_6_desclines%'
+    - ''
+    - '<yellow>Clique esquerdo: comprar ou usar'
+    - '<aqua>Clique direito: prévia de 15 s'
+    - '<gray>(só você vê)'
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: PLAYER_COMMAND
+        value: eterloja item aura 6
+      right:
+      - type: CLOSE
+        value: ''
+      - type: PLAYER_COMMAND
+        value: aura previa 6
+  '16':
+    material: BLAZE_POWDER
+    amount: 1
+    name: '<white>%orbitloja_aura_7_label%'
+    lore:
+    - '<gray>%orbitloja_aura_7_desclines%'
+    - ''
+    - '<yellow>Clique esquerdo: comprar ou usar'
+    - '<aqua>Clique direito: prévia de 15 s'
+    - '<gray>(só você vê)'
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: PLAYER_COMMAND
+        value: eterloja item aura 7
+      right:
+      - type: CLOSE
+        value: ''
+      - type: PLAYER_COMMAND
+        value: aura previa 7
+  '19':
+    material: BLAZE_POWDER
+    amount: 1
+    name: '<white>%orbitloja_aura_8_label%'
+    lore:
+    - '<gray>%orbitloja_aura_8_desclines%'
+    - ''
+    - '<yellow>Clique esquerdo: comprar ou usar'
+    - '<aqua>Clique direito: prévia de 15 s'
+    - '<gray>(só você vê)'
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: PLAYER_COMMAND
+        value: eterloja item aura 8
+      right:
+      - type: CLOSE
+        value: ''
+      - type: PLAYER_COMMAND
+        value: aura previa 8
+  '20':
+    material: BLAZE_POWDER
+    amount: 1
+    name: '<white>%orbitloja_aura_9_label%'
+    lore:
+    - '<gray>%orbitloja_aura_9_desclines%'
+    - ''
+    - '<yellow>Clique esquerdo: comprar ou usar'
+    - '<aqua>Clique direito: prévia de 15 s'
+    - '<gray>(só você vê)'
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: PLAYER_COMMAND
+        value: eterloja item aura 9
+      right:
+      - type: CLOSE
+        value: ''
+      - type: PLAYER_COMMAND
+        value: aura previa 9
+  '21':
+    material: BLAZE_POWDER
+    amount: 1
+    name: '<white>%orbitloja_aura_10_label%'
+    lore:
+    - '<gray>%orbitloja_aura_10_desclines%'
+    - ''
+    - '<yellow>Clique esquerdo: comprar ou usar'
+    - '<aqua>Clique direito: prévia de 15 s'
+    - '<gray>(só você vê)'
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: PLAYER_COMMAND
+        value: eterloja item aura 10
+      right:
+      - type: CLOSE
+        value: ''
+      - type: PLAYER_COMMAND
+        value: aura previa 10
+  '22':
+    material: BLAZE_POWDER
+    amount: 1
+    name: '<white>%orbitloja_aura_11_label%'
+    lore:
+    - '<gray>%orbitloja_aura_11_desclines%'
+    - ''
+    - '<yellow>Clique esquerdo: comprar ou usar'
+    - '<aqua>Clique direito: prévia de 15 s'
+    - '<gray>(só você vê)'
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: PLAYER_COMMAND
+        value: eterloja item aura 11
+      right:
+      - type: CLOSE
+        value: ''
+      - type: PLAYER_COMMAND
+        value: aura previa 11
+  '23':
+    material: BLAZE_POWDER
+    amount: 1
+    name: '<white>%orbitloja_aura_12_label%'
+    lore:
+    - '<gray>%orbitloja_aura_12_desclines%'
+    - ''
+    - '<yellow>Clique esquerdo: comprar ou usar'
+    - '<aqua>Clique direito: prévia de 15 s'
+    - '<gray>(só você vê)'
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: PLAYER_COMMAND
+        value: eterloja item aura 12
+      right:
+      - type: CLOSE
+        value: ''
+      - type: PLAYER_COMMAND
+        value: aura previa 12
+  '24':
+    material: BLAZE_POWDER
+    amount: 1
+    name: '<white>%orbitloja_aura_13_label%'
+    lore:
+    - '<gray>%orbitloja_aura_13_desclines%'
+    - ''
+    - '<yellow>Clique esquerdo: comprar ou usar'
+    - '<aqua>Clique direito: prévia de 15 s'
+    - '<gray>(só você vê)'
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: PLAYER_COMMAND
+        value: eterloja item aura 13
+      right:
+      - type: CLOSE
+        value: ''
+      - type: PLAYER_COMMAND
+        value: aura previa 13
+  '25':
+    material: BLAZE_POWDER
+    amount: 1
+    name: '<white>%orbitloja_aura_14_label%'
+    lore:
+    - '<gray>%orbitloja_aura_14_desclines%'
+    - ''
+    - '<yellow>Clique esquerdo: comprar ou usar'
+    - '<aqua>Clique direito: prévia de 15 s'
+    - '<gray>(só você vê)'
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: PLAYER_COMMAND
+        value: eterloja item aura 14
+      right:
+      - type: CLOSE
+        value: ''
+      - type: PLAYER_COMMAND
+        value: aura previa 14
+  '28':
+    material: BLAZE_POWDER
+    amount: 1
+    name: '<white>%orbitloja_aura_15_label%'
+    lore:
+    - '<gray>%orbitloja_aura_15_desclines%'
+    - ''
+    - '<yellow>Clique esquerdo: comprar ou usar'
+    - '<aqua>Clique direito: prévia de 15 s'
+    - '<gray>(só você vê)'
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: PLAYER_COMMAND
+        value: eterloja item aura 15
+      right:
+      - type: CLOSE
+        value: ''
+      - type: PLAYER_COMMAND
+        value: aura previa 15
+  '29':
+    material: BLAZE_POWDER
+    amount: 1
+    name: '<white>%orbitloja_aura_16_label%'
+    lore:
+    - '<gray>%orbitloja_aura_16_desclines%'
+    - ''
+    - '<yellow>Clique esquerdo: comprar ou usar'
+    - '<aqua>Clique direito: prévia de 15 s'
+    - '<gray>(só você vê)'
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: PLAYER_COMMAND
+        value: eterloja item aura 16
+      right:
+      - type: CLOSE
+        value: ''
+      - type: PLAYER_COMMAND
+        value: aura previa 16
+  '4':
+    material: NETHER_STAR
+    amount: 1
+    name: '<white><bold>Saldo: %orbitloja_balance% Éteres'
+    lore:
+    - '<gray>Clique para comprar, ativar'
+    - '<gray>ou remover. Só uma aura por vez.'
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: PLAYER_COMMAND
+        value: eterloja saldo
+  '49':
+    material: ARROW
+    amount: 1
+    name: '<red><bold>Voltar'
+    lore:
+    - '<gray>Volta à loja'
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: PLAYER_COMMAND
+        value: eterloja

@@ -357,7 +357,6 @@
       trail: pegadas_polo_norte
       kill_effect: explosao_natalina
       teleport_effect: teleporte_aurora
-      aura: aurora_natal
   orbit:permanent/antimateria:
     kit_antimateria: true
 fdb8e282-dd4a-368b-a9c4-46f0e9fec704:

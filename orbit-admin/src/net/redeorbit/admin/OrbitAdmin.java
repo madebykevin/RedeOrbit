@@ -35,6 +35,7 @@ import java.util.concurrent.ConcurrentHashMap;
 public final class OrbitAdmin extends JavaPlugin implements Listener, TabCompleter {
     private NamespacedKey starKey, preferenceKey, starStoredKey;
     private OrbitLobby lobby;
+    private Suspects suspects;
     private ModeStats modeStats;
     private WorldInventories worldInventories;
     private WorldRules worldRules;
@@ -92,6 +93,7 @@ public final class OrbitAdmin extends JavaPlugin implements Listener, TabComplet
         if (!serverListFile.exists()) saveResource("server-list.yml", false);
         reloadServerListConfig();
         orbiesLedger = new OrbiesLedger(this);
+        orbiesLedger.start();
         getServer().getServicesManager().register(EthersService.class, orbiesLedger, this, org.bukkit.plugin.ServicePriority.Normal);
         getServer().getServicesManager().register(OrbiesService.class, orbiesLedger, this, org.bukkit.plugin.ServicePriority.Normal);
         Objects.requireNonNull(getCommand("eters")).setExecutor(new OrbiesCommand(orbiesLedger));
@@ -100,6 +102,10 @@ public final class OrbitAdmin extends JavaPlugin implements Listener, TabComplet
         preferenceKey = new NamespacedKey(this, "star_seen");
         starStoredKey = new NamespacedKey(this, "admin_star_stored");
         getServer().getPluginManager().registerEvents(this, this);
+        getServer().getPluginManager().registerEvents(new DeathMessagesPtBr(this), this);
+        suspects = new Suspects(this); suspects.enable();
+        Objects.requireNonNull(getCommand("denunciar")).setExecutor(suspects);
+        Objects.requireNonNull(getCommand("denunciar")).setTabCompleter(suspects);
         for(String name:List.of("admin","gm","kick","ban","tempban","unban","warn","advertir","mute","silenciar","unmute","tp","bring","fly","vanish","spawn","jogadores","bans","lobby","setlobby","modos","jogar","mundo","pvp","build","construirlobby","textura","operm","adminmode","god","flutuante","inventario","clouds","sb","afk","staff"))
             Objects.requireNonNull(getCommand(name)).setTabCompleter(this);
         getServer().getScheduler().runTaskTimer(this,()->afkPlayers.removeIf(id->{Player player=Bukkit.getPlayer(id);if(player==null)return true;player.resetIdleDuration();return false;}),20L*15,20L*15);
@@ -215,6 +221,14 @@ public final class OrbitAdmin extends JavaPlugin implements Listener, TabComplet
             getConfig().set("setup-vanilla-admin-commands",true);
             getLogger().info("Permissões de comandos vanilla configuradas para dono e admin.");
         }
+        if(!getConfig().getBoolean("setup-suspeitos-permissions",false)){
+            for(String role:List.of("dono","gerente","admin","mod","suporte"))
+                Bukkit.dispatchCommand(Bukkit.getConsoleSender(),"lp group "+role+" permission set orbitadmin.suspeitos true");
+            for(String role:List.of("dono","gerente","admin","mod"))
+                Bukkit.dispatchCommand(Bukkit.getConsoleSender(),"lp group "+role+" permission set orbitadmin.suspeitos.arquivar true");
+            getConfig().set("setup-suspeitos-permissions",true);
+            getLogger().info("Permissões da lista de suspeitos configuradas para a equipe.");
+        }
         if(!getConfig().getBoolean("setup-default-voicechat-permissions",false)){
             for(String node:List.of("voicechat.speak","voicechat.listen","voicechat.groups"))
                 Bukkit.dispatchCommand(Bukkit.getConsoleSender(),"lp group default permission set "+node+" true");
@@ -222,6 +236,17 @@ public final class OrbitAdmin extends JavaPlugin implements Listener, TabComplet
             getLogger().info("Permissões de voz configuradas para o grupo default.");
         }
         saveConfig();
+    }
+    /** 999, 1k, 1,5k, 12,3m, 2b: corta (não arredonda) para nunca mostrar mais do que o jogador tem. */
+    static String compactNumber(long value){
+        long abs=Math.abs(value);
+        if(abs<1000)return Long.toString(value);
+        String[] suffix={"k","m","b","t"};
+        int i=-1;double n=abs;
+        while(n>=1000&&i<suffix.length-1){n/=1000;i++;}
+        long tenths=(long)Math.floor(n*10);
+        String text=tenths%10==0||tenths>=1000?Long.toString(tenths/10):(tenths/10)+","+(tenths%10);
+        return (value<0?"-":"")+text+suffix[i];
     }
     private void setupTabPlaceholders(){
         if(Bukkit.getPluginManager().getPlugin("TAB")==null)return;
@@ -242,7 +267,7 @@ public final class OrbitAdmin extends JavaPlugin implements Listener, TabComplet
             tabPlaceholderManager.registerPlayerPlaceholder("%orbit_rk_level%",1000,p->randomKitsStat(p,"getLevel"));
             tabPlaceholderManager.registerPlayerPlaceholder("%orbit_rk_level_bar%",1000,p->randomKitsStat(p,"getLevelBar"));
             tabPlaceholderManager.registerPlayerPlaceholder("%orbit_rk_level_progress%",1000,p->randomKitsStat(p,"getLevelProgress"));
-            tabPlaceholderManager.registerPlayerPlaceholder("%orbit_ethers%",1000,p->Long.toString(orbiesLedger.balance(p.getUniqueId())));
+            tabPlaceholderManager.registerPlayerPlaceholder("%orbit_ethers%",1000,p->compactNumber(orbiesLedger.balance(p.getUniqueId())));
             Set<String> modes=new LinkedHashSet<>(lobby.modeIds());modes.addAll(List.of("skywars","bedwars","arenapvp","randomkits"));
             for(String id:modes){String placeholder="%orbit_mode_"+id+"%";tabPlaceholderManager.registerPlayerPlaceholder(placeholder,1000,p->lobby.modeOnline(id));modePlaceholders.add(placeholder);}
              for(String category:List.of("sandbox","aventura","minigames")){
@@ -550,6 +575,7 @@ public final class OrbitAdmin extends JavaPlugin implements Listener, TabComplet
                 Pending ready = new Pending(action.action, action.target, action.name, reason, expires());
                 pending.put(p.getUniqueId(), ready); confirmation(p, ready);
             }
+            case "suspeitos", "suspects" -> { if (allowed(p, "suspeitos") && suspects != null) suspects.open(p, 0); }
             case "reload" -> { if (allowed(p, "reload")) { reloadConfig(); reloadServerListConfig(); entrances.reload(); if(promotions!=null)promotions.reload(); tell(p, "Configuração, lista do servidor, entradas e promoções recarregadas."); } }
             default -> help(p);
         }
@@ -703,6 +729,7 @@ public final class OrbitAdmin extends JavaPlugin implements Listener, TabComplet
         if(p.hasPermission("orbitadmin.vanish")) button(m,19,Material.ENDER_EYE,"Vanish: "+(vanished.contains(p.getUniqueId())?"ligado":"desligado"),"vanish",null);
         if(p.hasPermission("orbitlobby.use")) button(m,21,Material.COMPASS,"Voltar ao lobby","spawn",null);
         button(m,23,Material.CHEST,"Guardar sua estrela","store",null,"Pegue de novo com /admin item");
+        if(p.hasPermission("orbitadmin.suspeitos")) button(m,13,Material.SPYGLASS,"Jogadores suspeitos","suspeitos:0",null,"Denúncias e alertas do anticheat","Clique na cabeça para ir até ele");
         if(p.hasPermission("orbitadmin.open")) button(m,25,Material.BOOK,"Auditoria de modos","mode-audit",null,"Comandos disponíveis e bloqueados por modo");
         button(m,26,Material.BARRIER,"Fechar","close",null); p.openInventory(m.inventory);
     }
@@ -801,6 +828,7 @@ public final class OrbitAdmin extends JavaPlugin implements Listener, TabComplet
     private void handle(Player p,Button b,boolean showMenu){
         String a=b.action;
         if(a.startsWith("players:")){players(p,Integer.parseInt(a.substring(8)));return;}
+        if(a.startsWith("suspeitos:")){if(allowed(p,"suspeitos")&&suspects!=null)suspects.open(p,Integer.parseInt(a.substring(10)));return;}
         if(a.startsWith("bans:")){if(allowed(p,"unban"))bans(p,Integer.parseInt(a.substring(5)));return;}
         if(a.startsWith("mode:")){if(allowed(p,"gamemode")){p.setGameMode(GameMode.valueOf(a.substring(5)));audit(p,"gamemode",p.getName(),a.substring(5));tell(p,"Modo alterado: "+a.substring(5));p.closeInventory();}return;}
         switch(a){
@@ -825,6 +853,9 @@ public final class OrbitAdmin extends JavaPlugin implements Listener, TabComplet
         String line=Instant.now()+" | "+actor.getUniqueId()+"/"+actor.getName()+" | cargo="+role+" | adminmode="+mode+" | origem=comando | "+action+" | "+target+" | "+reason.replace('\n',' ').replace('\r',' ')+System.lineSeparator();
         try{Files.writeString(getDataFolder().toPath().resolve("historico.log"),line,java.nio.charset.StandardCharsets.UTF_8,StandardOpenOption.CREATE,StandardOpenOption.APPEND);}catch(Exception ex){getLogger().log(java.util.logging.Level.SEVERE,"Não foi possível gravar histórico: "+line,ex);}
     }
+    /** Mesma checagem dos botões do painel: cargo da equipe, modo admin ativo e a permissão orbitadmin.<ação>. */
+    boolean staffAllowed(Player player,String action){return allowed(player,action);}
+    void openAdminPanel(Player player){if(allowed(player,"open"))main(player);}
     boolean staffModeActive(Player player){return adminMode!=null&&adminMode.isActive(player);}
     List<String> modeCommandAudit(){return modeCommandGuard==null?List.of("Bloqueio de comandos por modo não inicializado."):modeCommandGuard.auditSummary();}
     boolean isVanished(UUID playerId){return vanished.contains(playerId);}
@@ -835,6 +866,8 @@ public final class OrbitAdmin extends JavaPlugin implements Listener, TabComplet
         }
     }
     @Override public void onDisable(){
+        if(suspects!=null)suspects.disable();
+        if(orbiesLedger!=null)orbiesLedger.stop();
         if(floatingDisplays!=null)floatingDisplays.shutdown();
         if(voiceExpansion!=null)voiceExpansion.unregister();
         if(nameplates!=null)nameplates.close();

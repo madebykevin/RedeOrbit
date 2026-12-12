@@ -1,0 +1,14 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "orbit:vip-oblivion"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "orbit:vip-oblivion"
+      }
+    ]
+  }
+}

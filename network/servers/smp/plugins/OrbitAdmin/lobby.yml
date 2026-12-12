@@ -75,5 +75,23 @@ player-last-smp:
     z: 94.89673910711835
     yaw: -0.57525635
     pitch: 16.562645
+  19bcb424-3df2-3fe3-a870-03cd251e3391:
+    world: 311e9294-8024-4f9b-bfd3-8123086fc577
+    world-name: new_smp_spawn
+    x: -301.3388005184853
+    y: 51.0
+    z: 68.45680935912988
+    yaw: -83.60628
+    pitch: 6.1111927
+  fdb8e282-dd4a-368b-a9c4-46f0e9fec704:
+    world: 311e9294-8024-4f9b-bfd3-8123086fc577
+    world-name: new_smp_spawn
+    x: -182.0670372060053
+    y: 15.0
+    z: 69.14569700404847
+    yaw: -51.116882
+    pitch: 16.049932
 player-last-mode:
   b8e2aac4-fe6a-41a1-9a0c-028c3b374e3b: smp
+  19bcb424-3df2-3fe3-a870-03cd251e3391: smp
+  fdb8e282-dd4a-368b-a9c4-46f0e9fec704: smp

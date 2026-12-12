@@ -1,0 +1,9 @@
+{
+    "_comentario": "Configuração do backup.ps1. 'destino' deve ficar FORA do repositório e, de preferência, em outro disco. 'retencao' = quantos backups de cada tipo ficam. 'limiteGB' = teto de espaço: ao passar, os mais antigos (diário primeiro) saem, sempre preservando o mais novo de cada tipo.",
+    "destino": "E:\\OrbitBackups",
+    "retencao": { "diario": 7, "semanal": 4, "mensal": 3 },
+    "limiteGB": 80,
+    "espacoLivreMinimoGB": 20,
+    "postgres": { "bin": "C:\\Program Files\\PostgreSQL\\17\\bin", "host": "127.0.0.1", "porta": 5432, "usuario": "orbit_backup", "bancos": ["orbit"] },
+    "jars": { "manterPorPlugin": 3, "diasMinimos": 14, "manterPastasDeploy": 5 }
+}

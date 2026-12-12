@@ -38,11 +38,11 @@ worlds:
     - null
     - ==: org.bukkit.inventory.ItemStack
       DataVersion: 5023
-      id: minecraft:lime_dye
+      id: minecraft:gray_dye
       count: 1
       components:
-        minecraft:lore: '[{color:"white",italic:0b,text:"Clique para mostrar os jogadores"}]'
-        minecraft:custom_name: '{bold:1b,color:"gray",italic:0b,text:"Jogadores ocultos"}'
+        minecraft:lore: '[{color:"white",italic:0b,text:"Clique para esconder os jogadores"}]'
+        minecraft:custom_name: '{bold:1b,color:"green",italic:0b,text:"Jogadores visíveis"}'
         minecraft:custom_data: '{PublicBukkitValues:{"orbitadmin:lobby_player_visibility":1b}}'
       schema_version: 1
     - null
@@ -91,9 +91,9 @@ worlds:
     - null
     offhand:
       ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
       id: minecraft:air
       schema_version: 1
-      DataVersion: 5023
     ender-chest:
     - null
     - null
@@ -374,9 +374,9 @@ worlds:
     - null
     offhand:
       ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
       id: minecraft:air
       schema_version: 1
-      DataVersion: 5023
     ender-chest:
     - null
     - null
@@ -450,9 +450,9 @@ worlds:
     - null
     offhand:
       ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
       id: minecraft:air
       schema_version: 1
-      DataVersion: 5023
     ender-chest:
     - null
     - null
@@ -526,9 +526,9 @@ worlds:
     - null
     offhand:
       ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
       id: minecraft:air
       schema_version: 1
-      DataVersion: 5023
     ender-chest:
     - null
     - null
@@ -602,9 +602,9 @@ worlds:
     - null
     offhand:
       ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
       id: minecraft:air
       schema_version: 1
-      DataVersion: 5023
     ender-chest:
     - null
     - null

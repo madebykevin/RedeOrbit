@@ -1,0 +1,46 @@
+name: OrbitCosmetics
+version: 1.0.0
+main: net.redeorbit.cosmetics.OrbitCosmetics
+api-version: '1.21'
+description: 'Loja de Éteres da Rede Orbit - emotes, auras e skins de armas e armaduras com posse global no PostgreSQL compartilhado.'
+softdepend: [PlaceholderAPI, DialogEngine, CustomMenus, ViaVersion, OrbitAdmin, OrbitStats]
+libraries:
+  - org.postgresql:postgresql:42.7.7
+commands:
+  eterloja:
+    description: 'Abre a loja de Éteres (emotes, auras e skins de armas e armaduras)'
+    usage: '/eterloja [cat <emotes|auras|skins>|combo|saldo]'
+    aliases: [eterstore, lojadeeters, etherstore, ethershop, loja-eters, eloja]
+    permission: orbitcosmetics.usar
+  emote:
+    description: 'Usa um emote que você possui (em dupla: /emote <id> <jogador>)'
+    usage: '/emote [lista|parar|aceitar|<id>] [jogador]'
+    aliases: [emotes, dancar, animacao, dance, emotar]
+    permission: orbitcosmetics.usar
+  aura:
+    description: 'Ativa ou remove uma aura que você possui; previa mostra qualquer aura só para você por alguns segundos'
+    usage: '/aura [lista|remover|vista|previa <id>|<id>]'
+    aliases: [auras, auraorbit, aurora-ativa]
+    permission: orbitcosmetics.usar
+  skinferramenta:
+    description: 'Aplica uma skin ao item na sua mão ou, se for armadura, às peças que você veste'
+    usage: '/skinferramenta [lista|remover|<id>]'
+    aliases: [toolskin, skinarma, skinitem, skinsferramenta, skinarmadura, armorskin, weaponskin]
+    permission: orbitcosmetics.usar
+  orbitcosmeticos:
+    description: 'Administração dos cosméticos (conceder, tirar, recarregar)'
+    usage: '/orbitcosmeticos <status|recarregar|dar|tirar>'
+    aliases: [cosmeticosadmin, ocosmeticos, orbitcosmetics]
+    permission: orbitcosmeticos.admin
+  visualvip:
+    description: 'Staff: aplica o visual de um VIP (armadura, coroa, espada, machado, escudo e arma especial) nas peças vestidas e no item da mão'
+    usage: '/visualvip <eclipse|astral|quasar|blazar|hypernova|oblivion|remover>'
+    aliases: [vipvisual, visualkit, kitvisual, vipskin, visualdevip]
+    permission: orbitcosmeticos.admin
+permissions:
+  orbitcosmetics.usar:
+    description: 'Usar a loja de Éteres e os cosméticos'
+    default: true
+  orbitcosmeticos.admin:
+    description: 'Administrar os cosméticos'
+    default: op

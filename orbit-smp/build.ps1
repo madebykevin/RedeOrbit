@@ -1,4 +1,4 @@
-﻿$ErrorActionPreference = 'Stop'
+$ErrorActionPreference = 'Stop'
 $repositoryRoot = $PSScriptRoot
 while ($repositoryRoot -and -not (Test-Path -LiteralPath (Join-Path $repositoryRoot 'tools/validate-text-integrity.ps1'))) {
     $parent = Split-Path $repositoryRoot -Parent
@@ -15,16 +15,21 @@ New-Item -ItemType Directory -Path $classes -Force | Out-Null
 $classpath = (Get-ChildItem -LiteralPath (Join-Path $root 'libraries') -Recurse -Filter '*.jar').FullName -join ';'
 $paperApi = Get-ChildItem -LiteralPath (Join-Path $env:USERPROFILE '.m2/repository/io/papermc/paper/paper-api') -Recurse -Filter 'paper-api-*.jar' | Where-Object Name -NotMatch 'sources' | Sort-Object LastWriteTime -Descending | Select-Object -First 1 -ExpandProperty FullName
 $classpath += ';' + $paperApi
-$classpath += ';' + (Get-ChildItem -LiteralPath (Join-Path $root 'plugins') -Filter 'AuthMe-*.jar' | Select-Object -First 1 -ExpandProperty FullName)
-$classpath += ';' + (Get-ChildItem -LiteralPath (Join-Path $root 'plugins') -Filter 'LuckPerms-Bukkit-*.jar' | Select-Object -First 1 -ExpandProperty FullName)
-$classpath += ';' + (Get-ChildItem -LiteralPath (Join-Path $root 'plugins') -Filter 'SkinsRestorer-*.jar' | Select-Object -First 1 -ExpandProperty FullName)
+# Dependências de compilação: procura em plugins/ e, se não achar, em network/dist.
+function Find-DependencyJar([string]$filter) {
+    foreach ($folder in @((Join-Path $root 'plugins'), (Join-Path $root 'network/dist'))) {
+        if (-not (Test-Path -LiteralPath $folder)) { continue }
+        $found = Get-ChildItem -LiteralPath $folder -Filter $filter -ErrorAction SilentlyContinue | Select-Object -First 1 -ExpandProperty FullName
+        if ($found) { return $found }
+    }
+    return $null
+}
+foreach ($filter in @('AuthMe-*.jar', 'LuckPerms-Bukkit-*.jar', 'SkinsRestorer-*.jar', 'PlaceholderAPI-*.jar', 'worldguard-bukkit-*.jar', 'worldedit-bukkit-*.jar')) {
+    $jarPath = Find-DependencyJar $filter
+    if ($jarPath) { $classpath += ';' + $jarPath } elseif ($filter -ne 'PlaceholderAPI-*.jar') { throw "Dependência não encontrada: $filter" }
+}
 $orbitAdminApi = Join-Path $root 'orbit-admin/build/OrbitAdmin-1.0.0.jar'
-if (Test-Path -LiteralPath $orbitAdminApi) { $classpath += ';' + $orbitAdminApi }
-$placeholderApi = Get-ChildItem -LiteralPath (Join-Path $root 'plugins') -Filter 'PlaceholderAPI-*.jar' | Select-Object -First 1 -ExpandProperty FullName
-if ($placeholderApi) { $classpath += ';' + $placeholderApi }
-$classpath += ';' + (Join-Path $root 'plugins/worldguard-bukkit-7.0.21.jar')
-$classpath += ';' + (Join-Path $root 'plugins/worldedit-bukkit-7.4.6.jar')
-$sources = (Get-ChildItem -LiteralPath (Join-Path $PSScriptRoot 'src') -Recurse -Filter '*.java').FullName
+if (Test-Path -LiteralPath $orbitAdminApi) { $classpath += ';' + $orbitAdminApi }$sources = (Get-ChildItem -LiteralPath (Join-Path $PSScriptRoot 'src') -Recurse -Filter '*.java').FullName
 & javac -encoding UTF-8 -classpath $classpath -d $classes $sources
 if ($LASTEXITCODE -ne 0) { throw 'Falha de compilacao do OrbitSMP' }
 Copy-Item (Join-Path $PSScriptRoot 'plugin.yml'),(Join-Path $PSScriptRoot 'config.yml'),(Join-Path $PSScriptRoot 'teleport.yml'),(Join-Path $PSScriptRoot 'kits.yml'),(Join-Path $PSScriptRoot 'daily.yml'),(Join-Path $PSScriptRoot 'spawners.yml') $classes

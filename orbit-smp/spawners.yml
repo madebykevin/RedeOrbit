@@ -9,6 +9,7 @@ spawners:
       zombie: 5000.00
       breeze: 15000.00
       pig: 3000.00
+      cave_spider: 6000.00
   activation:
     player-radius: 16
   stacking:
@@ -75,3 +76,10 @@ spawners:
       xp-max: 3
       drops:
         porkchop: { chance: 0.8, min: 0, max: 1 }
+    cave_spider:
+      intervals: { 1: 30, 2: 25, 3: 20, 4: 15, 5: 10 }
+      xp-min: 5
+      xp-max: 5
+      drops:
+        string: { chance: 0.8, min: 0, max: 2 }
+        spider_eye: { chance: 0.33, min: 0, max: 1 }

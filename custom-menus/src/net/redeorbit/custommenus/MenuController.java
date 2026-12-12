@@ -183,16 +183,36 @@ final class MenuController implements Listener, CommandExecutor, TabCompleter {
         if(allowed&&definition.showNativeInfo&&definition.useHeldItem&&definition.heldItem!=null
                 &&definition.heldItem.hasItemMeta()&&definition.heldItem.getItemMeta().hasLore())
             lore.addAll(definition.heldItem.getItemMeta().lore());
-        if(allowed)for(String line:definition.lore)lore.add(component(player,line));
+        if(allowed)for(String line:definition.lore)lore.addAll(loreLines(player,line));
         else lore.add(component(player,"<gray>Você não atende às condições deste item."));
         if(!lore.isEmpty())meta.lore(lore);
         if(allowed&&!definition.showNativeInfo){meta.addItemFlags(ItemFlag.values());meta.setHideTooltip(false);}
         if(allowed&&definition.glow)meta.setEnchantmentGlintOverride(true);
         if(allowed&&definition.customModelData!=null)meta.setCustomModelData(definition.customModelData);
+        if(allowed&&definition.itemModel!=null&&!definition.itemModel.isBlank()){
+            // Ícone vindo do resource pack (item-model: namespace:caminho; aceita placeholder, para ícone que alterna). Valor inválido mantém o ícone do material.
+            NamespacedKey model=NamespacedKey.fromString(placeholders(player,definition.itemModel).trim().toLowerCase(Locale.ROOT));
+            if(model!=null)meta.setItemModel(model);
+        }
         stack.setItemMeta(meta);return stack;
     }
 
     private String beautify(String material){return Arrays.stream(material.toLowerCase(Locale.ROOT).split("_")).map(s->s.isEmpty()?s:Character.toUpperCase(s.charAt(0))+s.substring(1)).reduce((a,b)->a+" "+b).orElse(material);}
+    /**
+     * Uma linha de lore pode virar várias: se um placeholder devolve texto com quebra de linha (\n), cada parte vira uma
+     * linha. As linhas seguintes herdam as tags do começo da linha original (ex.: {@code <gray>}), para manter a cor.
+     */
+    private List<Component> loreLines(Player player,String raw){
+        String resolved=placeholders(player,raw);
+        if(resolved.indexOf('\n')<0)return List.of(MINI.deserialize(resolved).decoration(TextDecoration.ITALIC,false));
+        java.util.regex.Matcher lead=java.util.regex.Pattern.compile("^(?:<[^<>]+>)*").matcher(raw);
+        String prefix=lead.find()?lead.group():"";
+        List<Component> out=new ArrayList<>();
+        String[] parts=resolved.split("\n",-1);
+        for(int i=0;i<parts.length;i++)out.add(MINI.deserialize(i==0?parts[i]:prefix+parts[i]).decoration(TextDecoration.ITALIC,false));
+        return out;
+    }
+
     private Component component(Player player,String raw){return MINI.deserialize(placeholders(player,raw)).decoration(TextDecoration.ITALIC,false);}
 
     private String placeholders(Player player,String source){

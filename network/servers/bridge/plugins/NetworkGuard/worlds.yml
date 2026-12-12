@@ -947,3 +947,159 @@ worlds:
     xray:
       enabled: false
       engine: 1
+  orbit_queue_ee609cdd81d4:
+    profile: survival
+    rules:
+      combat: ALLOW
+      movement: ALLOW
+      invalid-packets: ALLOW
+    esp:
+      players: false
+      chests: false
+    xray:
+      enabled: false
+      engine: 1
+  orbit_queue_f87fd2b66ef7:
+    profile: survival
+    rules:
+      combat: ALLOW
+      movement: ALLOW
+      invalid-packets: ALLOW
+    esp:
+      players: false
+      chests: false
+    xray:
+      enabled: false
+      engine: 1
+  orbit_queue_7b2f627def9c:
+    profile: survival
+    rules:
+      combat: ALLOW
+      movement: ALLOW
+      invalid-packets: ALLOW
+    esp:
+      players: false
+      chests: false
+    xray:
+      enabled: false
+      engine: 1
+  orbit_queue_a976bae0933e:
+    profile: survival
+    rules:
+      combat: ALLOW
+      movement: ALLOW
+      invalid-packets: ALLOW
+    esp:
+      players: false
+      chests: false
+    xray:
+      enabled: false
+      engine: 1
+  orbit_queue_c072d9aef85e:
+    profile: survival
+    rules:
+      combat: ALLOW
+      movement: ALLOW
+      invalid-packets: ALLOW
+    esp:
+      players: false
+      chests: false
+    xray:
+      enabled: false
+      engine: 1
+  orbit_queue_40ca723fa3b4:
+    profile: survival
+    rules:
+      combat: ALLOW
+      movement: ALLOW
+      invalid-packets: ALLOW
+    esp:
+      players: false
+      chests: false
+    xray:
+      enabled: false
+      engine: 1
+  orbit_queue_d1dff8747022:
+    profile: survival
+    rules:
+      combat: ALLOW
+      movement: ALLOW
+      invalid-packets: ALLOW
+    esp:
+      players: false
+      chests: false
+    xray:
+      enabled: false
+      engine: 1
+  orbit_queue_74595c343c49:
+    profile: survival
+    rules:
+      combat: ALLOW
+      movement: ALLOW
+      invalid-packets: ALLOW
+    esp:
+      players: false
+      chests: false
+    xray:
+      enabled: false
+      engine: 1
+  orbit_queue_3909c9183491:
+    profile: survival
+    rules:
+      combat: ALLOW
+      movement: ALLOW
+      invalid-packets: ALLOW
+    esp:
+      players: false
+      chests: false
+    xray:
+      enabled: false
+      engine: 1
+  orbit_queue_0cc71a09d5f2:
+    profile: survival
+    rules:
+      combat: ALLOW
+      movement: ALLOW
+      invalid-packets: ALLOW
+    esp:
+      players: false
+      chests: false
+    xray:
+      enabled: false
+      engine: 1
+  orbit_queue_efcfd304ccbd:
+    profile: survival
+    rules:
+      combat: ALLOW
+      movement: ALLOW
+      invalid-packets: ALLOW
+    esp:
+      players: false
+      chests: false
+    xray:
+      enabled: false
+      engine: 1
+  orbit_queue_28456af5bfb1:
+    profile: survival
+    rules:
+      combat: ALLOW
+      movement: ALLOW
+      invalid-packets: ALLOW
+    esp:
+      players: false
+      chests: false
+    xray:
+      enabled: false
+      engine: 1
+  orbit_queue_a95a695d1a04:
+    profile: survival
+    rules:
+      combat: ALLOW
+      movement: ALLOW
+      invalid-packets: ALLOW
+    esp:
+      players: false
+      chests: false
+    xray:
+      enabled: false
+      engine: 1

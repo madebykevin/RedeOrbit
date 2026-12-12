@@ -1,0 +1,16 @@
+name: OrbitBoard
+version: 1.0.0
+main: net.redeorbit.board.OrbitBoard
+api-version: '1.21'
+description: Placares da Rede Orbit (topo com dois lados e lista lateral, com cabeças dos jogadores).
+softdepend: [TAB]
+commands:
+  placar:
+    description: Demonstração dos placares (topo, lista e limpar)
+    usage: /placar <topo|lista|limpar>
+    aliases: [board, scoreboard, orbitboard]
+    permission: orbitboard.admin
+permissions:
+  orbitboard.admin:
+    description: Testar os placares de demonstração
+    default: op

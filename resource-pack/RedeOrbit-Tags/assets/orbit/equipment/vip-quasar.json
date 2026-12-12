@@ -1,0 +1,14 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "orbit:vip-quasar"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "orbit:vip-quasar"
+      }
+    ]
+  }
+}

@@ -12,3 +12,6 @@ setup-exclusive-nametag-ranks: true
 setup-vanilla-admin-commands: true
 setup-default-voicechat-permissions: true
 lobby-permissions-installed: true
+eteres:
+  migrado-para-banco: true
+setup-suspeitos-permissions: true

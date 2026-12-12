@@ -14,9 +14,12 @@ items:
     - <gold><bold>O QUE TEMOS AQUI?</bold>
     - <gray>• <red>Partidas 1x1 e 2x2
     - <gray>• <aqua>PvP com construção
-    - <gray>• <yellow>Marque pontos no portal inimigo
-    - <gray>• <light_purple>Primeiro a fazer 6 pontos vence
+    - <gray>• <yellow>Marque pontos no
+    - <yellow>  portal inimigo
+    - <gray>• <light_purple>Primeiro a fazer
+    - <light_purple>  6 pontos vence
     - ''
+    - '{papi.orbitnet_bridge_estado}'
     - <green>Clique para entrar na fila.
     glow: true
     hidden: false
@@ -37,9 +40,8 @@ items:
     - <gray>• <light_purple>Poderes diversos
     - <gray>• <green>Construa e destrua a arena
     - <gray>• <yellow>Talentos
-    - '<aqua>Jogando agora: {orbit_mode_randomkits}'
     - ''
-    - '{orbit_server_randomkits_status}'
+    - '{papi.orbitnet_randomkits_estado}'
     - <yellow>Clique para entrar na arena.
     glow: true
     hidden: false

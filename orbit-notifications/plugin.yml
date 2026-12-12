@@ -1,0 +1,21 @@
+name: OrbitNotificacoes
+version: 1.0.0
+main: net.redeorbit.notificacoes.OrbitNotificacoes
+api-version: '1.21'
+description: 'Central de notificações da Rede Orbit: pedidos de amizade e avisos de qualquer servidor, guardados no PostgreSQL compartilhado, e mensagem de boas-vindas ao entrar.'
+softdepend: [DialogEngine, AuthMe, PlaceholderAPI, ViaVersion]
+libraries:
+  - org.postgresql:postgresql:42.7.7
+commands:
+  notificacoes:
+    description: 'Abre suas notificações da Rede Orbit'
+    usage: '/notificacoes [lidas|limpar]'
+    aliases: [notificacao, notifs, notificacoes, notifications, notification, caixa]
+    permission: orbitnotificacoes.usar
+permissions:
+  orbitnotificacoes.usar:
+    description: 'Ver e apagar as próprias notificações'
+    default: true
+  orbitnotificacoes.admin:
+    description: 'Enviar notificação a um jogador e recarregar a configuração'
+    default: op

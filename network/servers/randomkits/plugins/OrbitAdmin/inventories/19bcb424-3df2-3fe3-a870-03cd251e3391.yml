@@ -92,8 +92,8 @@ worlds:
     offhand:
       ==: org.bukkit.inventory.ItemStack
       schema_version: 1
-      id: minecraft:air
       DataVersion: 5023
+      id: minecraft:air
     ender-chest:
     - null
     - null
@@ -124,12 +124,43 @@ worlds:
     - null
   minecraft_randomkits:
     storage:
-    - null
-    - null
-    - null
-    - null
-    - null
-    - null
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:stone_axe
+      count: 1
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:iron_axe
+      count: 1
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:oak_planks
+      count: 32
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:arrow
+      count: 8
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:bricks
+      count: 1
+      components:
+        minecraft:max_stack_size: '1'
+        minecraft:lore: '[{color:"gray",text:"Ergue uma muralha de 5 de largura por
+          4 de altura por 4 segundos."},{color:"yellow",text:"Ativação: clique direito
+          (ar ou bloco) para usar."}]'
+        minecraft:custom_name: '{color:"light_purple",text:"Muralha Instantanea"}'
+        minecraft:custom_data: '{PublicBukkitValues:{"randomkits:randomkits_power":"muralha-instantanea"}}'
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:bedrock
+      count: 1
+      schema_version: 1
     - null
     - null
     - ==: org.bukkit.inventory.ItemStack
@@ -169,17 +200,44 @@ worlds:
     - null
     - null
     - null
-    - null
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:nether_brick
+      count: 1
+      schema_version: 1
     armor:
-    - null
-    - null
-    - null
-    - null
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:chainmail_boots
+      count: 1
+      components:
+        minecraft:enchantments: '{"minecraft:frost_walker":2,"minecraft:unbreaking":1}'
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:leather_leggings
+      count: 1
+      components:
+        minecraft:enchantments: '{"minecraft:unbreaking":1}'
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:leather_chestplate
+      count: 1
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:iron_helmet
+      count: 1
+      schema_version: 1
     offhand:
       ==: org.bukkit.inventory.ItemStack
-      schema_version: 1
-      id: minecraft:air
       DataVersion: 5023
+      id: minecraft:shield
+      count: 1
+      components:
+        minecraft:enchantments: '{"minecraft:unbreaking":2}'
+      schema_version: 1
     ender-chest:
     - null
     - null
@@ -210,11 +268,37 @@ worlds:
     - null
   admin-mode:
     storage:
-    - null
-    - null
-    - null
-    - null
-    - null
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:iron_axe
+      count: 1
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:stone_pickaxe
+      count: 1
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:stone
+      count: 32
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:water_bucket
+      count: 1
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:firework_star
+      count: 1
+      components:
+        minecraft:lore: '[{color:"gray",text:"Grande impulso para frente e para o
+          alto, com queda suave."},{color:"yellow",text:"Ativação: clique direito
+          (ar ou bloco) para usar."}]'
+        minecraft:custom_name: '{color:"light_purple",text:"Salto Do Cometa"}'
+        minecraft:custom_data: '{PublicBukkitValues:{"randomkits:randomkits_power":"salto-do-cometa"}}'
+      schema_version: 1
     - null
     - null
     - null
@@ -247,15 +331,38 @@ worlds:
     - null
     - null
     armor:
-    - null
-    - null
-    - null
-    - null
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:diamond_boots
+      count: 1
+      components:
+        minecraft:enchantments: '{"minecraft:feather_falling":2,"minecraft:protection":2}'
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:golden_leggings
+      count: 1
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:diamond_chestplate
+      count: 1
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:iron_helmet
+      count: 1
+      components:
+        minecraft:enchantments: '{"minecraft:vanishing_curse":1}'
+      schema_version: 1
     offhand:
       ==: org.bukkit.inventory.ItemStack
-      schema_version: 1
-      id: minecraft:air
       DataVersion: 5023
+      id: minecraft:shield
+      count: 1
+      components:
+        minecraft:enchantments: '{"minecraft:mending":1,"minecraft:unbreaking":1}'
+      schema_version: 1
     ender-chest:
     - null
     - null
@@ -330,8 +437,8 @@ worlds:
     offhand:
       ==: org.bukkit.inventory.ItemStack
       schema_version: 1
-      id: minecraft:air
       DataVersion: 5023
+      id: minecraft:air
     ender-chest:
     - null
     - null
@@ -406,8 +513,8 @@ worlds:
     offhand:
       ==: org.bukkit.inventory.ItemStack
       schema_version: 1
-      id: minecraft:air
       DataVersion: 5023
+      id: minecraft:air
     ender-chest:
     - null
     - null
@@ -482,8 +589,8 @@ worlds:
     offhand:
       ==: org.bukkit.inventory.ItemStack
       schema_version: 1
-      id: minecraft:air
       DataVersion: 5023
+      id: minecraft:air
     ender-chest:
     - null
     - null
@@ -568,8 +675,8 @@ worlds:
     offhand:
       ==: org.bukkit.inventory.ItemStack
       schema_version: 1
-      id: minecraft:air
       DataVersion: 5023
+      id: minecraft:air
     ender-chest:
     - null
     - null

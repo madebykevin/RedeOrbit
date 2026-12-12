@@ -1,0 +1,156 @@
+# Orbit Ajuda - catálogo de comandos para jogadores. Arquivo gerado pelo plugin OrbitAjuda: alterações manuais são sobrescritas ao iniciar.
+# REGRA DO PROJETO: todo comando novo para jogador entra aqui (fonte: orbit-ajuda/resources/ajuda.yml), com nome em português e inglês.
+# Campos de cada comando: cmd (principal), uso (argumentos), alias (outros nomes, em português e inglês), desc, perm (opcional: só aparece para quem tem), busca (palavras extras para a pesquisa).
+# Não use chaves nem o sinal de menor em desc (os textos passam por MiniMessage; o plugin escapa os sinais de uso).
+categorias:
+  - id: geral
+    nome: "Geral"
+    desc: "Comandos que funcionam em toda a rede"
+    cor: "#b273ff"
+    comandos:
+      - { cmd: "/ajuda", uso: "[busca]", alias: ["/help", "/comandos", "/commands", "/guia"], desc: "Abre este guia. Digite uma palavra para pesquisar, por exemplo /ajuda skin.", busca: "ajuda help comandos guia pesquisar procurar" }
+      - { cmd: "/lobby", alias: ["/hub"], desc: "Volta ao lobby central da rede.", busca: "voltar sair hub spawn inicio" }
+      - { cmd: "/modos", desc: "Abre o seletor com todos os modos de jogo.", busca: "modos jogar servidores minigames ir" }
+      - { cmd: "/jogar", uso: "<modo>", desc: "Vai direto para um modo (smp, creative, randomkits, bridge).", busca: "jogar entrar ir modo servidor" }
+      - { cmd: "/spawn", desc: "Vai ao ponto inicial do mundo em que você está.", busca: "spawn inicio nascer" }
+      - { cmd: "/textura", desc: "Recarrega o pacote de texturas da Orbit se algo aparecer quebrado.", busca: "textura pack resource icones quadrados quebrado glifo" }
+      - { cmd: "/discord", desc: "Mostra o convite do nosso Discord.", busca: "discord comunidade suporte" }
+      - { cmd: "/afk", desc: "Marca ou desmarca que você está ausente.", busca: "afk ausente longe" }
+      - { cmd: "/sb", alias: ["/scoreboard"], desc: "Mostra ou esconde o placar lateral neste mundo.", busca: "placar scoreboard lateral esconder tabela" }
+      - { cmd: "/eters", uso: "[saldo]", desc: "Consulta seu saldo de Éteres, a moeda global da rede.", busca: "eter eteres saldo moeda global dinheiro" }
+
+  - id: conta
+    nome: "Conta, skin e voz"
+    desc: "Login, skin e chat de voz"
+    cor: "#5ac8fa"
+    comandos:
+      - { cmd: "/login", uso: "<senha>", alias: ["/l"], desc: "Entra na sua conta ao conectar.", busca: "login entrar senha conta autenticar" }
+      - { cmd: "/register", uso: "<senha> <senha>", alias: ["/reg"], desc: "Cria sua conta na primeira vez que entra.", busca: "registrar cadastro criar conta senha" }
+      - { cmd: "/changepassword", uso: "<atual> <nova>", alias: ["/changepass"], desc: "Troca a senha da sua conta.", busca: "senha trocar mudar alterar password" }
+      - { cmd: "/skin", uso: "[set <nome>|clear|search]", alias: ["/skins"], desc: "Escolhe, procura ou remove a sua skin. Use /skin set com o nome de um jogador para copiar a skin dele.", busca: "skin roupa aparencia personagem trocar mudar setar skin nick" }
+      - { cmd: "/voicechat", desc: "Abre as configurações do chat de voz por proximidade.", busca: "voz voice microfone falar chat de voz audio" }
+
+  - id: viagem
+    nome: "Viajar entre modos"
+    desc: "Como ir para cada modo da rede"
+    cor: "#2dbe5b"
+    comandos:
+      - { cmd: "/smp", desc: "Vai para o servidor SMP (sobrevivência).", busca: "smp sobrevivencia survival ir viajar" }
+      - { cmd: "/creative", alias: ["/criativo"], desc: "Vai para o servidor Creative (construção livre).", busca: "creative criativo construir ir viajar" }
+      - { cmd: "/randomkits", alias: ["/random-kits", "/rdk"], desc: "Vai para o modo Random Kits.", busca: "random kits randomkits pvp ir viajar" }
+      - { cmd: "/bridge", alias: ["/thebridge"], desc: "Vai para o The Bridge e abre o seletor de partidas.", busca: "bridge the bridge ponte ir viajar thebridge minigame" }
+      - { cmd: "/lobby", alias: ["/hub"], desc: "Volta ao lobby de qualquer modo.", busca: "lobby voltar sair hub" }
+      - { cmd: "/modos", desc: "Seletor de modos, caso não lembre o nome de algum.", busca: "modos seletor menu" }
+
+  - id: social
+    nome: "Party, amigos e chat"
+    desc: "Jogue em grupo, converse e veja perfis"
+    cor: "#ff7ad9"
+    comandos:
+      - { cmd: "/party", uso: "[convidar <jogador>|sair|membros]", alias: ["/grupo", "/parties", "/orbitparty"], desc: "Abre o painel da Party, o grupo de até 4 jogadores que vale em toda a rede.", busca: "party grupo amigos time duo convidar juntos" }
+      - { cmd: "/party convidar", uso: "<jogador>", alias: ["/party invite"], desc: "Convida alguém para a sua Party (o convite dura 60 segundos).", busca: "convidar party grupo invite" }
+      - { cmd: "/party aceitar", alias: ["/party accept"], desc: "Aceita um convite de Party. Não teleporta você.", busca: "aceitar convite party" }
+      - { cmd: "/party sair", alias: ["/party leave"], desc: "Sai da sua Party.", busca: "sair party grupo leave" }
+      - { cmd: "/pc", uso: "<mensagem>", alias: ["/partychat", "/pchat", "/chatgrupo", "/gc"], desc: "Chat privado da sua Party, em toda a rede.", busca: "chat party grupo conversar mensagem" }
+      - { cmd: "/amigos", alias: ["/friends", "/listaamigos"], desc: "Abre a sua lista de amigos.", busca: "amigos lista friends" }
+      - { cmd: "/amigo", uso: "<add|remover|aceitar|negar|lista> [jogador]", alias: ["/friend", "/amizade", "/amg"], desc: "Adiciona, remove e responde pedidos de amizade.", busca: "amigo adicionar friend add pedido amizade" }
+      - { cmd: "/perfil", uso: "[jogador]", alias: ["/profile", "/orbitperfil"], desc: "Abre o perfil global: abates, horas jogadas e vitórias. Sem nome, mostra o seu.", busca: "perfil profile estatisticas stats abates vitorias horas ver jogador" }
+      - { cmd: "/tell", uso: "<jogador> <mensagem>", alias: ["/msg", "/w", "/mensagem", "/sussurrar"], desc: "Manda mensagem privada para um jogador do mesmo modo.", busca: "tell msg privado particular sussurrar mensagem pm", perm: "orbitchat.private" }
+      - { cmd: "/r", uso: "<mensagem>", alias: ["/reply", "/responder"], desc: "Responde a última mensagem privada que você recebeu.", busca: "responder reply privado", perm: "orbitchat.private" }
+
+  - id: cosmeticos
+    nome: "Éteres e cosméticos"
+    desc: "Loja, emotes, auras e skins de itens"
+    cor: "#c084fc"
+    comandos:
+      - { cmd: "/eterloja", uso: "[saldo]", alias: ["/eterstore", "/lojadeeters", "/ethershop", "/eloja"], desc: "Abre a loja de Éteres: emotes, auras e skins de armas e armaduras.", busca: "loja eter eteres comprar cosmeticos emote aura skin" }
+      - { cmd: "/emote", uso: "[lista|parar|<id>]", alias: ["/emotes", "/dancar", "/dance", "/emotar"], desc: "Usa um emote que você comprou. Em dupla: /emote id jogador.", busca: "emote danca dancar animacao gesto" }
+      - { cmd: "/aura", uso: "[lista|remover|previa <id>|<id>]", alias: ["/auras"], desc: "Ativa, remove ou pré-visualiza uma aura.", busca: "aura particulas efeito brilho" }
+      - { cmd: "/skinferramenta", uso: "[lista|remover|<id>]", alias: ["/toolskin", "/skinarma", "/skinitem", "/armorskin", "/weaponskin"], desc: "Aplica uma skin ao item da mão ou à armadura que você veste.", busca: "skin item arma armadura ferramenta visual" }
+      - { cmd: "/eters", desc: "Consulta seu saldo de Éteres.", busca: "saldo eter eteres" }
+
+  - id: smp_economia
+    nome: "SMP: dinheiro e lojas"
+    desc: "Economia, lojas, leilão, trocas e kits"
+    cor: "#ffd166"
+    comandos:
+      - { cmd: "/carteira", alias: ["/wallet"], desc: "Abre a carteira com Lumens, Éter e Essências.", busca: "carteira wallet lumens essencias dinheiro saldo", perm: "orbitsmp.economy.use" }
+      - { cmd: "/saldo", uso: "[jogador]", alias: ["/balance", "/bal"], desc: "Mostra o seu saldo ou o de outro jogador.", busca: "saldo balance dinheiro quanto tenho", perm: "orbitsmp.economy.use" }
+      - { cmd: "/pagar", uso: "<jogador> <valor>", alias: ["/pay"], desc: "Envia moedas para outro jogador.", busca: "pagar pay enviar transferir dinheiro dar", perm: "orbitsmp.economy.use" }
+      - { cmd: "/baltop", alias: ["/ricos"], desc: "Ranking dos jogadores mais ricos.", busca: "ricos baltop ranking dinheiro top", perm: "orbitsmp.economy.use" }
+      - { cmd: "/top", uso: "<almas|dinheiro|clãs|sequência|tempo>", alias: ["/ranking", "/rankings"], desc: "Rankings do SMP.", busca: "top ranking melhores classificacao", perm: "orbitsmp.ranking.use" }
+      - { cmd: "/loja", alias: ["/shop"], desc: "Abre a loja fixa do servidor.", busca: "loja shop comprar itens", perm: "orbitsmp.market.use" }
+      - { cmd: "/comprar", alias: ["/buy"], desc: "Compra um item da loja fixa.", busca: "comprar buy loja", perm: "orbitsmp.market.use" }
+      - { cmd: "/vender", alias: ["/sell"], desc: "Vende itens para a loja fixa.", busca: "vender sell loja", perm: "orbitsmp.market.use" }
+      - { cmd: "/mercado", alias: ["/market"], desc: "Mercado entre jogadores.", busca: "mercado market jogadores vender", perm: "orbitsmp.market.use" }
+      - { cmd: "/leilao", alias: ["/ah", "/auctionhouse", "/casadeleiloes"], desc: "Casa de leilões entre jogadores.", busca: "leilao ah auction vender comprar", perm: "orbitsmp.auction.use" }
+      - { cmd: "/trocar", alias: ["/trade"], desc: "Negocia itens e moedas diretamente com outro jogador.", busca: "trocar trade negociar jogador", perm: "orbitsmp.trade.use" }
+      - { cmd: "/kits", desc: "Lista os kits que você pode pegar.", busca: "kits kit lista", perm: "orbitsmp.kit.use" }
+      - { cmd: "/kit", uso: "<nome>", desc: "Vê ou resgata um kit.", busca: "kit resgatar pegar", perm: "orbitsmp.kit.use" }
+      - { cmd: "/daily", alias: ["/diario", "/recompensas", "/rewards"], desc: "Resgata a recompensa diária.", busca: "diario daily recompensa premio todo dia", perm: "orbitsmp.daily.use" }
+      - { cmd: "/caixas", alias: ["/caixa", "/crates"], desc: "Abre suas caixas Orbit.", busca: "caixas crates chaves sorteio", perm: "orbitcrates.use" }
+      - { cmd: "/spawners", alias: ["/spawnerloja"], desc: "Loja de spawners evolutivos.", busca: "spawner spawners loja mobs", perm: "orbitsmp.spawners.use" }
+      - { cmd: "/smpmenu", alias: ["/menusmp"], desc: "Abre o menu principal do SMP.", busca: "menu smp principal", perm: "orbitsmp.menu.use" }
+
+  - id: smp_teleporte
+    nome: "SMP: casas e teleportes"
+    desc: "Casas, teleporte aleatório e pedidos"
+    cor: "#06d6a0"
+    comandos:
+      - { cmd: "/sethome", uso: "[nome]", alias: ["/definircasa"], desc: "Salva uma casa onde você está.", busca: "casa home salvar definir sethome", perm: "orbitsmp.teleport.use" }
+      - { cmd: "/home", uso: "[nome]", alias: ["/casa"], desc: "Vai até uma casa salva.", busca: "casa home ir voltar teleportar", perm: "orbitsmp.teleport.use" }
+      - { cmd: "/homes", alias: ["/casas"], desc: "Lista suas casas.", busca: "casas homes lista", perm: "orbitsmp.teleport.use" }
+      - { cmd: "/delhome", uso: "<nome>", alias: ["/apagarcasa"], desc: "Apaga uma casa.", busca: "apagar deletar casa home", perm: "orbitsmp.teleport.use" }
+      - { cmd: "/rtp", alias: ["/aleatorio", "/randomtp", "/teleportealeatorio"], desc: "Teleporte para um lugar aleatório do mundo.", busca: "rtp aleatorio random teleporte explorar", perm: "orbitsmp.teleport.use" }
+      - { cmd: "/inicio", alias: ["/orbitsmpspawn"], desc: "Volta ao spawn principal do SMP.", busca: "inicio spawn smp voltar", perm: "orbitsmp.teleport.use" }
+      - { cmd: "/tpa", uso: "<jogador>", alias: ["/tpar"], desc: "Pede para ir até outro jogador.", busca: "tpa teleporte jogador ir pedir", perm: "orbitsmp.teleport.use" }
+      - { cmd: "/tpahere", uso: "<jogador>", alias: ["/tpaaqui"], desc: "Pede para outro jogador vir até você.", busca: "tpahere trazer jogador pedir", perm: "orbitsmp.teleport.use" }
+      - { cmd: "/tpaccept", alias: ["/tpaceitar"], desc: "Aceita um pedido de teleporte.", busca: "aceitar tpa teleporte", perm: "orbitsmp.teleport.use" }
+      - { cmd: "/tpdeny", alias: ["/tprecusar"], desc: "Recusa um pedido de teleporte.", busca: "recusar negar tpa teleporte", perm: "orbitsmp.teleport.use" }
+      - { cmd: "/tpacancel", alias: ["/tpacancelar"], desc: "Cancela um pedido que você enviou.", busca: "cancelar tpa teleporte", perm: "orbitsmp.teleport.use" }
+      - { cmd: "/tpauto", alias: ["/tpaauto"], desc: "Liga ou desliga o aceite automático de pedidos.", busca: "automatico tpa aceitar", perm: "orbitsmp.teleport.use" }
+      - { cmd: "/g", uso: "<mensagem>", alias: ["/global", "/geral"], desc: "Chat global entre os jogadores do SMP.", busca: "global chat geral falar todos", perm: "orbitchat.global" }
+
+  - id: smp_progresso
+    nome: "SMP: clãs, missões e eventos"
+    desc: "Clãs, almas, missões, caçadas e raids"
+    cor: "#ff9f1c"
+    comandos:
+      - { cmd: "/clan", alias: ["/cla", "/clã"], desc: "Cria e gerencia o seu clã.", busca: "cla clan guilda time grupo", perm: "orbitsmp.clan.use" }
+      - { cmd: "/almas", alias: ["/souls"], desc: "Suas almas e estatísticas de PvP.", busca: "almas souls pvp abates", perm: "orbitsmp.souls.use" }
+      - { cmd: "/topalmas", alias: ["/soulstop"], desc: "Ranking de almas do SMP.", busca: "ranking almas top", perm: "orbitsmp.souls.use" }
+      - { cmd: "/missoes", alias: ["/missions", "/quests"], desc: "Abre as missões diárias, semanais e mensais.", busca: "missoes quests tarefas objetivos", perm: "orbitsmp.quests.use" }
+      - { cmd: "/bounty", uso: "<menu|colocar|listar|minha>", alias: ["/recompensa", "/cacada", "/hunt"], desc: "Coloca recompensa na cabeça de alguém e caça outros jogadores.", busca: "bounty recompensa cacada hunt cabeca", perm: "orbitsmp.bounty.use" }
+      - { cmd: "/raid", uso: "[entrar|sair|status|proxima]", alias: ["/raids"], desc: "Participa das raids contra o Ender Dragon.", busca: "raid dragao ender dragon evento boss", perm: "orbitsmp.raid.use" }
+      - { cmd: "/eventos", uso: "[atual|agenda|historico]", alias: ["/evento", "/events"], desc: "Agenda e informações dos eventos do SMP.", busca: "eventos agenda events", perm: "orbitsmp.events.use" }
+      - { cmd: "/boosts", uso: "[ativos|meus|cla]", desc: "Boosts ativos de XP, drops e outros bônus.", busca: "boosts bonus xp bonus ativos", perm: "orbitsmp.events.use" }
+
+  - id: creative
+    nome: "Creative"
+    desc: "Terrenos de construção livre"
+    cor: "#4cc9f0"
+    comandos:
+      - { cmd: "/plot", uso: "[auto|claim|home|visit|trust|help]", alias: ["/plots", "/terreno", "/terrenos"], desc: "Gerencia os seus terrenos de construção.", busca: "plot terreno lote construir claim", perm: "orbitcreative.use" }
+      - { cmd: "/plot auto", desc: "Pega o próximo terreno livre para você.", busca: "plot auto terreno novo pegar", perm: "orbitcreative.use" }
+      - { cmd: "/plot home", desc: "Vai até o seu terreno.", busca: "plot home terreno casa ir", perm: "orbitcreative.use" }
+      - { cmd: "/plot trust", uso: "<jogador>", desc: "Deixa um amigo construir no seu terreno.", busca: "plot trust amigo construir permitir confiar", perm: "orbitcreative.use" }
+      - { cmd: "/creative", uso: "[help]", alias: ["/criativo"], desc: "Ajuda do modo Creative.", busca: "creative criativo ajuda", perm: "orbitcreative.use" }
+
+  - id: randomkits
+    nome: "Random Kits"
+    desc: "PvP com kits sorteados e talentos"
+    cor: "#ff5361"
+    comandos:
+      - { cmd: "/talentos", alias: ["/talents"], desc: "Escolhe e organiza os seus talentos.", busca: "talentos talents habilidades poderes", perm: "randomkits.use" }
+      - { cmd: "/randomkits", uso: "help", alias: ["/rdk", "/random-kits", "/randomkit"], desc: "Ajuda do modo e atalho para entrar nele.", busca: "random kits ajuda mecanicas regras", perm: "randomkits.use" }
+
+  - id: bridge
+    nome: "The Bridge"
+    desc: "Duelos 1v1 e 2v2, com fila"
+    cor: "#3a86ff"
+    comandos:
+      - { cmd: "/bridge", alias: ["/thebridge"], desc: "Abre o seletor do The Bridge.", busca: "bridge the bridge ponte partida jogar" }
+      - { cmd: "/bridge fila", uso: "<1v1|2v2>", alias: ["/bridge queue"], desc: "Entra na fila de uma partida. Sua Party entra junto.", busca: "fila queue 1v1 2v2 entrar partida jogar" }
+      - { cmd: "/bridge sair", alias: ["/bridge leave"], desc: "Sai da fila ou da sala de espera.", busca: "sair fila espera cancelar leave" }
+      - { cmd: "/bridge status", desc: "Mostra em que fila você está.", busca: "status fila situacao" }
+      - { cmd: "/party fila bridge", uso: "<1v1|2v2>", desc: "Entra na fila com seus amigos da Party.", busca: "party fila bridge amigos duo dupla" }

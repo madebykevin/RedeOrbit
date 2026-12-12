@@ -32,6 +32,8 @@ public final class OrbitMatchmaking extends JavaPlugin implements Listener {
     private final Map<String, Template> templates = new LinkedHashMap<>();
     private int maxSessions;
     private StateListener stateListener;
+    /** Quem sai da fila por porta ou /matchmaking sair: o modo decide para onde o jogador vai (o Bridge volta ao servidor de origem). */
+    private java.util.function.Consumer<Player> leaveHandler;
 
     @Override public void onEnable() {
         saveDefaultConfig();
@@ -39,6 +41,8 @@ public final class OrbitMatchmaking extends JavaPlugin implements Listener {
         loadTemplates();
         getServer().getPluginManager().registerEvents(this, this);
         Objects.requireNonNull(getCommand("matchmaking")).setExecutor((sender, command, label, args) -> execute(sender, args));
+        // A mensagem de espera é uma action bar e some em poucos segundos; reenviada enquanto a sala não está em contagem.
+        Bukkit.getScheduler().runTaskTimer(this, () -> { for (Session session : new ArrayList<>(sessions.values())) if (!session.countdownStarted && !session.players.isEmpty()) update(session); }, 20L, 30L);
         getLogger().info("OrbitMatchmaking ativo: " + templates.size() + " jaula(s)-modelo.");
     }
 
@@ -56,6 +60,8 @@ public final class OrbitMatchmaking extends JavaPlugin implements Listener {
     }
 
     public void setStateListener(StateListener listener) { this.stateListener = listener; }
+    public void setLeaveHandler(java.util.function.Consumer<Player> handler) { this.leaveHandler = handler; }
+    private boolean leaveRequested(Player player) { if (leaveHandler == null) return leave(player); if (!queued.containsKey(player.getUniqueId())) return false; leaveHandler.accept(player); return true; }
 
     public boolean join(Player player, String mode, String queue) {
         Definition definition = definitions.get(key(mode, queue));
@@ -65,27 +71,71 @@ public final class OrbitMatchmaking extends JavaPlugin implements Listener {
         if (sessions.size() >= maxSessions) { tell(player, "<yellow>O matchmaking está cheio. Tente novamente."); return false; }
         Template template = templates.get(definition.templateId);
         if (template == null) { tell(player, "<red>Jaula-modelo não configurada: " + definition.templateId); return false; }
-        Session session = sessions.values().stream().filter(s -> s.definition == definition && !s.countdownStarted
+        Session session = sessions.values().stream().filter(s -> s.definition == definition && !s.countdownStarted && !s.casual
                 && s.players.size() < definition.needed).findFirst().orElseGet(() -> createSession(definition, template));
         if (session == null) return false;
+        admit(player, session, session.freeHalf(1));
+        finishAdmission(session);
+        return true;
+    }
+
+    /**
+     * Entrada de grupo (Party). Grupo de até metade da partida entra inteiro no mesmo time; grupo que
+     * preenche a partida inteira cria uma sala privada e casual (sem recompensas). Outros tamanhos são recusados.
+     * Retorna falso, sem alterar nada, quando o grupo não pode entrar.
+     */
+    public boolean joinGroup(List<Player> group, String mode, String queue) {
+        Definition definition = definitions.get(key(mode, queue));
+        if (definition == null || group == null || group.isEmpty()) return false;
+        int size = group.size();
+        boolean casual = size == definition.needed;
+        if (!casual && size > definition.needed / 2) { for (Player p : group) tell(p, "<red>Esse grupo não cabe nessa fila."); return false; }
+        for (Player p : group) if (queued.containsKey(p.getUniqueId())) { for (Player o : group) tell(o, "<yellow>Alguém do grupo já está em uma fila."); return false; }
+        if (sessions.size() >= maxSessions && group.size() > 0) {
+            boolean reusable = !casual && sessions.values().stream().anyMatch(s -> s.definition == definition && !s.countdownStarted && !s.casual && s.freeHalf(size) >= 0);
+            if (!reusable) { for (Player p : group) tell(p, "<yellow>O matchmaking está cheio. Tente novamente."); return false; }
+        }
+        Template template = templates.get(definition.templateId);
+        if (template == null) { for (Player p : group) tell(p, "<red>Jaula-modelo não configurada: " + definition.templateId); return false; }
+        Session session = casual ? null : sessions.values().stream().filter(s -> s.definition == definition && !s.countdownStarted && !s.casual
+                && s.freeHalf(size) >= 0).findFirst().orElse(null);
+        if (session == null) session = createSession(definition, template);
+        if (session == null) return false;
+        session.casual = casual;
+        int half = casual ? 0 : session.freeHalf(size);
+        for (Player p : group) {
+            int target = casual ? (session.halfCount(0) < definition.needed / 2 ? 0 : 1) : half;
+            admit(p, session, target);
+        }
+        if (casual) for (Player p : group) tell(p, "<light_purple>Partida privada da Party: sem recompensas e sem ranking.");
+        finishAdmission(session);
+        return true;
+    }
+
+    private void admit(Player player, Session session, int half) {
+        UUID id = player.getUniqueId();
         Entry entry = new Entry(id, player, session);
-        session.players.add(id); queued.put(id, entry);
+        session.players.add(id); session.half.put(id, half < 0 ? 0 : half); queued.put(id, entry);
         player.getInventory().clear();
         player.getInventory().setArmorContents(null);
         player.getInventory().setItemInOffHand(null);
-        teleportWaiting(player, session, session.players.size() - 1);
+        int side = session.definition.needed / 2;
+        int slot = session.halfCount(session.half.get(id)) - 1;
+        teleportWaiting(player, session, (session.half.get(id) == 0 ? 0 : side) + slot);
         giveLeaveItem(player);
         state(player, "QUEUE");
+    }
+
+    private void finishAdmission(Session session) {
         update(session);
-        if (session.players.size() >= definition.needed) startCountdown(session);
-        return true;
+        if (session.players.size() >= session.definition.needed) startCountdown(session);
     }
 
     public boolean leave(Player player) {
         Entry entry = queued.remove(player.getUniqueId());
         if (entry == null) return false;
         Session session = entry.session;
-        session.players.remove(player.getUniqueId());
+        session.players.remove(player.getUniqueId()); session.half.remove(player.getUniqueId());
         restore(player, entry);
         state(player, "CLEAR");
         // Queue world is temporary. Move player out before unloading it; the owning
@@ -98,6 +148,18 @@ public final class OrbitMatchmaking extends JavaPlugin implements Listener {
     }
 
     public boolean isQueued(UUID id) { return queued.containsKey(id); }
+
+    /** Nomes dos jogadores aguardando em salas ainda abertas de uma fila (para menus e placeholders). */
+    public List<String> queuedNames(String mode, String queue) {
+        List<String> names = new ArrayList<>();
+        Definition definition = definitions.get(key(mode, queue));
+        if (definition == null) return names;
+        for (Session session : sessions.values()) {
+            if (session.definition != definition) continue;
+            for (UUID id : session.players) { Player p = Bukkit.getPlayer(id); if (p != null) names.add(p.getName()); }
+        }
+        return names;
+    }
 
     private Session createSession(Definition definition, Template template) {
         String worldName = "orbit_queue_" + UUID.randomUUID().toString().replace("-", "").substring(0, 12);
@@ -158,7 +220,7 @@ public final class OrbitMatchmaking extends JavaPlugin implements Listener {
     }
 
     private boolean execute(org.bukkit.command.CommandSender sender, String[] args) {
-        if (args.length == 1 && args[0].equalsIgnoreCase("sair") && sender instanceof Player p) return leave(p);
+        if (args.length == 1 && args[0].equalsIgnoreCase("sair") && sender instanceof Player p) return leaveRequested(p);
         if (args.length == 1 && args[0].equalsIgnoreCase("status") && sender instanceof Player p) { tell(p, "<aqua>Sessões ativas: " + sessions.size() + "/" + maxSessions); return true; }
         if (!(sender instanceof Player player) || !player.hasPermission("orbitmatchmaking.admin")) { if (sender != null) sender.sendMessage("Comando disponível somente para administradores."); return true; }
         if (args.length < 3 || !args[0].equalsIgnoreCase("jaula")) { player.sendMessage("Use /matchmaking jaula <pos1|pos2|spawn|info> <id>"); return true; }
@@ -178,15 +240,33 @@ public final class OrbitMatchmaking extends JavaPlugin implements Listener {
     private void tellActionBar(Player p, String text) { p.sendActionBar(MiniMessage.miniMessage().deserialize(text)); }
     private void state(Player player, String value) { if (stateListener != null) stateListener.onState(player, value); }
 
-    @EventHandler public void onInteract(PlayerInteractEvent event) { if (!isLeaveItem(event.getItem())) return; if (event.getAction() == Action.RIGHT_CLICK_AIR || event.getAction() == Action.RIGHT_CLICK_BLOCK) { event.setCancelled(true); leave(event.getPlayer()); } }
+    @EventHandler public void onInteract(PlayerInteractEvent event) { if (!isLeaveItem(event.getItem())) return; if (event.getAction() == Action.RIGHT_CLICK_AIR || event.getAction() == Action.RIGHT_CLICK_BLOCK) { event.setCancelled(true); leaveRequested(event.getPlayer()); } }
+    /** Mundo temporário de sala de espera (jaula): ninguém constrói nem quebra nada ali. */
+    private boolean isQueueWorld(World world) {
+        if (world == null) return false;
+        if (world.getName().startsWith("orbit_queue_")) return true;
+        for (Session session : sessions.values()) if (session.world == world) return true;
+        return false;
+    }
+    private void denyQueueEdit(org.bukkit.event.Cancellable event, Player player) {
+        event.setCancelled(true);
+        if (player != null) player.sendActionBar(MiniMessage.miniMessage().deserialize("<red>Você não pode construir nem quebrar blocos na sala de espera."));
+    }
+    @EventHandler(priority = org.bukkit.event.EventPriority.HIGHEST) public void onQueueBreak(org.bukkit.event.block.BlockBreakEvent event) { if (isQueueWorld(event.getBlock().getWorld())) denyQueueEdit(event, event.getPlayer()); }
+    @EventHandler(priority = org.bukkit.event.EventPriority.HIGHEST) public void onQueuePlace(org.bukkit.event.block.BlockPlaceEvent event) { if (isQueueWorld(event.getBlock().getWorld())) denyQueueEdit(event, event.getPlayer()); }
+    @EventHandler(priority = org.bukkit.event.EventPriority.HIGHEST) public void onQueueBucketEmpty(org.bukkit.event.player.PlayerBucketEmptyEvent event) { if (isQueueWorld(event.getBlock().getWorld())) denyQueueEdit(event, event.getPlayer()); }
+    @EventHandler(priority = org.bukkit.event.EventPriority.HIGHEST) public void onQueueBucketFill(org.bukkit.event.player.PlayerBucketFillEvent event) { if (isQueueWorld(event.getBlock().getWorld())) denyQueueEdit(event, event.getPlayer()); }
+    @EventHandler(priority = org.bukkit.event.EventPriority.HIGHEST) public void onQueueExplode(org.bukkit.event.entity.EntityExplodeEvent event) { if (isQueueWorld(event.getLocation().getWorld())) event.blockList().clear(); }
     @EventHandler public void onQuit(PlayerQuitEvent event) { if (queued.containsKey(event.getPlayer().getUniqueId())) leave(event.getPlayer()); }
 
     public interface MatchReadyHandler { void onReady(Session session); }
     public interface StateListener { void onState(Player player, String state); }
     public final class Session {
-        private final String id = UUID.randomUUID().toString().substring(0, 8); private final Definition definition; private final Template template; private final String worldName; private final World world; private final Location center; private final List<UUID> players = new ArrayList<>(); private BukkitTask task; private boolean countdownStarted; private int countdown;
+        private final String id = UUID.randomUUID().toString().substring(0, 8); private final Definition definition; private final Template template; private final String worldName; private final World world; private final Location center; private final List<UUID> players = new ArrayList<>(); private final Map<UUID, Integer> half = new HashMap<>(); private boolean casual; private BukkitTask task; private boolean countdownStarted; private int countdown;
         private Session(Definition definition, Template template, String worldName, Location center) { this.definition = definition; this.template = template; this.worldName = worldName; this.world = center.getWorld(); this.center = center; }
-        public String id() { return id; } public String mode() { return definition.mode; } public String queue() { return definition.queue; } public String arenaId() { return definition.arenaId; } public int needed() { return definition.needed; } public List<UUID> players() { return List.copyOf(players); } public World world() { return world; }
+        private int halfCount(int h) { int c = 0; for (UUID u : players) if (half.getOrDefault(u, 0) == h) c++; return c; }
+        private int freeHalf(int n) { int a = definition.needed / 2, b = definition.needed - a; int roomA = a - halfCount(0), roomB = b - halfCount(1); boolean okA = roomA >= n, okB = roomB >= n; if (okA && okB) return roomB < roomA ? 1 : 0; return okA ? 0 : okB ? 1 : -1; }
+        public String id() { return id; } public String mode() { return definition.mode; } public String queue() { return definition.queue; } public String arenaId() { return definition.arenaId; } public int needed() { return definition.needed; } public List<UUID> players() { List<UUID> ordered = new ArrayList<>(); for (int h = 0; h < 2; h++) for (UUID u : players) if (half.getOrDefault(u, 0) == h) ordered.add(u); return List.copyOf(ordered); } public boolean casual() { return casual; } public World world() { return world; }
         public void message(String text) { for (UUID id : players) { Player p = Bukkit.getPlayer(id); if (p != null) tell(p, text); } }
         public void cancelCountdown() { countdownStarted = false; if (task != null) task.cancel(); }
         public void complete() { sessions.remove(id); for (UUID player : players) queued.remove(player); }

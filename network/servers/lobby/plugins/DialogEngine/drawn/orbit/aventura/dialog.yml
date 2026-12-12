@@ -1,0 +1,143 @@
+# A drawn dialog: Studio's dialog editor document, as YAML.
+# Edit it with /de edit, or by hand here and run /de reload: a changed
+# file is redrawn by Studio (resourcepack.ai), which needs the internet.
+# A clickable piece's command can be Dialog Engine actions, e.g.
+#   value: "[console] give {player} diamond; [message] <green>Here you go"
+title: ' '
+hideTitle: true
+tooltipStyle:
+  background: '#050506f2'
+  border: '#a877ff'
+  borderBottom: '#543c80'
+  title: '#cfb4ff'
+  text: '#b2b2b8'
+style: dialog
+document:
+  column:
+  - column:
+    - text: AVENTURA
+      style: heading
+      color: '#b2ff50'
+      align: center
+      scale: 2
+      fill2: '#258c11'
+      shadow: '#000000'
+      w: grow
+    w: grow
+    h: fit
+    gap: 2
+    pad: 6
+    align: start
+    cross: start
+    style:
+      fill: '#008c0c'
+      fill2: '#001f0b'
+      corner: 3
+      bevel: true
+      shadow: true
+  - row:
+    - space: 64
+    - column:
+      - icon: img:smpsat003
+        size: 32
+      - space: 6
+      - text: Orbit SMP
+        style: heading
+        align: center
+        scale: 1
+        w: grow
+      - text: '%orbitnet_smp_texto%'
+        style: muted
+        align: center
+        scale: 1
+        w: grow
+        color: '#ff5361'
+        looks:
+        - when:
+          - value: '{%orbitnet_smp_up%}'
+            is: '!='
+            to: ''
+          color: '#00ff15'
+      - space: 6
+      - button: '%orbitnet_smp_botao%'
+        color: '#7a3dff'
+        look: light
+        skin: pill
+        w: grow
+        onClick:
+          action: run_command
+          value: '[actionbar] %orbitnet_smp_aviso%; [if] %orbitnet_smp_up% == 1; [player] jogar smp'
+        looks:
+        - when:
+          - value: '{%orbitnet_smp_down%}'
+            is: '!='
+            to: ''
+          color: '#3a3838'
+      w: 97
+      h: 122
+      gap: 3
+      pad: 4
+      align: center
+      cross: center
+      surface: sheet
+    - space: 64
+    w: grow
+    h: fit
+    gap: 4
+    pad: 0
+    align: center
+    cross: center
+  - row:
+    - button: Voltar
+      icon: ui:caret-left
+      color: '#2f3330'
+      look: light
+      skin: pill
+      w: fit
+      onClick:
+        action: run_command
+        value: '[open] orbit:modos'
+    - button: Fechar
+      icon: ui:cross
+      color: '#ff5b53'
+      look: light
+      skin: pill
+      w: fit
+      onClick:
+        action: close
+        value: ''
+    w: grow
+    h: fit
+    gap: 4
+    pad: 0
+    align: center
+    cross: center
+  w: grow
+  h: fit
+  gap: 8
+  pad: 6
+  align: center
+  cross: center
+  theme: deepslate
+contentWidth: 300
+columns: 1
+canCloseWithEscape: true
+pause: true
+showWarning: false
+afterAction: seamless
+drawButtons: false
+buttonPlacement: footer
+nudge:
+  x: 0
+  y: 0
+buttons:
+- id: close
+  label: Close
+  width: 200
+  action: none
+  value: ''
+inputs: []
+studioImages:
+- id: smpsat003
+  name: smp_icon
+  png: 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

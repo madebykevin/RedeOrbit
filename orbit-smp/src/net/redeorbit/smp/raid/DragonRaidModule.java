@@ -297,7 +297,7 @@ public final class DragonRaidModule implements Listener, CommandExecutor, TabCom
     private void removeElementPack(Player player){UUID id=player.getUniqueId();Element variant=elementPackPlayers.remove(id);BukkitTask pending=elementPackTasks.remove(id);if(pending!=null)pending.cancel();if(variant==null)return;try{player.removeResourcePack(variant.packId);}catch(IllegalArgumentException ex){plugin.getLogger().warning("Falha removendo visual "+variant.label+" de "+player.getName()+": "+ex.getMessage());}}
     private void removeElementPack(UUID id){Player player=Bukkit.getPlayer(id);if(player!=null&&player.isOnline())removeElementPack(player);else{elementPackPlayers.remove(id);BukkitTask pending=elementPackTasks.remove(id);if(pending!=null)pending.cancel();}}
     @EventHandler public void onElementPackStatus(PlayerResourcePackStatusEvent event){for(Element variant:Element.values())if(variant.packId.equals(event.getID())){plugin.getLogger().info("Status do pacote "+variant.label+" para "+event.getPlayer().getName()+": "+event.getStatus()+".");return;}}
-    @EventHandler(priority=EventPriority.HIGHEST,ignoreCancelled=true) public void recolorDragonBreath(EntitySpawnEvent event){if(state!=State.FIGHT||raidWorld==null||element==null||!(event.getEntity() instanceof AreaEffectCloud cloud)||!cloud.getWorld().equals(raidWorld)||cloud.getParticle()!=Particle.DRAGON_BREATH)return;Color tint=switch(element){case FIRE->Color.fromRGB(255,90,34);case TOXIC->Color.fromRGB(102,235,91);case ICE->Color.fromRGB(106,220,255);case SHADOW->Color.fromRGB(153,85,255);case STORM->Color.fromRGB(74,205,255);};cloud.setColor(tint);cloud.setParticle(Particle.DUST,new Particle.DustOptions(tint,1.35f));}
+    @EventHandler(priority=EventPriority.HIGHEST,ignoreCancelled=true) public void recolorDragonBreath(EntitySpawnEvent event){if(raidWorld==null||element==null||!(event.getEntity() instanceof AreaEffectCloud cloud)||!cloud.getWorld().equals(raidWorld)||cloud.getParticle()!=Particle.DRAGON_BREATH)return;Color tint=switch(element){case FIRE->Color.fromRGB(255,90,34);case TOXIC->Color.fromRGB(102,235,91);case ICE->Color.fromRGB(106,220,255);case SHADOW->Color.fromRGB(153,85,255);case STORM->Color.fromRGB(74,205,255);};cloud.setColor(tint);cloud.setParticle(Particle.DUST,new Particle.DustOptions(tint,1.35f));}
     @EventHandler(priority=EventPriority.HIGHEST,ignoreCancelled=true) public void cancelVanillaDragonBreath(ProjectileLaunchEvent event){if(state!=State.FIGHT||dragonId==null||raidWorld==null||!(event.getEntity() instanceof DragonFireball fireball)||!fireball.getWorld().equals(raidWorld))return;if(fireball.getShooter() instanceof EnderDragon dragon&&dragon.getUniqueId().equals(dragonId))event.setCancelled(true);}
     private void openQueue(boolean manual){openQueueWithPlan(manual,selectElement(),selectDanger());}
     private void sendQueueCountdown(int seconds){Component display=plugin.mm("<light_purple>FILA FECHA EM <white><bold>"+seconds+"</bold></white> <gray>segundos");for(UUID id:queue){Player player=Bukkit.getPlayer(id);if(player!=null&&player.isOnline())player.sendActionBar(display);}}
@@ -358,7 +358,9 @@ public final class DragonRaidModule implements Listener, CommandExecutor, TabCom
         edit.setSideEffectApplier(SideEffectSet.defaults().with(SideEffect.NEIGHBORS,SideEffect.State.OFF));
         arenaPasteSession=edit;final long[] cursor={0};
         plugin.getLogger().info("Colando modelo da raid em lotes: "+total+" posições, "+batch+" por tick.");
-        arenaPasteTask=Bukkit.getScheduler().runTaskTimer(plugin,()->{
+        Bukkit.getScheduler().runTaskTimer(plugin,(java.util.function.Consumer<BukkitTask>)self->{
+            arenaPasteTask=self;
+            if(state!=State.PREPARING){self.cancel();arenaPasteTask=null;try{edit.close();}catch(Exception ignored){}if(arenaPasteSession==edit)arenaPasteSession=null;return;}
             try{
                 long stop=Math.min(total,cursor[0]+batch);
                 while(cursor[0]<stop){long index=cursor[0]++;int x=min.x()+(int)(index%width);long row=index/width;int z=min.z()+(int)(row%depth);int y=min.y()+(int)(row/depth);
@@ -366,8 +368,8 @@ public final class DragonRaidModule implements Listener, CommandExecutor, TabCom
                     edit.setBlock(target,clipboard.getFullBlock(source));
                 }
                 edit.flushSession();
-                if(cursor[0]>=total){arenaPasteTask.cancel();arenaPasteTask=null;edit.close();arenaPasteSession=null;completed.run();}
-            }catch(Exception ex){if(arenaPasteTask!=null){arenaPasteTask.cancel();arenaPasteTask=null;}try{edit.close();}catch(Exception ignored){}arenaPasteSession=null;failed.accept(ex);}
+                if(cursor[0]>=total){self.cancel();if(arenaPasteTask==self)arenaPasteTask=null;edit.close();if(arenaPasteSession==edit)arenaPasteSession=null;completed.run();}
+            }catch(Exception ex){self.cancel();if(arenaPasteTask==self)arenaPasteTask=null;try{edit.close();}catch(Exception ignored){}if(arenaPasteSession==edit)arenaPasteSession=null;failed.accept(ex);}
         },1L,1L);
     }
     private void handleMessageTest(CommandSender sender,String[] args){
@@ -412,21 +414,46 @@ public final class DragonRaidModule implements Listener, CommandExecutor, TabCom
         DragonBattle battle=raidWorld.getEnderDragonBattle();EnderDragon dragon=battle==null?null:battle.getEnderDragon();
         if(dragon==null){if(attempts>=120){failPreparation(new IllegalStateException("A batalha nativa do End não gerou o dragão após teletransportar os participantes."));return;}dragonResolveTask=Bukkit.getScheduler().runTaskLater(plugin,()->activateRaidWhenDragonReady(admitted,attempts+1),5L);return;}
         cancelDragonResolveTask();for(Entity entity:raidWorld.getEntities()){if(entity instanceof EnderCrystal)entity.remove();else if(entity instanceof EnderDragon other&&!other.getUniqueId().equals(dragon.getUniqueId()))other.remove();}
-        battle.getBossBar().setVisible(false);dragon.setPhase(EnderDragon.Phase.CIRCLING);dragonId=dragon.getUniqueId();dragon.getPersistentDataContainer().set(raidDragonKey,org.bukkit.persistence.PersistentDataType.STRING,raidId);configureDragon(dragon,admitted.size());
+        hideVanillaBar(battle.getBossBar());dragon.setPhase(EnderDragon.Phase.CIRCLING);dragonId=dragon.getUniqueId();dragon.getPersistentDataContainer().set(raidDragonKey,org.bukkit.persistence.PersistentDataType.STRING,raidId);configureDragon(dragon,admitted.size(),gearFactor(admitted));
         try(PreparedStatement q=db.prepareStatement("UPDATE raid_worlds SET state='ATIVA' WHERE raid_id=?")){q.setString(1,raidId);q.executeUpdate();}
-        if(intelligence!=null)intelligence.reset();state=State.FIGHT;long duration=Math.max(1,plugin.getConfig().getLong("dragon-raids.battle.maximum-duration-minutes",35));battleEndsAt=System.currentTimeMillis()+duration*60_000L;writeMeta("active_started_at",Long.toString(System.currentTimeMillis()));victory=false;bossBar=Bukkit.createBossBar("",danger==Danger.COSMICO?BarColor.PURPLE:element.bossColor,BarStyle.SEGMENTED_12);for(Player p:admitted)if(inRaid(p))bossBar.addPlayer(p);broadcast("<green>A raid começou! <white>"+element.label+" • "+danger.label+" • "+activeParticipants()+" aventureiros. Construção e quebra estão liberadas dentro desta instância temporária.");
+        if(intelligence!=null){intelligence.reset();intelligence.setGearFactor(gearFactor);}state=State.FIGHT;long duration=Math.max(1,plugin.getConfig().getLong("dragon-raids.battle.maximum-duration-minutes",35));battleEndsAt=System.currentTimeMillis()+duration*60_000L;writeMeta("active_started_at",Long.toString(System.currentTimeMillis()));victory=false;bossBar=Bukkit.createBossBar("",danger==Danger.COSMICO?BarColor.PURPLE:element.bossColor,BarStyle.SEGMENTED_12);for(Player p:admitted)if(inRaid(p))bossBar.addPlayer(p);broadcast("<green>A raid começou! <white>"+element.label+" • "+danger.label+" • "+activeParticipants()+" aventureiros. Construção e quebra estão liberadas dentro desta instância temporária.");
     }catch(Exception ex){failPreparation(ex);}}
     private void cancelDragonResolveTask(){if(dragonResolveTask!=null){dragonResolveTask.cancel();dragonResolveTask=null;}}
     private void failPreparation(Exception ex){if(state!=State.PREPARING)return;cancelDragonResolveTask();plugin.getLogger().log(java.util.logging.Level.SEVERE,"Falha preparando raid "+raidId+" ("+ex.getClass().getName()+"): "+String.valueOf(ex.getMessage()),ex);broadcast("<red>A raid foi cancelada por falha ao preparar a arena. Dados dos jogadores não foram alterados.");state=State.CLEANUP;for(Player p:Bukkit.getOnlinePlayers())if(pendingSnapshots.containsKey(p.getUniqueId()))restore(p,"<yellow>A raid não iniciou; seu estado foi restaurado.");cleanupWorld("PREPARACAO_FALHOU");}
     private void cancelPreparedRaid(String reason){cancelDragonResolveTask();if(arenaPasteTask!=null){arenaPasteTask.cancel();arenaPasteTask=null;}if(arenaPasteSession!=null){try{arenaPasteSession.close();}catch(Exception ex){plugin.getLogger().warning("Falha fechando sessão WorldEdit da raid: "+ex.getMessage());}arenaPasteSession=null;}state=State.CLEANUP;cleanupWorld(reason);}
 
-    private void configureDragon(EnderDragon dragon,int players){
+    private double gearFactor=1.0;
+    /** Nota 0..1 do equipamento médio do grupo (defesa 65%, ataque 35%); o dragão fica de 0,75x a 1,35x. Desligue em dragon-raids.scaling.gear-adaptation. */
+    private double gearFactor(Collection<? extends Player> players){
+        if(!plugin.getConfig().getBoolean("dragon-raids.scaling.gear-adaptation",true)||players.isEmpty())return 1.0;
+        double sum=0;
+        for(Player p:players){
+            double armor=attributeValue(p,Attribute.ARMOR),toughness=attributeValue(p,Attribute.ARMOR_TOUGHNESS),attack=attributeValue(p,Attribute.ATTACK_DAMAGE);
+            double defense=Math.min(1,(armor+toughness*0.5)/23.0),offense=Math.min(1,attack/11.0);
+            sum+=defense*0.65+offense*0.35;
+        }
+        double average=sum/players.size();
+        double factor=Math.max(0.75,Math.min(1.35,0.75+average*0.6));
+        plugin.getLogger().info("Raid: equipamento médio do grupo "+Math.round(average*100)+"%; força do dragão x"+String.format(Locale.ROOT,"%.2f",factor)+".");
+        return factor;
+    }
+    private static double attributeValue(Player p,Attribute attribute){org.bukkit.attribute.AttributeInstance instance=p.getAttribute(attribute);return instance==null?0:instance.getValue();}
+    /** Limita o empurrão recebido do dragão para ninguém ser jogado para fora da arena. */
+    private void capKnockback(Player p){
+        if(!p.isOnline()||p.isDead())return;
+        org.bukkit.util.Vector v=p.getVelocity();double horizontal=Math.hypot(v.getX(),v.getZ());
+        if(horizontal>0.55){double scale=0.55/horizontal;v.setX(v.getX()*scale);v.setZ(v.getZ()*scale);}
+        v.setY(Math.max(-0.8,Math.min(0.6,v.getY())));
+        p.setVelocity(v);
+    }
+    private void configureDragon(EnderDragon dragon,int players,double gear){
+        this.gearFactor=gear;
         double playerHealth=Math.min(plugin.getConfig().getDouble("dragon-raids.scaling.health-cap",3.0),1.0+Math.max(0,players-1)*plugin.getConfig().getDouble("dragon-raids.scaling.health-per-extra-player",0.25));
         double playerDamage=Math.min(plugin.getConfig().getDouble("dragon-raids.scaling.damage-cap",2.2),1.0+Math.max(0,players-1)*plugin.getConfig().getDouble("dragon-raids.scaling.damage-per-extra-player",0.1));
         double hp=plugin.getConfig().getDouble("dragon-raids.difficulty."+danger.name().toLowerCase(Locale.ROOT)+".health",danger.health)*playerHealth*200.0;
-        dragon.getAttribute(Attribute.MAX_HEALTH).setBaseValue(Math.max(200,Math.min(2048,hp)));dragon.setHealth(dragon.getMaxHealth());
+        hp*=gear;dragon.getAttribute(Attribute.MAX_HEALTH).setBaseValue(Math.max(200,Math.min(2048,hp)));dragon.setHealth(dragon.getMaxHealth());
         dragon.getPersistentDataContainer().set(raidDragonKey,org.bukkit.persistence.PersistentDataType.STRING,raidId);
-        writeMeta("active_damage_multiplier",Double.toString(danger.damage*playerDamage));
+        writeMeta("active_damage_multiplier",Double.toString(danger.damage*playerDamage*gear));
     }
 
     private void giveRaidLoadout(Player p){
@@ -443,9 +470,26 @@ public final class DragonRaidModule implements Listener, CommandExecutor, TabCom
     private void restore(Player p,String reason){removeElementPack(p);Snapshot s=pendingSnapshots.get(p.getUniqueId());if(s==null){try(PreparedStatement q=db.prepareStatement("SELECT raid_id,inventory,armor,offhand,world,x,y,z,yaw,pitch,health,food,saturation,level,exp,gamemode,fire_ticks,allow_flight,flying,effects FROM player_escrow WHERE uuid=?")){q.setString(1,p.getUniqueId().toString());try(ResultSet r=q.executeQuery()){if(r.next()){s=new Snapshot(r.getBytes(2),r.getBytes(3),r.getBytes(4),r.getString(5),r.getDouble(6),r.getDouble(7),r.getDouble(8),r.getFloat(9),r.getFloat(10),r.getDouble(11),r.getInt(12),r.getFloat(13),r.getInt(14),r.getFloat(15),GameMode.valueOf(r.getString(16)),r.getInt(17),r.getInt(18)!=0,r.getInt(19)!=0,r.getBytes(20));pendingSnapshots.put(p.getUniqueId(),s);}}}catch(Exception ex){plugin.getLogger().severe("Falha carregando estado de retorno de "+p.getName()+": "+ex.getMessage());return;}}
         if(s==null||!p.isOnline()||p.isDead())return;
         try{World w=Bukkit.getWorld(s.world);if(w==null&&plugin.isSmpWorld(s.world)&&Files.isDirectory(Bukkit.getWorldContainer().toPath().resolve(s.world)))w=new WorldCreator(s.world).createWorld();Location loc=w==null?null:new Location(w,s.x,s.y,s.z,s.yaw,s.pitch);if(loc==null||!safeDestination(loc)){loc=safeSmpSpawn();reason="<yellow>Seu local anterior não estava disponível; você voltou ao spawn seguro.";}
-            if(loc==null)throw new IllegalStateException("Nenhum spawn seguro disponível para retorno.");p.setGameMode(s.mode);p.setAllowFlight(s.allowFlight);if(s.allowFlight&&s.flying)p.setFlying(true);if(!p.teleport(loc)){loc=safeSmpSpawn();if(loc==null||!p.teleport(loc))throw new IllegalStateException("Não foi possível transportar o jogador para um spawn seguro.");}p.setVelocity(new org.bukkit.util.Vector(0,0,0));p.setFallDistance(0);p.getInventory().clear();p.getInventory().setStorageContents(decodeItems(s.inventory));p.getInventory().setArmorContents(decodeItems(s.armor));ItemStack[] off=decodeItems(s.offhand);p.getInventory().setItemInOffHand(off.length==0?null:off[0]);p.setLevel(s.level);p.setExp(Math.max(0,Math.min(1,s.exp)));p.setFoodLevel(s.food);p.setSaturation(s.saturation);p.setFireTicks(Math.max(0,s.fireTicks));p.setAllowFlight(s.allowFlight);if(s.allowFlight&&s.flying)p.setFlying(true);for(PotionEffect effect:p.getActivePotionEffects())p.removePotionEffect(effect.getType());for(PotionEffect effect:decodeEffects(s.effects))p.addPotionEffect(effect);p.setHealth(Math.max(0.5,Math.min(p.getMaxHealth(),s.health)));
+            if(loc==null)throw new IllegalStateException("Nenhum spawn seguro disponível para retorno.");p.setGameMode(s.mode);p.setAllowFlight(s.allowFlight);if(s.allowFlight&&s.flying)p.setFlying(true);if(!teleportOut(p,loc)){Location spawn=safeSmpSpawn();if(spawn==null||!teleportOut(p,spawn)){plugin.getLogger().warning("Retorno de "+p.getName()+" recusado pelo servidor; itens restaurados e novas tentativas de teleporte agendadas.");retryTeleportOut(p,spawn!=null?spawn:loc,10);}}p.setVelocity(new org.bukkit.util.Vector(0,0,0));p.setFallDistance(0);p.getInventory().clear();p.getInventory().setStorageContents(decodeItems(s.inventory));p.getInventory().setArmorContents(decodeItems(s.armor));ItemStack[] off=decodeItems(s.offhand);p.getInventory().setItemInOffHand(off.length==0?null:off[0]);p.setLevel(s.level);p.setExp(Math.max(0,Math.min(1,s.exp)));p.setFoodLevel(s.food);p.setSaturation(s.saturation);p.setFireTicks(Math.max(0,s.fireTicks));p.setAllowFlight(s.allowFlight);if(s.allowFlight&&s.flying)p.setFlying(true);for(PotionEffect effect:p.getActivePotionEffects())p.removePotionEffect(effect.getType());for(PotionEffect effect:decodeEffects(s.effects))p.addPotionEffect(effect);p.setHealth(Math.max(0.5,Math.min(p.getMaxHealth(),s.health)));
             p.saveData();try(PreparedStatement q=db.prepareStatement("DELETE FROM player_escrow WHERE uuid=?")){q.setString(1,p.getUniqueId().toString());q.executeUpdate();}pendingSnapshots.remove(p.getUniqueId());if(raidId!=null)try(PreparedStatement q=db.prepareStatement("UPDATE participants SET status='RETURNED' WHERE raid_id=? AND uuid=?")){q.setString(1,raidId);q.setString(2,p.getUniqueId().toString());q.executeUpdate();}p.sendMessage(plugin.mm(reason));
-        }catch(Exception ex){plugin.getLogger().severe("Falha restaurando inventário de "+p.getName()+": "+ex.getMessage()+"; escrow persistido para recuperação futura.");try{p.getInventory().clear();p.getInventory().setArmorContents(new ItemStack[4]);p.getInventory().setItemInOffHand(null);p.setGameMode(GameMode.SURVIVAL);p.setAllowFlight(false);p.setFlying(false);Location fallback=safeSmpSpawn();if(fallback!=null&&p.teleport(fallback)){p.setVelocity(new org.bukkit.util.Vector(0,0,0));p.setFallDistance(0);}}catch(Exception ignored){}}
+        }catch(Exception ex){plugin.getLogger().severe("Falha restaurando inventário de "+p.getName()+": "+ex.getMessage()+"; escrow persistido para recuperação futura.");try{p.getInventory().clear();p.getInventory().setArmorContents(new ItemStack[4]);p.getInventory().setItemInOffHand(null);p.setGameMode(GameMode.SURVIVAL);p.setAllowFlight(false);p.setFlying(false);Location fallback=safeSmpSpawn();if(fallback!=null&&teleportOut(p,fallback)){p.setVelocity(new org.bukkit.util.Vector(0,0,0));p.setFallDistance(0);}}catch(Exception ignored){}}
+    }
+    /** Desmonta o jogador de qualquer veículo e tenta o teleporte; veículo ou passageiro faz o servidor recusar. */
+    private boolean teleportOut(Player p,Location loc){
+        if(p==null||!p.isOnline()||loc==null||loc.getWorld()==null)return false;
+        try{if(p.isInsideVehicle())p.leaveVehicle();for(Entity passenger:new ArrayList<>(p.getPassengers()))p.removePassenger(passenger);}catch(Exception ignored){}
+        boolean moved=p.teleport(loc)||p.teleport(loc,PlayerTeleportEvent.TeleportCause.UNKNOWN);
+        if(moved){p.setVelocity(new org.bukkit.util.Vector(0,0,0));p.setFallDistance(0);}
+        return moved;
+    }
+    /** Nova tentativa a cada segundo enquanto o jogador continuar numa instância de raid. */
+    private void retryTeleportOut(Player p,Location loc,int attempts){
+        if(attempts<=0||loc==null)return;
+        Bukkit.getScheduler().runTaskLater(plugin,()->{
+            if(p==null||!p.isOnline()||!p.getWorld().getName().startsWith("orbit_raid_"))return;
+            Location target=safeSmpSpawn();if(target==null)target=loc;
+            if(!teleportOut(p,target))retryTeleportOut(p,loc,attempts-1);
+        },20L);
     }
     private Location locationForSnapshot(Snapshot s){World w=Bukkit.getWorld(s.world);Location loc=w==null?null:new Location(w,s.x,s.y,s.z,s.yaw,s.pitch);return loc!=null&&safeDestination(loc)?loc:safeSmpSpawn();}
     private Location safeSmpSpawn(){World w=firstSmpWorld();if(w==null&&!Bukkit.getWorlds().isEmpty())w=Bukkit.getWorlds().get(0);if(w==null)return null;Location spawn=w.getSpawnLocation();Location safe=findSafeSpawn(w,spawn.getBlockX(),spawn.getBlockZ());return safe!=null?safe:spawn.clone().add(0,1,0);}
@@ -468,10 +512,12 @@ public final class DragonRaidModule implements Listener, CommandExecutor, TabCom
         cancelDragonResolveTask();clearBossBar();if(raidWorld==null){resetState();return;}World old=raidWorld;String oldId=raidId;UUID oldUid=worldUid;
         evacuateRaidWorld(old);retryRaidWorldCleanup(old,oldId,oldUid,0);
     }
-    private void evacuateRaidWorld(World old){for(Player p:new ArrayList<>(old.getPlayers())){if(p.isDead())continue;Snapshot snap=pendingSnapshots.get(p.getUniqueId());if(snap!=null)restore(p,"<yellow>A raid terminou; estado recuperado.");else{Location fallback=safeSmpSpawn();if(fallback!=null)p.teleport(fallback);}}}
+    private void evacuateRaidWorld(World old){for(Player p:new ArrayList<>(old.getPlayers())){if(p.isDead())continue;Snapshot snap=pendingSnapshots.get(p.getUniqueId());if(snap!=null)restore(p,"<yellow>A raid terminou; estado recuperado.");else{Location fallback=safeSmpSpawn();if(fallback!=null&&!teleportOut(p,fallback))retryTeleportOut(p,fallback,10);}}}
     private void retryRaidWorldCleanup(World old,String oldId,UUID oldUid,int attempts){if(old.getPlayers().isEmpty()&&Bukkit.unloadWorld(old,false)){Bukkit.getScheduler().runTaskAsynchronously(plugin,()->{safeDeleteRegistered(oldId,old.getName(),oldUid);Bukkit.getScheduler().runTask(plugin,this::resetState);});return;}evacuateRaidWorld(old);if(attempts%6==0)plugin.getLogger().warning("Aguardando retirada segura dos jogadores da instância "+old.getName()+"; tentativa "+(attempts+1)+".");Bukkit.getScheduler().runTaskLater(plugin,()->retryRaidWorldCleanup(old,oldId,oldUid,attempts+1),20L);}
     private void clearBossBar(){if(bossBar==null)return;bossBar.setVisible(false);for(Player player:Bukkit.getOnlinePlayers())bossBar.removePlayer(player);bossBar.removeAll();bossBar=null;}
-    private void suppressVanillaDragonBar(){if(raidWorld==null)return;DragonBattle battle=raidWorld.getEnderDragonBattle();if(battle!=null)battle.getBossBar().setVisible(false);}
+    private void suppressVanillaDragonBar(){if(raidWorld==null)return;DragonBattle battle=raidWorld.getEnderDragonBattle();if(battle!=null)hideVanillaBar(battle.getBossBar());}
+    /** Esconde a barra vanilla e tira as flags que escurecem o céu e criam névoa; sem isso o céu do End pisca roxo e escuro. */
+    private void hideVanillaBar(BossBar bar){bar.setVisible(false);bar.removeFlag(BarFlag.DARKEN_SKY);bar.removeFlag(BarFlag.CREATE_FOG);bar.removeFlag(BarFlag.PLAY_BOSS_MUSIC);}
     private void resetState(){for(UUID id:new HashSet<>(elementPackPlayers.keySet()))removeElementPack(id);raidWorld=null;raidId=null;worldName=null;worldUid=null;dragonId=null;danger=null;element=null;queue.clear();fleeProgress.clear();bridgeProgress.clear();pursuitTarget=null;pursuitUntil=0;closing=false;state=State.IDLE;}
     private void cancelQueue(){if(state==State.QUEUE||state==State.PREPARING){queue.clear();cancelPreparedRaid("CANCELADA_PELA_STAFF");broadcast("<gray>Fila/preparação da raid cancelada pela staff.");}else msg(Bukkit.getConsoleSender(),"<yellow>Nenhuma fila aberta.");}
 
@@ -590,7 +636,7 @@ public final class DragonRaidModule implements Listener, CommandExecutor, TabCom
         pursuitTarget=player.getUniqueId(); pursuitUntil=System.currentTimeMillis()+seconds*1000L;
         if(intelligence!=null)intelligence.forceTarget(player,seconds*1000L);
         steerDragonTo(player);
-        if(changed)broadcastRaid("<gold>O dragão percebeu <white>"+player.getName()+"<gold> tentando fugir e foi atrás dele!");
+        if(changed){player.sendActionBar(plugin.mm("<gold>O dragão percebeu sua fuga!"));player.getWorld().playSound(player.getLocation(),Sound.ENTITY_ENDER_DRAGON_GROWL,2f,.8f);}
     }
 
     private void steerDragonTo(Player player) {
@@ -625,7 +671,7 @@ public final class DragonRaidModule implements Listener, CommandExecutor, TabCom
     private void claimLoot(Player p,int slot){try{Map<Integer,ItemStack> items=readLoot(p.getUniqueId());ItemStack item=items.get(slot);if(item==null)return;ItemStack[] old=p.getInventory().getContents().clone();Map<Integer,ItemStack> preview=p.getInventory().addItem(item.clone());if(!preview.isEmpty()){p.getInventory().setContents(old);msg(p,"<red>Inventário cheio; libere espaço antes de retirar.");return;}p.getInventory().setContents(old);db.setAutoCommit(false);try(PreparedStatement d=db.prepareStatement("DELETE FROM loot WHERE uuid=? AND slot=?")){d.setString(1,p.getUniqueId().toString());d.setInt(2,slot);if(d.executeUpdate()!=1){db.rollback();return;}db.commit();}finally{db.setAutoCommit(true);}Map<Integer,ItemStack> overflow=p.getInventory().addItem(item.clone());if(!overflow.isEmpty()){plugin.getLogger().severe("Espaço de inventário mudou durante retirada de espólio; operação ficou sem duplicação.");msg(p,"<red>Não foi possível concluir retirada. Avise a staff.");return;}p.saveData();msg(p,"<green>Espólio retirado com segurança.");openLoot(p);}catch(Exception e){try{db.setAutoCommit(true);}catch(SQLException ignored){}plugin.getLogger().warning("Falha retirando espólio: "+e.getMessage());msg(p,"<red>Não foi possível retirar o item.");}}
     private void storeLoot(Player p,Collection<ItemStack> drops){try{int slot;try(PreparedStatement q=db.prepareStatement("SELECT COALESCE(MAX(slot),-1)+1 FROM loot WHERE uuid=?")){q.setString(1,p.getUniqueId().toString());try(ResultSet r=q.executeQuery()){slot=r.next()?r.getInt(1):0;}}try(PreparedStatement q=db.prepareStatement("INSERT INTO loot(uuid,slot,item) VALUES(?,?,?)")){for(ItemStack item:drops){if(item==null||item.getType().isAir())continue;q.setString(1,p.getUniqueId().toString());q.setInt(2,slot++);q.setBytes(3,item.serializeAsBytes());q.addBatch();}q.executeBatch();}}catch(SQLException e){plugin.getLogger().warning("Falha registrando espólio de raid: "+e.getMessage());}}
 
-    @EventHandler(priority=EventPriority.HIGHEST,ignoreCancelled=true) public void damage(EntityDamageByEntityEvent e){if(!(e.getDamager() instanceof EnderDragon dragon)||!dragon.getUniqueId().equals(dragonId)||!(e.getEntity() instanceof Player))return;double mult=Double.parseDouble(readText("active_damage_multiplier","1"));e.setDamage(e.getDamage()*Math.max(1,mult));}
+    @EventHandler(priority=EventPriority.HIGHEST,ignoreCancelled=true) public void damage(EntityDamageByEntityEvent e){if(!(e.getDamager() instanceof EnderDragon dragon)||!dragon.getUniqueId().equals(dragonId)||!(e.getEntity() instanceof Player))return;double mult=Double.parseDouble(readText("active_damage_multiplier","1"));e.setDamage(e.getDamage()*Math.max(0.6,mult));if(e.getEntity() instanceof Player hit)Bukkit.getScheduler().runTask(plugin,()->capKnockback(hit));}
     @EventHandler(priority=EventPriority.MONITOR,ignoreCancelled=true) public void dragonThreat(EntityDamageByEntityEvent e){if(state!=State.FIGHT||intelligence==null||!(e.getEntity() instanceof EnderDragon dragon)||!dragon.getUniqueId().equals(dragonId))return;Player attacker=e.getDamager() instanceof Player p?p:e.getDamager() instanceof Projectile projectile&&projectile.getShooter() instanceof Player p?p:null;if(attacker!=null&&isActiveParticipant(attacker))intelligence.recordDamage(attacker,e.getFinalDamage());}
     @EventHandler(priority=EventPriority.HIGHEST,ignoreCancelled=true) public void dragonCloud(EntitySpawnEvent e){if(state==State.FIGHT&&raidWorld!=null&&e.getEntity().getWorld().equals(raidWorld)&&e.getEntity() instanceof AreaEffectCloud cloud)styleDragonCloud(cloud);}
     @EventHandler(priority=EventPriority.MONITOR,ignoreCancelled=true) public void dragonDeath(EntityDeathEvent e){if(!(e.getEntity() instanceof EnderDragon d)||!d.getUniqueId().equals(dragonId))return;victory=true;e.getDrops().clear();e.setDroppedExp(0);}

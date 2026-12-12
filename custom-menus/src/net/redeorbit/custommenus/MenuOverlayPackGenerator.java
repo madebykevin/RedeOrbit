@@ -19,8 +19,12 @@ import java.util.Map;
 
 /** Creates menu-scoped bitmap-font overlays; generated files are merged into Orbit's pack by compactar.ps1. */
 final class MenuOverlayPackGenerator {
-    private static final int FIRST_GLYPH = 0xF0000;
-    private static final int FIRST_SPACER = 0xF1000;
+    // Códigos fixos por nome de menu (iguais em todos os servidores), para o compactar.ps1 juntar os menus de toda a rede
+    // em um único pack sem um servidor trocar o fundo do outro. Faixa 0xF2000-0xFEFFF; 0xF1000/0xF1001 são os espaçadores.
+    private static final int GLYPH_BASE = 0xF2000;
+    private static final int GLYPH_RANGE = 0xD000;
+    private static final int LEFT_SPACER = 0xF1000;
+    private static final int RIGHT_SPACER = 0xF1001;
     private static final int PANEL = 0xFFC6C6C6;
     private final File output;
     private String revision = "none";
@@ -36,16 +40,19 @@ final class MenuOverlayPackGenerator {
         if (!textures.mkdirs() && !textures.isDirectory()) throw new IOException("Não foi possível criar pasta de texturas geradas");
 
         Map<Integer, Integer> spacerAdvances = new java.util.LinkedHashMap<>();
+        // Inventory titles start 8 px from the left edge. Place the 176 px
+        // overlay at the GUI origin, then restore the title cursor exactly.
+        spacerAdvances.put(LEFT_SPACER, -9);
+        spacerAdvances.put(RIGHT_SPACER, -167);
+        Map<Integer, String> usedGlyphs = new java.util.HashMap<>();
         StringBuilder bitmapProviders = new StringBuilder();
         int index = 0;
         for (MenuDefinition menu : menus) {
             if (menu.appearance == MenuDefinition.Appearance.VANILLA) continue;
-            int menuIndex = index++;
-            int glyph = FIRST_GLYPH + menuIndex;
-            // Inventory titles start 8 px from the left edge. Place the 176 px
-            // overlay at the GUI origin, then restore the title cursor exactly.
-            spacerAdvances.put(FIRST_SPACER + menuIndex * 2, -9);
-            spacerAdvances.put(FIRST_SPACER + menuIndex * 2 + 1, -167);
+            index++;
+            int glyph = stableGlyph(menu.id);
+            String clash = usedGlyphs.putIfAbsent(glyph, menu.id);
+            if (clash != null) throw new IOException("Os menus '" + clash + "' e '" + menu.id + "' caíram no mesmo código de fundo; renomeie um deles.");
             boolean lobbyMenu = "lobby".equalsIgnoreCase(menu.scope);
             int height = lobbyMenu ? 180 : 18 + menu.rows * 18;
             BufferedImage image = new BufferedImage(176, height, BufferedImage.TYPE_INT_ARGB);
@@ -151,30 +158,31 @@ final class MenuOverlayPackGenerator {
     }
 
     static int glyphFor(Collection<MenuDefinition> menus, String menuId) {
-        int index = menuIndex(menus, menuId);
-        return index < 0 ? -1 : FIRST_GLYPH + index;
+        return hasOverlay(menus, menuId) ? stableGlyph(menuId) : -1;
     }
 
     static int leftSpacerFor(Collection<MenuDefinition> menus, String menuId) {
-        int index = menuIndex(menus, menuId);
-        return index < 0 ? -1 : FIRST_SPACER + index * 2;
+        return hasOverlay(menus, menuId) ? LEFT_SPACER : -1;
     }
 
     static int rightSpacerFor(Collection<MenuDefinition> menus, String menuId) {
-        int index = menuIndex(menus, menuId);
-        return index < 0 ? -1 : FIRST_SPACER + index * 2 + 1;
+        return hasOverlay(menus, menuId) ? RIGHT_SPACER : -1;
     }
 
-    private static int menuIndex(Collection<MenuDefinition> menus, String menuId) {
-        int index = 0;
-        for (MenuDefinition menu : menus) {
-            if (menu.appearance == MenuDefinition.Appearance.VANILLA) continue;
-            if (menu.id.equalsIgnoreCase(menuId)) return index;
-            index++;
-        }
-        return -1;
+    private static boolean hasOverlay(Collection<MenuDefinition> menus, String menuId) {
+        for (MenuDefinition menu : menus)
+            if (menu.appearance != MenuDefinition.Appearance.VANILLA && menu.id.equalsIgnoreCase(menuId)) return true;
+        return false;
     }
 
+    /** Código do fundo derivado só do nome do menu: o mesmo menu tem o mesmo código em qualquer servidor. */
+    static int stableGlyph(String menuId) {
+        try {
+            byte[] hash = MessageDigest.getInstance("SHA-256").digest(menuId.toLowerCase(Locale.ROOT).getBytes(StandardCharsets.UTF_8));
+            int value = ((hash[0] & 0xFF) << 24) | ((hash[1] & 0xFF) << 16) | ((hash[2] & 0xFF) << 8) | (hash[3] & 0xFF);
+            return GLYPH_BASE + Math.floorMod(value, GLYPH_RANGE);
+        } catch (NoSuchAlgorithmException impossible) { throw new IllegalStateException(impossible); }
+    }
     private static String codepoint(int codepoint) { return new String(Character.toChars(codepoint)); }
 
     private static void deleteTree(File directory) throws IOException {

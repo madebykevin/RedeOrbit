@@ -1,0 +1,494 @@
+# A drawn dialog: Studio's dialog editor document, as YAML.
+# Edit it with /de edit, or by hand here and run /de reload: a changed
+# file is redrawn by Studio (resourcepack.ai), which needs the internet.
+# A clickable piece's command can be Dialog Engine actions, e.g.
+#   value: "[console] give {player} diamond; [message] <green>Here you go"
+title: ' '
+command: party-drawn
+style: dialog
+document:
+  column:
+  - row:
+    - row:
+      - icon: head:{player}
+        size: 24
+      - column:
+        - text: Orbit Partys
+          style: heading
+          align: center
+          scale: 1
+          w: grow
+        - text: '%orbitparty_size%/%orbitparty_max% integrantes'
+          style: muted
+          align: center
+          scale: 1
+          w: grow
+        w: grow
+        h: fit
+        gap: 2
+        pad: 0
+        align: center
+        cross: center
+      w: grow
+      h: fit
+      gap: 4
+      pad: 0
+      align: center
+      cross: center
+    w: grow
+    h: fit
+    gap: 3
+    pad: 4
+    align: start
+    cross: center
+    surface: well
+    style:
+      fill: '#292828'
+    name: Cabeçalho
+  - row:
+    - column:
+      - row:
+        - space: 2
+        - text: Seu Grupo
+          style: heading
+          align: left
+          scale: 1
+          w: fit
+        w: grow
+        h: 13
+        gap: 3
+        pad: 0
+        align: center
+        cross: center
+        surface: head
+        style:
+          fill: '#615e5d'
+        name: Título da Party
+      - row:
+        - column:
+          - text: '%orbitparty_member_1%'
+            style: body
+            align: left
+            scale: 1
+            w: grow
+          - text: '%orbitparty_member_1_state% %orbitparty_member_1_server%'
+            style: muted
+            align: left
+            scale: 1
+            w: 129
+          w: grow
+          h: fit
+          gap: 1
+          pad: 0
+          align: start
+          cross: start
+        - button: Info
+          color: '#a0b9ff'
+          look: light
+          w: fit
+          onClick:
+            action: run_command
+            value: '[player] party slot membro 1'
+        w: grow
+        h: fit
+        gap: 3
+        pad: 3
+        align: start
+        cross: center
+        surface: well
+        name: Integrante 1
+        when:
+        - value: '{%orbitparty_member_1%}'
+          is: '!='
+          to: ''
+      - row:
+        - column:
+          - text: '%orbitparty_member_2%'
+            style: body
+            align: left
+            scale: 1
+            w: 119
+          - text: '%orbitparty_member_2_state% %orbitparty_member_2_server%'
+            style: muted
+            align: left
+            scale: 1
+            w: 116
+          w: grow
+          h: fit
+          gap: 1
+          pad: 0
+          align: start
+          cross: start
+        - button: Info
+          color: '#a0b9ff'
+          look: light
+          w: fit
+          onClick:
+            action: run_command
+            value: '[player] party slot membro 2'
+        w: grow
+        h: fit
+        gap: 3
+        pad: 3
+        align: start
+        cross: center
+        surface: well
+        name: Integrante 2
+        when:
+        - value: '{%orbitparty_member_2%}'
+          is: '!='
+          to: ''
+      - row:
+        - column:
+          - text: '%orbitparty_member_3%'
+            style: body
+            align: left
+            scale: 1
+            w: grow
+          - text: '%orbitparty_member_3_state% %orbitparty_member_3_server%'
+            style: muted
+            align: left
+            scale: 1
+            w: 117
+          w: grow
+          h: fit
+          gap: 1
+          pad: 0
+          align: start
+          cross: start
+        - button: Info
+          color: '#a0b9ff'
+          look: light
+          w: fit
+          onClick:
+            action: run_command
+            value: '[player] party slot membro 3'
+        w: grow
+        h: fit
+        gap: 3
+        pad: 3
+        align: start
+        cross: center
+        surface: well
+        name: Integrante 3
+        when:
+        - value: '{%orbitparty_member_3%}'
+          is: '!='
+          to: ''
+      - row:
+        - column:
+          - text: '%orbitparty_member_4%'
+            style: body
+            align: left
+            scale: 1
+            w: grow
+          - text: '%orbitparty_member_4_state% %orbitparty_member_4_server%'
+            style: muted
+            align: left
+            scale: 1
+            w: 116
+          w: grow
+          h: fit
+          gap: 1
+          pad: 0
+          align: start
+          cross: start
+        - button: Info
+          color: '#a0b9ff'
+          look: light
+          w: fit
+          onClick:
+            action: run_command
+            value: '[player] party slot membro 4'
+        w: grow
+        h: fit
+        gap: 3
+        pad: 3
+        align: start
+        cross: center
+        surface: well
+        name: Integrante 4
+        when:
+        - value: '{%orbitparty_member_4%}'
+          is: '!='
+          to: ''
+      - row:
+        - button: Ver HUD
+          icon: ui:eye
+          look: light
+          w: fit
+          onClick:
+            action: run_command
+            value: '[player] party hud'
+        - button: Sair da Party
+          icon: ui:exit
+          color: '#ff7b7b'
+          look: light
+          w: fit
+          onClick:
+            action: run_command
+            value: '[player] party sair'
+        w: grow
+        h: fit
+        gap: 4
+        pad: 0
+        align: center
+        cross: center
+      w: 193
+      h: fit
+      gap: 3
+      pad: 4
+      align: center
+      cross: center
+      surface: sheet
+      style:
+        fill: '#383838'
+      name: Sua Party
+    - column:
+      - row:
+        - text: 'Jogadores Online: %orbitparty_online_total%'
+          style: heading
+          align: center
+          scale: 1
+          w: grow
+        w: grow
+        h: 13
+        gap: 3
+        pad: 0
+        align: center
+        cross: center
+        surface: head
+        style:
+          fill: '#615e5d'
+        name: Título online
+      - row:
+        - column:
+          - text: '%orbitparty_online_1%'
+            style: body
+            align: left
+            scale: 1
+            w: grow
+          - text: '%orbitparty_online_1_server%'
+            style: muted
+            align: left
+            scale: 1
+            w: 104
+          w: grow
+          h: fit
+          gap: 1
+          pad: 0
+          align: start
+          cross: start
+        - button: Convidar
+          color: '#60ff97'
+          look: light
+          w: fit
+          onClick:
+            action: run_command
+            value: '[player] party slot convidar 1'
+        w: grow
+        h: fit
+        gap: 3
+        pad: 3
+        align: start
+        cross: center
+        surface: well
+        name: Jogador 1
+        when:
+        - value: '{%orbitparty_online_1%}'
+          is: '!='
+          to: ''
+      - row:
+        - column:
+          - text: '%orbitparty_online_2%'
+            style: body
+            align: left
+            scale: 1
+            w: grow
+          - text: '%orbitparty_online_2_server%'
+            style: muted
+            align: left
+            scale: 1
+            w: 101
+          w: grow
+          h: fit
+          gap: 1
+          pad: 0
+          align: start
+          cross: start
+        - button: Convidar
+          color: '#60ff97'
+          look: light
+          w: fit
+          onClick:
+            action: run_command
+            value: '[player] party slot convidar 2'
+        w: grow
+        h: fit
+        gap: 3
+        pad: 3
+        align: start
+        cross: center
+        surface: well
+        name: Jogador 2
+        when:
+        - value: '{%orbitparty_online_2%}'
+          is: '!='
+          to: ''
+      - row:
+        - column:
+          - text: '%orbitparty_online_3%'
+            style: body
+            align: left
+            scale: 1
+            w: grow
+          - text: '%orbitparty_online_3_server%'
+            style: muted
+            align: left
+            scale: 1
+            w: 104
+          w: grow
+          h: fit
+          gap: 1
+          pad: 0
+          align: start
+          cross: start
+        - button: Convidar
+          color: '#60ff97'
+          look: light
+          w: fit
+          onClick:
+            action: run_command
+            value: '[player] party slot convidar 3'
+        w: grow
+        h: fit
+        gap: 3
+        pad: 3
+        align: start
+        cross: center
+        surface: well
+        name: Jogador 3
+        when:
+        - value: '{%orbitparty_online_3%}'
+          is: '!='
+          to: ''
+      - row:
+        - column:
+          - text: '%orbitparty_online_4%'
+            style: body
+            align: left
+            scale: 1
+            w: grow
+          - text: '%orbitparty_online_4_server%'
+            style: muted
+            align: left
+            scale: 1
+            w: 106
+          w: grow
+          h: fit
+          gap: 1
+          pad: 0
+          align: start
+          cross: start
+        - button: Convidar
+          color: '#60ff97'
+          look: light
+          w: fit
+          onClick:
+            action: run_command
+            value: '[player] party slot convidar 4'
+        w: grow
+        h: fit
+        gap: 3
+        pad: 3
+        align: start
+        cross: center
+        surface: well
+        name: Jogador 4
+        when:
+        - value: '{%orbitparty_online_4%}'
+          is: '!='
+          to: ''
+      - row:
+        - button: ''
+          icon: ui:caret-left
+          look: light
+          w: fit
+          onClick:
+            action: run_command
+            value: '[player] party pagina ant'
+        - text: |-
+            PÁGINA
+            %orbitparty_online_page%/%orbitparty_online_pages%
+          style: muted
+          align: center
+          scale: 1
+          w: 106
+        - button: ''
+          icon: ui:caret-right
+          look: light
+          w: fit
+          onClick:
+            action: run_command
+            value: '[player] party pagina prox'
+        w: grow
+        h: fit
+        gap: 3
+        pad: 0
+        align: center
+        cross: center
+      w: 190
+      h: 122
+      gap: 3
+      pad: 3
+      align: start
+      cross: start
+      surface: sheet
+      style:
+        fill: '#383838'
+      name: Jogadores online
+    w: 388
+    h: fit
+    gap: 4
+    pad: 0
+    align: start
+    cross: start
+  - row:
+    - space: grow
+    - button: Fechar
+      icon: ui:cross
+      color: '#ff5361'
+      look: light
+      w: fit
+      onClick:
+        action: close
+        value: ''
+    - space: grow
+    w: grow
+    h: fit
+    gap: 4
+    pad: 0
+    align: start
+    cross: center
+  w: fit
+  h: fit
+  gap: 4
+  pad: 0
+  align: start
+  cross: start
+  theme:
+    face: '#c6c6c6'
+    accent: '#b273ff'
+contentWidth: 388
+columns: 2
+hideFooter: true
+canCloseWithEscape: true
+pause: true
+showWarning: false
+afterAction: none
+drawButtons: true
+nudge:
+  x: 0
+  y: 0
+buttons: []
+inputs: []

@@ -10,7 +10,7 @@ arenas:
       max-z: 56
     reset:
       interval-seconds: 600
-      next-at: 1796182231050
+      next-at: 1796956947468
       paused: false
       in-progress: false
     spawn:

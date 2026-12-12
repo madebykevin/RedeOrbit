@@ -1,0 +1,218 @@
+id: amigos
+title: '<shadow:#000000:0.8><bold><gradient:#6B00B5:#D580EA>AMIGOS</gradient></bold></shadow>'
+rows: 6
+columns: 9
+scope: global
+appearance:
+  style: CLEAN
+items:
+  '4':
+    material: PLAYER_HEAD
+    amount: 1
+    name: '<white><bold>Amigos'
+    lore:
+    - '<gray>Total: <white>%orbitprofile_friend_count%'
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: PLAYER_COMMAND
+        value: perfil
+  '10':
+    material: PLAYER_HEAD
+    amount: 1
+    name: '<white>%orbitprofile_friend_1%'
+    lore:
+    - '<gray>%orbitprofile_friend_1_status%'
+    - '<yellow>Clique esquerdo: perfil'
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: PLAYER_COMMAND
+        value: amigo slot perfil 1
+  '12':
+    material: PLAYER_HEAD
+    amount: 1
+    name: '<white>%orbitprofile_friend_2%'
+    lore:
+    - '<gray>%orbitprofile_friend_2_status%'
+    - '<yellow>Clique esquerdo: perfil'
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: PLAYER_COMMAND
+        value: amigo slot perfil 2
+  '14':
+    material: PLAYER_HEAD
+    amount: 1
+    name: '<white>%orbitprofile_friend_3%'
+    lore:
+    - '<gray>%orbitprofile_friend_3_status%'
+    - '<yellow>Clique esquerdo: perfil'
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: PLAYER_COMMAND
+        value: amigo slot perfil 3
+  '16':
+    material: PLAYER_HEAD
+    amount: 1
+    name: '<white>%orbitprofile_friend_4%'
+    lore:
+    - '<gray>%orbitprofile_friend_4_status%'
+    - '<yellow>Clique esquerdo: perfil'
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: PLAYER_COMMAND
+        value: amigo slot perfil 4
+  '18':
+    material: PLAYER_HEAD
+    amount: 1
+    name: '<white>%orbitprofile_friend_5%'
+    lore:
+    - '<gray>%orbitprofile_friend_5_status%'
+    - '<yellow>Clique esquerdo: perfil'
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: PLAYER_COMMAND
+        value: amigo slot perfil 5
+  '28':
+    material: LIME_DYE
+    amount: 1
+    name: '<green>Aceitar: <white>%orbitprofile_req_1%'
+    lore:
+    - '<yellow>Clique para aceitar o pedido.'
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: PLAYER_COMMAND
+        value: amigo slot aceitar 1
+  '30':
+    material: LIME_DYE
+    amount: 1
+    name: '<green>Aceitar: <white>%orbitprofile_req_2%'
+    lore:
+    - '<yellow>Clique para aceitar o pedido.'
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: PLAYER_COMMAND
+        value: amigo slot aceitar 2
+  '32':
+    material: LIME_DYE
+    amount: 1
+    name: '<green>Aceitar: <white>%orbitprofile_req_3%'
+    lore:
+    - '<yellow>Clique para aceitar o pedido.'
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: PLAYER_COMMAND
+        value: amigo slot aceitar 3
+  '37':
+    material: PAPER
+    amount: 1
+    name: '<white>%orbitprofile_online_1%'
+    lore:
+    - '<gray>%orbitprofile_online_1_server%'
+    - '<green>Clique para adicionar.'
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: PLAYER_COMMAND
+        value: amigo slot add 1
+  '39':
+    material: PAPER
+    amount: 1
+    name: '<white>%orbitprofile_online_2%'
+    lore:
+    - '<gray>%orbitprofile_online_2_server%'
+    - '<green>Clique para adicionar.'
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: PLAYER_COMMAND
+        value: amigo slot add 2
+  '41':
+    material: PAPER
+    amount: 1
+    name: '<white>%orbitprofile_online_3%'
+    lore:
+    - '<gray>%orbitprofile_online_3_server%'
+    - '<green>Clique para adicionar.'
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: PLAYER_COMMAND
+        value: amigo slot add 3
+  '43':
+    material: PAPER
+    amount: 1
+    name: '<white>%orbitprofile_online_4%'
+    lore:
+    - '<gray>%orbitprofile_online_4_server%'
+    - '<green>Clique para adicionar.'
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: PLAYER_COMMAND
+        value: amigo slot add 4
+  '48':
+    material: ARROW
+    amount: 1
+    name: '<gray>Página anterior'
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: PLAYER_COMMAND
+        value: amigo slot pagina amigos ant
+  '50':
+    material: ARROW
+    amount: 1
+    name: '<gray>Próxima página'
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: PLAYER_COMMAND
+        value: amigo slot pagina amigos prox
+  '49':
+    material: BARRIER
+    amount: 1
+    name: '<red>Fechar'
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CLOSE

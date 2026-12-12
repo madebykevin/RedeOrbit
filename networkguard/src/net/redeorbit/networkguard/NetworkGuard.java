@@ -186,6 +186,7 @@ public final class NetworkGuard extends JavaPlugin implements Listener, CommandE
             }
             if(checks.size()>4)summary=summary.append(Component.text(" +"+(checks.size()-4),NamedTextColor.GRAY));
             summary=summary.append(Component.text(" | Ping "+pending.ping+"ms",NamedTextColor.GRAY));
+            if(pending.total>=actionThreshold)flagSuspect(id,pending.player,checks.stream().limit(4).map(c->c+" x"+pending.counts.get(c)).collect(java.util.stream.Collectors.joining(", ")));
             for(Player staff:Bukkit.getOnlinePlayers()) {
                 if(!staff.hasPermission("networkguard.alerts")||!alerts.getOrDefault(staff.getUniqueId(),getConfig().getBoolean("alerts.enabled-by-default",true)))continue;
                 staff.sendMessage(summary);
@@ -201,6 +202,19 @@ public final class NetworkGuard extends JavaPlugin implements Listener, CommandE
         pendingAlerts.clear();
     }
 
+    /** Manda o jogador para a lista de suspeitos do /admin (OrbitAdmin), sem depender dele em tempo de compilação. */
+    private void flagSuspect(UUID id,String player,String reason) {
+        try {
+            for(Class<?> type:Bukkit.getServicesManager().getKnownServices()) {
+                if(!type.getName().equals("net.redeorbit.admin.SuspectsService"))continue;
+                Object service=Bukkit.getServicesManager().load(type);
+                if(service!=null)type.getMethod("flagAutomatic",UUID.class,String.class,String.class).invoke(service,id,player,reason);
+                return;
+            }
+        } catch(ReflectiveOperationException|RuntimeException error) {
+            getLogger().warning("Não foi possível marcar "+player+" como suspeito: "+error.getMessage());
+        }
+    }
     private Component actionButton(String label,NamedTextColor color,String action,UUID target) {
         return Component.text(label,color).clickEvent(ClickEvent.runCommand("/ng action "+action+" "+target))
             .hoverEvent(HoverEvent.showText(Component.text("Executar "+label+" no jogador sinalizado",color)));

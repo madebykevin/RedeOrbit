@@ -49,6 +49,7 @@ public final class OrbitSMP extends JavaPlugin implements CommandExecutor, TabCo
     private final DateTimeFormatter timeFormat = DateTimeFormatter.ofPattern("dd/MM HH:mm").withZone(ZoneId.of("America/Sao_Paulo"));
     private AuthMeApi authMe;
     private EconomyStore economy;
+    private AccountBindings bindings;
     private EthersService ethers;
     private WalletModule wallet;
     private TeleportModule teleports;
@@ -102,6 +103,7 @@ public final class OrbitSMP extends JavaPlugin implements CommandExecutor, TabCo
         maxTransfer = cents(getConfig().getString("economy.max-transfer", "1000000000.00"));
         historyPageSize = Math.max(1, Math.min(50, getConfig().getInt("economy.history-page-size",10)));
         topPageSize = Math.max(1, Math.min(50, getConfig().getInt("economy.leaderboard-page-size",10)));
+        bindings = new AccountBindings(new java.io.File(getDataFolder(), "identidades.yml"));
         try { economy = new EconomyStore(new java.io.File(getDataFolder(), "economy.db"), initial); }
         catch (Exception e) { getLogger().severe("Não foi possível iniciar economia SQLite: " + e.getMessage()); Bukkit.getPluginManager().disablePlugin(this); return; }
         Bukkit.getServicesManager().register(EconomyService.class, economy, this, ServicePriority.Normal);
@@ -369,7 +371,7 @@ public final class OrbitSMP extends JavaPlugin implements CommandExecutor, TabCo
             Optional<AuthMePlayer> info=authMe.getPlayerInfo(player.getName());
             if(info.isEmpty()) return null;
             AuthMePlayer auth=info.get();
-            UUID id=AccountIdentity.resolve(auth.getUuid(),auth.getName(),auth.getRegistrationDate());
+            UUID id=bindings.bind(auth.getName(),AccountIdentity.resolve(auth.getUuid(),auth.getName(),auth.getRegistrationDate()));
             return new Account(id,auth.getName());
         } catch(Exception ex){getLogger().warning("Falha ao validar identidade AuthMe para "+player.getName()+": "+ex.getMessage());return null;}
     }

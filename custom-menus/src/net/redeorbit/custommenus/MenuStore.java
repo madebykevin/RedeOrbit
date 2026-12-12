@@ -140,6 +140,7 @@ final class MenuStore {
             catch (RuntimeException ex) { System.err.println("[CustomMenus] Ignoring invalid held-item in " + file.getName() + " slot " + rawSlot); }
             if (item.heldItem == null) item.useHeldItem = false;
             if (section.contains("custom-model-data")) item.customModelData = section.getInt("custom-model-data");
+            item.itemModel = section.getString("item-model", "").trim();
             ConfigurationSection actions = section.getConfigurationSection("actions");
             if (actions != null) for (String click : actions.getKeys(false)) {
                 List<MenuDefinition.MenuAction> list = new ArrayList<>();
@@ -170,6 +171,7 @@ final class MenuStore {
             yaml.set(path + ".name", blankToNull(item.name)); yaml.set(path + ".lore", item.lore.isEmpty() ? null : item.lore);
             yaml.set(path + ".permission", blankToNull(item.permission)); yaml.set(path + ".world", blankToNull(item.world));
             yaml.set(path + ".glow", item.glow); yaml.set(path + ".hidden", item.hidden); if (item.customModelData != null) yaml.set(path + ".custom-model-data", item.customModelData);
+            if (item.itemModel != null && !item.itemModel.isBlank()) yaml.set(path + ".item-model", item.itemModel);
             yaml.set(path + ".use-held-item", item.useHeldItem && item.heldItem != null);
             yaml.set(path + ".show-native-info", item.showNativeInfo);
             yaml.set(path + ".held-item", item.heldItem == null ? null : Base64.getEncoder().encodeToString(item.heldItem.serializeAsBytes()));

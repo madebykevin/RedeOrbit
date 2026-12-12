@@ -1,0 +1,139 @@
+# A drawn dialog: Studio's dialog editor document, as YAML.
+# Edit it with /de edit, or by hand here and run /de reload: a changed
+# file is redrawn by Studio (resourcepack.ai), which needs the internet.
+# A clickable piece's command can be Dialog Engine actions, e.g.
+#   value: "[console] give {player} diamond; [message] <green>Here you go"
+title: ' '
+hideTitle: true
+tooltipStyle:
+  background: '#292828f2'
+  border: '#101010'
+  borderBottom: '#101010'
+  title: '#b273ff'
+  text: '#aeadad'
+style: dialog
+document:
+  column:
+  - space: 6
+  - text: LOJA DE ÉTERES
+    style: heading
+    align: center
+    scale: 2
+    w: grow
+  - text: '&lSaldo: %orbitloja_balance% Éteres'
+    style: muted
+    color: '#bb46ff'
+    align: center
+    scale: 1
+    w: grow
+  - space: 4
+  - column:
+    - text: BANNER QUINZENAL
+      style: muted
+      align: center
+      scale: 1
+      w: grow
+    - text: '%orbitloja_combo_reset%'
+      style: muted
+      align: center
+      scale: 1
+      w: grow
+#@BANNER@
+    - text: '%orbitloja_combo_items%'
+      style: body
+      align: center
+      scale: 1
+      w: grow
+    - button: '%orbitloja_combo_label%'
+      color: '#2dbe5b'
+      look: light
+      skin: pill
+      w: grow
+      onClick:
+        action: run_command
+        value: '[player] eterloja combo'
+    w: grow
+    h: fit
+    gap: 4
+    pad: 8
+    align: start
+    cross: start
+    style:
+      fill: '#2a1c3a'
+      fill2: '#140c1f'
+      material: velvet
+      corner: 2
+      border: '#0c0712'
+      borderWidth: 2
+      shadow: true
+      ornament: gold
+    motion:
+      fx: flicker
+      speed: 1
+  - space: 4
+  - text: OFERTAS DO DIA
+    style: muted
+    align: center
+    scale: 1
+    w: grow
+  - text: '%orbitloja_daily_reset%'
+    style: muted
+    align: center
+    scale: 1
+    w: grow
+#@CARDS@
+  - space: 4
+  - text: CATEGORIAS
+    style: muted
+    align: center
+    scale: 1
+    w: grow
+  - row:
+    - button: Auras
+      look: light
+      w: grow
+      onClick:
+        action: run_command
+        value: '[player] eterloja cat auras'
+    - button: Skins
+      look: light
+      w: grow
+      onClick:
+        action: run_command
+        value: '[player] eterloja cat skins'
+    w: grow
+    h: fit
+    gap: 2
+    pad: 0
+    align: start
+    cross: center
+  w: fit
+  h: grow
+  gap: 3
+  pad: 4
+  align: start
+  cross: center
+  surface: dark
+  theme:
+    face: '#292828'
+    accent: '#b273ff'
+contentWidth: 360
+columns: 1
+hideFooter: true
+canCloseWithEscape: true
+pause: false
+showWarning: false
+afterAction: seamless
+drawButtons: false
+buttonPlacement: footer
+nudge:
+  x: 0
+  y: 0
+buttons:
+- id: close
+  label: ''
+  width: 48
+  action: none
+  value: ''
+inputs: []
+#@IMAGES@

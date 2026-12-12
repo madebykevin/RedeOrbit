@@ -1,0 +1,1 @@
+Fonte decompilada (CFR) com 33 erros de compilacao. Corrija o codigo e apague este arquivo para o atualizar.ps1 voltar a compilar.

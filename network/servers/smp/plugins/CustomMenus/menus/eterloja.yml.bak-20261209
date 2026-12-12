@@ -1,0 +1,146 @@
+id: eterloja
+title: '<shadow:#000000:0.8><bold><gradient:#6B00B5:#D580EA>LOJA DE ÉTERES</gradient></bold></shadow>'
+rows: 6
+columns: 9
+scope: global
+appearance:
+  style: CLEAN
+items:
+  '4':
+    material: NETHER_STAR
+    amount: 1
+    name: '<white><bold>Saldo: %orbitloja_balance% Éteres'
+    lore:
+    - '<gray>Éteres compram cosméticos permanentes.'
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: PLAYER_COMMAND
+        value: eterloja saldo
+  '13':
+    material: CHEST
+    amount: 1
+    name: '<green><bold>COMBO'
+    lore:
+    - '<white>%orbitloja_combo_items_lines%'
+    - ''
+    - '<yellow>%orbitloja_combo_label%'
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: PLAYER_COMMAND
+        value: eterloja combo
+  '19':
+    material: AMETHYST_SHARD
+    amount: 1
+    name: '<white>%orbitloja_daily_1_label%'
+    lore:
+    - '<gray>%orbitloja_daily_1_desclines%'
+    - '<dark_gray>%orbitloja_daily_reset%'
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: PLAYER_COMMAND
+        value: eterloja diario 1
+  '20':
+    material: AMETHYST_SHARD
+    amount: 1
+    name: '<white>%orbitloja_daily_2_label%'
+    lore:
+    - '<gray>%orbitloja_daily_2_desclines%'
+    - '<dark_gray>%orbitloja_daily_reset%'
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: PLAYER_COMMAND
+        value: eterloja diario 2
+  '21':
+    material: AMETHYST_SHARD
+    amount: 1
+    name: '<white>%orbitloja_daily_3_label%'
+    lore:
+    - '<gray>%orbitloja_daily_3_desclines%'
+    - '<dark_gray>%orbitloja_daily_reset%'
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: PLAYER_COMMAND
+        value: eterloja diario 3
+  '23':
+    material: AMETHYST_SHARD
+    amount: 1
+    name: '<white>%orbitloja_daily_4_label%'
+    lore:
+    - '<gray>%orbitloja_daily_4_desclines%'
+    - '<dark_gray>%orbitloja_daily_reset%'
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: PLAYER_COMMAND
+        value: eterloja diario 4
+  '24':
+    material: AMETHYST_SHARD
+    amount: 1
+    name: '<white>%orbitloja_daily_5_label%'
+    lore:
+    - '<gray>%orbitloja_daily_5_desclines%'
+    - '<dark_gray>%orbitloja_daily_reset%'
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: PLAYER_COMMAND
+        value: eterloja diario 5
+  '25':
+    material: AMETHYST_SHARD
+    amount: 1
+    name: '<white>%orbitloja_daily_6_label%'
+    lore:
+    - '<gray>%orbitloja_daily_6_desclines%'
+    - '<dark_gray>%orbitloja_daily_reset%'
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: PLAYER_COMMAND
+        value: eterloja diario 6
+  '39':
+    material: BLAZE_POWDER
+    amount: 1
+    name: '<light_purple><bold>Auras'
+    lore:
+    - '<yellow>Clique para abrir'
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: PLAYER_COMMAND
+        value: eterloja cat auras
+  '41':
+    material: DIAMOND_SWORD
+    amount: 1
+    name: '<light_purple><bold>Skins de armas e armaduras'
+    lore:
+    - '<yellow>Clique para abrir'
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: PLAYER_COMMAND
+        value: eterloja cat skins

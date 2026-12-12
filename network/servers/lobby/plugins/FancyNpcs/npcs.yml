@@ -28,7 +28,7 @@ npcs:
   90000000-0000-4000-8000-000000000001:
     name: NPC_TopAbates_1
     creator: b8e2aac4-fe6a-41a1-9a0c-028c3b374e3b
-    displayName: <gold>#1 <white>%orbit_rank_global_kills_name_1%</white>
+    displayName: <empty>
     type: PLAYER
     location:
       world: lobby_the_end
@@ -42,68 +42,74 @@ npcs:
     collidable: true
     glowing: false
     glowingColor: white
-    turnToPlayer: true
+    turnToPlayer: false
     turnToPlayerDistance: -1
     interactionCooldown: 0.0
     scale: 1.0
-    visibility_distance: -1
+    visibility_distance: 2147483647
     visibility: ALL
     skin:
       mirrorSkin: false
+      identifier: Batimam
+      variant: AUTO
   90000000-0000-4000-8000-000000000002:
     name: NPC_TopAbates_2
     creator: b8e2aac4-fe6a-41a1-9a0c-028c3b374e3b
-    displayName: <gray>#2 <white>%orbit_rank_global_kills_name_2%</white>
+    displayName: <empty>
     type: PLAYER
     location:
       world: lobby_the_end
-      x: -171.55224476713772
+      x: -172.49575955778496
       y: 169.0
-      z: -130.51426692065453
-      yaw: -44.687622
-      pitch: -7.205074
+      z: -129.43484945823693
+      yaw: -41.989014
+      pitch: 4.242456
     showInTab: false
     spawnEntity: true
     collidable: true
     glowing: false
     glowingColor: white
-    turnToPlayer: true
+    turnToPlayer: false
     turnToPlayerDistance: -1
     interactionCooldown: 0.0
     scale: 1.0
-    visibility_distance: -1
+    visibility_distance: 2147483647
     visibility: ALL
     skin:
       mirrorSkin: false
+      identifier: Noturn0
+      variant: AUTO
   90000000-0000-4000-8000-000000000003:
     name: NPC_TopAbates_3
     creator: b8e2aac4-fe6a-41a1-9a0c-028c3b374e3b
-    displayName: <dark_gray>#3 <white>%orbit_rank_global_kills_name_3%</white>
+    displayName: <empty>
     type: PLAYER
     location:
       world: lobby_the_end
-      x: -169.48275387172924
+      x: -168.49365695134333
       y: 169.0
-      z: -132.52967372697145
-      yaw: -44.40393
-      pitch: 1.2348461
+      z: -133.4014125561711
+      yaw: -36.85546
+      pitch: -0.70519924
     showInTab: false
     spawnEntity: true
     collidable: true
     glowing: false
     glowingColor: white
-    turnToPlayer: true
+    turnToPlayer: false
     turnToPlayerDistance: -1
     interactionCooldown: 0.0
     scale: 1.0
-    visibility_distance: -1
+    visibility_distance: 2147483647
     visibility: ALL
     skin:
       mirrorSkin: false
+      identifier: Crownlez
+      variant: AUTO
   90000000-0000-4000-8000-000000000004:
     name: NPC_TopTempo_1
     creator: b8e2aac4-fe6a-41a1-9a0c-028c3b374e3b
-    displayName: <gold>#1 <white>%orbit_rank_global_playtime_name_1%</white>
+    displayName: <empty>
     type: PLAYER
     location:
       world: lobby_the_end
@@ -117,68 +123,74 @@ npcs:
     collidable: true
     glowing: false
     glowingColor: white
-    turnToPlayer: true
+    turnToPlayer: false
     turnToPlayerDistance: -1
     interactionCooldown: 0.0
     scale: 1.0
-    visibility_distance: -1
+    visibility_distance: 2147483647
     visibility: ALL
     skin:
       mirrorSkin: false
+      identifier: Crownlez
+      variant: AUTO
   90000000-0000-4000-8000-000000000005:
     name: NPC_TopTempo_2
     creator: b8e2aac4-fe6a-41a1-9a0c-028c3b374e3b
-    displayName: <gray>#2 <white>%orbit_rank_global_playtime_name_2%</white>
+    displayName: <empty>
     type: PLAYER
     location:
       world: lobby_the_end
-      x: -144.44010830346008
+      x: -143.58313490652574
       y: 169.0
-      z: -107.58967112954836
-      yaw: 137.59546
-      pitch: 0.36186457
+      z: -108.58873475402974
+      yaw: 133.49132
+      pitch: 0.555634
     showInTab: false
     spawnEntity: true
     collidable: true
     glowing: false
     glowingColor: white
-    turnToPlayer: true
+    turnToPlayer: false
     turnToPlayerDistance: -1
     interactionCooldown: 0.0
     scale: 1.0
-    visibility_distance: -1
+    visibility_distance: 2147483647
     visibility: ALL
     skin:
       mirrorSkin: false
+      identifier: Noturn0
+      variant: AUTO
   90000000-0000-4000-8000-000000000006:
     name: NPC_TopTempo_3
     creator: b8e2aac4-fe6a-41a1-9a0c-028c3b374e3b
-    displayName: <dark_gray>#3 <white>%orbit_rank_global_playtime_name_3%</white>
+    displayName: <empty>
     type: PLAYER
     location:
       world: lobby_the_end
-      x: -146.5020769486362
+      x: -147.63200904568762
       y: 169.0
-      z: -105.52940627063553
-      yaw: 142.73615
-      pitch: 4.1447926
+      z: -104.4109814189847
+      yaw: 143.96007
+      pitch: 0.07009649
     showInTab: false
     spawnEntity: true
     collidable: true
     glowing: false
     glowingColor: white
-    turnToPlayer: true
+    turnToPlayer: false
     turnToPlayerDistance: -1
     interactionCooldown: 0.0
     scale: 1.0
-    visibility_distance: -1
+    visibility_distance: 2147483647
     visibility: ALL
     skin:
       mirrorSkin: false
+      identifier: Batimam
+      variant: AUTO
   90000000-0000-4000-8000-000000000007:
     name: NPC_TopVitorias_1
     creator: b8e2aac4-fe6a-41a1-9a0c-028c3b374e3b
-    displayName: <gold>#1 <white>%orbit_rank_minigame_wins_name_1%</white>
+    displayName: <empty>
     type: PLAYER
     location:
       world: lobby_the_end
@@ -192,64 +204,70 @@ npcs:
     collidable: true
     glowing: false
     glowingColor: white
-    turnToPlayer: true
+    turnToPlayer: false
     turnToPlayerDistance: -1
     interactionCooldown: 0.0
     scale: 1.0
-    visibility_distance: -1
+    visibility_distance: 2147483647
     visibility: ALL
     skin:
       mirrorSkin: false
+      identifier: Noturn0
+      variant: AUTO
   90000000-0000-4000-8000-000000000008:
     name: NPC_TopVitorias_2
     creator: b8e2aac4-fe6a-41a1-9a0c-028c3b374e3b
-    displayName: <gray>#2 <white>%orbit_rank_minigame_wins_name_2%</white>
+    displayName: <empty>
     type: PLAYER
     location:
       world: lobby_the_end
-      x: -146.558847127597
+      x: -147.5290414256891
       y: 169.0
-      z: -132.6167482967084
-      yaw: 44.06549
-      pitch: 0.45908213
+      z: -133.44377110103417
+      yaw: 44.53227
+      pitch: 0.9437547
     showInTab: false
     spawnEntity: true
     collidable: true
     glowing: false
     glowingColor: white
-    turnToPlayer: true
+    turnToPlayer: false
     turnToPlayerDistance: -1
     interactionCooldown: 0.0
     scale: 1.0
-    visibility_distance: -1
+    visibility_distance: 2147483647
     visibility: ALL
     skin:
       mirrorSkin: false
+      identifier: Crownlez
+      variant: AUTO
   90000000-0000-4000-8000-000000000009:
     name: NPC_TopVitorias_3
     creator: b8e2aac4-fe6a-41a1-9a0c-028c3b374e3b
-    displayName: <dark_gray>#3 <white>%orbit_rank_minigame_wins_name_3%</white>
+    displayName: <empty>
     type: PLAYER
     location:
       world: lobby_the_end
-      x: -144.54873081127064
+      x: -143.4859007911214
       y: 169.0
-      z: -130.5639763895898
-      yaw: 46.87854
-      pitch: 1.8171177
+      z: -129.54204565877973
+      yaw: 51.516808
+      pitch: -0.41418314
     showInTab: false
     spawnEntity: true
     collidable: true
     glowing: false
     glowingColor: white
-    turnToPlayer: true
+    turnToPlayer: false
     turnToPlayerDistance: -1
     interactionCooldown: 0.0
     scale: 1.0
-    visibility_distance: -1
+    visibility_distance: 2147483647
     visibility: ALL
     skin:
       mirrorSkin: false
+      identifier: MHF_Question
+      variant: AUTO
   d41d6ee4-a7c2-40ab-853c-00e3117c0c79:
     name: NPC_Pilar
     creator: b8e2aac4-fe6a-41a1-9a0c-028c3b374e3b

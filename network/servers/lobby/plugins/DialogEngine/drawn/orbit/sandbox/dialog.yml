@@ -1,0 +1,155 @@
+# A drawn dialog: Studio's dialog editor document, as YAML.
+# Edit it with /de edit, or by hand here and run /de reload: a changed
+# file is redrawn by Studio (resourcepack.ai), which needs the internet.
+# A clickable piece's command can be Dialog Engine actions, e.g.
+#   value: "[console] give {player} diamond; [message] <green>Here you go"
+title: ' '
+hideTitle: true
+tooltipStyle:
+  background: '#050506f2'
+  border: '#a877ff'
+  borderBottom: '#543c80'
+  title: '#cfb4ff'
+  text: '#b2b2b8'
+style: dialog
+document:
+  column:
+  - row:
+    - column:
+      - grid:
+        - column:
+          - icon: img:creat1v04
+            size: 32
+          - text: Creativo
+            style: heading
+            align: center
+            scale: 1
+            w: grow
+          - text: '&a&l%orbitnet_creative_online%'
+            style: muted
+            align: left
+            scale: 1
+            icon: ui:dot-green
+            w: fit
+            when:
+            - value: '{%orbitnet_creative_up%}'
+              is: '!='
+              to: ''
+          - text: '&c&l MANUTENÇÃO'
+            style: muted
+            align: left
+            scale: 1
+            icon: ui:dot-red
+            w: fit
+            when:
+            - value: '{%orbitnet_creative_down%}'
+              is: '!='
+              to: ''
+          - button: Entrar
+            color: '#7a3dff'
+            look: light
+            skin: pill
+            w: grow
+            onClick:
+              action: run_command
+              value: '[player] jogar creative'
+            when:
+            - value: '{%orbitnet_creative_up%}'
+              is: '!='
+              to: ''
+          - button: Indisponível
+            color: '#3a3838'
+            look: light
+            skin: pill
+            w: grow
+            onClick:
+              action: run_command
+              value: '[message] <red>Servidor em manutenção no momento.'
+            when:
+            - value: '{%orbitnet_creative_down%}'
+              is: '!='
+              to: ''
+          w: grow
+          h: fit
+          gap: 3
+          pad: 4
+          align: start
+          cross: center
+          surface: well
+        w: grow
+        h: fit
+        gap: 4
+        pad: 0
+        align: center
+        cross: center
+        columns: 3
+      w: grow
+      h: fit
+      gap: 2
+      pad: 5
+      align: start
+      cross: start
+      surface: sheet
+      style:
+        fill: '#2e2e2e'
+    w: grow
+    h: fit
+    gap: 4
+    pad: 0
+    align: center
+    cross: start
+  - row:
+    - button: Voltar
+      icon: ui:caret-left
+      color: '#2f3330'
+      look: light
+      skin: pill
+      w: fit
+      onClick:
+        action: run_command
+        value: '[open] orbit:modos'
+    - button: Fechar
+      icon: ui:cross
+      color: '#ff5b53'
+      look: light
+      skin: pill
+      w: fit
+      onClick:
+        action: close
+        value: ''
+    w: grow
+    h: fit
+    gap: 4
+    pad: 0
+    align: center
+    cross: center
+  w: grow
+  h: fit
+  gap: 8
+  pad: 6
+  align: center
+  cross: center
+  surface: inset
+  theme: deepslate
+contentWidth: 300
+columns: 1
+canCloseWithEscape: true
+pause: true
+showWarning: false
+afterAction: seamless
+drawButtons: false
+buttonPlacement: footer
+nudge:
+  x: 0
+  y: 0
+buttons:
+- id: close
+  label: Close
+  width: 200
+  action: none
+  value: ''
+inputs: []
+studioImages:
+- id: creat1v04
+  name: creativo_icon
+  png: iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAE3ElEQVR4AcXBf4jXdwHH8ef363fnWlYw96PUm7d5phvrMoKi/SFGWZtYbVL0V9hw5P4Ym6tYf/SP+yOIiZUwgluOIQSVMGsIrSbXmUQFSwrr2Jx3U+evlGn5C9v5eb+e3Xt48dWpCZE+Hi269PQPyFUwPrqjxTktzunpH3Dauie4Gk499hTjoztaTJjChJ7+Aaet/SZEiBAhQoQIESJEiBAhQoQIESJEiBAhQoQIESJEiPR89h7Kn8ZWl2OHn2z19A/47qe+zrVw+onv0aFq5FrpUJVwrXSoSrhWOkywCddKh6qEKzG459dczIYHF/D74Vu5Epu+vY5l33mMSR2qEi5lcN8WJn1xxRle39ZHt7VfWQq7t3PPJw+z/Lm/UK3sXczlPPL8Wp6+/3GqDlUTLjR4aIhqwZxbqD64vJC9+7lj4R5Gt86menzhDNi9nUkbHlzA97cdZHBsC9XKD3yKbrs3vcCfgW+M9/F0E6o2VQmUQAmUMHhoiGrg9ptJpH/RXrJ3P5P6F+0lkbVbD9Bt7dYDJDJw+828OH8jg4eGoARKoITqI3fP4m0lVG0m2IiN2MjgkWGqu/tuIkqUV4d66fbqUC9RoqwZ3k+1Zng/UaL8/L5nqF6cv5HBI8PYyO4XNtPNRqo2VQmUQAnVnbdNp0Rm/GQPJVIiI1tmUY1smUWJlEiJlMh3h/ZRIiWy5vof8tpvzjLpxfkboYR3KKFqU5VACc8c38a83huJ8qHfNVS9P9tLlCh/fWkmUaJEiRIlSpQoq04/TLdVpx9mz69+Sbe+xfdCCVWbqgk0oUpk9sY3+OeBA0yavfENEkkkkUQSSSSRRBJJJJFHT66kevTkShJ5hybQhKrNBEuwhCqRsWWz6Da2bBaJJJJIIokkkkgiiSSSSCKPHP8aiSTSbfbCT2MJllC1qZrwo7N/pIoSZdcDM6l2PTCTKFGiRIkSJUqUKFGiRIkS5dSx9TQf/xbnaQJNoAnVlCk33rq6c9ddbHYGn28d5H03TEVB4ej896CgoKCgoKCgoKCgoKCg8LG5G9h7UDpzj3F08RKOLl7CR0+eAQUFpRkZoUNVwtvaUJT/1dkTz/HblwvX37eL85RwoTYTbMRGqkQSSSSRRBK5d+Q2EkkkkUQSSSSRRBJJZMq0r3IxNmIjNmIjVZuqBEp46NSHOXj0FIkkkkgiS16ZTbXkldkkkkgiiSSSSCKJJJJI64bldFv8459CCZRACZRQtamaQBNoQvX3f5wmSpSlO/votnRnH1GiRIkSJUqUKFGinKcJNIEm0ASaULV6+gec+pnP0W399BGqm977Lqr7R+9g0i/6X+dKDA+/zKR1fV/mYt56aTNtqhIogRIo4aEjd1K9eeIMUTbNGaPaNGeMKFGiRIkSJUqUKG+eOMOkdb1fghIogRIogRIooeowwSZcaMXBeVTPzthJtf6WEUqmcinHT7/FpBUH57GKv1HZhMvpUJVwKSv2zWXSs727uJQV++YyadWR5/mPEi6nQ1XClVixZw6XFi70g+lfgBIup0PVyP9FI//NlHLs8JP86/Tq9vv7QEFBQUFBQUFBQUFBQUFBQUFB+cT4a1R/uG4uKCgoKCgoZ7cPMT66o9XinJ7+Aa8bWMTVcHbHVsZHd7SY0KJLT/+AXAXjoztanPNvNIPAnpE63/kAAAAASUVORK5CYII=

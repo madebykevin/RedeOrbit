@@ -36,6 +36,10 @@ No gerenciador, clique com o botão direito no menu para abrir configurações. 
 
 As texturas de sobreposição são geradas em `plugins/CustomMenus/pack-output/`. Depois de mudar aparência, execute `resource-pack/compactar.ps1`, reinicie Paper para anunciar o novo hash do pacote e aceite o resource pack. Enquanto revisão do menu, revisão empacotada e pacote aceito não coincidirem, o menu abre no visual vanilla. Inventário inferior do jogador e contêineres vanilla não recebem as sobreposições.
 
+O `compactar.ps1` junta a saída do CustomMenus de lobby, smp, creative e randomkits em um único pack. Cada menu usa um código de fonte fixo, tirado do nome do menu (faixa `U+F2000`–`U+FEFFF`; espaçadores `U+F1000`/`U+F1001`), igual em todos os servidores. Por isso, um menu com o mesmo nome precisa ter a mesma aparência em todos os servidores. Se dois menus caírem no mesmo código, o CustomMenus e o script avisam; renomeie um deles. O script também grava o `pack-built-revision.txt` de cada servidor; sem esse arquivo, as capas não ligam e as molduras aparecem.
+
+Textura feita à mão (por exemplo, o rodapé do lobby): salve como `resource-pack/menu-overrides/custommenus/<id do menu>.png`, do mesmo tamanho da gerada. Ela substitui a gerada de qualquer servidor. Ordem depois de mudar menus: reiniciar o servidor (o CustomMenus gera as capas), rodar `compactar.ps1`, reiniciar de novo para anunciar o hash novo e o jogador usar `/textura`.
+
 A sobreposição cobre visualmente molduras com um bitmap no título do próprio menu; não torna fundo do cliente transparente. A moldura de foco/hover é desenhada pelo cliente depois dessa camada e continua aparecendo ao passar mouse. Removê-la só em menus selecionados exigiria alterar sprites de destaque globalmente, afetando contêineres vanilla.
 
 ## NPCs e API

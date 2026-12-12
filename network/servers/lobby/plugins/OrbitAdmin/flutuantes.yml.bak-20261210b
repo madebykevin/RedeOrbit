@@ -1,0 +1,570 @@
+displays:
+  KITS:
+    world: randomkits
+    x: 0.45329379390998975
+    y: 0.19999999999999996
+    z: 14.482448215643963
+    yaw: -30.896088
+    pitch: 0.0
+    item: DIAMOND_SWORD
+    texto: <bold><gradient:#14766f:#1bc1b6>KITS</gradient><bold>|Clique para ver
+    escala: 3.0
+    escala-texto: 1.5
+    girando: true
+    graus-por-segundo: 45.0
+    flutuando: true
+    amplitude-flutuacao: 0.08
+    brilho: true
+    escala-linhas: []
+    sombra: true
+    fundo: false
+    acao: menus open rtk_kits
+    posicionado: true
+    posicionamento:
+      modo: AUTO
+      distancia-item-texto: 0.12
+      espacamento-linhas: 0.08
+      offset-x: 0.0
+      offset-y: 0.0
+    linhas-offset-y: []
+    linhas-offset-x: []
+    linhas-espacamento: []
+    linhas-alinhamento: []
+    linhas-visiveis: []
+    interacao:
+      ativada: true
+      personalizada: false
+      largura: 0.0
+      altura: 0.0
+      profundidade: 0.2
+      tolerancia: 0.03
+      distancia-maxima: 4.5
+      texto-clicavel: false
+  orbit_smp_boosts:
+    world: new_smp_spawn
+    x: -356.6574596103306
+    y: 56.25087325159968
+    z: 30.41192811428313
+    yaw: 130.5454
+    pitch: 0.0
+    item: EXPERIENCE_BOTTLE
+    texto: <gradient:#75a47f:#bacd92:#fcffe0><bold>ʙᴏᴏѕᴛѕ</bold></gradient>|<white>ᴀᴄᴇʟᴇʀᴇ
+      ѕᴜᴀ ᴇᴠᴏʟᴜçãᴏ</white>
+    escala: 4.0
+    escala-texto: 3.0
+    girando: true
+    graus-por-segundo: 45.0
+    flutuando: true
+    amplitude-flutuacao: 0.08
+    brilho: false
+    escala-linhas:
+    - 3.0
+    - 1.3
+    sombra: true
+    fundo: false
+    acao: boosts
+    posicionado: true
+    posicionamento:
+      modo: MANUAL
+      distancia-item-texto: 0.12
+      espacamento-linhas: 0.08
+      offset-x: 0.0
+      offset-y: 0.0
+    linhas-offset-y:
+    - -0.3
+    linhas-offset-x:
+    - 0.0
+    linhas-espacamento: []
+    linhas-alinhamento:
+    - CENTER
+    linhas-visiveis:
+    - true
+    interacao:
+      ativada: true
+      personalizada: false
+      largura: 0.0
+      altura: 0.0
+      profundidade: 0.2
+      tolerancia: 0.03
+      distancia-maxima: 4.5
+      texto-clicavel: false
+  orbit_smp_caixa_comum:
+    world: new_smp_spawn
+    x: -336.59747949606833
+    y: 41.2
+    z: 128.34636765915084
+    yaw: -137.56299
+    pitch: 0.0
+    item: PLAYER_HEAD
+    texto: <gradient:#2e063d:#be38f3:#e8a6ff:#fbea95:#fae74d><bold>ɴᴇʙᴜʟᴏѕᴀ</bold></gradient>
+    cabeca-jogador: 5yi
+    escala: 3.0
+    escala-texto: 1.3
+    girando: false
+    graus-por-segundo: 45.0
+    flutuando: false
+    amplitude-flutuacao: 0.08
+    brilho: false
+    escala-linhas:
+    - 2.0
+    sombra: true
+    fundo: false
+    acao: caixas abrir nebulosa
+    posicionado: true
+    posicionamento:
+      modo: MANUAL
+      distancia-item-texto: 0.12
+      espacamento-linhas: 0.08
+      offset-x: 0.0
+      offset-y: 0.0
+    linhas-offset-y:
+    - -0.4
+    linhas-offset-x:
+    - 0.0
+    linhas-espacamento: []
+    linhas-alinhamento:
+    - CENTER
+    linhas-visiveis:
+    - true
+    interacao:
+      ativada: true
+      personalizada: false
+      largura: 0.0
+      altura: 0.0
+      profundidade: 0.2
+      tolerancia: 0.03
+      distancia-maxima: 4.5
+      texto-clicavel: false
+  orbit_smp_caixa_lendaria:
+    world: new_smp_spawn
+    x: -329.4970620082854
+    y: 43.2
+    z: 130.40608263328514
+    yaw: -179.86162
+    pitch: 0.0
+    item: PLAYER_HEAD
+    texto: <gradient:#9370db:#8b008b:#4b0082><bold>ѕɪɴɢᴜʟᴀʀɪᴅᴀᴅᴇ</bold></gradient>
+    cabeca-jogador: Hooroo
+    escala: 4.9
+    escala-texto: 1.3
+    girando: false
+    graus-por-segundo: 45.0
+    flutuando: false
+    amplitude-flutuacao: 0.08
+    brilho: true
+    escala-linhas:
+    - 2.0
+    sombra: true
+    fundo: false
+    acao: caixa abrir singularidade
+    posicionado: true
+    posicionamento:
+      modo: MANUAL
+      distancia-item-texto: 0.12
+      espacamento-linhas: 0.08
+      offset-x: 0.0
+      offset-y: 0.0
+    linhas-offset-y:
+    - -0.3
+    linhas-offset-x:
+    - 0.0
+    linhas-espacamento: []
+    linhas-alinhamento:
+    - CENTER
+    linhas-visiveis:
+    - true
+    interacao:
+      ativada: true
+      personalizada: false
+      largura: 0.0
+      altura: 0.0
+      profundidade: 0.2
+      tolerancia: 0.03
+      distancia-maxima: 4.5
+      texto-clicavel: false
+  orbit_smp_caixa_mistica:
+    world: new_smp_spawn
+    x: -333.459249442087
+    y: 42.2
+    z: 130.18711854447005
+    yaw: -178.79457
+    pitch: 0.0
+    item: PLAYER_HEAD
+    texto: <gradient:#ec7513:#cc1414:#340548:#1a1820><bold>ѕᴜᴘᴇʀɴᴏᴠᴀ</bold></gradient>
+    cabeca-jogador: mate1m
+    escala: 4.0
+    escala-texto: 1.3
+    girando: false
+    graus-por-segundo: 45.0
+    flutuando: false
+    amplitude-flutuacao: 0.08
+    brilho: true
+    escala-linhas:
+    - 2.0
+    sombra: true
+    fundo: false
+    acao: caixa abrir supernova
+    posicionado: true
+    posicionamento:
+      modo: MANUAL
+      distancia-item-texto: 0.12
+      espacamento-linhas: 0.08
+      offset-x: 0.0
+      offset-y: 0.0
+    linhas-offset-y:
+    - -0.4
+    linhas-offset-x:
+    - 0.0
+    linhas-espacamento: []
+    linhas-alinhamento:
+    - CENTER
+    linhas-visiveis:
+    - true
+    interacao:
+      ativada: true
+      personalizada: false
+      largura: 0.0
+      altura: 0.0
+      profundidade: 0.2
+      tolerancia: 0.03
+      distancia-maxima: 4.5
+      texto-clicavel: false
+  orbit_smp_caixa_nebulosa:
+    world: new_smp_spawn
+    x: -325.4514156638806
+    y: 42.2
+    z: 130.2600781952745
+    yaw: -179.65771
+    pitch: 0.0
+    item: PLAYER_HEAD
+    texto: <gradient:#3b2070:#8492d7><bold>ᴀɴᴛɪᴍᴀᴛᴇʀɪᴀ</bold></gradient>
+    cabeca-jogador: CrayonEater1738
+    escala: 4.0
+    escala-texto: 1.3
+    girando: false
+    graus-por-segundo: 45.0
+    flutuando: false
+    amplitude-flutuacao: 0.08
+    brilho: false
+    escala-linhas:
+    - 2.0
+    sombra: true
+    fundo: false
+    acao: caixas abrir antimateria
+    posicionado: true
+    posicionamento:
+      modo: MANUAL
+      distancia-item-texto: 0.12
+      espacamento-linhas: 0.08
+      offset-x: 0.0
+      offset-y: 0.0
+    linhas-offset-y:
+    - -0.4
+    linhas-offset-x:
+    - 0.0
+    linhas-espacamento: []
+    linhas-alinhamento:
+    - CENTER
+    linhas-visiveis:
+    - true
+    interacao:
+      ativada: true
+      personalizada: false
+      largura: 0.0
+      altura: 0.0
+      profundidade: 0.2
+      tolerancia: 0.03
+      distancia-maxima: 4.5
+      texto-clicavel: false
+  orbit_smp_caixa_sazonal:
+    world: new_smp_spawn
+    x: -329.4799077367149
+    y: 49.19764853750658
+    z: 114.33957225010795
+    yaw: -179.38849
+    pitch: 0.0
+    item: PLAYER_HEAD
+    texto: <gradient:#c2141d:#ffffff:#c2141d><bold>CAIXA NATALINA</bold></gradient>|<gray>ʀᴇᴄᴏᴍᴘᴇɴѕᴀѕ
+      ᴇ ᴄᴏѕᴍᴇᴛɪᴄᴏѕ ᴇѕᴘᴇᴄɪᴀɪѕ<gray>
+    cabeca-jogador: wkkdkosx
+    escala: 5.0
+    escala-texto: 1.0
+    girando: false
+    graus-por-segundo: 45.0
+    flutuando: false
+    amplitude-flutuacao: 0.08
+    brilho: true
+    escala-linhas:
+    - 2.4
+    - 1.2
+    sombra: true
+    fundo: false
+    acao: caixas abrir sazonal
+    posicionado: true
+    posicionamento:
+      modo: MANUAL
+      distancia-item-texto: 0.12
+      espacamento-linhas: 0.08
+      offset-x: 0.0
+      offset-y: 0.0
+    linhas-offset-y:
+    - -0.5
+    - -0.3
+    linhas-offset-x:
+    - 0.0
+    - 0.0
+    linhas-espacamento: []
+    linhas-alinhamento:
+    - CENTER
+    - CENTER
+    linhas-visiveis:
+    - true
+    - true
+    interacao:
+      ativada: true
+      personalizada: false
+      largura: 0.0
+      altura: 0.0
+      profundidade: 0.0
+      tolerancia: 0.03
+      distancia-maxima: 4.5
+      texto-clicavel: false
+  orbit_smp_chaves:
+    world: new_smp_spawn
+    x: -321.6133974835195
+    y: 41.2
+    z: 126.33422031543883
+    yaw: 91.38202
+    pitch: 0.0
+    item: TRIAL_KEY
+    texto: <gradient:#ee6ef5:#57b9ff><bold>ᴄʜᴀᴠᴇѕ</bold></gradient>|<white>ᴄᴏᴍᴘʀᴇ
+      ᴇ ᴠᴇᴊᴀ ѕᴜᴀѕ ᴄʜᴀᴠᴇѕ</white>
+    escala: 1.5
+    escala-texto: 1.0
+    girando: true
+    graus-por-segundo: 45.0
+    flutuando: true
+    amplitude-flutuacao: 0.08
+    brilho: true
+    escala-linhas:
+    - 2.0
+    - 1.0
+    sombra: true
+    fundo: false
+    acao: modos
+    posicionado: true
+    posicionamento:
+      modo: MANUAL
+      distancia-item-texto: 0.12
+      espacamento-linhas: 0.08
+      offset-x: 0.0
+      offset-y: 0.0
+    linhas-offset-y:
+    - -0.1
+    - 0.1
+    linhas-offset-x:
+    - 0.0
+    - 0.0
+    linhas-espacamento: []
+    linhas-alinhamento:
+    - CENTER
+    - CENTER
+    linhas-visiveis:
+    - true
+    - true
+    interacao:
+      ativada: true
+      personalizada: false
+      largura: 0.0
+      altura: 0.0
+      profundidade: 0.2
+      tolerancia: 0.03
+      distancia-maxima: 4.5
+      texto-clicavel: false
+  orbit_smp_homes:
+    world: new_smp_spawn
+    x: -232.58061814180758
+    y: 32.2
+    z: 60.66447753512317
+    yaw: 22.904648
+    pitch: 0.0
+    item: JUNGLE_DOOR
+    texto: <gradient:#ff0173:#ff7d4f:#fdff62><bold>ᴍɪɴʜᴀѕ ʜᴏᴍᴇ᾽ѕ</bold></gradient>
+    escala: 2.5
+    escala-texto: 1.0
+    girando: false
+    graus-por-segundo: 45.0
+    flutuando: true
+    amplitude-flutuacao: 0.08
+    brilho: true
+    escala-linhas:
+    - 1.4
+    sombra: true
+    fundo: false
+    acao: homes
+    posicionado: true
+    posicionamento:
+      modo: MANUAL
+      distancia-item-texto: 0.12
+      espacamento-linhas: 0.08
+      offset-x: 0.0
+      offset-y: 0.0
+    linhas-offset-y:
+    - 0.2
+    linhas-offset-x:
+    - 0.0
+    linhas-espacamento: []
+    linhas-alinhamento:
+    - CENTER
+    linhas-visiveis:
+    - true
+    interacao:
+      ativada: true
+      personalizada: false
+      largura: 0.0
+      altura: 0.0
+      profundidade: 0.2
+      tolerancia: 0.03
+      distancia-maxima: 4.5
+      texto-clicavel: false
+  orbit_smp_missoes:
+    world: new_smp_spawn
+    x: -304.5143682816169
+    y: 56.2
+    z: 30.526932374573327
+    yaw: 42.981445
+    pitch: 0.0
+    item: NETHER_STAR
+    texto: <gradient:#ffd700:#ff8c00F:#ff4500><bold>ᴍɪѕѕõᴇѕ</bold></gradient>|<white>ᴄᴜᴍᴘʀᴀ
+      ѕᴜᴀѕ ᴍɪѕѕõᴇѕ</white>|<red><bold>ᴇ ɢᴀɴʜᴇ ʀᴇᴄᴏᴍᴘᴇɴѕᴀѕ<bold></red>
+    escala: 4.0
+    escala-texto: 3.0
+    girando: true
+    graus-por-segundo: 45.0
+    flutuando: true
+    amplitude-flutuacao: 0.08
+    brilho: false
+    escala-linhas:
+    - 3.0
+    - 1.3
+    - 1.3
+    sombra: true
+    fundo: false
+    acao: missoes
+    posicionado: true
+    posicionamento:
+      modo: MANUAL
+      distancia-item-texto: 0.12
+      espacamento-linhas: 0.08
+      offset-x: 0.0
+      offset-y: 0.0
+    linhas-offset-y:
+    - -0.3
+    - 0.0
+    - 0.0
+    linhas-offset-x:
+    - 0.0
+    - 0.0
+    - 0.0
+    linhas-espacamento: []
+    linhas-alinhamento:
+    - CENTER
+    - CENTER
+    - CENTER
+    linhas-visiveis:
+    - true
+    - true
+    - true
+    interacao:
+      ativada: true
+      personalizada: false
+      largura: 0.0
+      altura: 0.0
+      profundidade: 0.2
+      tolerancia: 0.03
+      distancia-maxima: 4.5
+      texto-clicavel: false
+  smp_geradores:
+    world: new_smp_spawn
+    x: -177.0297171866899
+    y: 17.2
+    z: 76.44379667455966
+    yaw: -179.37334
+    pitch: 0.0
+    item: SPAWNER
+    texto: <gradient:#8c8c8c:#121212><bold>ʟᴏᴊᴀ ᴅᴇ ɢᴇʀᴀᴅᴏʀᴇѕ</bold></gradient>
+    escala: 4.5
+    escala-texto: 1.0
+    girando: true
+    graus-por-segundo: 45.0
+    flutuando: true
+    amplitude-flutuacao: 0.08
+    brilho: true
+    escala-linhas:
+    - 2.0
+    sombra: true
+    fundo: false
+    acao: spawnerloja
+    posicionado: true
+    posicionamento:
+      modo: AUTO
+      distancia-item-texto: 0.12
+      espacamento-linhas: 0.08
+      offset-x: 0.0
+      offset-y: 0.0
+    linhas-offset-y: []
+    linhas-offset-x: []
+    linhas-espacamento: []
+    linhas-alinhamento: []
+    linhas-visiveis: []
+    interacao:
+      ativada: true
+      personalizada: false
+      largura: 0.0
+      altura: 0.0
+      profundidade: 0.2
+      tolerancia: 0.03
+      distancia-maxima: 4.5
+      texto-clicavel: false
+  rtk_talentos:
+    world: randomkits
+    x: 16.441704480401416
+    y: 0.19999999999999996
+    z: 15.485091700587883
+    yaw: 90.41211
+    pitch: 0.0
+    item: NETHER_STAR
+    texto: <gradient:#a855f7:#e879f9><bold>TALENTOS</bold></gradient>|<gray>Veja seus
+      rtk_talentos</gray>
+    escala: 3.4
+    escala-texto: 1.7
+    girando: true
+    graus-por-segundo: 45.0
+    flutuando: true
+    amplitude-flutuacao: 0.08
+    brilho: false
+    escala-linhas: []
+    sombra: true
+    fundo: false
+    acao: rtk_talentos
+    posicionado: true
+    posicionamento:
+      modo: AUTO
+      distancia-item-texto: 0.12
+      espacamento-linhas: 0.08
+      offset-x: 0.0
+      offset-y: 0.0
+    linhas-offset-y: []
+    linhas-offset-x: []
+    linhas-espacamento: []
+    linhas-alinhamento: []
+    linhas-visiveis: []
+    interacao:
+      ativada: true
+      personalizada: false
+      largura: 0.0
+      altura: 0.0
+      profundidade: 0.2
+      tolerancia: 0.03
+      distancia-maxima: 4.5
+      texto-clicavel: false

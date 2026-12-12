@@ -199,7 +199,9 @@ final class FloatingDisplays implements Listener, CommandExecutor, TabCompleter 
                 && (int) Math.floor(entry.z) >> 4 == chunk.getZ();
     }
 
-    @EventHandler(priority = EventPriority.HIGHEST, ignoreCancelled = true)
+    // ignoreCancelled = false: em região com build: deny o WorldGuard cancela a interação de quem não é OP. A hitbox é
+    // do próprio OrbitAdmin e só roda a ação configurada, então o clique vale mesmo cancelado por proteção.
+    @EventHandler(priority = EventPriority.HIGHEST)
     public void onClick(PlayerInteractAtEntityEvent event) {
         if (!(event.getRightClicked() instanceof Interaction hitbox) || event.getHand() != org.bukkit.inventory.EquipmentSlot.HAND) return;
         String id = hitbox.getPersistentDataContainer().get(idKey, PersistentDataType.STRING);

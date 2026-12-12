@@ -1,0 +1,149 @@
+version: 2 # DO NOT CHANGE
+holograms:
+  orbit_ranking_abates:
+    type: TEXT
+    location:
+      world: randomkits
+      x: 0.0
+      y: 80.0
+      z: 0.0
+      yaw: 0.0
+      pitch: 0.0
+    visibility_distance: 80
+    visibility: ALL
+    persistent: true
+    scale_x: 1.0
+    scale_y: 1.0
+    scale_z: 1.0
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    text:
+    - <#B273FF><bold>✦ ABATES ✦</bold></#B273FF>
+    - <gray>Posição · Jogador · Quantidade</gray>
+    - <light_purple>1º</light_purple> %orbit_rank_kills_prefix_1%%orbit_rank_kills_name_1%
+      <dark_gray>|</dark_gray> <white>%orbit_rank_kills_value_1%</white>
+    - <light_purple>2º</light_purple> %orbit_rank_kills_prefix_2%%orbit_rank_kills_name_2%
+      <dark_gray>|</dark_gray> <white>%orbit_rank_kills_value_2%</white>
+    - <light_purple>3º</light_purple> %orbit_rank_kills_prefix_3%%orbit_rank_kills_name_3%
+      <dark_gray>|</dark_gray> <white>%orbit_rank_kills_value_3%</white>
+    - <light_purple>4º</light_purple> %orbit_rank_kills_prefix_4%%orbit_rank_kills_name_4%
+      <dark_gray>|</dark_gray> <white>%orbit_rank_kills_value_4%</white>
+    - <light_purple>5º</light_purple> %orbit_rank_kills_prefix_5%%orbit_rank_kills_name_5%
+      <dark_gray>|</dark_gray> <white>%orbit_rank_kills_value_5%</white>
+    - <light_purple>6º</light_purple> %orbit_rank_kills_prefix_6%%orbit_rank_kills_name_6%
+      <dark_gray>|</dark_gray> <white>%orbit_rank_kills_value_6%</white>
+    - <light_purple>7º</light_purple> %orbit_rank_kills_prefix_7%%orbit_rank_kills_name_7%
+      <dark_gray>|</dark_gray> <white>%orbit_rank_kills_value_7%</white>
+    - <light_purple>8º</light_purple> %orbit_rank_kills_prefix_8%%orbit_rank_kills_name_8%
+      <dark_gray>|</dark_gray> <white>%orbit_rank_kills_value_8%</white>
+    - <light_purple>9º</light_purple> %orbit_rank_kills_prefix_9%%orbit_rank_kills_name_9%
+      <dark_gray>|</dark_gray> <white>%orbit_rank_kills_value_9%</white>
+    - <light_purple>10º</light_purple> %orbit_rank_kills_prefix_10%%orbit_rank_kills_name_10%
+      <dark_gray>|</dark_gray> <white>%orbit_rank_kills_value_10%</white>
+    text_shadow: true
+    see_through: false
+    text_alignment: center
+    update_text_interval: 100
+    background: transparent
+    billboard: fixed
+  orbit_ranking_kd:
+    type: TEXT
+    location:
+      world: randomkits
+      x: 0.0
+      y: 80.0
+      z: 0.0
+      yaw: 0.0
+      pitch: 0.0
+    visibility_distance: 80
+    visibility: ALL
+    persistent: true
+    scale_x: 1.0
+    scale_y: 1.0
+    scale_z: 1.0
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    text:
+    - <#B273FF><bold>✦ MAIOR KD ✦</bold></#B273FF>
+    - <gray>Posição · Jogador · Quantidade</gray>
+    - <light_purple>1º</light_purple> %orbit_rank_kd_prefix_1%%orbit_rank_kd_name_1%
+      <dark_gray>|</dark_gray> <white>%orbit_rank_kd_value_1%</white>
+    - <light_purple>2º</light_purple> %orbit_rank_kd_prefix_2%%orbit_rank_kd_name_2%
+      <dark_gray>|</dark_gray> <white>%orbit_rank_kd_value_2%</white>
+    - <light_purple>3º</light_purple> %orbit_rank_kd_prefix_3%%orbit_rank_kd_name_3%
+      <dark_gray>|</dark_gray> <white>%orbit_rank_kd_value_3%</white>
+    - <light_purple>4º</light_purple> %orbit_rank_kd_prefix_4%%orbit_rank_kd_name_4%
+      <dark_gray>|</dark_gray> <white>%orbit_rank_kd_value_4%</white>
+    - <light_purple>5º</light_purple> %orbit_rank_kd_prefix_5%%orbit_rank_kd_name_5%
+      <dark_gray>|</dark_gray> <white>%orbit_rank_kd_value_5%</white>
+    - <light_purple>6º</light_purple> %orbit_rank_kd_prefix_6%%orbit_rank_kd_name_6%
+      <dark_gray>|</dark_gray> <white>%orbit_rank_kd_value_6%</white>
+    - <light_purple>7º</light_purple> %orbit_rank_kd_prefix_7%%orbit_rank_kd_name_7%
+      <dark_gray>|</dark_gray> <white>%orbit_rank_kd_value_7%</white>
+    - <light_purple>8º</light_purple> %orbit_rank_kd_prefix_8%%orbit_rank_kd_name_8%
+      <dark_gray>|</dark_gray> <white>%orbit_rank_kd_value_8%</white>
+    - <light_purple>9º</light_purple> %orbit_rank_kd_prefix_9%%orbit_rank_kd_name_9%
+      <dark_gray>|</dark_gray> <white>%orbit_rank_kd_value_9%</white>
+    - <light_purple>10º</light_purple> %orbit_rank_kd_prefix_10%%orbit_rank_kd_name_10%
+      <dark_gray>|</dark_gray> <white>%orbit_rank_kd_value_10%</white>
+    text_shadow: true
+    see_through: false
+    text_alignment: center
+    update_text_interval: 100
+    background: transparent
+    billboard: fixed
+  orbit_ranking_streak:
+    type: TEXT
+    location:
+      world: randomkits
+      x: 0.0
+      y: 80.0
+      z: 0.0
+      yaw: 0.0
+      pitch: 0.0
+    visibility_distance: 80
+    visibility: ALL
+    persistent: true
+    scale_x: 1.0
+    scale_y: 1.0
+    scale_z: 1.0
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    text:
+    - <#B273FF><bold>✦ MAIOR STREAK ✦</bold></#B273FF>
+    - <gray>Posição · Jogador · Quantidade</gray>
+    - <light_purple>1º</light_purple> %orbit_rank_streak_prefix_1%%orbit_rank_streak_name_1%
+      <dark_gray>|</dark_gray> <white>%orbit_rank_streak_value_1%</white>
+    - <light_purple>2º</light_purple> %orbit_rank_streak_prefix_2%%orbit_rank_streak_name_2%
+      <dark_gray>|</dark_gray> <white>%orbit_rank_streak_value_2%</white>
+    - <light_purple>3º</light_purple> %orbit_rank_streak_prefix_3%%orbit_rank_streak_name_3%
+      <dark_gray>|</dark_gray> <white>%orbit_rank_streak_value_3%</white>
+    - <light_purple>4º</light_purple> %orbit_rank_streak_prefix_4%%orbit_rank_streak_name_4%
+      <dark_gray>|</dark_gray> <white>%orbit_rank_streak_value_4%</white>
+    - <light_purple>5º</light_purple> %orbit_rank_streak_prefix_5%%orbit_rank_streak_name_5%
+      <dark_gray>|</dark_gray> <white>%orbit_rank_streak_value_5%</white>
+    - <light_purple>6º</light_purple> %orbit_rank_streak_prefix_6%%orbit_rank_streak_name_6%
+      <dark_gray>|</dark_gray> <white>%orbit_rank_streak_value_6%</white>
+    - <light_purple>7º</light_purple> %orbit_rank_streak_prefix_7%%orbit_rank_streak_name_7%
+      <dark_gray>|</dark_gray> <white>%orbit_rank_streak_value_7%</white>
+    - <light_purple>8º</light_purple> %orbit_rank_streak_prefix_8%%orbit_rank_streak_name_8%
+      <dark_gray>|</dark_gray> <white>%orbit_rank_streak_value_8%</white>
+    - <light_purple>9º</light_purple> %orbit_rank_streak_prefix_9%%orbit_rank_streak_name_9%
+      <dark_gray>|</dark_gray> <white>%orbit_rank_streak_value_9%</white>
+    - <light_purple>10º</light_purple> %orbit_rank_streak_prefix_10%%orbit_rank_streak_name_10%
+      <dark_gray>|</dark_gray> <white>%orbit_rank_streak_value_10%</white>
+    text_shadow: true
+    see_through: false
+    text_alignment: center
+    update_text_interval: 100
+    background: transparent
+    billboard: fixed

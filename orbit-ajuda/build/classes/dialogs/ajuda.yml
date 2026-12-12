@@ -1,0 +1,97 @@
+# Orbit Ajuda - guia de comandos para jogadores. Arquivo gerado pelo plugin OrbitAjuda: alterações manuais são sobrescritas ao iniciar.
+# O conteúdo (assuntos e comandos) vem de ajuda.yml; aqui só existe o layout simples de diálogo nativo.
+menu:
+  title: "<gradient:#c084fc:#7c3aed><bold>✦ AJUDA ORBIT ✦</bold></gradient>"
+  columns: 2
+  after: wait
+  body:
+    - "<gray>Escolha um assunto ou pesquise o que você quer fazer."
+    - "<dark_gray>Exemplos: skin, casa, party, bridge, loja."
+  inputs:
+    - key: search
+      type: text
+      label: "<gray>Pesquisar"
+      max-length: 24
+      initial: ""
+      width: 240
+  buttons:
+    - label: "<green>Pesquisar"
+      tooltip: "Procura em todos os comandos que você pode usar"
+      actions:
+        - "[open] ajuda:busca"
+    - label: "<aqua>Todos os comandos"
+      tooltip: "Lista completa, em ordem de assunto"
+      actions:
+        - "[clear] search"
+        - "[open] ajuda:busca"
+    - for-each: ajuda_categorias
+      label: "{row.label}"
+      tooltip: "{row.tip}"
+      actions:
+        - "[open] ajuda:categoria cat={row.id}"
+  exit:
+    label: "Fechar"
+
+categoria:
+  title: "<gradient:#c084fc:#7c3aed><bold>✦ AJUDA ORBIT ✦</bold></gradient>"
+  columns: 2
+  after: wait
+  body:
+    - for-each: ajuda_cabecalho
+      text: "{row.text}"
+      width: 320
+    - for-each: ajuda_comandos
+      per-page: 5
+      text: "{row.text}"
+      width: 320
+    - "<dark_gray>Página {page} de {pages}"
+  buttons:
+    - label: "<gray>← Anterior"
+      if: "{has_prev}"
+      actions: ["[page] prev"]
+    - label: "<gray>Próxima →"
+      if: "{has_next}"
+      actions: ["[page] next"]
+    - label: "<light_purple>← Assuntos"
+      tooltip: "Volta para a lista de assuntos"
+      actions: ["[open] ajuda:menu"]
+  exit:
+    label: "Fechar"
+
+busca:
+  title: "<gradient:#c084fc:#7c3aed><bold>✦ AJUDA ORBIT ✦</bold></gradient>"
+  columns: 2
+  after: wait
+  body:
+    - for-each: ajuda_resumo
+      text: "{row.text}"
+      width: 320
+    - for-each: ajuda_busca
+      per-page: 5
+      text: "{row.text}"
+      width: 320
+    - "<dark_gray>Página {page} de {pages}"
+  inputs:
+    - key: search
+      type: text
+      label: "<gray>Pesquisar"
+      max-length: 24
+      initial: ""
+      width: 240
+  buttons:
+    - label: "<green>Pesquisar"
+      tooltip: "Procura de novo com o texto digitado"
+      actions:
+        - "[page] first"
+        - "[refresh]"
+    - label: "<gray>← Anterior"
+      if: "{has_prev}"
+      actions: ["[page] prev"]
+    - label: "<gray>Próxima →"
+      if: "{has_next}"
+      actions: ["[page] next"]
+    - label: "<light_purple>← Assuntos"
+      tooltip: "Volta para a lista de assuntos"
+      actions: ["[open] ajuda:menu"]
+  exit:
+    label: "Fechar"

@@ -88,21 +88,13 @@ public final class RandomKits extends JavaPlugin implements Listener, CommandExe
 
     private record TalentInfo(String id, String name, Material icon, String description, int unlockLevel) {}
     private static final List<TalentInfo> TALENTS = List.of(
-        new TalentInfo("vampiro", "Vampiro", Material.REDSTONE, "35% de chance de roubar meio coracao ao acertar um jogador.", 25),
+        new TalentInfo("vampiro", "Vampiro", Material.REDSTONE, "35% de chance de roubar meio coração ao acertar um jogador.", 25),
         new TalentInfo("segunda-chance", "Segunda Chance", Material.TOTEM_OF_UNDYING, "Uma vez por vida na arena, evita um golpe fatal e restaura sua vida.", 100),
-        new TalentInfo("berserker", "Instinto Berserker", Material.BLAZE_POWDER, "Abaixo de 2 coracoes, ganha Forca I e Velocidade I por 6 s. Recarga: 45 s.", 70),
-        new TalentInfo("pele-de-ferro", "Pele de Ferro", Material.IRON_CHESTPLATE, "A cada 18 s, reduz em 30% o dano do proximo golpe recebido.", 55),
-        new TalentInfo("cacador", "Cacador de Estrelas", Material.TRIDENT, "Causa 12% mais dano contra adversarios acima de 75% da vida.", 40),
-        new TalentInfo("passos-do-cometa", "Passos do Cometa", Material.FIREWORK_STAR, "Ao eliminar um adversario, ganha Velocidade II e recupera meio coracao.", 85)
+        new TalentInfo("berserker", "Instinto Berserker", Material.BLAZE_POWDER, "Abaixo de 2 corações, ganha Força I e Velocidade I por 6 s. Recarga: 45 s.", 70),
+        new TalentInfo("pele-de-ferro", "Pele de Ferro", Material.IRON_CHESTPLATE, "A cada 18 s, reduz em 30% o dano do próximo golpe recebido.", 55),
+        new TalentInfo("cacador", "Caçador de Estrelas", Material.TRIDENT, "Causa 12% mais dano contra adversários acima de 75% da vida.", 40),
+        new TalentInfo("passos-do-cometa", "Passos do Cometa", Material.FIREWORK_STAR, "Ao eliminar um adversário, ganha Velocidade II e recupera meio coração.", 85)
     );
-
-    private static final class TalentMenuHolder implements InventoryHolder {
-        final String page;
-        final int slot;
-        Inventory inventory;
-        TalentMenuHolder(String page, int slot) { this.page = page; this.slot = slot; }
-        @Override public Inventory getInventory() { return inventory; }
-    }
 
     private static final class Arena {
         String id, world;
@@ -143,10 +135,12 @@ public final class RandomKits extends JavaPlugin implements Listener, CommandExe
         if (customMenus != null) registerKitMenus();
         else plugin.getLogger().warning("CustomMenus indisponível; menu de kits não será vinculado nesta inicialização.");
         Bukkit.getPluginManager().registerEvents(this, this);
-        Objects.requireNonNull(plugin.getCommand("randomkits")).setExecutor(this);
-        Objects.requireNonNull(plugin.getCommand("talentos")).setExecutor(this);
-        plugin.getCommand("randomkits").setTabCompleter(this);
-        plugin.getCommand("talentos").setTabCompleter(this);
+        for (String commandName : List.of("randomkits", "random-kits", "talentos", "kits")) {
+            PluginCommand registered = getCommand(commandName);
+            if (registered == null) { plugin.getLogger().warning("Comando /" + commandName + " ausente no plugin.yml; ignorado."); continue; }
+            registered.setExecutor(this);
+            registered.setTabCompleter(this);
+        }
         ticker = Bukkit.getScheduler().runTaskTimer(plugin, this::tick, 20L, 20L);
         applyArenaWorldSettings();
         for (Arena arena : arenas.values()) {
@@ -172,7 +166,8 @@ public final class RandomKits extends JavaPlugin implements Listener, CommandExe
         writeDefault(arenasFile, "arenas: {}\n");
         combatFile = new File(folder, "players.yml"); writeDefault(combatFile, "players: {}\n");
         writeDefault(kitsFile, "kit:\n  min-items: 4\n  max-items: 7\n  power-budget: 38\n  armor-chance: 1.0\n  snowball-damage: 1.0\n  enchant-chance: 0.30\n  enchant-max-level: 2\n  items:\n    weapons:\n      - IRON_SWORD\n      - STONE_SWORD\n      - IRON_AXE\n      - STONE_AXE\n      - BOW\n      - CROSSBOW\n    tools:\n      - IRON_PICKAXE\n      - STONE_PICKAXE\n      - IRON_AXE\n    blocks:\n      - COBBLESTONE\n      - STONE\n      - OAK_PLANKS\n      - SPRUCE_PLANKS\n      - ANDESITE\n    utilities:\n      - WATER_BUCKET\n      - LAVA_BUCKET\n      - COBWEB:8\n      - SNOWBALL:8\n      - ENDER_PEARL:1\n      - GOLDEN_APPLE:1\n      - ARROW:8\n    armor:\n      helmet: [LEATHER_HELMET, CHAINMAIL_HELMET, IRON_HELMET, GOLDEN_HELMET, DIAMOND_HELMET]\n      chestplate: [LEATHER_CHESTPLATE, CHAINMAIL_CHESTPLATE, IRON_CHESTPLATE, GOLDEN_CHESTPLATE, DIAMOND_CHESTPLATE]\n      leggings: [LEATHER_LEGGINGS, CHAINMAIL_LEGGINGS, IRON_LEGGINGS, GOLDEN_LEGGINGS, DIAMOND_LEGGINGS]\n      boots: [LEATHER_BOOTS, CHAINMAIL_BOOTS, IRON_BOOTS, GOLDEN_BOOTS, DIAMOND_BOOTS]\n");
-        writeDefault(powersFile, "powers:\n  reino-das-aranhas: {enabled: true, item: SNOWBALL, rarity: comum, weight: 12, radius: 2, duration-seconds: 6, cooldown-seconds: 24}\n  passos-do-espectro: {enabled: true, item: PHANTOM_MEMBRANE, rarity: comum, weight: 12, speed-level: 2, duration-seconds: 4, cooldown-seconds: 22}\n  eco-do-trovao: {enabled: true, item: AMETHYST_SHARD, rarity: raro, weight: 7, radius: 4, damage: 4.0, cooldown-seconds: 24}\n  veu-da-fumaca: {enabled: true, item: GRAY_DYE, rarity: incomum, weight: 10, radius: 5, duration-seconds: 5, cooldown-seconds: 24}\n  salto-do-cometa: {enabled: true, item: FIREWORK_STAR, rarity: comum, weight: 12, horizontal: 1.0, vertical: 0.8, cooldown-seconds: 18}\n  correntes-do-abismo: {enabled: true, item: CHAIN, rarity: raro, weight: 7, range: 16, strength: 1.15, cooldown-seconds: 22}\n  coracao-da-fenix: {enabled: true, item: BLAZE_POWDER, rarity: raro, weight: 7, heal: 4.0, regeneration-seconds: 3, cooldown-seconds: 35}\n  raizes-de-gaia: {enabled: true, item: ROOTED_DIRT, rarity: incomum, weight: 10, radius: 4, duration-seconds: 4, cooldown-seconds: 22}\n  muralha-instantanea: {enabled: true, item: BRICKS, rarity: incomum, weight: 10, width: 3, height: 2, duration-seconds: 8, cooldown-seconds: 28}\n  mordida-do-inverno: {enabled: true, item: PRISMARINE_CRYSTALS, rarity: incomum, weight: 10, range: 18, duration-seconds: 3, cooldown-seconds: 24}\n  furia-do-berserker: {enabled: true, item: BLAZE_ROD, rarity: epico, weight: 5, duration-seconds: 5, cooldown-seconds: 30}\n  troca-de-destino: {enabled: true, item: ENDER_EYE, rarity: epico, weight: 4, range: 16, cooldown-seconds: 40}\n");
+        migratePowers();
+        writeDefault(powersFile, DEFAULT_POWERS);
     }
     private String defaultPremiumKitsYaml() {
         return """
@@ -290,6 +285,33 @@ public final class RandomKits extends JavaPlugin implements Listener, CommandExe
                 """;
     }
 
+    /** Versão 3 do powers.yml: Prisão de Gelo e Chuva de Meteoros. Arquivos mais antigos são guardados como powers.yml.bak-vN. */
+    private static final String DEFAULT_POWERS = ""
+            + "version: 3\n"
+            + "powers:\n"
+            + "  reino-das-aranhas: {enabled: true, item: SNOWBALL, rarity: comum, weight: 12, size: 3, duration-seconds: 6, cooldown-seconds: 36}\n"
+            + "  passos-do-espectro: {enabled: true, item: PHANTOM_MEMBRANE, rarity: comum, weight: 12, speed-level: 3, duration-seconds: 5, cooldown-seconds: 33}\n"
+            + "  eco-do-trovao: {enabled: true, item: AMETHYST_SHARD, rarity: raro, weight: 7, radius: 5.5, damage: 6.0, cooldown-seconds: 36}\n"
+            + "  veu-da-fumaca: {enabled: true, item: GRAY_DYE, rarity: incomum, weight: 10, radius: 6, duration-seconds: 4, cooldown-seconds: 36}\n"
+            + "  salto-do-cometa: {enabled: true, item: FIREWORK_STAR, rarity: comum, weight: 12, horizontal: 1.7, vertical: 1.0, cooldown-seconds: 24}\n"
+            + "  correntes-do-abismo: {enabled: true, item: CHAIN, rarity: raro, weight: 7, range: 20, strength: 1.6, cooldown-seconds: 30}\n"
+            + "  coracao-da-fenix: {enabled: true, item: BLAZE_POWDER, rarity: raro, weight: 7, heal: 8.0, regeneration-seconds: 5, cooldown-seconds: 52}\n"
+            + "  raizes-de-gaia: {enabled: true, item: ROOTED_DIRT, rarity: incomum, weight: 10, radius: 5, height: 4, pillars: 14, duration-seconds: 4, cooldown-seconds: 33}\n"
+            + "  muralha-instantanea: {enabled: true, item: BRICKS, rarity: incomum, weight: 10, width: 5, height: 4, duration-seconds: 4, cooldown-seconds: 39}\n"
+            + "  mordida-do-inverno: {enabled: true, item: PRISMARINE_CRYSTALS, rarity: incomum, weight: 10, range: 20, duration-seconds: 4, damage: 4.0, cooldown-seconds: 33}\n"
+            + "  furia-do-berserker: {enabled: true, item: BLAZE_ROD, rarity: epico, weight: 5, duration-seconds: 6, cooldown-seconds: 45}\n"
+            + "  troca-de-destino: {enabled: true, item: ENDER_EYE, rarity: epico, weight: 4, range: 20, cooldown-seconds: 54}\n"
+            + "  prisao-de-gelo: {enabled: true, item: PACKED_ICE, rarity: raro, weight: 7, range: 20, duration-seconds: 4, damage: 2.0, cooldown-seconds: 42}\n"
+            + "  chuva-de-meteoros: {enabled: true, item: FIRE_CHARGE, rarity: epico, weight: 4, range: 30, meteors: 4, spread: 4.0, crater-radius: 2, damage: 5.0, cooldown-seconds: 60}\n";
+    private void migratePowers() {
+        if (!powersFile.exists()) return;
+        if (YamlConfiguration.loadConfiguration(powersFile).getInt("version", 1) >= 3) return;
+        try {
+            int old = YamlConfiguration.loadConfiguration(powersFile).getInt("version", 1);
+            Files.move(powersFile.toPath(), new File(folder, "powers.yml.bak-v" + old).toPath(), StandardCopyOption.REPLACE_EXISTING);
+            plugin.getLogger().info("powers.yml atualizado para a versão 3 (o anterior ficou em powers.yml.bak-vN).");
+        } catch (IOException e) { plugin.getLogger().warning("Não foi possível migrar powers.yml: " + e.getMessage()); }
+    }
     private void writeDefault(File file, String text) {
         if (file.exists()) return;
         try { Files.writeString(file.toPath(), text, StandardCharsets.UTF_8, StandardOpenOption.CREATE_NEW); }
@@ -411,7 +433,7 @@ public final class RandomKits extends JavaPlugin implements Listener, CommandExe
             kitRerollCooldowns.put(player.getUniqueId(),until);saveCombatState(player.getUniqueId());customMenus.closeMenu(player);
             player.sendMessage("§aKit aleatório sorteado! Você pode sortear novamente em 5 minutos.");return true;
         });
-        customMenus.registerAction("randomkits.talents.open",(player,value)->{openTalentSlots(player);return true;});
+        registerTalentMenus();
         syncKitPreviewMenus();
     }
 
@@ -424,49 +446,73 @@ public final class RandomKits extends JavaPlugin implements Listener, CommandExe
     }
     private List<String> talentsFor(UUID id){return selectedTalents.computeIfAbsent(id,key->new ArrayList<>(Collections.nCopies(5,"")));}
     private int talentUnlockLevel(TalentInfo talent){return Math.max(1,config.getInt("talents.unlock-levels."+talent.id(),talent.unlockLevel()));}
+    // ---------- Talentos (menus no CustomMenus: rdk_talentos e rdk_talentos_escolha) ----------
+    private static final String TALENT_SLOTS_MENU="rdk_talentos", TALENT_CHOICE_MENU="rdk_talentos_escolha";
+    private final Map<UUID,Integer> talentEditingSlot=new HashMap<>();
+    private TalentInfo talentById(String id){return TALENTS.stream().filter(t->t.id().equals(id)).findFirst().orElse(null);}
+    private static Component legacyText(String text){return LegacyComponentSerializer.legacySection().deserialize(text).decoration(net.kyori.adventure.text.format.TextDecoration.ITALIC,false);}
+    /** Quebra o texto em linhas curtas (regra da lore do CustomMenus: até uns 32 caracteres). */
+    private static List<String> wrapLore(String color,String text,int max){
+        List<String> lines=new ArrayList<>();StringBuilder line=new StringBuilder();
+        for(String word:text.split(" ")){if(line.length()>0&&line.length()+1+word.length()>max){lines.add(color+line);line.setLength(0);}if(line.length()>0)line.append(' ');line.append(word);}
+        if(line.length()>0)lines.add(color+line);return lines;
+    }
+    private static ItemStack talentIcon(Material material,String name,List<String> lore,boolean glow){
+        ItemStack item=new ItemStack(material);ItemMeta meta=item.getItemMeta();meta.displayName(legacyText(name));
+        meta.lore(lore.stream().map(RandomKits::legacyText).toList());if(glow)meta.setEnchantmentGlintOverride(true);item.setItemMeta(meta);return item;
+    }
+    /** Tira dos espaços os talentos cujo nível o jogador não tem mais. */
+    private void clearLockedTalents(Player player){
+        List<String> selected=talentsFor(player.getUniqueId());int level=getLevel(player.getUniqueId());boolean changed=false;
+        for(int i=0;i<selected.size();i++){TalentInfo info=talentById(selected.get(i));if(info!=null&&level<talentUnlockLevel(info)){selected.set(i,"");changed=true;}}
+        if(changed)saveCombatState(player.getUniqueId());
+    }
     private void openTalentSlots(Player player){
-        if(!inMode(player)){player.sendMessage("§cTalentos so podem ser configurados no modo Random Kits.");return;}
-        TalentMenuHolder holder=new TalentMenuHolder("slots",-1);holder.inventory=Bukkit.createInventory(holder,27,"§5§lSeus Talentos");
-        int[] slots={10,12,14,16,22};List<String> selected=talentsFor(player.getUniqueId());int unlocked=talentSlotCount(player);boolean clearedLocked=false;
-        for(int i=0;i<selected.size();i++){String selectedId=selected.get(i);TalentInfo selectedInfo=TALENTS.stream().filter(t->t.id().equals(selectedId)).findFirst().orElse(null);if(selectedInfo!=null&&getLevel(player.getUniqueId())<talentUnlockLevel(selectedInfo)){selected.set(i,"");clearedLocked=true;}}
-        if(clearedLocked)saveCombatState(player.getUniqueId());
-        for(int i=0;i<slots.length;i++){
-            boolean open=i<unlocked;String id=selected.get(i);TalentInfo info=TALENTS.stream().filter(t->t.id().equals(id)).findFirst().orElse(null);
-            ItemStack item=new ItemStack(!open?Material.GRAY_DYE:info==null?Material.BOOK:info.icon());ItemMeta meta=item.getItemMeta();
-            meta.setDisplayName(!open?"§8Espaço "+(i+1)+" bloqueado":info==null?"§dEspaço "+(i+1)+" vazio":"§dEspaço "+(i+1)+": §f"+info.name());
-            meta.setLore(!open?List.of("§7Desbloqueie com cargo superior."):info==null?List.of("§7Clique para escolher talento."):List.of("§7"+info.description(),"§8Nível necessário: "+talentUnlockLevel(info),"§eClique para trocar."));
-            meta.getPersistentDataContainer().set(talentSlotKey,PersistentDataType.INTEGER,i);item.setItemMeta(meta);holder.inventory.setItem(slots[i],item);
-        }
-        ItemStack back=new ItemStack(Material.ARROW);ItemMeta backMeta=back.getItemMeta();backMeta.setDisplayName("§fVoltar aos kits");back.setItemMeta(backMeta);holder.inventory.setItem(26,back);
-        player.openInventory(holder.inventory);
+        if(!inMode(player)){player.sendMessage("§cTalentos só podem ser configurados no modo Random Kits.");return;}
+        if(customMenus==null||!customMenus.openMenu(player,TALENT_SLOTS_MENU))player.sendMessage("§cO menu de talentos está indisponível.");
     }
-    private void openTalentChoices(Player player,int slot){
-        TalentMenuHolder holder=new TalentMenuHolder("choose",slot);holder.inventory=Bukkit.createInventory(holder,27,"§5§lEscolha um Talento");
-        List<String> selected=talentsFor(player.getUniqueId());int[] slots={10,11,12,13,14,15};
-        for(int i=0;i<TALENTS.size();i++){
-            TalentInfo info=TALENTS.get(i);int requiredLevel=talentUnlockLevel(info);boolean unlocked=getLevel(player.getUniqueId())>=requiredLevel;ItemStack item=new ItemStack(unlocked?info.icon():Material.GRAY_DYE);ItemMeta meta=item.getItemMeta();
-            boolean equipped=selected.contains(info.id());boolean active=selected.get(slot).equals(info.id());
-            meta.setDisplayName(!unlocked?"§8Bloqueado: §f"+info.name():(active?"§a§l":"§d§l")+info.name());meta.setLore(!unlocked?List.of("§7"+info.description(),"§cDesbloqueia no nível "+requiredLevel+".","§7Seu nível: "+getLevel(player.getUniqueId())):List.of("§7"+info.description(),active?"§aEquipado neste espaço.":equipped?"§cJá equipado em outro espaço.":"§eClique para equipar."));
-            meta.getPersistentDataContainer().set(talentKey,PersistentDataType.STRING,info.id());item.setItemMeta(meta);holder.inventory.setItem(slots[i],item);
-        }
-        ItemStack back=new ItemStack(Material.ARROW);ItemMeta meta=back.getItemMeta();meta.setDisplayName("§fVoltar aos espaços");back.setItemMeta(meta);holder.inventory.setItem(26,back);player.openInventory(holder.inventory);
+    private ItemStack talentSlotItem(Player player,String value){
+        int slot;try{slot=Integer.parseInt(value.trim());}catch(NumberFormatException e){return null;}
+        if(slot<0||slot>=5)return null;
+        clearLockedTalents(player);
+        if(slot>=talentSlotCount(player))return talentIcon(Material.GRAY_DYE,"§8Espaço "+(slot+1)+" bloqueado",List.of("§7Desbloqueie com um","§7cargo superior."),false);
+        TalentInfo info=talentById(talentsFor(player.getUniqueId()).get(slot));
+        if(info==null)return talentIcon(Material.BOOK,"§dEspaço "+(slot+1)+" vazio",List.of("§eClique para escolher","§eum talento."),false);
+        List<String> lore=new ArrayList<>(wrapLore("§7",info.description(),30));lore.add("");lore.add("§8Nível necessário: "+talentUnlockLevel(info));lore.add("§eClique para trocar.");
+        return talentIcon(info.icon(),"§dEspaço "+(slot+1)+": §f"+info.name(),lore,true);
     }
-    @EventHandler(priority=EventPriority.HIGHEST)
-    public void talentMenuClick(InventoryClickEvent event){
-        if(!(event.getView().getTopInventory().getHolder() instanceof TalentMenuHolder holder))return;
-        event.setCancelled(true);if(!(event.getWhoClicked() instanceof Player player)||event.getClickedInventory()!=event.getView().getTopInventory())return;
-        ItemStack clicked=event.getCurrentItem();if(clicked==null||!clicked.hasItemMeta())return;ItemMeta meta=clicked.getItemMeta();
-        if(holder.page.equals("slots")){
-            if(event.getSlot()==26){if(customMenus!=null)customMenus.openMenu(player,"rdk_kits");else player.closeInventory();return;}
-            Integer slot=meta.getPersistentDataContainer().get(talentSlotKey,PersistentDataType.INTEGER);if(slot==null)return;
-            if(slot>=talentSlotCount(player)){player.sendMessage("§cEsse espaco exige ECLIPSE, Astral, Quasar ou Oblivion.");return;}openTalentChoices(player,slot);return;
-        }
-        if(event.getSlot()==26){openTalentSlots(player);return;}
-        String id=meta.getPersistentDataContainer().get(talentKey,PersistentDataType.STRING);if(id==null)return;
-        TalentInfo talent=TALENTS.stream().filter(info->info.id().equals(id)).findFirst().orElse(null);if(talent==null)return;
-        if(getLevel(player.getUniqueId())<talentUnlockLevel(talent)){player.sendMessage("§cEsse talento desbloqueia no nível "+talentUnlockLevel(talent)+".");return;}
-        List<String> selected=talentsFor(player.getUniqueId());if(selected.stream().anyMatch(value->value.equals(id)&&!value.equals(selected.get(holder.slot)))){player.sendMessage("§eVoce ja usa esse talento em outro espaco.");return;}
-        selected.set(holder.slot,id);saveCombatState(player.getUniqueId());player.playSound(player.getLocation(),Sound.UI_BUTTON_CLICK,.7f,1.2f);openTalentSlots(player);
+    private ItemStack talentChoiceItem(Player player,String value){
+        TalentInfo info=talentById(value.trim());if(info==null)return null;
+        int slot=talentEditingSlot.getOrDefault(player.getUniqueId(),0);List<String> selected=talentsFor(player.getUniqueId());
+        int required=talentUnlockLevel(info),level=getLevel(player.getUniqueId());
+        List<String> lore=new ArrayList<>(wrapLore("§7",info.description(),30));lore.add("");
+        if(level<required){lore.add("§cDesbloqueia no nível "+required+".");lore.add("§7Seu nível: "+level);return talentIcon(Material.GRAY_DYE,"§8Bloqueado: §f"+info.name(),lore,false);}
+        boolean active=info.id().equals(selected.get(slot)),elsewhere=!active&&selected.contains(info.id());
+        lore.add(active?"§aEquipado neste espaço.":elsewhere?"§cJá equipado em outro espaço.":"§eClique para equipar.");
+        return talentIcon(info.icon(),(active?"§a§l":"§d§l")+info.name(),lore,active);
+    }
+    private void registerTalentMenus(){
+        customMenus.registerAction("randomkits.talents.open",(player,value)->{openTalentSlots(player);return true;});
+        customMenus.registerDynamicItem("randomkits.talents.slot",this::talentSlotItem);
+        customMenus.registerDynamicItem("randomkits.talents.choose",this::talentChoiceItem);
+        customMenus.registerAction("randomkits.talents.slot",(player,value)->{
+            if(!inMode(player)){player.sendMessage("§cTalentos só podem ser configurados no modo Random Kits.");return true;}
+            int slot;try{slot=Integer.parseInt(value.trim());}catch(NumberFormatException e){return true;}
+            if(slot<0||slot>=5)return true;
+            if(slot>=talentSlotCount(player)){player.sendMessage("§cEsse espaço exige o cargo ECLIPSE ou superior.");return true;}
+            talentEditingSlot.put(player.getUniqueId(),slot);customMenus.openSubmenu(player,TALENT_CHOICE_MENU);return true;
+        });
+        customMenus.registerAction("randomkits.talents.choose",(player,value)->{
+            if(!inMode(player)){player.sendMessage("§cTalentos só podem ser configurados no modo Random Kits.");return true;}
+            TalentInfo talent=talentById(value.trim());if(talent==null)return true;
+            Integer slot=talentEditingSlot.get(player.getUniqueId());
+            if(slot==null||slot>=talentSlotCount(player)){openTalentSlots(player);return true;}
+            if(getLevel(player.getUniqueId())<talentUnlockLevel(talent)){player.sendMessage("§cEsse talento desbloqueia no nível "+talentUnlockLevel(talent)+".");return true;}
+            List<String> selected=talentsFor(player.getUniqueId());
+            if(!talent.id().equals(selected.get(slot))&&selected.contains(talent.id())){player.sendMessage("§eVocê já usa esse talento em outro espaço.");return true;}
+            selected.set(slot,talent.id());saveCombatState(player.getUniqueId());talentEditingSlot.remove(player.getUniqueId());
+            player.playSound(player.getLocation(),Sound.UI_BUTTON_CLICK,.7f,1.2f);openTalentSlots(player);return true;
+        });
     }
     private boolean hasTalent(Player player,String id){TalentInfo talent=TALENTS.stream().filter(info->info.id().equals(id)).findFirst().orElse(null);return talent!=null&&getLevel(player.getUniqueId())>=talentUnlockLevel(talent)&&talentsFor(player.getUniqueId()).contains(id);}
     private boolean knownTalent(String id){return TALENTS.stream().anyMatch(talent->talent.id().equals(id));}
@@ -498,11 +544,12 @@ public final class RandomKits extends JavaPlugin implements Listener, CommandExe
         for(String tier:List.of("eclipse","astral","quasar","blazar","hypernova","oblivion")){
             String id="rdk_kit_"+tier;if(!customMenus.hasMenu(id))continue;
             Kit kit=buildPremiumKit(tier);if(kit==null)continue;
-            for(int slot=0;slot<9;slot++){
+            // Linha 1 do menu = hotbar; linha 2 = primeira linha do inventário (itens extras e poder do kit).
+            for(int slot=0;slot<18;slot++){
                 ItemStack stack=kit.storage[slot];if(stack==null||stack.getType().isAir())customMenus.removeItem(id,slot);
-                else customMenus.setItemStack(id,slot,stack,"<white> ",List.of(),true);
+                else customMenus.setItemStack(id,slot,stack,"",List.of(),true);
             }
-            for(int i=0;i<4;i++){ItemStack stack=kit.armor[i];if(stack!=null)customMenus.setItemStack(id,18+i,stack,"<white> ",List.of(),true);}
+            for(int i=0;i<4;i++){ItemStack stack=kit.armor[i];if(stack!=null)customMenus.setItemStack(id,18+i,stack,"",List.of(),true);}
             if(kit.offHand!=null)customMenus.setItemStack(id,22,kit.offHand,"<white> Escudo (mão secundária)",List.of(),true);
         }
     }
@@ -512,29 +559,64 @@ public final class RandomKits extends JavaPlugin implements Listener, CommandExe
         if(items!=null)for(String key:items.getKeys(false))try{
             ConfigurationSection itemSection=items.getConfigurationSection(key);if(itemSection==null)continue;
             int slot=itemSection.contains("slot")?itemSection.getInt("slot")-1:Integer.parseInt(key)-1;
-            if(slot<0||slot>8)continue;ItemStack stack=configuredStack(itemSection);if(stack!=null)kit.storage[slot]=stack;
+            if(slot<0||slot>35)continue;ItemStack stack=configuredStack(itemSection);if(stack!=null)kit.storage[slot]=stack;
         }catch(NumberFormatException ignored){}
         else for(Map<?,?> itemMap:premiumKits.getMapList("kits."+tier+".items")){
-            int slot=parseInt(String.valueOf(itemMap.get("slot")),0)-1;if(slot<0||slot>8)continue;
+            int slot=parseInt(String.valueOf(itemMap.get("slot")),0)-1;if(slot<0||slot>35)continue;
             ItemStack stack=configuredStack(itemMap);if(stack!=null)kit.storage[slot]=stack;
         }
         ConfigurationSection armor=section.getConfigurationSection("armor");String[] names={"boots","leggings","chestplate","helmet"};String[] defaults={"IRON_BOOTS","IRON_LEGGINGS","IRON_CHESTPLATE","IRON_HELMET"};
         for(int i=0;i<4;i++){ItemStack stack=configuredStack(armor==null?null:armor.getConfigurationSection(names[i]));if(stack==null)stack=item(defaults[i]);kit.armor[i]=stack;}
         kit.offHand=configuredStack(section.getConfigurationSection("offhand"));if(kit.offHand==null)kit.offHand=new ItemStack(Material.SHIELD);
+        applyVipVisual(kit,tier);
+        // Poder fixo do kit (power: <id> em premium-kits.yml). Sem ele, o kit recebe um poder sorteado ao ser entregue.
+        String power=section.getString("power","");
+        if(!power.isBlank()&&powers.contains("powers."+power))for(int slot=0;slot<kit.storage.length;slot++)if(kit.storage[slot]==null){kit.storage[slot]=powerItem(power);break;}
         return kit;
+    }
+    /** Nome, descrição e poção opcionais de um item do kit VIP (name e lore em MiniMessage; potion = tipo de poção do Paper). */
+    private ItemStack decorateKitItem(ItemStack stack,Object name,Object lore,Object potion){
+        ItemMeta meta=stack.getItemMeta();if(meta==null)return stack;
+        net.kyori.adventure.text.minimessage.MiniMessage mini=net.kyori.adventure.text.minimessage.MiniMessage.miniMessage();
+        if(name!=null&&!String.valueOf(name).isBlank())meta.displayName(mini.deserialize(String.valueOf(name)).decoration(net.kyori.adventure.text.format.TextDecoration.ITALIC,false));
+        if(lore instanceof List<?> lines&&!lines.isEmpty())meta.lore(lines.stream().map(line->mini.deserialize(String.valueOf(line)).decoration(net.kyori.adventure.text.format.TextDecoration.ITALIC,false)).toList());
+        if(potion!=null&&meta instanceof org.bukkit.inventory.meta.PotionMeta potionMeta)try{potionMeta.setBasePotionType(org.bukkit.potion.PotionType.valueOf(String.valueOf(potion).trim().toUpperCase(Locale.ROOT)));}
+            catch(IllegalArgumentException error){getLogger().warning("Poção desconhecida em premium-kits.yml: "+potion);}
+        stack.setItemMeta(meta);return stack;
+    }
+    /**
+     * Visual do VIP nos itens do kit (armas, escudo, armadura e coroa), o mesmo do SMP. Usa o VipVisual do OrbitCosmetics,
+     * que guarda o visual no próprio item: se o item cair e outro jogador pegar, o visual vai junto.
+     * Sem OrbitCosmetics, o kit sai sem visual.
+     */
+    private java.lang.reflect.Method vipVisualApply;
+    private boolean vipVisualMissing;
+    private void applyVipVisual(Kit kit,String tier){
+        if(vipVisualMissing)return;
+        if(vipVisualApply==null)try{
+            org.bukkit.plugin.Plugin cosmetics=Bukkit.getPluginManager().getPlugin("OrbitCosmetics");
+            if(cosmetics==null||!cosmetics.isEnabled())return;
+            vipVisualApply=cosmetics.getClass().getClassLoader().loadClass("net.redeorbit.cosmetics.VipVisual").getDeclaredMethod("apply",ItemStack.class,String.class);
+            vipVisualApply.setAccessible(true);
+        }catch(ReflectiveOperationException|RuntimeException error){vipVisualMissing=true;getLogger().warning("Visual dos kits VIP indisponível (OrbitCosmetics): "+error.getMessage());return;}
+        List<ItemStack> stacks=new ArrayList<>(Arrays.asList(kit.storage));stacks.addAll(Arrays.asList(kit.armor));stacks.add(kit.offHand);
+        for(ItemStack stack:stacks)if(stack!=null&&!stack.getType().isAir())try{vipVisualApply.invoke(null,stack,tier.toLowerCase(Locale.ROOT));}
+            catch(ReflectiveOperationException|RuntimeException error){getLogger().warning("Falha ao aplicar o visual VIP "+tier+": "+error.getMessage());return;}
     }
     private ItemStack configuredStack(ConfigurationSection section){
         if(section==null)return null;Material type=Material.matchMaterial(section.getString("material",""));if(type==null||!type.isItem()||type.isAir())return null;
         int amount=Math.max(1,Math.min(type.getMaxStackSize(),section.getInt("amount",1)));ItemStack stack=new ItemStack(type,amount);
-        ConfigurationSection enchants=section.getConfigurationSection("enchantments");Map<String,Integer> levels=new HashMap<>();if(enchants!=null)for(String key:enchants.getKeys(false))levels.put(key,enchants.getInt(key,1));return addConfiguredEnchants(stack,levels);
+        ConfigurationSection enchants=section.getConfigurationSection("enchantments");Map<String,Integer> levels=new HashMap<>();if(enchants!=null)for(String key:enchants.getKeys(false))levels.put(key,enchants.getInt(key,1));
+        return decorateKitItem(addConfiguredEnchants(stack,levels),section.getString("name"),section.getList("lore"),section.getString("potion"));
     }
     private ItemStack configuredStack(Map<?,?> values){
         Object materialValue=values.get("material"),amountValue=values.get("amount");Material type=Material.matchMaterial(materialValue==null?"":String.valueOf(materialValue));if(type==null||!type.isItem()||type.isAir())return null;
         int amount=Math.max(1,Math.min(type.getMaxStackSize(),parseInt(amountValue==null?"1":String.valueOf(amountValue),1)));ItemStack stack=new ItemStack(type,amount);
-        Object raw=values.get("enchantments");if(raw instanceof Map<?,?> map){Map<String,Integer> levels=new HashMap<>();map.forEach((key,value)->levels.put(String.valueOf(key),parseInt(String.valueOf(value),1)));return addConfiguredEnchants(stack,levels);}return stack;
+        Object raw=values.get("enchantments");if(raw instanceof Map<?,?> map){Map<String,Integer> levels=new HashMap<>();map.forEach((key,value)->levels.put(String.valueOf(key),parseInt(String.valueOf(value),1)));stack=addConfiguredEnchants(stack,levels);}
+        return decorateKitItem(stack,values.get("name"),values.get("lore"),values.get("potion"));
     }
     private ItemStack addConfiguredEnchants(ItemStack stack,Map<String,Integer> levels){
-        if(levels.isEmpty())return stack;ItemMeta meta=stack.getItemMeta();int cap=Math.max(1,Math.min(2,premiumKits.getInt("max-enchantment-level",2)));
+        if(levels.isEmpty())return stack;ItemMeta meta=stack.getItemMeta();int cap=Math.max(1,Math.min(5,premiumKits.getInt("max-enchantment-level",2)));
         for(Map.Entry<String,Integer> entry:levels.entrySet()){String key=entry.getKey().toLowerCase(Locale.ROOT).replace('-','_');Enchantment enchant=Registry.ENCHANTMENT.get(NamespacedKey.minecraft(key));if(enchant==null)continue;int level=Math.max(1,Math.min(cap,entry.getValue()));try{meta.addEnchant(enchant,level,true);}catch(IllegalArgumentException ignored){}}
         stack.setItemMeta(meta);return stack;
     }
@@ -544,6 +626,7 @@ public final class RandomKits extends JavaPlugin implements Listener, CommandExe
         recordKitIssued(p,kit);activePremiumKits.put(p.getUniqueId(),premiumTier);saveCombatState(p.getUniqueId());
     }
     private void addRandomPremiumPower(Kit kit,String tier){
+        if(!premiumKits.getString("kits."+tier.toLowerCase(Locale.ROOT)+".power","").isBlank())return; // já tem poder fixo
         int budget=switch(tier.toLowerCase(Locale.ROOT)){case "eclipse"->5;case "astral"->6;case "quasar"->8;case "blazar"->9;case "hypernova"->10;case "oblivion"->11;default->0;};
         if(budget<=0)return;String power=choosePower(ThreadLocalRandom.current(),budget);if(power==null)return;
         for(int slot=0;slot<kit.storage.length;slot++)if(kit.storage[slot]==null){kit.storage[slot]=powerItem(power);return;}
@@ -700,6 +783,12 @@ public final class RandomKits extends JavaPlugin implements Listener, CommandExe
             campingStage.remove(p.getUniqueId());
         });
     }
+    private void sendToArenaSpawn(Player player){
+        if(!player.isOnline()||!config.getBoolean("enabled",true)||!inMode(player))return;
+        Arena arena=arenaInWorld(player.getWorld());
+        if(arena==null||arena.spawn==null||arena.resetting)return;
+        if(!player.getWorld().equals(arena.spawn.getWorld())||player.getLocation().distanceSquared(arena.spawn)>0.25){systemTeleport(player,arena.spawn);protectFall(player);}
+    }
     private void protectFall(Player player){
         long seconds=Math.max(15,config.getLong("fall-protection-seconds",15));
         fallProtection.put(player.getUniqueId(),System.currentTimeMillis()+seconds*1000L);
@@ -722,7 +811,9 @@ public final class RandomKits extends JavaPlugin implements Listener, CommandExe
         });
     }
     @EventHandler public void join(PlayerJoinEvent event){
-        Player player=event.getPlayer();scheduleKitIfInMode(player,false,false);
+        Player player=event.getPlayer();scheduleKitIfInMode(player,true,false);
+        // Ao entrar, sempre no spawn da arena (nunca no último lugar); repete depois do login, que pode mover o jogador.
+        Bukkit.getScheduler().runTaskLater(plugin,()->sendToArenaSpawn(player),40L);
         Bukkit.getScheduler().runTask(plugin,()->{
             if(!player.isOnline()||!inMode(player))return;
             Arena arena=arenaInWorld(player.getWorld());
@@ -813,8 +904,6 @@ public final class RandomKits extends JavaPlugin implements Listener, CommandExe
             if(attacker!=null&&talentActive(attacker,"cacador")&&arena(attacker.getLocation())==arena(victim.getLocation())&&victim.getHealth()/victim.getMaxHealth()>.75)event.setDamage(event.getDamage()*1.12);
         }
     }
-    @EventHandler(priority=EventPriority.HIGHEST)
-    public void talentMenuDrag(InventoryDragEvent event){if(event.getView().getTopInventory().getHolder() instanceof TalentMenuHolder)event.setCancelled(true);}
     @EventHandler(priority=EventPriority.MONITOR,ignoreCancelled=true)
     public void talentBerserker(EntityDamageEvent event){
         if(!(event.getEntity() instanceof Player player)||!talentActive(player,"berserker"))return;
@@ -978,28 +1067,31 @@ public final class RandomKits extends JavaPlugin implements Listener, CommandExe
         meta.displayName(Component.text(titleCase(id.replace('-', ' ')), NamedTextColor.LIGHT_PURPLE));
         meta.lore(List.of(Component.text(powerDescription(id), NamedTextColor.GRAY), Component.text("Ativação: " + powerActivation(id), NamedTextColor.YELLOW)));
         meta.getPersistentDataContainer().set(powerKey, PersistentDataType.STRING, id);
+        meta.setMaxStackSize(1); // poder não empilha: cada item é um poder
         item.setItemMeta(meta);
         return item;
     }
     private String powerDescription(String id) {
         return switch (id) {
-            case "reino-das-aranhas" -> "Lança uma bola que cria teias temporárias acima do terreno.";
-            case "passos-do-espectro" -> "Concede Velocidade II por 4 segundos.";
-            case "eco-do-trovao" -> "Causa dano e empurra inimigos próximos, em raio de 4 blocos.";
-            case "veu-da-fumaca" -> "Cega inimigos próximos por 5 segundos.";
-            case "salto-do-cometa" -> "Impulsiona você para frente e para o alto.";
-            case "correntes-do-abismo" -> "Puxa o adversário visível mais próximo até você.";
-            case "coracao-da-fenix" -> "Recupera vida e concede regeneração breve.";
-            case "raizes-de-gaia" -> "Reduz a velocidade dos inimigos próximos.";
-            case "muralha-instantanea" -> "Ergue uma barreira temporária em espaços vazios.";
-            case "mordida-do-inverno" -> "Retarda um adversário visível por 3 segundos.";
-            case "furia-do-berserker" -> "Concede Forca I por alguns segundos.";
-            case "troca-de-destino" -> "Troca sua posição com a de um adversário visível.";
+            case "reino-das-aranhas" -> "Lança uma bola que prende todos em uma área 3x3 de teias por 6 segundos.";
+            case "passos-do-espectro" -> "Velocidade III por 5 segundos e remove lentidão.";
+            case "eco-do-trovao" -> "Raio de 5,5 blocos: 3 corações de dano, empurrão forte e lentidão curta.";
+            case "veu-da-fumaca" -> "Cega e atrasa inimigos próximos; você fica invisível por 3 segundos.";
+            case "salto-do-cometa" -> "Grande impulso para frente e para o alto, com queda suave.";
+            case "correntes-do-abismo" -> "Puxa com força o adversário visível mais próximo e o atrasa.";
+            case "coracao-da-fenix" -> "Cura 4 corações, regeneração II por 5 segundos e escudo de absorção.";
+            case "raizes-de-gaia" -> "Raízes brotam do chão, erguem inimigos próximos 4 blocos e os prendem: lentidão IV, fraqueza e sem pulo por 4 segundos.";
+            case "muralha-instantanea" -> "Ergue uma muralha de 5 de largura por 4 de altura por 4 segundos.";
+            case "mordida-do-inverno" -> "Congela um adversário visível: 2 corações de dano e lentidão por 4 segundos.";
+            case "furia-do-berserker" -> "Força II, Velocidade I e Resistência I por 6 segundos.";
+            case "troca-de-destino" -> "Troca de lugar com um adversário visível, cega ele e acelera você.";
+            case "prisao-de-gelo" -> "Prende um adversário visível numa caixa de gelo por 4 segundos, com lentidão e 1 coração de dano.";
+            case "chuva-de-meteoros" -> "Chama 4 meteoros no ponto que você olha: cada um abre uma cratera, explode e queima inimigos próximos.";
             default -> "Poder especial do Random Kits.";
         };
     }
     private String powerActivation(String id) {
-        return id.equals("reino-das-aranhas") ? "clique direito para lançar; teias surgem no impacto." : "clique direito para usar.";
+        return id.equals("reino-das-aranhas") ? "clique direito (ar ou bloco) para lançar; as teias surgem no impacto." : "clique direito (ar ou bloco) para usar.";
     }
     private String titleCase(String value) {
         StringBuilder result = new StringBuilder();
@@ -1010,10 +1102,20 @@ public final class RandomKits extends JavaPlugin implements Listener, CommandExe
         }
         return result.toString();
     }
-    @EventHandler(priority = EventPriority.HIGHEST, ignoreCancelled = true) public void usePower(PlayerInteractEvent e) {
+    /**
+     * Ativa o poder com o clique direito no ar ou em bloco. Não ignora evento cancelado: o clique no ar chega cancelado quando há
+     * escudo na outra mão (ou região protegida) e o poder precisa funcionar mesmo assim. Poder na mão secundária só vale se a
+     * principal não tiver poder, para não ativar duas vezes.
+     */
+    @EventHandler(priority = EventPriority.HIGHEST) public void usePower(PlayerInteractEvent e) {
         if (e.getAction() != Action.RIGHT_CLICK_AIR && e.getAction() != Action.RIGHT_CLICK_BLOCK) return;
-        Player p = e.getPlayer(); ItemStack held = e.getItem(); if (!isPower(held)) return;
-        Arena activeArena=arena(p.getLocation());e.setCancelled(true); if (!inMode(p) || activeArena == null || activeArena.resetting || p.isDead()) { p.sendActionBar(Component.text("Poder disponível somente na arena RandomKits.", NamedTextColor.RED)); return; }
+        Player p = e.getPlayer();
+        ItemStack held = e.getHand() == EquipmentSlot.OFF_HAND ? p.getInventory().getItemInOffHand() : p.getInventory().getItemInMainHand();
+        if (!isPower(held)) return;
+        if (e.getHand() == EquipmentSlot.OFF_HAND && isPower(p.getInventory().getItemInMainHand())) return;
+        e.setCancelled(true);
+        Arena activeArena=arena(p.getLocation());
+        if (!inMode(p) || activeArena == null || activeArena.resetting || p.isDead()) { p.sendActionBar(Component.text("Poder disponível somente na arena RandomKits.", NamedTextColor.RED)); return; }
         String id = held.getItemMeta().getPersistentDataContainer().get(powerKey, PersistentDataType.STRING); activate(p, id);
     }
     private boolean isPower(ItemStack item) { return item != null && item.hasItemMeta() && item.getItemMeta().getPersistentDataContainer().has(powerKey, PersistentDataType.STRING); }
@@ -1034,17 +1136,109 @@ public final class RandomKits extends JavaPlugin implements Listener, CommandExe
                 webBall.getPersistentDataContainer().set(powerKey, PersistentDataType.STRING, id);
                 p.sendActionBar(Component.text("Lance a bola; teias surgem onde ela atingir.", NamedTextColor.LIGHT_PURPLE));
             }
-            case "passos-do-espectro" -> { p.addPotionEffect(new org.bukkit.potion.PotionEffect(org.bukkit.potion.PotionEffectType.SPEED, powers.getInt("powers."+id+".duration-seconds",4)*20, Math.max(0,powers.getInt("powers."+id+".speed-level",2)-1))); w.spawnParticle(Particle.SOUL, at, 18, .4,.5,.4,.04); }
-            case "eco-do-trovao" -> { radius=powers.getDouble("powers."+id+".radius",4); double damage=powers.getDouble("powers."+id+".damage",4); w.spawnParticle(Particle.ELECTRIC_SPARK,at,40,radius/2,.5,radius/2,.12); for(Player target:w.getPlayers())if(!target.equals(p)&&inMode(target)&&arena(target.getLocation())==arena(at)&&worldGuardAllows(target.getLocation(),"PVP")&&target.getLocation().distanceSquared(at)<=radius*radius){target.damage(damage,p);Vector away=target.getLocation().toVector().subtract(at.toVector());if(away.lengthSquared()>0)target.setVelocity(target.getVelocity().add(away.normalize().multiply(.65).setY(.25)));} }
-            case "veu-da-fumaca" -> { radius=powers.getDouble("powers."+id+".radius",5); w.spawnParticle(Particle.CAMPFIRE_COSY_SMOKE,at,90,radius/3,1,radius/3,.02); for(Player t:w.getPlayers())if(!t.equals(p)&&inMode(t)&&arena(t.getLocation())==arena(at)&&worldGuardAllows(t.getLocation(),"PVP")&&t.getLocation().distanceSquared(at)<=radius*radius)t.addPotionEffect(new org.bukkit.potion.PotionEffect(org.bukkit.potion.PotionEffectType.BLINDNESS,powers.getInt("powers."+id+".duration-seconds",5)*20,0)); }
-            case "salto-do-cometa" -> { Vector dir=at.getDirection().setY(0).normalize().multiply(powers.getDouble("powers."+id+".horizontal",1)); dir.setY(powers.getDouble("powers."+id+".vertical",.8)); p.setVelocity(dir); w.spawnParticle(Particle.END_ROD,at,18,.3,.3,.3,.08); }
-            case "correntes-do-abismo" -> { Player t=targetPlayer(p,powers.getDouble("powers."+id+".range",16)); if(t==null){p.sendActionBar(Component.text("Nenhum adversario visivel no alcance.",NamedTextColor.YELLOW));return;} Vector pull=at.toVector().subtract(t.getLocation().toVector()).normalize().multiply(powers.getDouble("powers."+id+".strength",1.15)); Location destination=t.getLocation().add(pull); if(arena(destination)!=arena(at)||!destination.getBlock().isPassable()||!destination.clone().add(0,1,0).getBlock().isPassable()){p.sendActionBar(Component.text("Nao ha espaco seguro para puxar esse adversario.",NamedTextColor.YELLOW));return;} t.setVelocity(pull); }
-            case "coracao-da-fenix" -> { p.setHealth(Math.min(p.getAttribute(org.bukkit.attribute.Attribute.MAX_HEALTH).getValue(),p.getHealth()+powers.getDouble("powers."+id+".heal",4))); p.addPotionEffect(new org.bukkit.potion.PotionEffect(org.bukkit.potion.PotionEffectType.REGENERATION,powers.getInt("powers."+id+".regeneration-seconds",3)*20,0)); w.spawnParticle(Particle.FLAME,at,16,.4,.5,.4,.02); }
-            case "raizes-de-gaia" -> { radius=powers.getDouble("powers."+id+".radius",4); for(Player t:w.getPlayers())if(!t.equals(p)&&inMode(t)&&arena(t.getLocation())==arena(at)&&worldGuardAllows(t.getLocation(),"PVP")&&t.getLocation().distanceSquared(at)<=radius*radius)t.addPotionEffect(new org.bukkit.potion.PotionEffect(org.bukkit.potion.PotionEffectType.SLOWNESS,powers.getInt("powers."+id+".duration-seconds",4)*20,1)); w.spawnParticle(Particle.HAPPY_VILLAGER,at,16,1,.1,1,.01); }
-            case "muralha-instantanea" -> { Vector forward=at.getDirection().setY(0).normalize(); Location center=at.clone().add(forward.multiply(2)); int width=powers.getInt("powers."+id+".width",3), height=powers.getInt("powers."+id+".height",2), placed=0; Vector side=new Vector(-forward.getZ(),0,forward.getX()); for(int x=-(width/2);x<=width/2;x++)for(int y=0;y<height;y++){Block b=center.clone().add(side.clone().multiply(x)).add(0,y,0).getBlock();if(arena(b.getLocation())==arena(at)&&b.getType().isAir()&&temporaryBlock(b,Material.BRICKS,powers.getInt("powers."+id+".duration-seconds",8)))placed++;}if(placed==0){p.sendActionBar(Component.text("Sem espaco livre para erguer a muralha.",NamedTextColor.YELLOW));return;} }
-            case "mordida-do-inverno" -> { Player t=targetPlayer(p,powers.getDouble("powers."+id+".range",18)); if(t==null){p.sendActionBar(Component.text("Nenhum adversario visivel no alcance.",NamedTextColor.YELLOW));return;}t.addPotionEffect(new org.bukkit.potion.PotionEffect(org.bukkit.potion.PotionEffectType.SLOWNESS,powers.getInt("powers."+id+".duration-seconds",3)*20,3));t.getWorld().spawnParticle(Particle.SNOWFLAKE,t.getLocation().add(0,1,0),20,.3,.5,.3,.02); }
-            case "furia-do-berserker" -> { int dur=powers.getInt("powers."+id+".duration-seconds",5);p.addPotionEffect(new org.bukkit.potion.PotionEffect(org.bukkit.potion.PotionEffectType.STRENGTH,dur*20,0)); }
-            case "troca-de-destino" -> { Player t=targetPlayer(p,powers.getDouble("powers."+id+".range",16)); if(t==null){p.sendActionBar(Component.text("Nenhum adversario visivel no alcance.",NamedTextColor.YELLOW));return;} Location mine=p.getLocation().clone(), theirs=t.getLocation().clone(); if(arena(theirs)!=arena(mine)||!theirs.getBlock().isPassable()||!theirs.clone().add(0,1,0).getBlock().isPassable()||!mine.getBlock().isPassable()||!mine.clone().add(0,1,0).getBlock().isPassable()){p.sendActionBar(Component.text("Nao ha espaco seguro para trocar de lugar.",NamedTextColor.YELLOW));return;}p.teleport(theirs);t.teleport(mine); }
+            case "passos-do-espectro" -> {
+                int ticks = powers.getInt("powers."+id+".duration-seconds",5)*20;
+                p.addPotionEffect(new org.bukkit.potion.PotionEffect(org.bukkit.potion.PotionEffectType.SPEED, ticks, Math.max(0,powers.getInt("powers."+id+".speed-level",3)-1)));
+                p.removePotionEffect(org.bukkit.potion.PotionEffectType.SLOWNESS);
+                w.spawnParticle(Particle.SOUL, at, 24, .4,.5,.4,.04); w.spawnParticle(Particle.CLOUD, at, 10, .3,.1,.3,.02);
+            }
+            case "eco-do-trovao" -> {
+                radius=powers.getDouble("powers."+id+".radius",5.5); double damage=powers.getDouble("powers."+id+".damage",6);
+                w.strikeLightningEffect(at); w.spawnParticle(Particle.ELECTRIC_SPARK,at,60,radius/2,.6,radius/2,.15);
+                for(Player target:enemiesAround(p,at,radius)){
+                    target.damage(damage,p);
+                    Vector away=target.getLocation().toVector().subtract(at.toVector()); if(away.lengthSquared()<.01)away=new Vector(0,0,1);
+                    target.setVelocity(away.normalize().multiply(1.1).setY(.45));
+                    target.addPotionEffect(new org.bukkit.potion.PotionEffect(org.bukkit.potion.PotionEffectType.SLOWNESS, 40, 1));
+                }
+            }
+            case "veu-da-fumaca" -> {
+                radius=powers.getDouble("powers."+id+".radius",6); int ticks=powers.getInt("powers."+id+".duration-seconds",4)*20;
+                w.spawnParticle(Particle.CAMPFIRE_COSY_SMOKE,at,120,radius/3,1,radius/3,.02);
+                for(Player target:enemiesAround(p,at,radius)){ target.addPotionEffect(new org.bukkit.potion.PotionEffect(org.bukkit.potion.PotionEffectType.BLINDNESS, ticks, 0)); target.addPotionEffect(new org.bukkit.potion.PotionEffect(org.bukkit.potion.PotionEffectType.SLOWNESS, 60, 0)); }
+                p.addPotionEffect(new org.bukkit.potion.PotionEffect(org.bukkit.potion.PotionEffectType.INVISIBILITY, 60, 0)); p.addPotionEffect(new org.bukkit.potion.PotionEffect(org.bukkit.potion.PotionEffectType.SPEED, 60, 0));
+            }
+            case "salto-do-cometa" -> {
+                Vector dir=at.getDirection().setY(0); if(dir.lengthSquared()<.01)dir=at.getDirection().setY(0).add(new Vector(0,0,.01));
+                dir=dir.normalize().multiply(powers.getDouble("powers."+id+".horizontal",1.7)); dir.setY(powers.getDouble("powers."+id+".vertical",1.0));
+                p.setVelocity(dir); p.addPotionEffect(new org.bukkit.potion.PotionEffect(org.bukkit.potion.PotionEffectType.SLOW_FALLING, 100, 0));
+                w.spawnParticle(Particle.END_ROD,at,30,.3,.3,.3,.1); w.spawnParticle(Particle.FIREWORK,at,12,.3,.1,.3,.05);
+            }
+            case "correntes-do-abismo" -> {
+                Player t=targetPlayer(p,powers.getDouble("powers."+id+".range",20));
+                if(t==null){p.sendActionBar(Component.text("Nenhum adversario visivel no alcance.",NamedTextColor.YELLOW));return;}
+                Vector pull=at.toVector().subtract(t.getLocation().toVector()); if(pull.lengthSquared()<1){p.sendActionBar(Component.text("Adversario perto demais para puxar.",NamedTextColor.YELLOW));return;}
+                pull=pull.normalize().multiply(powers.getDouble("powers."+id+".strength",1.6)).setY(.35);
+                Location destination=t.getLocation().add(pull.clone().setY(0));
+                if(arena(destination)!=arena(at)||!destination.getBlock().isPassable()||!destination.clone().add(0,1,0).getBlock().isPassable()){p.sendActionBar(Component.text("Nao ha espaco seguro para puxar esse adversario.",NamedTextColor.YELLOW));return;}
+                t.setVelocity(pull); t.addPotionEffect(new org.bukkit.potion.PotionEffect(org.bukkit.potion.PotionEffectType.SLOWNESS, 40, 2));
+                w.spawnParticle(Particle.CRIT,t.getLocation().add(0,1,0),20,.3,.5,.3,.1); t.getWorld().playSound(t.getLocation(),Sound.BLOCK_CHAIN_BREAK,1f,.8f);
+            }
+            case "coracao-da-fenix" -> {
+                p.setHealth(Math.min(p.getAttribute(org.bukkit.attribute.Attribute.MAX_HEALTH).getValue(),p.getHealth()+powers.getDouble("powers."+id+".heal",8)));
+                p.addPotionEffect(new org.bukkit.potion.PotionEffect(org.bukkit.potion.PotionEffectType.REGENERATION, powers.getInt("powers."+id+".regeneration-seconds",5)*20, 1));
+                p.addPotionEffect(new org.bukkit.potion.PotionEffect(org.bukkit.potion.PotionEffectType.ABSORPTION, 160, 1));
+                w.spawnParticle(Particle.FLAME,at.clone().add(0,1,0),40,.5,.7,.5,.03); w.spawnParticle(Particle.HEART,at.clone().add(0,2,0),6,.4,.3,.4,0);
+            }
+            case "raizes-de-gaia" -> {
+                radius=powers.getDouble("powers."+id+".radius",5); int seconds=Math.max(1,powers.getInt("powers."+id+".duration-seconds",4)),ticks=seconds*20;
+                Arena own=arena(at);
+                if(own==null)return;
+                List<Player> victims=enemiesAround(p,at,radius);
+                for(Player target:victims){
+                    target.addPotionEffect(new org.bukkit.potion.PotionEffect(org.bukkit.potion.PotionEffectType.SLOWNESS, ticks, 3)); target.addPotionEffect(new org.bukkit.potion.PotionEffect(org.bukkit.potion.PotionEffectType.WEAKNESS, ticks, 0)); target.addPotionEffect(new org.bukkit.potion.PotionEffect(org.bukkit.potion.PotionEffectType.JUMP_BOOST, ticks, 200));
+                    growRootPillar(own,target,powers.getInt("powers."+id+".height",4),seconds);
+                }
+                growRootField(own,p,victims,at,radius,powers.getInt("powers."+id+".pillars",14),seconds);
+                w.spawnParticle(Particle.HAPPY_VILLAGER,at,30,radius/2,.2,radius/2,.01);
+                w.playSound(at,Sound.BLOCK_ROOTS_PLACE,1f,.7f);
+            }
+            case "muralha-instantanea" -> {
+                Vector forward=at.getDirection().setY(0); if(forward.lengthSquared()<.01)forward=new Vector(0,0,1); forward.normalize();
+                Location center=at.clone().add(forward.clone().multiply(2.5)); Vector side=new Vector(-forward.getZ(),0,forward.getX());
+                int width=powers.getInt("powers."+id+".width",5), height=powers.getInt("powers."+id+".height",4), seconds=powers.getInt("powers."+id+".duration-seconds",4), placed=0;
+                for(int x=-(width/2);x<=width/2;x++)for(int y=0;y<height;y++){
+                    Block b=center.clone().add(side.clone().multiply(x)).add(0,y,0).getBlock();
+                    if(arena(b.getLocation())==arena(at)&&temporaryBlock(b,Material.BRICKS,seconds))placed++;
+                }
+                if(placed==0){p.sendActionBar(Component.text("Sem espaco livre para erguer a muralha.",NamedTextColor.YELLOW));return;}
+                w.spawnParticle(Particle.CLOUD,center.clone().add(0,2,0),30,width/2.0,1.2,.3,.02);
+            }
+            case "mordida-do-inverno" -> {
+                Player t=targetPlayer(p,powers.getDouble("powers."+id+".range",20));
+                if(t==null){p.sendActionBar(Component.text("Nenhum adversario visivel no alcance.",NamedTextColor.YELLOW));return;}
+                int ticks=powers.getInt("powers."+id+".duration-seconds",4)*20;
+                t.damage(powers.getDouble("powers."+id+".damage",4),p); t.addPotionEffect(new org.bukkit.potion.PotionEffect(org.bukkit.potion.PotionEffectType.SLOWNESS, ticks, 2)); t.setFreezeTicks(Math.max(t.getFreezeTicks(),ticks+60));
+                t.getWorld().spawnParticle(Particle.SNOWFLAKE,t.getLocation().add(0,1,0),40,.4,.6,.4,.03);
+            }
+            case "furia-do-berserker" -> {
+                int ticks=powers.getInt("powers."+id+".duration-seconds",6)*20;
+                p.addPotionEffect(new org.bukkit.potion.PotionEffect(org.bukkit.potion.PotionEffectType.STRENGTH, ticks, 1)); p.addPotionEffect(new org.bukkit.potion.PotionEffect(org.bukkit.potion.PotionEffectType.SPEED, ticks, 0)); p.addPotionEffect(new org.bukkit.potion.PotionEffect(org.bukkit.potion.PotionEffectType.RESISTANCE, ticks, 0));
+                w.spawnParticle(Particle.ANGRY_VILLAGER,at.clone().add(0,2,0),8,.4,.3,.4,0); w.spawnParticle(Particle.FLAME,at,25,.4,.6,.4,.03);
+            }
+            case "troca-de-destino" -> {
+                Player t=targetPlayer(p,powers.getDouble("powers."+id+".range",20));
+                if(t==null){p.sendActionBar(Component.text("Nenhum adversario visivel no alcance.",NamedTextColor.YELLOW));return;}
+                Location mine=p.getLocation().clone(), theirs=t.getLocation().clone();
+                if(arena(theirs)!=arena(mine)||!theirs.getBlock().isPassable()||!theirs.clone().add(0,1,0).getBlock().isPassable()||!mine.getBlock().isPassable()||!mine.clone().add(0,1,0).getBlock().isPassable()){p.sendActionBar(Component.text("Nao ha espaco seguro para trocar de lugar.",NamedTextColor.YELLOW));return;}
+                p.teleport(theirs); t.teleport(mine);
+                t.addPotionEffect(new org.bukkit.potion.PotionEffect(org.bukkit.potion.PotionEffectType.BLINDNESS, 40, 0)); p.addPotionEffect(new org.bukkit.potion.PotionEffect(org.bukkit.potion.PotionEffectType.SPEED, 40, 1));
+                w.spawnParticle(Particle.PORTAL,mine.clone().add(0,1,0),40,.4,.6,.4,.4); w.spawnParticle(Particle.PORTAL,theirs.clone().add(0,1,0),40,.4,.6,.4,.4);
+            }
+            case "prisao-de-gelo" -> {
+                Player t=targetPlayer(p,powers.getDouble("powers."+id+".range",20));
+                if(t==null){p.sendActionBar(Component.text("Nenhum adversario visivel no alcance.",NamedTextColor.YELLOW));return;}
+                Arena own=arena(at);
+                if(own==null||arena(t.getLocation())!=own)return;
+                int secs=Math.max(1,powers.getInt("powers."+id+".duration-seconds",4));
+                iceCage(own,t,secs);
+                t.damage(powers.getDouble("powers."+id+".damage",2),p); t.addPotionEffect(new org.bukkit.potion.PotionEffect(org.bukkit.potion.PotionEffectType.SLOWNESS, secs*20, 3)); t.setFreezeTicks(Math.max(t.getFreezeTicks(),secs*20+60));
+            }
+            case "chuva-de-meteoros" -> {
+                Arena own=arena(at);
+                if(own==null)return;
+                if(!meteorShower(own,p,powers.getDouble("powers."+id+".range",30),powers.getInt("powers."+id+".meteors",4),powers.getDouble("powers."+id+".spread",4.0),powers.getInt("powers."+id+".crater-radius",2),powers.getDouble("powers."+id+".damage",5.0))){p.sendActionBar(Component.text("Mire em um ponto dentro da arena.",NamedTextColor.YELLOW));return;}
+            }
             default -> { return; }
         }
         int seconds=Math.max(1,powers.getInt("powers."+id+".cooldown-seconds",20));
@@ -1065,6 +1259,8 @@ public final class RandomKits extends JavaPlugin implements Listener, CommandExe
             case "mordida-do-inverno" -> Sound.BLOCK_GLASS_BREAK;
             case "furia-do-berserker" -> Sound.ENTITY_RAVAGER_ROAR;
             case "troca-de-destino" -> Sound.ENTITY_ENDERMAN_TELEPORT;
+            case "prisao-de-gelo" -> Sound.BLOCK_GLASS_BREAK;
+            case "chuva-de-meteoros" -> Sound.ENTITY_BLAZE_SHOOT;
             default -> Sound.BLOCK_NOTE_BLOCK_PLING;
         };
         player.getWorld().playSound(player.getLocation(), sound, .8f, 1f);
@@ -1079,35 +1275,39 @@ public final class RandomKits extends JavaPlugin implements Listener, CommandExe
         double damage=Math.max(0,kits.getDouble("kit.snowball-damage",1.0));
         if(damage>0)target.damage(damage,shooter);
     }
-    @EventHandler(priority = EventPriority.HIGHEST, ignoreCancelled = true)
+    /** Reino das Aranhas: a bola cria uma área 3x3 de teias, em duas camadas, onde cair. */
+    @EventHandler(priority = EventPriority.HIGHEST)
     public void spiderPowerImpact(ProjectileHitEvent event) {
         if (!(event.getEntity() instanceof Snowball snowball)
                 || !"reino-das-aranhas".equals(snowball.getPersistentDataContainer().get(powerKey,PersistentDataType.STRING))) return;
         if (!(snowball.getShooter() instanceof Player owner) || !inMode(owner)) return;
         Arena arena=arena(owner.getLocation());
-        if(arena==null||arena.resetting||arena(snowball.getLocation())!=arena)return;
-        Location impact=snowball.getLocation();int hintY=impact.getBlockY();
-        if(event.getHitBlock()!=null){Block hit=event.getHitBlock();impact=hit.getLocation();hintY=event.getHitBlockFace()==BlockFace.UP?hit.getY():snowball.getLocation().getBlockY()-1;}
-        else if(event.getHitEntity()!=null){impact=event.getHitEntity().getLocation();hintY=impact.getBlockY()-1;}
-        int centerX=impact.getBlockX(),centerZ=impact.getBlockZ();
-        int centerSurface=findWebSupport(arena,owner.getWorld(),centerX,centerZ,hintY);
-        if(centerSurface==Integer.MIN_VALUE){owner.sendActionBar(Component.text("Nao encontrei terreno seguro para prender as teias.",NamedTextColor.YELLOW));return;}
-        int radius=Math.max(1,powers.getInt("powers.reino-das-aranhas.radius",2));
-        int duration=Math.max(1,powers.getInt("powers.reino-das-aranhas.duration-seconds",6));int placed=0;
-        for(int x=-radius;x<=radius;x++)for(int z=-radius;z<=radius;z++){
-            if(x*x+z*z>radius*radius+1)continue;
-            int surface=findWebSupport(arena,owner.getWorld(),centerX+x,centerZ+z,centerSurface);
-            if(surface==Integer.MIN_VALUE||Math.abs(surface-centerSurface)>2)continue;
-            for(int y=surface+1;y<=surface+2;y++){
-                Block web=owner.getWorld().getBlockAt(centerX+x,y,centerZ+z);
-                if(arena.contains(web)&&web.getType().isAir()&&temporaryBlock(web,Material.COBWEB,duration))placed++;
+        if(arena==null||arena.resetting){snowball.remove();return;}
+        Block base;
+        if(event.getHitBlock()!=null) base=event.getHitBlock().getRelative(event.getHitBlockFace()==null?BlockFace.UP:event.getHitBlockFace());
+        else if(event.getHitEntity()!=null) base=event.getHitEntity().getLocation().getBlock();
+        else base=snowball.getLocation().getBlock();
+        World world=base.getWorld();
+        int half=Math.max(1,powers.getInt("powers.reino-das-aranhas.size",3)/2);
+        int duration=Math.max(1,powers.getInt("powers.reino-das-aranhas.duration-seconds",6)),placed=0;
+        for(int dx=-half;dx<=half;dx++)for(int dz=-half;dz<=half;dz++){
+            Block cell=null;
+            for(int y=base.getY()+1;y>=base.getY()-2;y--){
+                Block candidate=world.getBlockAt(base.getX()+dx,y,base.getZ()+dz);
+                if(candidate.getType().isAir()&&world.getBlockAt(candidate.getX(),y-1,candidate.getZ()).getType().isSolid()){cell=candidate;break;}
+            }
+            if(cell==null)continue;
+            for(int layer=0;layer<2;layer++){
+                Block web=world.getBlockAt(cell.getX(),cell.getY()+layer,cell.getZ());
+                if(arena.contains(web)&&temporaryBlock(web,Material.COBWEB,duration))placed++;
             }
         }
+        Location impact=base.getLocation().add(.5,.5,.5);
         if(placed>0){
             count("powers.reino-das-aranhas.effects",1);saveAnalytics();
-            impact.getWorld().playSound(impact,Sound.BLOCK_COBWEB_PLACE,1f,.8f);
-            impact.getWorld().spawnParticle(Particle.WHITE_ASH,impact.clone().add(.5,.5,.5),24,.8,.5,.8,.01);
-        }else owner.sendActionBar(Component.text("Teias nao encontraram espaco livre acima do terreno.",NamedTextColor.YELLOW));
+            world.playSound(impact,Sound.BLOCK_COBWEB_PLACE,1f,.8f);
+            world.spawnParticle(Particle.WHITE_ASH,impact,40,1.2,.6,1.2,.01);
+        }else owner.sendActionBar(Component.text("Teias nao encontraram espaco livre no terreno.",NamedTextColor.YELLOW));
     }
     private int findWebSupport(Arena arena,World world,int x,int z,int hintY){
         for(int y=Math.min(arena.maxY-1,hintY+1);y>=Math.max(arena.minY,hintY-2);y--){
@@ -1115,6 +1315,145 @@ public final class RandomKits extends JavaPlugin implements Listener, CommandExe
             if(arena.contains(block)&&block.getType().isSolid())return y;
         }
         return Integer.MIN_VALUE;
+    }
+    /** Bloco temporário que só entra se estiver dentro da arena do dono do poder. */
+    private boolean ownCell(Arena own, Block block, Material type, int seconds) {
+        return own.contains(block) && arena(block.getLocation()) == own && temporaryBlock(block, type, seconds);
+    }
+    /** Caixa 3x3x3 oca de gelo em volta do alvo; o gelo some sozinho e só existe dentro da arena. */
+    private void iceCage(Arena own, Player target, int seconds) {
+        Location l = target.getLocation(); World world = l.getWorld(); int cx = l.getBlockX(), cy = l.getBlockY(), cz = l.getBlockZ();
+        for (int dx = -1; dx <= 1; dx++) for (int dz = -1; dz <= 1; dz++) for (int dy = 0; dy <= 2; dy++) {
+            boolean shell = Math.abs(dx) == 1 || Math.abs(dz) == 1 || dy == 2;
+            if (shell) ownCell(own, world.getBlockAt(cx + dx, cy + dy, cz + dz), Material.PACKED_ICE, seconds);
+        }
+        world.spawnParticle(Particle.SNOWFLAKE, l.clone().add(0, 1, 0), 60, 1, 1, 1, .05);
+        world.playSound(l, Sound.BLOCK_GLASS_PLACE, 1f, .6f);
+    }
+    /** Ponto mirado (bloco atingido ou fim do alcance); {@code null} se cair fora da arena. */
+    private Location meteorTarget(Arena own, Player p, double range) {
+        var hit = p.getWorld().rayTraceBlocks(p.getEyeLocation(), p.getEyeLocation().getDirection(), range, FluidCollisionMode.NEVER, true);
+        Location point = hit != null && hit.getHitBlock() != null ? hit.getHitBlock().getLocation().add(.5, 1, .5)
+                : p.getEyeLocation().add(p.getEyeLocation().getDirection().multiply(range));
+        return arena(point) == own ? point : null;
+    }
+    private boolean meteorShower(Arena own, Player owner, double range, int count, double spread, int craterRadius, double damage) {
+        Location target = meteorTarget(own, owner, range);
+        if (target == null) return false;
+        World world = target.getWorld(); ThreadLocalRandom rnd = ThreadLocalRandom.current();
+        for (int i = 0; i < Math.max(1, count); i++) {
+            double angle = rnd.nextDouble(Math.PI * 2), dist = i == 0 ? 0 : rnd.nextDouble(spread);
+            int x = target.getBlockX() + (int) Math.round(Math.cos(angle) * dist), z = target.getBlockZ() + (int) Math.round(Math.sin(angle) * dist);
+            int ground = Integer.MIN_VALUE;
+            for (int y = target.getBlockY() + 6; y >= target.getBlockY() - 6; y--) if (world.getBlockAt(x, y, z).getType().isSolid()) { ground = y; break; }
+            if (ground == Integer.MIN_VALUE) continue;
+            Location impact = new Location(world, x + .5, ground + 1, z + .5);
+            if (arena(impact) != own) continue;
+            long delay = 12L * i;
+            Bukkit.getScheduler().runTaskLater(plugin, () -> dropMeteor(own, owner, impact, craterRadius, damage), delay);
+        }
+        world.playSound(target, Sound.ENTITY_BLAZE_SHOOT, 1.2f, .5f);
+        return true;
+    }
+    private void dropMeteor(Arena own, Player owner, Location impact, int craterRadius, double damage) {
+        if (own.resetting) return;
+        World world = impact.getWorld();
+        new org.bukkit.scheduler.BukkitRunnable() {
+            int tick = 0;
+            @Override public void run() {
+                if (own.resetting) { cancel(); return; }
+                double height = 18 - tick * 3.0;
+                if (height <= 0) { cancel(); meteorImpact(own, owner, impact, craterRadius, damage); return; }
+                Location at = impact.clone().add(0, height, 0);
+                world.spawnParticle(Particle.FLAME, at, 18, .25, .25, .25, .02);
+                world.spawnParticle(Particle.LAVA, at, 4, .2, .2, .2, 0);
+                if (tick == 0) world.playSound(impact, Sound.ENTITY_GHAST_SHOOT, 1.4f, .6f);
+                tick++;
+            }
+        }.runTaskTimer(plugin, 0L, 1L);
+    }
+    private boolean craterProtected(Block block) {
+        Material m = block.getType();
+        return m == Material.BEDROCK || m == Material.BARRIER || m == Material.LIGHT || m == Material.STRUCTURE_VOID || m == Material.END_PORTAL_FRAME
+                || m == Material.END_PORTAL || m == Material.NETHER_PORTAL || m.name().contains("COMMAND_BLOCK") || m.name().startsWith("STRUCTURE_BLOCK") || m == Material.JIGSAW
+                || block.getState() instanceof TileState;
+    }
+    /** Explosão controlada: sem dano de bloco do servidor; a cratera é feita aqui, só dentro da arena, e fica registrada para a restauração. */
+    private void meteorImpact(Arena own, Player owner, Location impact, int craterRadius, double damage) {
+        World world = impact.getWorld();
+        world.createExplosion(impact, 0f, false, false);
+        world.spawnParticle(Particle.EXPLOSION_EMITTER, impact, 1);
+        world.spawnParticle(Particle.FLAME, impact, 50, 1.2, .6, 1.2, .08);
+        int r = Math.max(1, craterRadius), cx = impact.getBlockX(), cy = impact.getBlockY() - 1, cz = impact.getBlockZ();
+        for (int dx = -r; dx <= r; dx++) for (int dy = -r; dy <= r; dy++) for (int dz = -r; dz <= r; dz++) {
+            if (dx * dx + dy * dy + dz * dz > r * r + 1) continue;
+            Block block = world.getBlockAt(cx + dx, cy + dy, cz + dz);
+            if (block.getType().isAir() || block.isLiquid() || !own.contains(block) || arena(block.getLocation()) != own) continue;
+            if (craterProtected(block) || !worldGuardAllows(block.getLocation(), "BUILD")) continue;
+            record(block);
+            if (own.changed.containsKey(blockKey(block))) block.setType(Material.AIR, false);
+        }
+        for (Player target : enemiesAround(owner, impact, r + 1.5)) {
+            target.damage(damage, owner); target.setFireTicks(60);
+            Vector away = target.getLocation().toVector().subtract(impact.toVector()); if (away.lengthSquared() < .01) away = new Vector(0, 0, 1);
+            target.setVelocity(away.normalize().multiply(.9).setY(.5));
+        }
+    }
+    private static final Material[] ROOT_BLOCKS = {Material.OAK_LOG, Material.DARK_OAK_LOG, Material.MANGROVE_LOG, Material.MANGROVE_ROOTS, Material.STRIPPED_DARK_OAK_LOG};
+    private Material rootBlock() { return ROOT_BLOCKS[ThreadLocalRandom.current().nextInt(ROOT_BLOCKS.length)]; }
+    /** Bloco só vale se estiver dentro da arena do dono do poder. */
+    private boolean rootCell(Arena own, Block block, int seconds) {
+        return own.contains(block) && arena(block.getLocation()) == own && temporaryBlock(block, rootBlock(), seconds);
+    }
+    private boolean rootFree(Arena own, Block block) { return own.contains(block) && block.isPassable() && !block.isLiquid(); }
+    /** Uma raiz sobe do chão sob o alvo, bloco a bloco, e o ergue até {@code height} blocos. Para antes de sair da arena ou bater no teto. */
+    private void growRootPillar(Arena own, Player target, int height, int seconds) {
+        Location start = target.getLocation(); World world = start.getWorld();
+        int x = start.getBlockX(), y0 = start.getBlockY(), z = start.getBlockZ(), max = Math.max(1, height);
+        if (!target.isOnGround() && !world.getBlockAt(x, y0 - 1, z).getType().isSolid()) return;
+        new org.bukkit.scheduler.BukkitRunnable() {
+            int step = 0;
+            @Override public void run() {
+                if (step >= max || !target.isOnline() || target.isDead() || arena(target.getLocation()) != own || own.resetting) { cancel(); return; }
+                Block cell = world.getBlockAt(x, y0 + step, z);
+                Block head1 = world.getBlockAt(x, y0 + step + 1, z), head2 = world.getBlockAt(x, y0 + step + 2, z);
+                if (!rootFree(own, head1) || !rootFree(own, head2) || !rootCell(own, cell, seconds)) { cancel(); return; }
+                Location up = target.getLocation(); up.setX(x + .5); up.setZ(z + .5); up.setY(y0 + step + 1);
+                target.teleport(up); target.setVelocity(new Vector(0, 0, 0)); target.setFallDistance(0);
+                world.spawnParticle(Particle.BLOCK, up, 14, .3, .1, .3, 0, cell.getBlockData());
+                world.playSound(up, Sound.BLOCK_ROOTS_PLACE, .8f, .8f + step * .1f);
+                step++;
+            }
+        }.runTaskTimer(plugin, 0L, 2L);
+    }
+    /** Floresta de raízes aleatórias (1 a 3 blocos) ao redor, sem tocar nas colunas dos jogadores nem sair da arena. */
+    private void growRootField(Arena own, Player owner, List<Player> victims, Location center, double radius, int count, int seconds) {
+        World world = center.getWorld(); ThreadLocalRandom rnd = ThreadLocalRandom.current();
+        List<Location> avoid = new ArrayList<>(); avoid.add(owner.getLocation()); for (Player v : victims) avoid.add(v.getLocation());
+        for (int i = 0; i < Math.max(0, count); i++) {
+            double angle = rnd.nextDouble(Math.PI * 2), dist = 1.5 + rnd.nextDouble(Math.max(.1, radius - 1.5));
+            int x = center.getBlockX() + (int) Math.round(Math.cos(angle) * dist), z = center.getBlockZ() + (int) Math.round(Math.sin(angle) * dist);
+            boolean near = false;
+            for (Location a : avoid) if (Math.abs(a.getBlockX() - x) <= 1 && Math.abs(a.getBlockZ() - z) <= 1) { near = true; break; }
+            if (near) continue;
+            int ground = Integer.MIN_VALUE;
+            for (int y = center.getBlockY() + 2; y >= center.getBlockY() - 3; y--) {
+                Block below = world.getBlockAt(x, y - 1, z);
+                if (below.getType().isSolid() && world.getBlockAt(x, y, z).getType().isAir()) { ground = y; break; }
+            }
+            if (ground == Integer.MIN_VALUE) continue;
+            int height = 1 + rnd.nextInt(3);
+            for (int h = 0; h < height; h++) if (!rootCell(own, world.getBlockAt(x, ground + h, z), seconds)) break;
+        }
+    }
+    /** Adversários na mesma arena, dentro do raio, onde o PvP é permitido. */
+    private List<Player> enemiesAround(Player owner, Location center, double radius) {
+        Arena ownArena = arena(center); List<Player> found = new ArrayList<>();
+        if (ownArena == null) return found;
+        for (Player target : center.getWorld().getPlayers())
+            if (!target.equals(owner) && inMode(target) && arena(target.getLocation()) == ownArena && worldGuardAllows(target.getLocation(), "PVP")
+                    && target.getLocation().distanceSquared(center) <= radius * radius) found.add(target);
+        return found;
     }
     private Player targetPlayer(Player p, double range) {
         Arena ownArena=arena(p.getLocation());
@@ -1126,7 +1465,7 @@ public final class RandomKits extends JavaPlugin implements Listener, CommandExe
             .orElse(null);
     }
     private boolean temporaryBlock(Block block, Material type, int seconds) {
-        if(!block.getType().isAir()||!worldGuardAllows(block.getLocation(),"BUILD"))return false;
+        if(!(block.getType().isAir()||(block.isReplaceable()&&!block.isLiquid()))||!worldGuardAllows(block.getLocation(),"BUILD"))return false;
         Arena a=arena(block.getLocation());if(a==null||a.resetting)return false;
         record(block);String key=blockKey(block);if(!a.changed.containsKey(key))return false;block.setType(type,false);a.temporaryBlocks.add(key);
         Bukkit.getScheduler().runTaskLater(plugin,()->{if(a.changed.containsKey(key)&&block.getType()==type&&!a.resetting)restoreEntry(a,key);},Math.max(1,seconds)*20L);
@@ -1189,13 +1528,36 @@ public final class RandomKits extends JavaPlugin implements Listener, CommandExe
             spawnArenaMob(arena,world);
         }
     }
+    /** Verdadeiro só enquanto o plugin cria um mob de evento: o WorldGuard nega mob-spawning na arena e cancelaria o spawn. */
+    private boolean spawningArenaMob;
+    /** Dentro da arena nenhum mob nasce, exceto os de evento criados pelo plugin (máximo 3, veja tickArenaMobs). */
+    @EventHandler(priority=EventPriority.HIGHEST)
+    public void arenaMobSpawnControl(CreatureSpawnEvent event){
+        if(!(event.getEntity() instanceof Mob))return;
+        Arena arena=arena(event.getLocation());
+        if(arena==null||!isModeWorld(event.getLocation().getWorld(),lobbyConfig))return;
+        event.setCancelled(!spawningArenaMob);
+    }
     private void spawnArenaMob(Arena arena,World world){
         Location location=findArenaMobLocation(arena,world);if(location==null)return;
-        EntityType type=List.of(EntityType.ZOMBIE,EntityType.SKELETON,EntityType.SPIDER,EntityType.HUSK,EntityType.STRAY,EntityType.CREEPER,EntityType.WITCH,EntityType.BLAZE,EntityType.ENDERMAN,EntityType.PIGLIN_BRUTE,EntityType.WITHER_SKELETON).get(ThreadLocalRandom.current().nextInt(11));
-        Entity spawned=world.spawnEntity(location,type);if(!(spawned instanceof LivingEntity mob))return;
+        EntityType type=ARENA_MOB_TYPES.get(ThreadLocalRandom.current().nextInt(ARENA_MOB_TYPES.size()));
+        Entity spawned;spawningArenaMob=true;try{spawned=world.spawnEntity(location,type);}finally{spawningArenaMob=false;}
+        if(spawned==null||!(spawned instanceof LivingEntity mob))return;
         double health=arenaMobHealth(type);mob.getPersistentDataContainer().set(arenaMobKey,PersistentDataType.BYTE,(byte)1);mob.setMaxHealth(health);mob.setHealth(health);mob.setCustomNameVisible(true);updateArenaMobName(mob,type);
-        Player target=world.getPlayers().stream().filter(player->inMode(player)&&arena.contains(player.getLocation())).min(Comparator.comparingDouble(player->player.getLocation().distanceSquared(location))).orElse(null);
+        // Alcance de perseguição menor: o mob só procura jogadores perto.
+        var follow=mob.getAttribute(org.bukkit.attribute.Attribute.FOLLOW_RANGE);if(follow!=null)follow.setBaseValue(ARENA_MOB_FOLLOW_RANGE);
+        Player target=world.getPlayers().stream().filter(player->inMode(player)&&arena.contains(player.getLocation())&&player.getLocation().distance(location)<=ARENA_MOB_FOLLOW_RANGE).min(Comparator.comparingDouble(player->player.getLocation().distanceSquared(location))).orElse(null);
         if(mob instanceof Mob creature&&target!=null)creature.setTarget(target);
+    }
+    /** Mobs de evento da arena: só zumbi, esqueleto e aranha. */
+    private static final List<EntityType> ARENA_MOB_TYPES=List.of(EntityType.ZOMBIE,EntityType.SKELETON,EntityType.SPIDER);
+    private static final double ARENA_MOB_FOLLOW_RANGE=12, ARENA_SKELETON_SHOOT_RANGE=9;
+    /** Esqueleto de evento só atira em quem está a até ARENA_SKELETON_SHOOT_RANGE blocos (o vanilla atira de 15). */
+    @EventHandler(ignoreCancelled=true)
+    public void arenaSkeletonRange(org.bukkit.event.entity.EntityShootBowEvent event){
+        if(!(event.getEntity() instanceof Mob shooter)||!isArenaMob(shooter))return;
+        LivingEntity target=shooter.getTarget();
+        if(target==null||!target.getWorld().equals(shooter.getWorld())||target.getLocation().distance(shooter.getLocation())>ARENA_SKELETON_SHOOT_RANGE)event.setCancelled(true);
     }
     private Location findArenaMobLocation(Arena arena,World world){
         for(int attempt=0;attempt<40;attempt++){
@@ -1203,15 +1565,34 @@ public final class RandomKits extends JavaPlugin implements Listener, CommandExe
             int z=ThreadLocalRandom.current().nextInt(Math.min(arena.minZ,arena.maxZ)+1,Math.max(arena.minZ,arena.maxZ));
             for(int y=arena.maxY-1;y>=arena.minY+1;y--){
                 Block ground=world.getBlockAt(x,y,z),feet=ground.getRelative(BlockFace.UP),head=feet.getRelative(BlockFace.UP);
-                if(ground.getType().isSolid()&&feet.isPassable()&&head.isPassable())return feet.getLocation().add(.5,0,.5);
+                if(ground.getType().isSolid()&&feet.isPassable()&&head.isPassable()){
+                    Location candidate=feet.getLocation().add(.5,0,.5);
+                    boolean crowded=false;
+                    for(LivingEntity other:world.getLivingEntities())if(isArenaMob(other)&&other.getLocation().distanceSquared(candidate)<144){crowded=true;break;}
+                    if(!crowded)return candidate;
+                    break;
+                }
             }
         }
         return null;
     }
     private boolean isArenaMob(Entity entity){return entity!=null&&entity.getPersistentDataContainer().has(arenaMobKey,PersistentDataType.BYTE);}
-    private double arenaMobHealth(EntityType type){return switch(type){case ZOMBIE,SPIDER->30;case SKELETON,STRAY->32;case HUSK,CREEPER->38;case WITCH->44;case BLAZE->48;case ENDERMAN->55;case PIGLIN_BRUTE->62;case WITHER_SKELETON->70;default->30;};}
+    private double arenaMobHealth(EntityType type){return switch(type){case ZOMBIE->24;case SPIDER->20;case SKELETON->20;case STRAY->32;case HUSK,CREEPER->38;case WITCH->44;case BLAZE->48;case ENDERMAN->55;case PIGLIN_BRUTE->62;case WITHER_SKELETON->70;default->30;};}
     private String arenaMobLabel(EntityType type){return switch(type){case ZOMBIE->"Zumbi de Evento";case SKELETON->"Arqueiro de Evento";case SPIDER->"Aranha de Evento";case HUSK->"Morto-vivo de Evento";case STRAY->"Errante de Evento";case CREEPER->"Creeper de Evento";case WITCH->"Bruxa de Evento";case BLAZE->"Blaze de Evento";case ENDERMAN->"Enderman de Evento";case PIGLIN_BRUTE->"Brutamontes de Evento";case WITHER_SKELETON->"Esqueleto Wither de Evento";default->"Invasor de Evento";};}
-    private void updateArenaMobName(LivingEntity mob,EntityType type){mob.setCustomName("§c"+arenaMobLabel(type)+"  ❤ "+(int)Math.ceil(mob.getHealth())+"/"+(int)Math.ceil(mob.getMaxHealth()));}
+    /** Nome com barra de vida: "Zumbi [■■■■■■■□□□] 17❤". A cor da barra vai de verde a vermelho conforme a vida cai. */
+    private void updateArenaMobName(LivingEntity mob,EntityType type){
+        double max=Math.max(1,mob.getMaxHealth()),health=Math.max(0,Math.min(max,mob.getHealth()));double ratio=health/max;
+        int filled=(int)Math.ceil(ratio*10);
+        net.kyori.adventure.text.format.TextColor bar=ratio>.6?net.kyori.adventure.text.format.TextColor.color(0x55FF55):ratio>.3?net.kyori.adventure.text.format.TextColor.color(0xFFD23F):net.kyori.adventure.text.format.TextColor.color(0xFF5361);
+        String name=switch(type){case ZOMBIE->"Zumbi";case SKELETON->"Esqueleto";case SPIDER->"Aranha";default->arenaMobLabel(type);};
+        mob.customName(Component.text(name+" ",NamedTextColor.RED)
+            .append(Component.text("[",NamedTextColor.DARK_GRAY))
+            .append(Component.text("■".repeat(filled),bar))
+            .append(Component.text("■".repeat(10-filled),NamedTextColor.DARK_GRAY))
+            .append(Component.text("] ",NamedTextColor.DARK_GRAY))
+            .append(Component.text((int)Math.ceil(health),NamedTextColor.WHITE))
+            .append(Component.text("❤",NamedTextColor.RED)));
+    }
     private int arenaMobTier(EntityType type){return switch(type){case ZOMBIE,SPIDER,SKELETON,STRAY->1;case HUSK,CREEPER,WITCH->2;case BLAZE,ENDERMAN->3;case PIGLIN_BRUTE,WITHER_SKELETON->4;default->1;};}
     private ItemStack arenaMobReward(EntityType type){
         int tier=arenaMobTier(type);ThreadLocalRandom random=ThreadLocalRandom.current();
@@ -1334,8 +1715,9 @@ public final class RandomKits extends JavaPlugin implements Listener, CommandExe
 
     @Override public boolean onCommand(CommandSender sender,Command command,String label,String[] args){
         refreshLobbyConfig();
-        if(command.getName().equalsIgnoreCase("randomkits")&&label.equalsIgnoreCase("random-kits")&&args.length==0&&sender instanceof Player player){Bukkit.dispatchCommand(player,"jogar randomkits");return true;}
+        if(command.getName().equalsIgnoreCase("random-kits")){if(sender instanceof Player player)Bukkit.dispatchCommand(player,"jogar randomkits");else sender.sendMessage("Use este comando dentro do jogo.");return true;}
         if(command.getName().equalsIgnoreCase("talentos")){if(sender instanceof Player player)openTalentSlots(player);else sender.sendMessage("Este menu so pode ser aberto dentro do jogo.");return true;}
+        if(command.getName().equalsIgnoreCase("kits")){if(!(sender instanceof Player player)){sender.sendMessage("Este menu só pode ser aberto dentro do jogo.");return true;}if(!inMode(player)){player.sendMessage("§cO menu de kits só abre no modo Random Kits.");return true;}if(customMenus==null||!customMenus.openMenu(player,"rdk_kits"))player.sendMessage("§cO menu de kits está indisponível.");return true;}
         if(args.length==0||args[0].equalsIgnoreCase("help")){help(sender);return true;}
         if(args[0].equalsIgnoreCase("talentos")||args[0].equalsIgnoreCase("talents")){if(sender instanceof Player player)openTalentSlots(player);else sender.sendMessage("Este menu so pode ser aberto dentro do jogo.");return true;}
         if(args[0].equalsIgnoreCase("power")&&args.length>=2&&args[1].equalsIgnoreCase("list")){ConfigurationSection s=powers.getConfigurationSection("powers");if(s!=null)for(String id:s.getKeys(false))sender.sendMessage("§d"+id+" §7— "+(powers.getBoolean("powers."+id+".enabled",true)?"ativo":"desativado"));return true;}
@@ -1437,7 +1819,7 @@ public final class RandomKits extends JavaPlugin implements Listener, CommandExe
     private void help(CommandSender sender){sender.sendMessage("§d§lRANDOMKITS §7— §fmodo de PvP aleatório");sender.sendMessage("§d/randomkits kits §7abre kits de cargo e novo sorteio aleatório.");sender.sendMessage("§d/talentos §7organiza seus talentos passivos; tambem: /randomkits talentos.");sender.sendMessage("§fPoder: clique direito no item especial. Ao morrer, kit troca e drops ficam na arena.");if(admin(sender)){sender.sendMessage("§d/randomkits pos1|pos2 §7marca região; §d/randomkits arena create <nome>");sender.sendMessage("§dWorldEdit pos1/pos2 também funciona em create e redefine.");sender.sendMessage("§d/randomkits arena redefine <arena> §7pode ampliar ou reduzir usando seleção.");sender.sendMessage("§d/randomkits arena bypass §7alterna bypass pessoal das restrições da arena.");sender.sendMessage("§d/randomkits arena setspawn|info|reset|resettime <arena>");sender.sendMessage("§d/randomkits arena setreset <arena> <segundos> | resetpause|resetresume <arena>");sender.sendMessage("§d/randomkits arena snapshot <arena> confirmar §7aceita construção administrativa como baseline");sender.sendMessage("§d/randomkits status|analytics|reload|kit preview|power list|power test <id>");}}
     @Override public List<String> onTabComplete(CommandSender sender,Command command,String alias,String[] args){
         if(command.getName().equalsIgnoreCase("randomkits")&&alias.equalsIgnoreCase("random-kits")&&sender instanceof Player player&&!inMode(player))return List.of();
-        if(command.getName().equalsIgnoreCase("talentos"))return List.of();
+        if(command.getName().equalsIgnoreCase("talentos")||command.getName().equalsIgnoreCase("kits"))return List.of();
         if(!command.testPermissionSilent(sender))return List.of();
         boolean canAdminSuggest=sender instanceof ConsoleCommandSender||sender.isOp()||sender.hasPermission("randomkits.admin");
         if(args.length==1){List<String> values=new ArrayList<>(List.of("help","kits","talentos","talents"));if(canAdminSuggest)values.addAll(List.of("status","analytics","dados","reload","pos1","pos2","arena","kit","power"));return match(values,args[0]);}

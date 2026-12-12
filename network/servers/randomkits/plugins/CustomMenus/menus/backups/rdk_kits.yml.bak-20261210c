@@ -1,0 +1,140 @@
+id: rdk_kits
+title: <bold><gradient:#7b2cff:#d580ea>Kits do Random Kits</gradient></bold>
+rows: 5
+columns: 9
+scope: randomkits
+appearance:
+  style: VANILLA
+items:
+  '10':
+    material: IRON_INGOT
+    amount: 1
+    name: <bold><gradient:#FF304F:#791327>Kit ECLIPSE</gradient></bold>
+    lore:
+    - <gray>Equipamento equilibrado para começar.
+    - <yellow>Clique para ver o kit.
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: randomkits.kit.preview|eclipse
+  '12':
+    material: DIAMOND
+    amount: 1
+    name: <bold><gradient:#B44AFF:#562080>Kit ASTRAL</gradient></bold>
+    lore:
+    - <gray>Mais recursos para o combate.
+    - <yellow>Clique para ver o kit.
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: randomkits.kit.preview|astral
+  '14':
+    material: DIAMOND_CHESTPLATE
+    amount: 1
+    name: <bold><gradient:#00D5FF:#005368>Kit QUASAR</gradient></bold>
+    lore:
+    - <gray>Equipamento avançado sem exageros.
+    - <yellow>Clique para ver o kit.
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: randomkits.kit.preview|quasar
+  '16':
+    material: BLAZE_POWDER
+    amount: 1
+    name: <bold><gradient:#FF6A00:#8F1D00>Kit BLAZAR</gradient></bold>
+    lore:
+    - <gray>Pressão ofensiva e defesa reforçada.
+    - <yellow>Clique para ver o kit.
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: randomkits.kit.preview|blazar
+  '21':
+    material: END_CRYSTAL
+    amount: 1
+    name: <bold><gradient:#FF3D81:#7D1BFF>Kit HYPERNOVA</gradient></bold>
+    lore:
+    - <gray>Alta pressão, controle e resistência.
+    - <yellow>Clique para ver o kit.
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: randomkits.kit.preview|hypernova
+  '23':
+    material: NETHER_STAR
+    amount: 1
+    name: <bold><gradient:#FFBF00:#805F00>Kit OBLIVION</gradient></bold>
+    lore:
+    - <gray>O kit premium mais completo.
+    - <yellow>Clique para ver o kit.
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: randomkits.kit.preview|oblivion
+  '33':
+    material: ENCHANTED_BOOK
+    amount: 1
+    name: <bold><gradient:#A855F7:#E879F9>Seus Talentos</gradient></bold>
+    lore:
+    - <gray>Equipe seus rdk_talentos passivos.
+    - <yellow>Clique para abrir.
+    glow: true
+    hidden: true
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: randomkits.talents.open
+  '36':
+    material: STONE_SWORD
+    amount: 1
+    name: <bold><green>Sortear outro kit aleatório</green></bold>
+    lore:
+    - <gray>Substitui seus itens atuais.
+    - <yellow>Clique para sortear.
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: randomkits.kit.reroll|random
+  '44':
+    material: BARRIER
+    amount: 1
+    name: <bold><red>Sair</red></bold>
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CLOSE
+        value: ''

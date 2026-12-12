@@ -1,0 +1,18 @@
+# Orbit Party - módulo Paper (somente ajustes LOCAIS deste servidor).
+# Regras globais (tamanho, convites, tempos, filas) ficam no Velocity: plugins/orbitparty/config.properties.
+
+teleport:
+  cooldown-seconds: 10        # tempo mínimo entre teleportes por Party
+  combat-seconds: 15          # bloqueia teleporte logo após combate
+  require-safe-location: true # recusa destinos com lava, fogo, vazio ou bloco sólido na cabeça
+  blocked-worlds: []          # mundos onde não se teleporta (origem ou destino)
+  blocked-regions: []         # ids de regiões do WorldGuard que bloqueiam o teleporte
+
+queue:
+  # modalidade -> plugin deste servidor que recebe o grupo (método joinGroupQueue(List, String))
+  handlers:
+    bridge: OrbitTheBridge
+  suggestions: ["bridge", "1v1", "2v2"]
+
+state:
+  poll-ticks: 40              # intervalo para avisar o Velocity de vanish/unvanish

@@ -2,7 +2,7 @@ name: OrbitTheBridge
 version: 0.1.0
 main: net.redeorbit.bridge.OrbitTheBridge
 api-version: '1.21'
-softdepend: [DialogEngine, LuckPerms, OrbitMatchmaking, PlaceholderAPI]
+softdepend: [DialogEngine, LuckPerms, OrbitMatchmaking, PlaceholderAPI, OrbitBoard, OrbitStats]
 commands:
   bridge:
     description: Abrir The Bridge e gerenciar arenas

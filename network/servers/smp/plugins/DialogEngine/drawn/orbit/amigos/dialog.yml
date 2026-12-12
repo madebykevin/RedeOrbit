@@ -1,0 +1,431 @@
+# A drawn dialog: Studio's dialog editor document, as YAML.
+# Edit it with /de edit, or by hand here and run /de reload: a changed
+# file is redrawn by Studio (resourcepack.ai), which needs the internet.
+# A clickable piece's command can be Dialog Engine actions, e.g.
+#   value: "[console] give {player} diamond; [message] <green>Here you go"
+title: ' '
+hideTitle: true
+tooltipStyle:
+  background: '#292828f2'
+  border: '#101010'
+  borderBottom: '#101010'
+  title: '#b273ff'
+  text: '#aeadad'
+style: dialog
+document:
+  column:
+  - text: AMIGOS
+    style: heading
+    align: center
+    scale: 1
+    w: grow
+  - text: '%orbitprofile_friend_count% amigos'
+    style: muted
+    align: center
+    scale: 1
+    w: grow
+  - space: 6
+  - row:
+    - button: Amigos
+      selected: true
+      look: light
+      w: grow
+      onClick:
+        action: run_command
+        value: '[player] amigo aba amigos'
+    - button: Pedidos
+      look: light
+      w: grow
+      onClick:
+        action: run_command
+        value: '[player] amigo aba pedidos'
+    - button: Adicionar
+      look: light
+      w: grow
+      onClick:
+        action: run_command
+        value: '[player] amigo aba adicionar'
+    w: grow
+    h: fit
+    gap: 2
+    pad: 0
+    align: start
+    cross: center
+  - text: Você ainda não tem amigos.
+    style: muted
+    align: center
+    scale: 1
+    w: grow
+    when:
+    - value: '{%orbitprofile_friend_empty%}'
+      is: '!='
+      to: ''
+  - row:
+    - text: '%orbitprofile_friend_1%'
+      style: body
+      align: left
+      scale: 1
+      icon: ui:dot-green
+      w: grow
+      when:
+      - value: '{%orbitprofile_friend_1_online%}'
+        is: '!='
+        to: ''
+    - text: '%orbitprofile_friend_1%'
+      style: body
+      align: left
+      scale: 1
+      icon: ui:dot-red
+      w: grow
+      when:
+      - value: '{%orbitprofile_friend_1_offline%}'
+        is: '!='
+        to: ''
+    - text: '%orbitprofile_friend_1_status%'
+      style: muted
+      align: left
+      scale: 1
+      w: fit
+    - button: Perfil
+      color: '#b273ff'
+      look: light
+      skin: pill
+      w: fit
+      onClick:
+        action: run_command
+        value: '[player] amigo slot perfil 1'
+    - button: Remover
+      color: '#ff5361'
+      look: light
+      skin: pill
+      w: fit
+      onClick:
+        action: run_command
+        value: '[player] amigo slot remover 1'
+    w: grow
+    h: fit
+    gap: 3
+    pad: 3
+    align: start
+    cross: center
+    surface: dark
+    name: Amigo 1
+    onClick:
+      action: run_command
+      value: '[player] amigo slot perfil 1'
+    when:
+    - value: '{%orbitprofile_friend_1%}'
+      is: '!='
+      to: ''
+  - row:
+    - text: '%orbitprofile_friend_2%'
+      style: body
+      align: left
+      scale: 1
+      icon: ui:dot-green
+      w: grow
+      when:
+      - value: '{%orbitprofile_friend_2_online%}'
+        is: '!='
+        to: ''
+    - text: '%orbitprofile_friend_2%'
+      style: body
+      align: left
+      scale: 1
+      icon: ui:dot-red
+      w: grow
+      when:
+      - value: '{%orbitprofile_friend_2_offline%}'
+        is: '!='
+        to: ''
+    - text: '%orbitprofile_friend_2_status%'
+      style: muted
+      align: left
+      scale: 1
+      w: fit
+    - button: Perfil
+      color: '#b273ff'
+      look: light
+      skin: pill
+      w: fit
+      onClick:
+        action: run_command
+        value: '[player] amigo slot perfil 2'
+    - button: Remover
+      color: '#ff5361'
+      look: light
+      skin: pill
+      w: fit
+      onClick:
+        action: run_command
+        value: '[player] amigo slot remover 2'
+    w: grow
+    h: fit
+    gap: 3
+    pad: 3
+    align: start
+    cross: center
+    surface: dark
+    name: Amigo 2
+    onClick:
+      action: run_command
+      value: '[player] amigo slot perfil 2'
+    when:
+    - value: '{%orbitprofile_friend_2%}'
+      is: '!='
+      to: ''
+  - row:
+    - text: '%orbitprofile_friend_3%'
+      style: body
+      align: left
+      scale: 1
+      icon: ui:dot-green
+      w: grow
+      when:
+      - value: '{%orbitprofile_friend_3_online%}'
+        is: '!='
+        to: ''
+    - text: '%orbitprofile_friend_3%'
+      style: body
+      align: left
+      scale: 1
+      icon: ui:dot-red
+      w: grow
+      when:
+      - value: '{%orbitprofile_friend_3_offline%}'
+        is: '!='
+        to: ''
+    - text: '%orbitprofile_friend_3_status%'
+      style: muted
+      align: left
+      scale: 1
+      w: fit
+    - button: Perfil
+      color: '#b273ff'
+      look: light
+      skin: pill
+      w: fit
+      onClick:
+        action: run_command
+        value: '[player] amigo slot perfil 3'
+    - button: Remover
+      color: '#ff5361'
+      look: light
+      skin: pill
+      w: fit
+      onClick:
+        action: run_command
+        value: '[player] amigo slot remover 3'
+    w: grow
+    h: fit
+    gap: 3
+    pad: 3
+    align: start
+    cross: center
+    surface: dark
+    name: Amigo 3
+    onClick:
+      action: run_command
+      value: '[player] amigo slot perfil 3'
+    when:
+    - value: '{%orbitprofile_friend_3%}'
+      is: '!='
+      to: ''
+  - row:
+    - text: '%orbitprofile_friend_4%'
+      style: body
+      align: left
+      scale: 1
+      icon: ui:dot-green
+      w: grow
+      when:
+      - value: '{%orbitprofile_friend_4_online%}'
+        is: '!='
+        to: ''
+    - text: '%orbitprofile_friend_4%'
+      style: body
+      align: left
+      scale: 1
+      icon: ui:dot-red
+      w: grow
+      when:
+      - value: '{%orbitprofile_friend_4_offline%}'
+        is: '!='
+        to: ''
+    - text: '%orbitprofile_friend_4_status%'
+      style: muted
+      align: left
+      scale: 1
+      w: fit
+    - button: Perfil
+      color: '#b273ff'
+      look: light
+      skin: pill
+      w: fit
+      onClick:
+        action: run_command
+        value: '[player] amigo slot perfil 4'
+    - button: Remover
+      color: '#ff5361'
+      look: light
+      skin: pill
+      w: fit
+      onClick:
+        action: run_command
+        value: '[player] amigo slot remover 4'
+    w: grow
+    h: fit
+    gap: 3
+    pad: 3
+    align: start
+    cross: center
+    surface: dark
+    name: Amigo 4
+    onClick:
+      action: run_command
+      value: '[player] amigo slot perfil 4'
+    when:
+    - value: '{%orbitprofile_friend_4%}'
+      is: '!='
+      to: ''
+  - row:
+    - text: '%orbitprofile_friend_5%'
+      style: body
+      align: left
+      scale: 1
+      icon: ui:dot-green
+      w: grow
+      when:
+      - value: '{%orbitprofile_friend_5_online%}'
+        is: '!='
+        to: ''
+    - text: '%orbitprofile_friend_5%'
+      style: body
+      align: left
+      scale: 1
+      icon: ui:dot-red
+      w: grow
+      when:
+      - value: '{%orbitprofile_friend_5_offline%}'
+        is: '!='
+        to: ''
+    - text: '%orbitprofile_friend_5_status%'
+      style: muted
+      align: left
+      scale: 1
+      w: fit
+    - button: Perfil
+      color: '#b273ff'
+      look: light
+      skin: pill
+      w: fit
+      onClick:
+        action: run_command
+        value: '[player] amigo slot perfil 5'
+    - button: Remover
+      color: '#ff5361'
+      look: light
+      skin: pill
+      w: fit
+      onClick:
+        action: run_command
+        value: '[player] amigo slot remover 5'
+    w: grow
+    h: fit
+    gap: 3
+    pad: 3
+    align: start
+    cross: center
+    surface: dark
+    name: Amigo 5
+    onClick:
+      action: run_command
+      value: '[player] amigo slot perfil 5'
+    when:
+    - value: '{%orbitprofile_friend_5%}'
+      is: '!='
+      to: ''
+  - row:
+    - button: ''
+      icon: ui:caret-left
+      color: '#b273ff'
+      look: light
+      skin: pill
+      w: fit
+      onClick:
+        action: run_command
+        value: '[player] amigo slot pagina amigos ant'
+    - text: '%orbitprofile_friend_page%/%orbitprofile_friend_pages%'
+      style: muted
+      align: center
+      scale: 1
+      w: 61
+    - button: ''
+      icon: ui:caret-right
+      color: '#b273ff'
+      look: light
+      skin: pill
+      w: fit
+      onClick:
+        action: run_command
+        value: '[player] amigo slot pagina amigos prox'
+    w: grow
+    h: fit
+    gap: 3
+    pad: 0
+    align: center
+    cross: center
+  - row:
+    - button: Meu perfil
+      icon: ui:back
+      color: '#b273ff'
+      look: light
+      skin: pill
+      w: grow
+      onClick:
+        action: run_command
+        value: '[player] perfil'
+    - button: Fechar
+      icon: ui:cross
+      color: '#ff5361'
+      look: light
+      skin: pill
+      w: grow
+      onClick:
+        action: close
+        value: ''
+    w: grow
+    h: fit
+    gap: 3
+    pad: 0
+    align: start
+    cross: center
+  w: grow
+  h: fit
+  gap: 3
+  pad: 4
+  align: start
+  cross: center
+  surface: dark
+  theme:
+    face: '#16152e'
+    accent: '#b98bff'
+contentWidth: 320
+columns: 1
+hideFooter: true
+canCloseWithEscape: true
+pause: false
+showWarning: false
+afterAction: seamless
+drawButtons: false
+buttonPlacement: footer
+nudge:
+  x: 0
+  y: 0
+buttons:
+- id: close
+  label: Fechar
+  width: 200
+  action: none
+  value: ''
+inputs: []

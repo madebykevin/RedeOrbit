@@ -575,3 +575,51 @@ worlds:
     xray:
       enabled: false
       engine: 1
+  orbit_raid_b749d35d60c8439abf86182dc5df58ce:
+    profile: survival
+    rules:
+      combat: ALLOW
+      movement: ALLOW
+      invalid-packets: ALLOW
+    esp:
+      players: false
+      chests: false
+    xray:
+      enabled: false
+      engine: 1
+  orbit_raid_4a8faf70dce5453d94df77aa28e8485e:
+    profile: survival
+    rules:
+      combat: ALLOW
+      movement: ALLOW
+      invalid-packets: ALLOW
+    esp:
+      players: false
+      chests: false
+    xray:
+      enabled: false
+      engine: 1
+  orbit_raid_6be61497e8564b3398941e072e85b7d8:
+    profile: survival
+    rules:
+      combat: ALLOW
+      movement: ALLOW
+      invalid-packets: ALLOW
+    esp:
+      players: false
+      chests: false
+    xray:
+      enabled: false
+      engine: 1
+  orbit_raid_237ff8f9030b447182365cce43595fbb:
+    profile: survival
+    rules:
+      combat: ALLOW
+      movement: ALLOW
+      invalid-packets: ALLOW
+    esp:
+      players: false
+      chests: false
+    xray:
+      enabled: false
+      engine: 1

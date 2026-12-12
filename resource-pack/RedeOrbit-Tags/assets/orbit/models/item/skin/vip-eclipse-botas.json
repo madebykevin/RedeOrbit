@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "orbit:item/skin/vip-eclipse-botas"
+  }
+}

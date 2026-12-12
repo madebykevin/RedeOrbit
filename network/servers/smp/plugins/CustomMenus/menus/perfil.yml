@@ -1,0 +1,137 @@
+id: perfil
+title: '<shadow:#000000:0.8><bold><gradient:#6B00B5:#D580EA>PERFIL</gradient></bold></shadow>'
+rows: 4
+columns: 9
+scope: global
+appearance:
+  style: CLEAN
+items:
+  '4':
+    material: PLAYER_HEAD
+    amount: 1
+    name: '<white><bold>%orbitprofile_name%'
+    lore:
+    - '<gray>Cargo: <white>%orbitprofile_rank%'
+    - '<gray>%orbitprofile_status%'
+    - '<gray>Membro desde: <white>%orbitprofile_since%'
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+  '10':
+    material: CLOCK
+    amount: 1
+    name: '<yellow>Tempo de jogo'
+    lore:
+    - '<white>%orbitprofile_playtime%'
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+  '11':
+    material: IRON_SWORD
+    amount: 1
+    name: '<red>Combate'
+    lore:
+    - '<gray>Abates: <white>%orbitprofile_kills%'
+    - '<gray>Mortes: <white>%orbitprofile_deaths%'
+    - '<gray>K/D: <white>%orbitprofile_kd%'
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+  '12':
+    material: DIAMOND
+    amount: 1
+    name: '<aqua>Minigames'
+    lore:
+    - '<gray>Vitórias: <white>%orbitprofile_wins%'
+    - '<gray>Derrotas: <white>%orbitprofile_losses%'
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+  '14':
+    material: GRASS_BLOCK
+    amount: 1
+    name: '<light_purple>SMP - Saturno'
+    lore:
+    - '<white>%orbitprofile_mode_smp_line%'
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+  '15':
+    material: BRICKS
+    amount: 1
+    name: '<light_purple>Creativo'
+    lore:
+    - '<white>%orbitprofile_mode_creative_line%'
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+  '16':
+    material: IRON_SWORD
+    amount: 1
+    name: '<light_purple>Random Kits'
+    lore:
+    - '<white>%orbitprofile_mode_randomkits_line%'
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+  '17':
+    material: END_PORTAL_FRAME
+    amount: 1
+    name: '<light_purple>The Bridge'
+    lore:
+    - '<white>%orbitprofile_mode_bridge_line%'
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+  '29':
+    material: PLAYER_HEAD
+    amount: 1
+    name: '<green>Amigos'
+    lore:
+    - '<yellow>Clique para abrir.'
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: PLAYER_COMMAND
+        value: amigos
+  '30':
+    material: LIME_DYE
+    amount: 1
+    name: '<green>Adicionar amigo'
+    lore:
+    - '<gray>Vale para o perfil de outro jogador.'
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: PLAYER_COMMAND
+        value: amigo alvo add
+  '31':
+    material: RED_DYE
+    amount: 1
+    name: '<red>Remover amigo'
+    lore:
+    - '<gray>Vale para o perfil de outro jogador.'
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: PLAYER_COMMAND
+        value: amigo alvo remover
+  '32':
+    material: AMETHYST_SHARD
+    amount: 1
+    name: '<light_purple>Convidar para party'
+    lore:
+    - '<gray>Vale para o perfil de outro jogador online.'
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: PLAYER_COMMAND
+        value: amigo alvo party

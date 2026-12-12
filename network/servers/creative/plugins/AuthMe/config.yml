@@ -1,14 +1,14 @@
 DataSource:
     # What type of database do you want to use?
     # Valid values: SQLITE, MARIADB, MYSQL, POSTGRESQL
-    backend: MARIADB
+    backend: POSTGRESQL
     # Enable the database caching system, should be disabled on bungeecord environments
     # or when a website integration is being used.
     caching: false
     # Database host address
     mySQLHost: 127.0.0.1
     # Database port
-    mySQLPort: '3306'
+    mySQLPort: '5432'
     # Connect to MySQL database over SSL
     mySQLUseSSL: false
     # Verification of server's certificate.
@@ -19,11 +19,11 @@ DataSource:
     # Advanced option, ignore if you don't know what it means.
     mySQLAllowPublicKeyRetrieval: true
     # Username to connect to the MySQL database
-    mySQLUsername: authme
+    mySQLUsername: orbit
     # Password to connect to the MySQL database
-    mySQLPassword: '12345'
+    mySQLPassword: '145869'
     # Database Name, use with converters or as SQLITE database name
-    mySQLDatabase: authme
+    mySQLDatabase: orbit
     # Table of the database
     mySQLTablename: authme
     # Column of IDs to sort data
@@ -472,7 +472,7 @@ Protection:
     enableProtectionRegistered: true
     geoIpDatabase:
         # Enable GeoIp database
-        enabled: true
+        enabled: false
         # The MaxMind clientId used to download the GeoIp database,
         # get one at https://www.maxmind.com/en/accounts/current/license-key
         # The EssentialsX project has a very useful tutorial on how to generate

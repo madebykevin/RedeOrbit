@@ -2,17 +2,27 @@ name: RandomKits
 version: 1.0.0
 main: net.redeorbit.randomkits.RandomKits
 api-version: '26.3'
-softdepend: [LuckPerms, OrbitAdmin, WorldGuard, PlaceholderAPI, CustomMenus]
+softdepend: [LuckPerms, OrbitAdmin, WorldGuard, PlaceholderAPI, CustomMenus, OrbitCosmetics]
 commands:
   talentos:
     description: Escolha e organize seus talentos do RandomKits
     usage: /talentos
     aliases: [talents]
     permission: randomkits.use
+  kits:
+    description: Abre o menu de kits do Random Kits
+    usage: /kits
+    aliases: [kitsvip, meuskits, kitmenu]
+    permission: randomkits.use
   randomkits:
-    description: Mecânicas e configuração do modo RandomKits
+    description: Mecânicas e configuração do modo RandomKits (ajuda, status, talentos e administração)
     usage: /randomkits help
-    aliases: [random-kits]
+    aliases: [rdkconfig, randomkitsadmin]
+    permission: randomkits.use
+  random-kits:
+    description: Teleporta para o modo Random Kits
+    usage: /random-kits
+    aliases: [randomkit, rdk, jogarrandomkits]
     permission: randomkits.use
 permissions:
   randomkits.use:

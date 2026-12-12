@@ -1,0 +1,24 @@
+name: OrbitParty
+version: 1.0.0
+main: net.redeorbit.party.paper.OrbitPartyPaper
+api-version: '1.21'
+description: Orbit Party Universal - módulo local (a Party em si vive no Velocity).
+softdepend: [DialogEngine, PlaceholderAPI, OrbitAdmin, WorldGuard, OrbitTheBridge, OrbitMatchmaking]
+commands:
+  party:
+    description: Abre o painel da Party e gerencia o grupo da rede
+    usage: /party [criar|convidar|aceitar|recusar|sair|expulsar|lider|membros|tp|seguir|reunir|fila|chat|dissolver|hud|ajuda]
+    aliases: [grupo, parties, orbitparty]
+    permission: orbitparty.use
+  pc:
+    description: Chat da Party (global na rede)
+    usage: /pc <mensagem>
+    aliases: [partychat, pchat, chatgrupo, gc]
+    permission: orbitparty.use
+permissions:
+  orbitparty.use:
+    description: Usar a Party
+    default: true
+  orbitparty.admin:
+    description: Administrar Parties (info, inspect, dissolve, stats) e ver jogadores invisíveis na lista
+    default: op

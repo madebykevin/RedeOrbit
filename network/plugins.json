@@ -1,0 +1,61 @@
+﻿{
+    "_comentario":  "Fonte da verdade dos plugins de cada servidor. \u0027common\u0027 vai em todos; \u0027servers\u0027 lista só o que é exclusivo do modo. Usado por deploy.ps1 e separar-plugins.ps1.",
+    "common":  [
+                   "AuthMe-6.0.1-Paper.jar",
+                   "FastLogin-1.12-Paper.jar",
+                   "GrimAC-2.3.75-c6e8b37.jar",
+                   "LPC-3.7.2.jar",
+                   "LuckPerms-Bukkit-5.5.71.jar",
+                   "NetworkGuard-0.1.0.jar",
+                   "OrbitAdmin-1.0.0.jar",
+                   "OrbitIdentityMigration-1.0.0.jar",
+                   "packetevents-spigot-2.14.0.jar",
+                   "PlaceholderAPI-2.12.3.jar",
+                   "SkinsRestorer-15.12.6.jar",
+                   "TAB.v6.2.1.jar",
+                   "UnlimitedNameTags-2.0.1.jar",
+                   "OrbitDialogRouter-1.0.0.jar",
+                   "ViaBackwards-5.12.3-SNAPSHOT.jar",
+                   "ViaVersion-5.12.3-SNAPSHOT.jar",
+                   "voicechat-bukkit-2.6.25.jar",
+                   "worldedit-bukkit-7.4.6.jar",
+                   "worldguard-bukkit-7.0.21.jar",
+                   "WorldGuardExtraFlagsPlus-4.4.6.jar",
+                   "syncmatica-paper-0.3.0.jar",
+                   "FancyHolograms-2.12.0.jar",
+                   "FancyNpcs-2.12.1.jar",
+                   "CustomMenus-0.1.0.jar",
+                   "OrbitParty-1.0.0.jar",
+                   "OrbitBoard-1.0.0.jar",
+                   "OrbitStats-1.0.0.jar",
+                   "OrbitCosmetics-1.0.0.jar",
+                   "OrbitAjuda-1.0.0.jar",
+                   "OrbitNotificacoes-1.0.0.jar"
+               ],
+    "servers":  {
+                    "lobby":  [
+                                  "DialogEngine-0.8.1.jar",
+                                  "ShapedPortals-2.0.0.jar"
+                              ],
+                    "smp":  [
+                                "DialogEngine-0.8.1.jar",
+                                "ShapedPortals-2.0.0.jar",
+                                "OrbitCrates-1.0.0.jar",
+                                "OrbitSMP-0.3.0.jar",
+                                "Chunky-Paper-1.5.66.jar"
+                            ],
+                    "creative":  [
+                                     "DialogEngine-0.8.1.jar",
+                                     "OrbitCreative-1.0.0.jar"
+                                 ],
+                    "randomkits":  [
+                                       "DialogEngine-0.8.1.jar",
+                                       "RandomKits-1.0.0.jar"
+                                   ],
+                    "bridge":  [
+                                   "DialogEngine-0.8.1.jar",
+                                   "OrbitTheBridge-0.1.0.jar",
+                                   "OrbitMatchmaking-0.1.0.jar"
+                               ]
+                }
+}

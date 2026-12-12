@@ -428,7 +428,6 @@ final class OrbitLobby implements Listener {
     private void refreshViewer(Player viewer){for(Player target:Bukkit.getOnlinePlayers())applyVisibility(viewer,target);}
     private void toggleVisibility(Player p){
         boolean hidden=!playersHidden(p);config.set("player-visibility."+p.getUniqueId(),hidden);save();syncVisibilityItem(p,false);refreshViewer(p);
-        tell(p,hidden?"Jogadores ocultos.":"Jogadores visíveis.");
     }
     private void syncCompass(Player p,boolean notify){
         updateGravity(p);
@@ -549,6 +548,30 @@ final class OrbitLobby implements Listener {
         }
         ItemStack close=new ItemStack(Material.BARRIER);ItemMeta m=close.getItemMeta();m.displayName(text("Fechar"));close.setItemMeta(m);menu.inventory.setItem(49,close);p.openInventory(menu.inventory);
     }
+    /** Abre o draw orbit:modos do DialogEngine (clientes 1.21.6+). Falso: o chamador usa o menu de inventário. */
+    private boolean openDialogModes(Player p){return openDialog(p,"orbit:modos");}
+    /** Abre um diálogo do DialogEngine por id (ex.: orbit:rules). Falso: o chamador usa a alternativa (inventário ou livro). */
+    private boolean openDialog(Player p,String dialogId){
+        org.bukkit.plugin.Plugin engine=Bukkit.getPluginManager().getPlugin("DialogEngine");
+        if(engine==null||!engine.isEnabled()||!clientSupportsDialogs(p))return false;
+        try{
+            ClassLoader loader=engine.getClass().getClassLoader();
+            Object api=Class.forName("ai.resourcepack.dialogs.api.DialogEngine",true,loader).getMethod("api").invoke(null);
+            if(api==null)return false;
+            Class<?> apiType=Class.forName("ai.resourcepack.dialogs.api.DialogEngineAPI",true,loader);
+            return Boolean.TRUE.equals(apiType.getMethod("open",Player.class,String.class,java.util.Map.class).invoke(api,p,dialogId,new java.util.HashMap<String,String>()));
+        }catch(ReflectiveOperationException|LinkageError|RuntimeException ex){plugin.getLogger().warning("Diálogo "+dialogId+" indisponível; usando a alternativa: "+ex.getMessage());return false;}
+    }
+    /** Diálogos nativos existem a partir do 1.21.6 (protocolo 771). Sem ViaVersion, presume que o cliente aceita. */
+    private boolean clientSupportsDialogs(Player p){
+        org.bukkit.plugin.Plugin via=Bukkit.getPluginManager().getPlugin("ViaVersion");
+        if(via==null||!via.isEnabled())return true;
+        try{
+            Object api=Class.forName("com.viaversion.viaversion.api.Via",true,via.getClass().getClassLoader()).getMethod("getAPI").invoke(null);
+            Object version=api.getClass().getMethod("getPlayerVersion",java.util.UUID.class).invoke(api,p.getUniqueId());
+            return version instanceof Integer v?v>=771:true;
+        }catch(ReflectiveOperationException|LinkageError|RuntimeException ex){return true;}
+    }
     private boolean openCustomModeMenu(Player p){
         org.bukkit.plugin.Plugin menus=Bukkit.getPluginManager().getPlugin("CustomMenus");
         if(menus==null||!menus.isEnabled())return false;
@@ -572,7 +595,7 @@ final class OrbitLobby implements Listener {
             for(String id:modeIds()){Location dest=location("modes."+id+".destination");if(dest!=null&&dest.getWorld().equals(p.getWorld())){tell(p,"Este mundo já é destino de um modo. Escolha um mundo exclusivo para o lobby.");return true;}}
             saveLocation("lobby",p.getLocation());if(save()){tell(p,"Lobby salvo neste mundo e posição.");for(Player online:Bukkit.getOnlinePlayers())syncCompass(online,true);}return true;
         }
-        if(args.length==0){open(p);return true;}
+        if(args.length==0){if(!openDialogModes(p)&&!openCustomModeMenu(p))open(p);return true;}
         String action=args[0].toLowerCase(Locale.ROOT);
         if(action.equals("ir")&&args.length==2){if(validId(args[1]))goMode(p,args[1]);else tell(p,"ID de modo inválido.");return true;}
         if(action.equals("bussola")&&args.length==1){if(!inLobby(p))tell(p,"A bússola é entregue apenas no lobby. Use /lobby.");else syncCompass(p,true);return true;}
@@ -1043,9 +1066,9 @@ final class OrbitLobby implements Listener {
         if(isVisibilityItem(e.getItem())&&(e.getAction()==Action.RIGHT_CLICK_AIR||e.getAction()==Action.RIGHT_CLICK_BLOCK)){
             e.setCancelled(true);if(e.getHand()==EquipmentSlot.HAND&&inLobby(e.getPlayer()))toggleVisibility(e.getPlayer());return;
         }
-        if(isRulesItem(e.getItem())){if(e.getAction()==Action.RIGHT_CLICK_AIR||e.getAction()==Action.RIGHT_CLICK_BLOCK){e.setCancelled(true);if(e.getHand()==EquipmentSlot.HAND)e.getPlayer().openBook(e.getItem());}return;}
+        if(isRulesItem(e.getItem())){if(e.getAction()==Action.RIGHT_CLICK_AIR||e.getAction()==Action.RIGHT_CLICK_BLOCK){e.setCancelled(true);if(e.getHand()==EquipmentSlot.HAND&&!openDialog(e.getPlayer(),"orbit:rules"))e.getPlayer().openBook(e.getItem());}return;}
         if(!isCompass(e.getItem())||(e.getAction()!=Action.RIGHT_CLICK_AIR&&e.getAction()!=Action.RIGHT_CLICK_BLOCK))return;
-        e.setCancelled(true);if(e.getHand()==EquipmentSlot.HAND&&use(e.getPlayer())){if(inLobby(e.getPlayer())){if(!openCustomModeMenu(e.getPlayer()))open(e.getPlayer());}else removeCompass(e.getPlayer());}
+        e.setCancelled(true);if(e.getHand()==EquipmentSlot.HAND&&use(e.getPlayer())){if(inLobby(e.getPlayer())){if(!openDialogModes(e.getPlayer())&&!openCustomModeMenu(e.getPlayer()))open(e.getPlayer());}else removeCompass(e.getPlayer());}
     }
     @EventHandler(priority=EventPriority.HIGHEST) public void click(InventoryClickEvent e){
         if(!(e.getWhoClicked() instanceof Player p))return;

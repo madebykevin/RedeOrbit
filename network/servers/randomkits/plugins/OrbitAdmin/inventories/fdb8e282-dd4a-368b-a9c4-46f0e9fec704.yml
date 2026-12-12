@@ -3,27 +3,41 @@ worlds:
     storage:
     - ==: org.bukkit.inventory.ItemStack
       DataVersion: 5023
-      id: minecraft:netherite_sword
+      id: minecraft:bow
       count: 1
       components:
-        minecraft:damage: '57'
+        minecraft:item_model: '"orbit:vip/blazar-arco"'
+        minecraft:lore: '[{color:"gray",italic:0b,text:"Flechas em chamas."}]'
+        minecraft:custom_name: '{bold:1b,extra:[{color:"#FF6A00",text:"A"},{color:"#F66400",text:"r"},{color:"#EE5E00",text:"c"},{color:"#E55800",text:"o"},{color:"#DD5200",text:"
+          "},{color:"#D44C00",text:"d"},{color:"#CB4600",text:"o"},{color:"#C34100",text:"
+          "},{color:"#BA3B00",text:"B"},{color:"#B13500",text:"l"},{color:"#A92F00",text:"a"},{color:"#A02900",text:"z"},{color:"#982300",text:"a"},{color:"#8F1D00",text:"r"}],italic:0b,text:""}'
+        minecraft:enchantments: '{"minecraft:flame":1,"minecraft:power":1}'
+        minecraft:damage: '22'
       schema_version: 1
     - ==: org.bukkit.inventory.ItemStack
       DataVersion: 5023
-      id: minecraft:netherite_axe
+      id: minecraft:diamond_sword
       count: 1
       components:
-        minecraft:damage: '2'
+        minecraft:item_model: '"orbit:vip/blazar-espada"'
+        minecraft:lore: '[{color:"gray",italic:0b,text:"Incendeia quem toca."}]'
+        minecraft:custom_name: '{bold:1b,extra:[{color:"#FF6A00",text:"L"},{color:"#F56300",text:"â"},{color:"#EB5C00",text:"m"},{color:"#E05500",text:"i"},{color:"#D64E00",text:"n"},{color:"#CC4700",text:"a"},{color:"#C24000",text:"
+          "},{color:"#B83900",text:"S"},{color:"#AE3200",text:"o"},{color:"#A32B00",text:"l"},{color:"#992400",text:"a"},{color:"#8F1D00",text:"r"}],italic:0b,text:""}'
+        minecraft:enchantments: '{"minecraft:fire_aspect":1,"minecraft:sharpness":1}'
+        minecraft:damage: '12'
       schema_version: 1
     - ==: org.bukkit.inventory.ItemStack
       DataVersion: 5023
-      id: minecraft:cooked_beef
-      count: 64
+      id: minecraft:diamond_axe
+      count: 1
+      components:
+        minecraft:item_model: '"orbit:vip/blazar-machado"'
+        minecraft:enchantments: '{"minecraft:efficiency":2}'
       schema_version: 1
     - ==: org.bukkit.inventory.ItemStack
       DataVersion: 5023
-      id: minecraft:spruce_planks
-      count: 4
+      id: minecraft:arrow
+      count: 12
       schema_version: 1
     - ==: org.bukkit.inventory.ItemStack
       DataVersion: 5023
@@ -33,209 +47,214 @@ worlds:
     - ==: org.bukkit.inventory.ItemStack
       DataVersion: 5023
       id: minecraft:golden_apple
-      count: 8
+      count: 5
       schema_version: 1
     - ==: org.bukkit.inventory.ItemStack
       DataVersion: 5023
-      id: minecraft:enchanted_golden_apple
-      count: 4
+      id: minecraft:cooked_beef
+      count: 63
       schema_version: 1
     - ==: org.bukkit.inventory.ItemStack
       DataVersion: 5023
-      id: minecraft:ender_pearl
-      count: 13
-      schema_version: 1
-    - ==: org.bukkit.inventory.ItemStack
-      DataVersion: 5023
-      id: minecraft:cobweb
-      count: 26
-      schema_version: 1
-    - ==: org.bukkit.inventory.ItemStack
-      DataVersion: 5023
-      id: minecraft:golden_helmet
+      id: minecraft:mace
       count: 1
       components:
-        minecraft:enchantments: '{"minecraft:unbreaking":1}'
-        minecraft:damage: '8'
-      schema_version: 1
-    - null
-    - ==: org.bukkit.inventory.ItemStack
-      DataVersion: 5023
-      id: minecraft:iron_axe
-      count: 1
-      schema_version: 1
-    - ==: org.bukkit.inventory.ItemStack
-      DataVersion: 5023
-      id: minecraft:crossbow
-      count: 1
+        minecraft:item_model: '"orbit:vip/hypernova-maca"'
+        minecraft:lore: '[{color:"gray",italic:0b,text:"Quanto maior a queda,"},{color:"gray",italic:0b,text:"maior
+          o estrago."}]'
+        minecraft:custom_name: '{bold:1b,extra:[{color:"#FF3D81",text:"M"},{color:"#F53A8B",text:"a"},{color:"#EB3894",text:"ç"},{color:"#E1359E",text:"a"},{color:"#D733A8",text:"
+          "},{color:"#CD30B1",text:"H"},{color:"#C32DBB",text:"y"},{color:"#B92BC5",text:"p"},{color:"#AF28CF",text:"e"},{color:"#A525D8",text:"r"},{color:"#9B23E2",text:"n"},{color:"#9120EC",text:"o"},{color:"#871EF5",text:"v"},{color:"#7D1BFF",text:"a"}],italic:0b,text:""}'
+        minecraft:enchantments: '{"minecraft:density":1,"minecraft:wind_burst":1}'
+        minecraft:damage: '4'
       schema_version: 1
     - ==: org.bukkit.inventory.ItemStack
       DataVersion: 5023
-      id: minecraft:leather_chestplate
-      count: 1
-      schema_version: 1
-    - ==: org.bukkit.inventory.ItemStack
-      DataVersion: 5023
-      id: minecraft:chainmail_helmet
-      count: 1
+      id: minecraft:wind_charge
+      count: 64
       components:
-        minecraft:enchantments: '{"minecraft:mending":1}'
-      schema_version: 1
-    - ==: org.bukkit.inventory.ItemStack
-      DataVersion: 5023
-      id: minecraft:iron_pickaxe
-      count: 1
-      schema_version: 1
-    - ==: org.bukkit.inventory.ItemStack
-      DataVersion: 5023
-      id: minecraft:stone_axe
-      count: 1
-      schema_version: 1
-    - ==: org.bukkit.inventory.ItemStack
-      DataVersion: 5023
-      id: minecraft:leather_boots
-      count: 1
-      components:
-        minecraft:damage: '6'
-      schema_version: 1
-    - ==: org.bukkit.inventory.ItemStack
-      DataVersion: 5023
-      id: minecraft:stone_axe
-      count: 1
-      components:
-        minecraft:enchantments: '{"minecraft:smite":2}'
-      schema_version: 1
-    - ==: org.bukkit.inventory.ItemStack
-      DataVersion: 5023
-      id: minecraft:diamond_leggings
-      count: 1
-      components:
-        minecraft:enchantments: '{"minecraft:binding_curse":1}'
-        minecraft:damage: '111'
+        minecraft:lore: '[{color:"gray",italic:0b,text:"Suba e caia com a maça."}]'
+        minecraft:custom_name: '{color:"white",italic:0b,text:"Carga de Vento"}'
       schema_version: 1
     - ==: org.bukkit.inventory.ItemStack
       DataVersion: 5023
       id: minecraft:iron_sword
       count: 1
       components:
-        minecraft:enchantments: '{"minecraft:mending":1,"minecraft:vanishing_curse":1}'
+        minecraft:enchantments: '{"minecraft:unbreaking":1}'
       schema_version: 1
     - ==: org.bukkit.inventory.ItemStack
       DataVersion: 5023
-      id: minecraft:shield
-      count: 1
-      schema_version: 1
-    - ==: org.bukkit.inventory.ItemStack
-      DataVersion: 5023
-      id: minecraft:iron_leggings
-      count: 1
-      schema_version: 1
-    - ==: org.bukkit.inventory.ItemStack
-      DataVersion: 5023
-      id: minecraft:leather_chestplate
-      count: 1
-      schema_version: 1
-    - ==: org.bukkit.inventory.ItemStack
-      DataVersion: 5023
-      id: minecraft:shield
-      count: 1
-      schema_version: 1
-    - ==: org.bukkit.inventory.ItemStack
-      DataVersion: 5023
-      id: minecraft:stone_axe
+      id: minecraft:golden_leggings
       count: 1
       components:
-        minecraft:enchantments: '{"minecraft:fortune":1,"minecraft:smite":1}'
+        minecraft:damage: '4'
       schema_version: 1
     - ==: org.bukkit.inventory.ItemStack
       DataVersion: 5023
-      id: minecraft:leather_chestplate
-      count: 1
+      id: minecraft:spruce_planks
+      count: 32
       schema_version: 1
     - ==: org.bukkit.inventory.ItemStack
       DataVersion: 5023
-      id: minecraft:diamond_helmet
-      count: 1
-      components:
-        minecraft:enchantments: '{"minecraft:fire_protection":1}'
-      schema_version: 1
-    - ==: org.bukkit.inventory.ItemStack
-      DataVersion: 5023
-      id: minecraft:diamond_boots
-      count: 1
-      components:
-        minecraft:damage: '28'
-      schema_version: 1
-    - ==: org.bukkit.inventory.ItemStack
-      DataVersion: 5023
-      id: minecraft:iron_helmet
-      count: 1
-      schema_version: 1
-    - ==: org.bukkit.inventory.ItemStack
-      DataVersion: 5023
-      id: minecraft:chainmail_helmet
-      count: 1
-      components:
-        minecraft:enchantments: '{"minecraft:binding_curse":1}'
-      schema_version: 1
-    - ==: org.bukkit.inventory.ItemStack
-      DataVersion: 5023
-      id: minecraft:netherite_boots
-      count: 1
+      id: minecraft:stone
+      count: 32
       schema_version: 1
     - ==: org.bukkit.inventory.ItemStack
       DataVersion: 5023
       id: minecraft:phantom_membrane
-      count: 2
+      count: 1
       components:
-        minecraft:lore: '[{color:"gray",text:"Poder aleatório do RandomKits"},{color:"dark_gray",text:"Clique
-          direito para ativar"}]'
+        minecraft:lore: '[{color:"gray",text:"Velocidade III por 5 segundos e remove
+          lentidão."},{color:"yellow",text:"Ativação: clique direito (ar ou bloco)
+          para usar."}]'
+        minecraft:max_stack_size: '1'
         minecraft:custom_name: '{color:"light_purple",text:"Passos Do Espectro"}'
         minecraft:custom_data: '{PublicBukkitValues:{"randomkits:randomkits_power":"passos-do-espectro"}}'
       schema_version: 1
     - ==: org.bukkit.inventory.ItemStack
       DataVersion: 5023
+      id: minecraft:water_bucket
+      count: 1
+      schema_version: 1
+    - null
+    - null
+    - null
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:potion
+      count: 1
+      components:
+        minecraft:lore: '[{color:"gray",italic:0b,text:"Imune ao fogo."}]'
+        minecraft:potion_contents: '{potion:"minecraft:long_fire_resistance"}'
+        minecraft:custom_name: '{color:"gold",italic:0b,text:"Poção Ígnea"}'
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:blaze_rod
+      count: 1
+      components:
+        minecraft:lore: '[{color:"gray",text:"Força II, Velocidade I e Resistência
+          I por 6 segundos."},{color:"yellow",text:"Ativação: clique direito (ar ou
+          bloco) para usar."}]'
+        minecraft:max_stack_size: '1'
+        minecraft:custom_name: '{color:"light_purple",text:"Furia Do Berserker"}'
+        minecraft:custom_data: '{PublicBukkitValues:{"randomkits:randomkits_power":"furia-do-berserker"}}'
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:cobweb
+      count: 6
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
       id: minecraft:cooked_beef
+      count: 29
+      schema_version: 1
+    - null
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:stone_bricks
       count: 64
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:shield
+      count: 1
+      components:
+        minecraft:item_model: '"orbit:vip/hypernova-escudo"'
+        minecraft:enchantments: '{"minecraft:unbreaking":2}'
+      schema_version: 1
+    - null
+    - null
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:diamond_sword
+      count: 1
+      components:
+        minecraft:item_model: '"orbit:vip/hypernova-espada"'
+        minecraft:custom_name: '{extra:[{color:"#FF3D81",text:"E"},{color:"#F63B89",text:"s"},{color:"#EE3892",text:"p"},{color:"#E5369A",text:"a"},{color:"#DC34A3",text:"d"},{color:"#D432AB",text:"a"},{color:"#CB2FB3",text:"
+          "},{color:"#C22DBC",text:"H"},{color:"#BA2BC4",text:"y"},{color:"#B129CD",text:"p"},{color:"#A826D5",text:"e"},{color:"#A024DD",text:"r"},{color:"#9722E6",text:"n"},{color:"#8E20EE",text:"o"},{color:"#861DF7",text:"v"},{color:"#7D1BFF",text:"a"}],italic:0b,text:""}'
+        minecraft:enchantments: '{"minecraft:unbreaking":2}'
+        minecraft:damage: '5'
+      schema_version: 1
+    - null
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:diamond_axe
+      count: 1
+      components:
+        minecraft:item_model: '"orbit:vip/hypernova-machado"'
+        minecraft:enchantments: '{"minecraft:efficiency":2}'
+        minecraft:damage: '2'
+      schema_version: 1
+    - null
+    - null
+    - null
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:blaze_powder
+      count: 1
+      components:
+        minecraft:lore: '[{color:"gray",text:"Cura 4 corações, regeneração II por
+          5 segundos e escudo de absorção."},{color:"yellow",text:"Ativação: clique
+          direito (ar ou bloco) para usar."}]'
+        minecraft:max_stack_size: '1'
+        minecraft:custom_name: '{color:"light_purple",text:"Coracao Da Fenix"}'
+        minecraft:custom_data: '{PublicBukkitValues:{"randomkits:randomkits_power":"coracao-da-fenix"}}'
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:water_bucket
+      count: 1
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:wind_charge
+      count: 27
+      components:
+        minecraft:lore: '[{color:"gray",italic:0b,text:"Suba e caia com a maça."}]'
+        minecraft:custom_name: '{color:"white",italic:0b,text:"Carga de Vento"}'
+      schema_version: 1
+    armor:
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:iron_boots
+      count: 1
+      components:
+        minecraft:item_model: '"orbit:skin/vip-blazar-botas"'
+        minecraft:equippable: '{asset_id:"orbit:vip-blazar",equip_sound:"minecraft:item.armor.equip_iron",slot:"feet"}'
+        minecraft:enchantments: '{"minecraft:feather_falling":2,"minecraft:protection":1}'
+        minecraft:damage: '22'
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:iron_leggings
+      count: 1
+      components:
+        minecraft:item_model: '"orbit:skin/vip-blazar-calca"'
+        minecraft:equippable: '{asset_id:"orbit:vip-blazar",equip_sound:"minecraft:item.armor.equip_iron",slot:"legs"}'
+        minecraft:enchantments: '{"minecraft:fire_protection":2}'
+        minecraft:damage: '22'
+      schema_version: 1
+    - ==: org.bukkit.inventory.ItemStack
+      DataVersion: 5023
+      id: minecraft:diamond_chestplate
+      count: 1
+      components:
+        minecraft:item_model: '"orbit:skin/vip-blazar"'
+        minecraft:equippable: '{asset_id:"orbit:vip-blazar",equip_sound:"minecraft:item.armor.equip_diamond",slot:"chest"}'
+        minecraft:enchantments: '{"minecraft:protection":1,"minecraft:thorns":1}'
+        minecraft:damage: '26'
       schema_version: 1
     - ==: org.bukkit.inventory.ItemStack
       DataVersion: 5023
       id: minecraft:iron_helmet
       count: 1
-      schema_version: 1
-    - ==: org.bukkit.inventory.ItemStack
-      DataVersion: 5023
-      id: minecraft:snowball
-      count: 7
-      schema_version: 1
-    armor:
-    - ==: org.bukkit.inventory.ItemStack
-      DataVersion: 5023
-      id: minecraft:netherite_boots
-      count: 1
       components:
-        minecraft:damage: '81'
-      schema_version: 1
-    - ==: org.bukkit.inventory.ItemStack
-      DataVersion: 5023
-      id: minecraft:netherite_leggings
-      count: 1
-      components:
-        minecraft:damage: '81'
-      schema_version: 1
-    - ==: org.bukkit.inventory.ItemStack
-      DataVersion: 5023
-      id: minecraft:netherite_chestplate
-      count: 1
-      components:
-        minecraft:damage: '81'
-      schema_version: 1
-    - ==: org.bukkit.inventory.ItemStack
-      DataVersion: 5023
-      id: minecraft:netherite_helmet
-      count: 1
-      components:
-        minecraft:damage: '81'
+        minecraft:item_model: '"orbit:vip/coroa-blazar"'
+        minecraft:equippable: '{equip_sound:"minecraft:item.armor.equip_iron",slot:"head"}'
+        minecraft:enchantments: '{"minecraft:protection":1}'
+        minecraft:damage: '22'
       schema_version: 1
     offhand:
       ==: org.bukkit.inventory.ItemStack
@@ -243,7 +262,9 @@ worlds:
       id: minecraft:shield
       count: 1
       components:
-        minecraft:damage: '86'
+        minecraft:item_model: '"orbit:vip/blazar-escudo"'
+        minecraft:enchantments: '{"minecraft:unbreaking":2}'
+        minecraft:damage: '8'
       schema_version: 1
     ender-chest:
     - null
@@ -342,8 +363,8 @@ worlds:
     - null
     offhand:
       ==: org.bukkit.inventory.ItemStack
-      schema_version: 1
       id: minecraft:air
+      schema_version: 1
       DataVersion: 5023
     ender-chest:
     - null
@@ -418,8 +439,8 @@ worlds:
     - null
     offhand:
       ==: org.bukkit.inventory.ItemStack
-      schema_version: 1
       id: minecraft:air
+      schema_version: 1
       DataVersion: 5023
     ender-chest:
     - null
@@ -783,8 +804,8 @@ worlds:
     - null
     offhand:
       ==: org.bukkit.inventory.ItemStack
-      schema_version: 1
       id: minecraft:air
+      schema_version: 1
       DataVersion: 5023
     ender-chest:
     - null
@@ -859,8 +880,8 @@ worlds:
     - null
     offhand:
       ==: org.bukkit.inventory.ItemStack
-      schema_version: 1
       id: minecraft:air
+      schema_version: 1
       DataVersion: 5023
     ender-chest:
     - null
@@ -935,8 +956,8 @@ worlds:
     - null
     offhand:
       ==: org.bukkit.inventory.ItemStack
-      schema_version: 1
       id: minecraft:air
+      schema_version: 1
       DataVersion: 5023
     ender-chest:
     - ==: org.bukkit.inventory.ItemStack

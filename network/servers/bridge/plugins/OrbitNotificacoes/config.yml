@@ -1,0 +1,41 @@
+# Orbit Notificações. O banco vem de network/orbit-stats.yml (o mesmo do OrbitStats).
+# Tempo (dias) até uma notificação sumir, lida ou não.
+dias-ate-sumir: 10
+# De quantos em quantos segundos este servidor procura notificações novas dos jogadores que estão nele.
+segundos-entre-verificacoes: 8
+# Máximo de notificações mostradas por jogador.
+maximo-por-jogador: 60
+
+# Boas-vindas ao autenticar. Título e subtítulo aparecem no centro da tela.
+boas-vindas:
+  ativo: false
+  # O título espera o resource pack terminar de carregar. Se nenhum resultado chegar, mostra depois deste tempo.
+  espera-maxima-segundos: 12
+  primeira-vez:
+    titulo: '<gradient:#c084fc:#7c3aed><bold>Bem-vindo à Rede Orbit</bold></gradient>'
+    subtitulo: '<gray>Use <white>/ajuda</white> ou <white>/modos</white>'
+    chat:
+      - '<light_purple>Dica:</light_purple> <gray>use <white>/ajuda</white> ou <white>/modos</white>, ou clique com o botão direito no seu controle.'
+      - '<light_purple>Textura bugada?</light_purple> <gray>Use <white>/textura</white> e depois aperte <white>F3 + T</white>.'
+    # Só aparece para conta que não é original (veja premium-placeholder).
+    aviso-pirata:
+      - '<yellow>Atenção:</yellow> <gray>sua conta não é original. Se o dono original do nick <white>{nick}</white> entrar na Rede Orbit, você perde esse nome.'
+      - '<gray>Guarde sua senha e, se puder, escolha um nick que seja só seu.'
+  retorno:
+    titulo: '<gradient:#c084fc:#7c3aed><bold>Bem-vindo de volta</bold></gradient>'
+    subtitulo-sem-notificacoes: '<gray>Rede Orbit'
+    subtitulo-com-notificacoes: '<gray>Você tem <white>{n}</white> {notificacoes}. Use <white>/notificacoes</white>'
+  # Como saber se a conta é original. O FastLogin publica o estado pelo PlaceholderAPI; confirme o nome do
+  # placeholder depois de instalar. Se o placeholder não resolver, o aviso de conta pirata NÃO é mostrado.
+  premium-placeholder: '%fastlogin_status%'
+  premium-valor: 'premium'
+  pirata-valor: 'cracked'
+
+# Ações dos botões. A notificação guarda só o id da ação e o alvo (nick); o comando é montado aqui.
+acoes:
+  amigo_aceitar:
+    rotulo: '<green>Aceitar'
+    comando: 'amigo aceitar {alvo}'
+  amigo_negar:
+    rotulo: '<red>Recusar'
+    comando: 'amigo negar {alvo}'

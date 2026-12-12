@@ -11,10 +11,10 @@
 # (so on the first start). /dialog-samples opens a menu of them; only players
 # with dialogengine.samples (ops) can open them. Set this to false and delete
 # the folder to be rid of them for good.
-samples: true
+samples: false
 
 # Nudges you in the console on startup and in chat on join when an update is out.
-update-check: true
+update-check: false
 
 # Anonymous usage count, and the only telemetry Dialog Engine has: every 30
 # seconds it sends a random id, how many players are online and the names of

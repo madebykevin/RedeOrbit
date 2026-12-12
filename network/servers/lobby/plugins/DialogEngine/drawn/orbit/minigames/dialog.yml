@@ -1,0 +1,187 @@
+# A drawn dialog: Studio's dialog editor document, as YAML.
+# Edit it with /de edit, or by hand here and run /de reload: a changed
+# file is redrawn by Studio (resourcepack.ai), which needs the internet.
+# A clickable piece's command can be Dialog Engine actions, e.g.
+#   value: "[console] give {player} diamond; [message] <green>Here you go"
+title: ' '
+hideTitle: true
+tooltipStyle:
+  background: '#050506ff'
+  border: '#a877ff'
+  borderBottom: '#543c80'
+  title: '#cfb4ff'
+  text: '#b2b2b8'
+style: dialog
+document:
+  column:
+  - column:
+    - text: MINI-GAMES
+      style: heading
+      color: '#ffc2d9'
+      align: center
+      scale: 2
+      fill2: '#8c065d'
+      shadow: '#000000'
+      w: grow
+    w: grow
+    h: fit
+    gap: 2
+    pad: 6
+    align: start
+    cross: start
+    style:
+      fill: '#cf6b9b'
+      fill2: '#4f0b00'
+      corner: 3
+      bevel: true
+      shadow: true
+  - row:
+    - column:
+      - icon: img:r4ndkit01
+        size: 32
+      - space: 6
+      - text: Random Kits
+        style: heading
+        align: center
+        scale: 1
+        w: grow
+      - text: '%orbitnet_randomkits_texto%'
+        style: muted
+        align: center
+        scale: 1
+        w: grow
+        color: '#ff5361'
+        looks:
+        - when:
+          - value: '{%orbitnet_randomkits_up%}'
+            is: '!='
+            to: ''
+          color: '#00ff15'
+      - space: 6
+      - button: '%orbitnet_randomkits_botao%'
+        color: '#7a3dff'
+        look: light
+        skin: pill
+        w: grow
+        onClick:
+          action: run_command
+          value: '[actionbar] %orbitnet_randomkits_aviso%; [if] %orbitnet_randomkits_up% == 1; [player] jogar randomkits'
+        looks:
+        - when:
+          - value: '{%orbitnet_randomkits_down%}'
+            is: '!='
+            to: ''
+          color: '#3a3838'
+      w: 93
+      h: fit
+      gap: 3
+      pad: 4
+      align: start
+      cross: center
+      surface: well
+    - column:
+      - icon: img:br1dge002
+        size: 32
+      - space: 6
+      - text: The Bridge
+        style: heading
+        align: center
+        scale: 1
+        w: grow
+      - text: '%orbitnet_bridge_texto%'
+        style: muted
+        align: center
+        scale: 1
+        w: grow
+        color: '#ff5361'
+        looks:
+        - when:
+          - value: '{%orbitnet_bridge_up%}'
+            is: '!='
+            to: ''
+          color: '#00ff15'
+      - space: 6
+      - button: '%orbitnet_bridge_botao%'
+        color: '#7a3dff'
+        look: light
+        skin: pill
+        w: grow
+        onClick:
+          action: run_command
+          value: '[actionbar] %orbitnet_bridge_aviso%; [if] %orbitnet_bridge_up% == 1; [player] jogar bridge'
+        looks:
+        - when:
+          - value: '{%orbitnet_bridge_down%}'
+            is: '!='
+            to: ''
+          color: '#3a3838'
+      w: 93
+      h: fit
+      gap: 3
+      pad: 4
+      align: start
+      cross: center
+      surface: well
+    w: grow
+    h: fit
+    gap: 4
+    pad: 0
+    align: center
+    cross: center
+  - row:
+    - button: Voltar
+      icon: ui:caret-left
+      color: '#2f3330'
+      look: light
+      skin: pill
+      w: fit
+      onClick:
+        action: run_command
+        value: '[open] orbit:modos'
+    - button: Fechar
+      icon: ui:cross
+      color: '#ff5b53'
+      look: light
+      skin: pill
+      w: fit
+      onClick:
+        action: close
+        value: ''
+    w: grow
+    h: fit
+    gap: 4
+    pad: 0
+    align: center
+    cross: center
+  w: grow
+  h: fit
+  gap: 8
+  pad: 6
+  align: center
+  cross: center
+  theme: deepslate
+contentWidth: 300
+columns: 1
+canCloseWithEscape: true
+pause: true
+showWarning: false
+afterAction: seamless
+drawButtons: false
+buttonPlacement: footer
+nudge:
+  x: 0
+  y: 0
+buttons:
+- id: close
+  label: Close
+  width: 200
+  action: none
+  value: ''
+inputs: []
+studioImages:
+- id: r4ndkit01
+  name: randomkits_icon
+  png: iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAEYklEQVR4AcXBT2je9R0H8NcTH4bLAyYIjgmyVdxBdjD3LDvssoURRMSqpRT/bF522sFz0R497RIE/07qGExPo4y4ncSSw2DDBOekTBq1UE+SDpLJ/H7eX39P8JFSWo0o9fUauczy/GJ3HWzu7458ZuQzy/OL/fQvF1wPJ/5yyeb+7sjgBoPl+cX+4uqCdNJJJ5100kknnXTSSSeddNJJJ5100kknnXTSSSeddNK550c3+ud7oyc++OTjJ0fL84v9uZ8v+Db8+q+XjA0qvjVzBhUqVKhQ4Y171y08s6VChQoVKlSoUKFChQoVKlSoUKFChTfuXbfwzJYKFSoOzBm00EILLbSwtrrizMZZNz+3pYUWWmihhRZaaKGFFlpooYUWWmhh8751a6srplpoocWBOYMKFSpUqHDx4SVrqyvObJz1vRe2VKhQoUKFChUqVKhQoUKFCn+/f93a6oqpiw8vqVCh4sCcQRVVVFFFFVVcOLFkbXXFmY2zbv39liqqqKKKKqqooooqqqiiin88uG5tdcXUhRNLqqiiiioH5gxaaKGFFlpooYWd40vWVlec2TjrttNbWmihhRZaaKGFFlpo4c3j69ZWV0ztHF/SQgsttNDiwJxBhQoVKlSoUKHCu8eWrK2uOLNx1pE/bKlQoUKFChUqVHjrxLq11RVT7x5bUqFChQoVKg6MDSq+1LkHlpz6V3fqcV/u8d9YW9127oElX2ZsUHFoOxf+41rOv3fR1M9+8lP/PrrkMMYGLb6SzSN3mVre2TazeeQuU7e+/pqpFocyNqj4xlUcytig4itZ3tl2peWdbeffu2im4lDGBi0jh9NdbvPIXaaWd7ZdqWXkMMYGFd+4ikMZG1Rc1dFn90y98tjE1SzvbLuWigNHn90z9cpjE1czNmjxhY4+u+ePv5qYenP7Hft3329q/s9/MrN/9/2mbn39NVMtHHt+z0yLq5ozqFChQoUKFV5+ZGLm2PN7vopjz++ZefmRiQoVKlSoODBanl/sj9y+6Is89NKeqR+sftdhvb/xP1MvPTRxLS+e3zU2qPhCp04umHp/45KpF05MXMujp/fMnDq5wA+57XxzLXMGLbTQQgsttNDChdvHrvTo6T0ttNBCCy08enrPzDPHJ2Yu3D7WQgsttNDiwJxBFVVUUUUVVXx4x9jMLeeapx+cmKmiiiqqqPK5px+cqOKWc83Mh3eMVVFFFVUOjJbnF/t93190pY/uHJu5+Z3m6/jozrGZm99pZl79cNfYoMWB3766Z+bUyQVTN73dNF/PTW83//3x2MlTl8z87r6JqbFBxVVN3mrKN2PyVnO5igNzBhUqPHXPxMyN202FChUqVKhQoUKFChUqVKhQoUKFChUqPvfUPRMVB0YGy/OL/ReLi66n13Z3be7vjm4w+OCTj5/8f3niyHdulE466aSTTjrppJNOOumkk0466aSTTjrppJNOOumkk87fLu3a3N8dGYxcZnl+sbsONvd3Rz7zKcyYBs6pgqznAAAAAElFTkSuQmCC
+- id: br1dge002
+  name: bridge_icon
+  png: iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAEzUlEQVR4AcXBzWskCQHG4d/7VnV1kk51EmprSmXAKEt7WF3Ey1yEXU+e/bh6Ef8LPeweBPFf0KsI6i6yIB5UxsASmIsHcVkMYrI4IGVNmaQ76Z7+qC6rximJwRCXZSfPI66I4lHNC7CYHInnxHNRPKp78cu8CMvJX1hMjkRDNKJ4VPeHI16k+fiIxeRIiuJRvTH8HHfh6fjPmIYwwggjjDDCCCOMMMII8+7BOwgjjDDCCCOMMMIII4wwwrx78A7CCCOMMMK0FMWjejB8hesODt7mtde+zsfpcvwepiEZyUhGMpJ5/fVvIhnJSEYykpGMZCQjGclIRjKSOTh4G8lIRjKSkYxkJCMZyUimpSge1fHOq9yFyfkfMQ1jjHn4+59jjDHGGGOMMcYYY4wxxhhjjDHGGGOMMcYYY4wxxhhjjDHGtBTFo3p390vchbOzP2AawggjjDDCCCOMML99+FOEEUYYYYQRRhhhhBFGGGGEEUYYYYQRRhhhhGmZhjHGGGOMMcYYY8xXv/ItjDHGGGOMMcYYY4wxxhhjjDHGGGOM+c3Dn2CMMca0FMWj+qXdB9yFJ2ePCGlI5q6ENIy5KyENYVofPBhzk08/GvJhfP77P+Ymf/rud+iENCTROjs95SY/+vY/2N+/z8nJY/b373Ny8pj9/fucnDxmf/8+JyeP+doPcjrnxzNuIolOSEOY2/zq8BgOj3nm8JhnDo955vCYf9vi/yFMJ6RhTOt7r36ZsshJ0oxOWeQkacav33qZ23wi4z++ePZDyiInSTM6ZZGTpBl/x3RCGpJplUXOdUmaURY5kvmwkjSjUxY5SZrRkkwnpCFEK0nvcVVZ5CRpRpJmiIKPIkkzOkJ0TMMYY65L0oyOMcYYY4wxxhhjjDHGGGPMVWWR0ymLHGOMaZmGMMJcVxY5HWGEEUYYYYS5OPsbwggjjDDCtMoip5WkGWWR0xFGmFZIQzJXlUVOkmYkaUZHMp3x6TFXTc4+oDPc+wytsshJ0oyryiInSTOkczohDWNaZZHTStKM64xpnZ/+lX6wQS+ICBQgmbpeU9UVy2rB5PSEnb3PkqQZZZHTStKMJM1olUWO2aIT0hCilaQZZZFzXVnkiAHV9An3Bp+iH24SBX1ChUiirmtW9YpFNWe+mjGblpTFlFaSZlyVpBnigk5IQzKtg19OgRiY8t9iwvmY3c17bPVitnoD+sEmPfeQTF2vWa6XzKsZ0+Ul0+WE9383ptoYAlOuk0wnpGHMbYb9PeJol7i/w3ZvyGZvQD/YIFBAVVfMq6fMlpdchGN6jrACzqm5TUhDmNtshlsMopg42mHY32MY7bAVxfTcY7leMl1MGAfnSGJdr1mtl4yrKbcJqkX55ukqf+Pe4BWEEEIIIYQQYlAt2exts9UbMOjFbEcx2/0ddvp7pFufpK5rVnXFar1gWS1YrOcsqjnr5QUrhwghhBBCCPF+8QsWkyMFNKpF+eY/V/kb2fYXkIQkJCEJSawcsomJgj69ICJ0j0BmTc10ecFsNWW2vGC6umS2umS2mjJbXjKWkIQkJCEJSbxX/IzF5Eg0xBVRPKq5wYOXvkEc7RL3d9juDdnsDegHGwQKqOqKefWU2fKSi+WYyfycyeKMR0/e4n9ZTI7Ec/8CcNxu6FMFP7AAAAAASUVORK5CYII=

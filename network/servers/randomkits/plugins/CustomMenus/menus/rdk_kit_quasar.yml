@@ -1,0 +1,163 @@
+id: rdk_kit_quasar
+title: <bold><gradient:#00D5FF:#005368>Prévia do kit QUASAR</gradient></bold>
+rows: 4
+columns: 9
+scope: randomkits
+appearance:
+  style: VANILLA
+items:
+  '0':
+    material: IRON_SWORD
+    amount: 1
+    glow: false
+    hidden: false
+    use-held-item: true
+    show-native-info: true
+    held-item: H4sIAAAAAAAA/3XQu07DMBQG4L8thRAWpHJZkZgR6SW3brl1Z2GtTGJUS7UdbAd4G1617YAjV4qnI33n/LaPD0xwUxJD3qnSTApg9udhzBrccSZorcinWTMlxVb/SNVMMK1lJwyAkQ+/lryVggqjPaffUL7lsqF7PEr1wcz6m7WvXx3RRL1Q3ZKG+Hjo+6mod0QYfgqaYNaD3hHVCqr18b4xfNz3VHfaSL4VhNMRLpkhe1bjGlP6a9QxHbj1Tm/dS4Wr5yAow83Gw4U5MkYVHCuKTWhNn9mqyq21ruV5NbdGzmxRxtYa17KsKIfmsnmxtPbkWprk6VBmGmSVNelaEmerocy4SjNrb2cWpYG1zrWoTKKhP0SruBjaZ1jEi6G5cBkl1hT+y9M5AIBWwFyoAgAA
+  '1':
+    material: BOW
+    amount: 1
+    glow: false
+    hidden: false
+    use-held-item: true
+    show-native-info: true
+    held-item: H4sIAAAAAAAA/3XQwVLCMBAG4K0FLXXEg8KZGc8qiKUtt5bSuxevTNpGzNgkJU1En8ZXtT2QEmbIcb/s5t+4ADZcJ0iidyxqwhnA3Z8DF6SAG0oYzgX6kMuM723o51wxCQCWC27OacUZZrJ24L67SCSmG8oLXMKIi4zI5TepnncK1Ug8IpHzAQy72yUX2G0HWnBJJCpJDg70JP6RME5IXSHB68lO4QmmlRIC0SenTdG0QW8r0C+4MO6mYZZ/IiZpG8qG2w4q1Uj7jH0cVbFMYPRF2LahC7OB77Foq80Do66cq1pyumGI4i7wAPpNXoHaPYY63tXDdJp4aXpYx4rAsFWczrWJE5utA225abGfrLRx06IkmWmbnNh85WkrTAvDODw3M0ij9bmZgRe9aHszzY/DhTZ1YrMg1oZMW/h+92e1aV7iv57r8+aL4Og/LehlvCysQ6k9/+XrHyrqAgAA
+  '2':
+    material: DIAMOND_AXE
+    amount: 1
+    glow: false
+    hidden: false
+    use-held-item: true
+    show-native-info: true
+    held-item: H4sIAAAAAAAA/02NOw7CMBBEh0RIkSn5iEsg+tScgTZa7I1YCe8mjoPgNFwVU4Vimhm9Nw6osblQpiunSUyB7adBJQH7KMo+UZ/bIBRNQ0cvrrH2NmsGsHJw3uJgypqnBrsFkMyxixb4gaOlm+T2KcN5nGmidIrk7xTM4bAArKXTHH+m+t/EfS9eyvwuj1XJF9E0oEOyAAAA
+  '3':
+    material: WATER_BUCKET
+    amount: 1
+    glow: false
+    hidden: false
+    use-held-item: true
+    show-native-info: true
+    held-item: H4sIAAAAAAAA/+NiYGBm4HZJLEkMSy0qzszPY2AQns/BwJSZwiCWm5mXmlyUmFZiVZ5YkloUn1SanJ1awszAmpxfmlfCwMDAyAAAh2E3JT8AAAA=
+  '4':
+    material: COBWEB
+    amount: 8
+    glow: false
+    hidden: false
+    use-held-item: true
+    show-native-info: true
+    held-item: H4sIAAAAAAAA/+NiYGBm4HZJLEkMSy0qzszPY2AQns/BwJSZwiCQm5mXmlyUmFZilZyfVJ6axMzAmpxfmlfCwMDAwQAAg34elzkAAAA=
+  '5':
+    material: STONE_BRICKS
+    amount: 64
+    glow: false
+    hidden: false
+    use-held-item: true
+    show-native-info: true
+    held-item: H4sIAAAAAAAA/+NiYGBm4HZJLEkMSy0qzszPY2AQns/BwJSZwiCWm5mXmlyUmFZiVVySn5can1SUmZxdzMzAmpxfmlfCwMDgwAAAGcoZXT8AAAA=
+  '6':
+    material: GOLDEN_APPLE
+    amount: 2
+    glow: false
+    hidden: false
+    use-held-item: true
+    show-native-info: true
+    held-item: H4sIAAAAAAAA/+NiYGBm4HZJLEkMSy0qzszPY2AQns/BwJSZwiCWm5mXmlyUmFZilZ6fk5KaF59YUJCTyszAmpxfmlfCwMDAxAAAIsWezT8AAAA=
+  '7':
+    material: COOKED_BEEF
+    amount: 32
+    glow: false
+    hidden: false
+    use-held-item: true
+    show-native-info: true
+    held-item: H4sIAAAAAAAA/+NiYGBm4HZJLEkMSy0qzszPY2AQns/BwJSZwiCam5mXmlyUmFZilZyfn52aEp+UmprGzMCanF+aV8LAwKDAAABlIBcJPgAAAA==
+  '8':
+    material: PRISMARINE_CRYSTALS
+    amount: 1
+    glow: false
+    hidden: false
+    use-held-item: true
+    show-native-info: true
+    held-item: H4sIAAAAAAAA/22RvW5UMRCFh/ygzQWlWISEFCFNGYqkgFTbAWkoIkGT9mpiT5bR2p6bsb3J8jIoSkFFmSe4LxavSLINrjw//s45cgewDa9OqdA5WxZNAG9+T2BLPLyPktgZXZbZYJIjWat7Z6tcKORt2HVaUwGAFx10TuOgiVNpg3ebh5Fu+rbuFn2WX7ze3YP9zTiocde6W5M1rVWwMzdaTWCn8E2BH181zTkQ1ojkl83geGuiuJQ8/l1ymOFHdGo0/hnvOaNn9JQUGUMzIn68UxzU8AQzz2vymo/hWejlikPQ6yepT5+LLNegO52hC3JVG0yMpSgekqFWvAjq9AMOZM1QJjuGDt5usriai8Y+UeRnkddB5j9LP1QbAj9JTc/UvHjCU8VvqaVK+l+Sb5/SwfR7vQjivtTFQso5hcp5AgdGLU5snTzbXPtBr9lgGv/xj7weySO/nQdlRsND6gEAAA==
+  '9':
+    material: ARROW
+    amount: 32
+    glow: false
+    hidden: false
+    use-held-item: true
+    show-native-info: true
+    held-item: H4sIAAAAAAAA/+NiYGBm4HZJLEkMSy0qzszPY2AQns/BwJSZwsCfm5mXmlyUmFZilVhUlF/OzMCanF+aV8LAwKDAAACzKhehOAAAAA==
+  '10':
+    material: SPECTRAL_ARROW
+    amount: 8
+    glow: false
+    hidden: false
+    use-held-item: true
+    show-native-info: true
+    held-item: H4sIAAAAAAAA/2XOOwpCMRCF4eOTawQFRbC8K3AB1mJnY2ErQxw1kGRkMr5W41a9NlrY/+fjOKCD4YqMdqwlSAamrwrtcMA8hcxe6WjLcmFvSnFPqnLvoOflmg1A5eC8pItkzlYGGP02UZRdk7Ra6AejGDwqdI0fhvGWbxwp1VJTvMmi+oBNj+5J6QmH2Y/x12KS9pkS/0OTdWR/plJvSD0dRKl8rf6TY5R78+ANYU0TKeQAAAA=
+  '18':
+    material: IRON_BOOTS
+    amount: 1
+    glow: false
+    hidden: false
+    use-held-item: true
+    show-native-info: true
+    held-item: H4sIAAAAAAAA/1WQQU4DMQxFfztFiqYbJBASYsEJWvZdcwa2kSfjoVGTOE08XIerkraLDguv/P387B7osP0kpS8u1UsCnn4N1n7Ec/SJXaFJD75IsoOI1g4PTuakAFY9eicxS+KktV/m+Tz7nGkIbLCpQRSbiVkNDNXKahv9Ucrg9fDj8+48U6VisL2O2dr4I94X25XjnkqUsr8lLjow/wRbxEYZOeDtBq4nnz7u9N0gSk3yZSGZ3JGSxot9h9d7Y2LSIxc7UQg+fbdT191yWS6i7PT6LKxa/QF31z4bRQEAAA==
+  '19':
+    material: IRON_LEGGINGS
+    amount: 1
+    glow: false
+    hidden: false
+    use-held-item: true
+    show-native-info: true
+    held-item: H4sIAAAAAAAA/02QMU4DMRBFf9ggWU6DBIKCghMk9Kk5A+1q4jWLhT3jeGa5DldlNymyxXT/v/80Huiw+yCjz9g0CQOPfw53acBLSRxDoy87pibc5ziOiUftcB9kYgOw8fBBShWObOrxdKvE85RqpVOODlvNYtjOAHVwpBqtnwcepJ2SHX9T3Z8nUmoOu0ut15k/4G0lYLEcqBVph2tiMYJbDy6RvsgQM16vYP1J/H6j7wPlQB7PK0kO38RWFvtuDatNLAa7/AOb+f4BHEnEPCgBAAA=
+  '20':
+    material: DIAMOND_CHESTPLATE
+    amount: 1
+    glow: false
+    hidden: false
+    use-held-item: true
+    show-native-info: true
+    held-item: H4sIAAAAAAAA/02QzUpDMRCFj70KId0U/FkJgnvbfdc+g9swTUaamr8mc30dX9XECreLgQMz53yH0cCE9TsJfXBtPifg/kdh5R2eo09sK33K3nmKOTljj9ykBBKecGfznATAjYa2OZacOEnTeFh8fJ59KXQIrHDbQpbuGhEKilpjMR2zyfXgZf/ty9t5pkZVYf3nM60DHF6XOC8ct1RjrtvLxX8vqGvouDIxOw54vGS3L592C0Dj6apiskdKEkf3CS/LotR8Yis+sOlShhzfwarPL5M9xlY2AQAA
+  '21':
+    material: IRON_HELMET
+    amount: 1
+    glow: false
+    hidden: false
+    use-held-item: true
+    show-native-info: true
+    held-item: H4sIAAAAAAAA/02QvXLCMBCEl5jMaETDTH7K8ARAT51nSOs55MtYg3UnpHNeh1eNDQUurtv9dm890GDzTUY/XGpUAd5uDi+xw0eKwqHQr51iUWl7HhJbg9egoxiAlYcPmrIKi1WP96eBr2PMmc4DO6zroIZ1z9Q5OKqVrZ3wWy3naKe/mPfXkSoVh83d1taJ32G3iDdOBypJy+GhmPvALQNnSZu04wFfD3C9RDk+6ftAmQIbe3wuekroSSzNDzRLXi5qHOw+CFbT/QNviGW9KQEAAA==
+  '22':
+    material: SHIELD
+    amount: 1
+    name: <white> Escudo (mão secundária)
+    glow: false
+    hidden: false
+    use-held-item: true
+    show-native-info: true
+    held-item: H4sIAAAAAAAA/02NMQ7CMBAEl1hIkWmQQPAKRJ+aN9Aixz7Iifgc7DPf4auEKhTTjWYsYLC5OHVXyoWTALtPi4YDtpGFfHZ37crANAaDtU9VFMDKwvoUpyQkWlrsF5eV4i2mQCOOKfes3Zun86u64vKJiq8hWRwWn8QPTjT+QuY/VKXP5J4sj3nYzHwBm9HmYKwAAAA=
+  '30':
+    material: LIME_CONCRETE
+    amount: 1
+    name: <bold><green>Confirmar e equipar</green></bold>
+    lore:
+    - <yellow>Substitui seu inventário atual.
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: randomkits.kit.confirm|quasar
+  '32':
+    material: ARROW
+    amount: 1
+    name: <yellow>Voltar aos kits
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: OPEN_MENU
+        value: rdk_kits

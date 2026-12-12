@@ -1,0 +1,14 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "orbit:armadura-supernova"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "orbit:armadura-supernova"
+      }
+    ]
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "orbit:armadura-nebulosa"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "orbit:armadura-nebulosa"
+      }
+    ]
+  }
+}

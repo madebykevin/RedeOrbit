@@ -1,282 +1,354 @@
-[00:28:02] [ServerMain/INFO]: [bootstrap] Running Java 25 (Java HotSpot(TM) 64-Bit Server VM 25.0.1+8-LTS-27; Oracle Corporation null) on Windows 11 10.0 (amd64)
-[00:28:02] [ServerMain/INFO]: [bootstrap] Loading Paper 26.3-253-main@63e41db (2026-11-15T17:14:05Z) for Minecraft 26.3
-[00:28:02] [ServerMain/INFO]: [PluginInitializerManager] Initializing plugins...
-[00:28:04] [ServerMain/INFO]: [PluginInitializerManager] Initialized 25 plugins
-[00:28:04] [ServerMain/INFO]: [PluginInitializerManager] Paper plugins (3):
+[21:38:25] [ServerMain/INFO]: [bootstrap] Running Java 25 (Java HotSpot(TM) 64-Bit Server VM 25.0.1+8-LTS-27; Oracle Corporation null) on Windows 11 10.0 (amd64)
+[21:38:25] [ServerMain/INFO]: [bootstrap] Loading Paper 26.3-253-main@63e41db (2026-11-15T17:14:05Z) for Minecraft 26.3
+[21:38:25] [ServerMain/INFO]: [PluginInitializerManager] Initializing plugins...
+[21:38:27] [ServerMain/INFO]: [PluginInitializerManager] Initialized 32 plugins
+[21:38:27] [ServerMain/INFO]: [PluginInitializerManager] Paper plugins (3):
  - FancyHolograms (2.12.0), FancyNpcs (2.12.1), SyncmaticaPaper (0.3.0)
-[00:28:04] [ServerMain/INFO]: [PluginInitializerManager] Bukkit plugins (22):
- - AuthMe (6.0.1-b2770), CustomMenus (0.1.0), DialogEngine (0.8.1), GrimAC (2.3.75-c6e8b37), LPC (3.7.2), LuckPerms (5.5.71), NetworkGuard (0.1.0), OrbitAdmin (1.8.0), OrbitDialogRouter (1.0.0), OrbitIdentityMigration (1.0.0), PlaceholderAPI (2.12.3), ShapedPortals (2.0.0), SkinsRestorer (15.12.6), TAB (6.2.1), UnlimitedNameTags (2.0.1), ViaBackwards (5.12.3-SNAPSHOT), ViaVersion (5.12.3-SNAPSHOT), WorldEdit (7.4.6+7648-00664b0), WorldGuard (7.0.21+2424-da30a99), WorldGuardExtraFlagsPlus (4.4.6), packetevents (2.14.0), voicechat (2.6.25)
-[00:28:10] [DataConverter MCTypeRegistry init thread/INFO]: [ca.spottedleaf.dataconverter.minecraft.datatypes.MCTypeRegistry] Initialising converters for DataConverter...
-[00:28:10] [ServerMain/INFO]: [com.destroystokyo.paper.profile.PaperServicesDiscoveryService] Environment: Environment[discoveryUrl=https://discovery.minecraftservices.com/minecraft/client, name=PROD]
-[00:28:10] [DataConverter MCTypeRegistry init thread/INFO]: [ca.spottedleaf.dataconverter.minecraft.datatypes.MCTypeRegistry] Finished initialising converters for DataConverter in 549,7ms
-[00:28:12] [Worker-Main-1/INFO]: Loaded 1866 advancements
-[00:28:12] [Server thread/INFO]: Starting minecraft server version 26.3
-[00:28:12] [Server thread/INFO]: Loading properties
-[00:28:12] [Server thread/INFO]: This server is running Paper version 26.3-253-main@63e41db (2026-11-15T17:14:05Z) (Implementing API version 26.3.build.253-stable)
-[00:28:12] [Server thread/INFO]: [spark] This server bundles the spark profiler. For more information please visit https://docs.papermc.io/paper/profiling
-[00:28:13] [Server thread/INFO]: Server Ping Player Sample Count: 12
-[00:28:13] [Server thread/INFO]: Using 4 threads for Netty based IO
-[00:28:13] [Server thread/INFO]: [MoonriseCommon] Paper is using 3 worker threads, 1 I/O threads
-[00:28:13] [Paper FMA initialiser/INFO]: [ca.spottedleaf.moonrise.common.util.FMA] FMA supported: true as determined by performance comparison test
-[00:28:13] [Server thread/INFO]: Default game type: SURVIVAL
-[00:28:13] [Server thread/INFO]: Generating keypair
-[00:28:13] [Server thread/INFO]: Starting Minecraft server on *:25566
-[00:28:13] [Server thread/INFO]: Paper: Using Java compression from Velocity.
-[00:28:13] [Server thread/INFO]: Paper: Using Java cipher from Velocity.
-[00:28:14] [Server thread/INFO]: [SpigotLibraryLoader] [UnlimitedNameTags] Loading 3 libraries... please wait
-[00:28:14] [Server thread/INFO]: [SpigotLibraryLoader] [UnlimitedNameTags] Loaded library E:\RedeOrbit\network\servers\lobby\libraries\net\jodah\expiringmap\0.5.11\expiringmap-0.5.11.jar
-[00:28:14] [Server thread/INFO]: [SpigotLibraryLoader] [UnlimitedNameTags] Loaded library E:\RedeOrbit\network\servers\lobby\libraries\org\apache\commons\commons-jexl3\3.4.0\commons-jexl3-3.4.0.jar
-[00:28:14] [Server thread/INFO]: [SpigotLibraryLoader] [UnlimitedNameTags] Loaded library E:\RedeOrbit\network\servers\lobby\libraries\commons-logging\commons-logging\1.3.2\commons-logging-1.3.2.jar
-[00:28:14] [Server thread/INFO]: [SpigotLibraryLoader] [UnlimitedNameTags] Loaded library E:\RedeOrbit\network\servers\lobby\libraries\org\snakeyaml\snakeyaml-engine\2.7\snakeyaml-engine-2.7.jar
-[00:28:14] [Server thread/INFO]: [SpigotLibraryLoader] [AuthMe] Loading 15 libraries... please wait
-[00:28:14] [Server thread/INFO]: [SpigotLibraryLoader] [AuthMe] Loaded library E:\RedeOrbit\network\servers\lobby\libraries\ch\jalu\injector\1.0\injector-1.0.jar
-[00:28:14] [Server thread/INFO]: [SpigotLibraryLoader] [AuthMe] Loaded library E:\RedeOrbit\network\servers\lobby\libraries\javax\inject\javax.inject\1\javax.inject-1.jar
-[00:28:14] [Server thread/INFO]: [SpigotLibraryLoader] [AuthMe] Loaded library E:\RedeOrbit\network\servers\lobby\libraries\javax\annotation\javax.annotation-api\1.3.1\javax.annotation-api-1.3.1.jar
-[00:28:14] [Server thread/INFO]: [SpigotLibraryLoader] [AuthMe] Loaded library E:\RedeOrbit\network\servers\lobby\libraries\net\ricecode\string-similarity\1.0.0\string-similarity-1.0.0.jar
-[00:28:14] [Server thread/INFO]: [SpigotLibraryLoader] [AuthMe] Loaded library E:\RedeOrbit\network\servers\lobby\libraries\com\maxmind\geoip2\geoip2\4.3.0\geoip2-4.3.0.jar
-[00:28:14] [Server thread/INFO]: [SpigotLibraryLoader] [AuthMe] Loaded library E:\RedeOrbit\network\servers\lobby\libraries\com\maxmind\db\maxmind-db\3.1.1\maxmind-db-3.1.1.jar
-[00:28:14] [Server thread/INFO]: [SpigotLibraryLoader] [AuthMe] Loaded library E:\RedeOrbit\network\servers\lobby\libraries\com\fasterxml\jackson\core\jackson-databind\2.19.0\jackson-databind-2.19.0.jar
-[00:28:14] [Server thread/INFO]: [SpigotLibraryLoader] [AuthMe] Loaded library E:\RedeOrbit\network\servers\lobby\libraries\com\fasterxml\jackson\datatype\jackson-datatype-jsr310\2.19.0\jackson-datatype-jsr310-2.19.0.jar
-[00:28:14] [Server thread/INFO]: [SpigotLibraryLoader] [AuthMe] Loaded library E:\RedeOrbit\network\servers\lobby\libraries\com\fasterxml\jackson\core\jackson-core\2.19.0\jackson-core-2.19.0.jar
-[00:28:14] [Server thread/INFO]: [SpigotLibraryLoader] [AuthMe] Loaded library E:\RedeOrbit\network\servers\lobby\libraries\com\fasterxml\jackson\core\jackson-annotations\2.19.0\jackson-annotations-2.19.0.jar
-[00:28:14] [Server thread/INFO]: [SpigotLibraryLoader] [AuthMe] Loaded library E:\RedeOrbit\network\servers\lobby\libraries\javatar\javatar\2.5\javatar-2.5.jar
-[00:28:14] [Server thread/INFO]: [SpigotLibraryLoader] [AuthMe] Loaded library E:\RedeOrbit\network\servers\lobby\libraries\org\apache\commons\commons-email\1.6.0\commons-email-1.6.0.jar
-[00:28:14] [Server thread/INFO]: [SpigotLibraryLoader] [AuthMe] Loaded library E:\RedeOrbit\network\servers\lobby\libraries\com\sun\mail\jakarta.mail\1.6.7\jakarta.mail-1.6.7.jar
-[00:28:14] [Server thread/INFO]: [SpigotLibraryLoader] [AuthMe] Loaded library E:\RedeOrbit\network\servers\lobby\libraries\com\sun\activation\jakarta.activation\1.2.1\jakarta.activation-1.2.1.jar
-[00:28:14] [Server thread/INFO]: [SpigotLibraryLoader] [AuthMe] Loaded library E:\RedeOrbit\network\servers\lobby\libraries\com\zaxxer\HikariCP\7.0.2\HikariCP-7.0.2.jar
-[00:28:14] [Server thread/INFO]: [SpigotLibraryLoader] [AuthMe] Loaded library E:\RedeOrbit\network\servers\lobby\libraries\org\slf4j\slf4j-api\2.0.17\slf4j-api-2.0.17.jar
-[00:28:14] [Server thread/INFO]: [SpigotLibraryLoader] [AuthMe] Loaded library E:\RedeOrbit\network\servers\lobby\libraries\org\slf4j\slf4j-simple\2.0.13\slf4j-simple-2.0.13.jar
-[00:28:14] [Server thread/INFO]: [SpigotLibraryLoader] [AuthMe] Loaded library E:\RedeOrbit\network\servers\lobby\libraries\ch\jalu\datasourcecolumns\0.1.2\datasourcecolumns-0.1.2.jar
-[00:28:14] [Server thread/INFO]: [SpigotLibraryLoader] [AuthMe] Loaded library E:\RedeOrbit\network\servers\lobby\libraries\com\mysql\mysql-connector-j\9.3.0\mysql-connector-j-9.3.0.jar
-[00:28:14] [Server thread/INFO]: [SpigotLibraryLoader] [AuthMe] Loaded library E:\RedeOrbit\network\servers\lobby\libraries\com\google\protobuf\protobuf-java\4.29.0\protobuf-java-4.29.0.jar
-[00:28:14] [Server thread/INFO]: [SpigotLibraryLoader] [AuthMe] Loaded library E:\RedeOrbit\network\servers\lobby\libraries\org\mariadb\jdbc\mariadb-java-client\3.5.7\mariadb-java-client-3.5.7.jar
-[00:28:14] [Server thread/INFO]: [SpigotLibraryLoader] [AuthMe] Loaded library E:\RedeOrbit\network\servers\lobby\libraries\org\postgresql\postgresql\42.7.11\postgresql-42.7.11.jar
-[00:28:14] [Server thread/INFO]: [SpigotLibraryLoader] [AuthMe] Loaded library E:\RedeOrbit\network\servers\lobby\libraries\org\bouncycastle\bcprov-jdk18on\1.79\bcprov-jdk18on-1.79.jar
-[00:28:14] [Server thread/INFO]: [SpigotLibraryLoader] [AuthMe] Loaded library E:\RedeOrbit\network\servers\lobby\libraries\com\warrenstrange\googleauth\1.5.0\googleauth-1.5.0.jar
-[00:28:14] [Server thread/INFO]: [SpigotLibraryLoader] [AuthMe] Loaded library E:\RedeOrbit\network\servers\lobby\libraries\commons-codec\commons-codec\1.14\commons-codec-1.14.jar
-[00:28:14] [Server thread/INFO]: [SpigotLibraryLoader] [AuthMe] Loaded library E:\RedeOrbit\network\servers\lobby\libraries\org\apache\httpcomponents\httpclient\4.5.12\httpclient-4.5.12.jar
-[00:28:14] [Server thread/INFO]: [SpigotLibraryLoader] [AuthMe] Loaded library E:\RedeOrbit\network\servers\lobby\libraries\org\apache\httpcomponents\httpcore\4.4.13\httpcore-4.4.13.jar
-[00:28:14] [Server thread/INFO]: [SpigotLibraryLoader] [AuthMe] Loaded library E:\RedeOrbit\network\servers\lobby\libraries\commons-logging\commons-logging\1.2\commons-logging-1.2.jar
-[00:28:14] [Server thread/INFO]: [SpigotLibraryLoader] [AuthMe] Loaded library E:\RedeOrbit\network\servers\lobby\libraries\ch\jalu\configme\1.3.1\configme-1.3.1.jar
-[00:28:14] [Server thread/INFO]: [SpigotLibraryLoader] [AuthMe] Loaded library E:\RedeOrbit\network\servers\lobby\libraries\org\yaml\snakeyaml\2.0\snakeyaml-2.0.jar
-[00:28:14] [Server thread/INFO]: [SpigotLibraryLoader] [AuthMe] Loaded library E:\RedeOrbit\network\servers\lobby\libraries\org\bstats\bstats-bukkit\3.1.0\bstats-bukkit-3.1.0.jar
-[00:28:14] [Server thread/INFO]: [SpigotLibraryLoader] [AuthMe] Loaded library E:\RedeOrbit\network\servers\lobby\libraries\org\bstats\bstats-base\3.1.0\bstats-base-3.1.0.jar
-[00:28:15] [Server thread/INFO]: [ShapedPortals] Loaded embedded XZ runtime: 0cf3ddcf359ad6ecc4c060fd94df1f58c515febd65c3b44eac3fad214cf310c2.jar
-[00:28:15] [Server thread/INFO]: [ShapedPortals] Loading libraries...
-[00:28:15] [Server thread/INFO]: [ShapedPortals] Libraries loaded.
-[00:28:15] [Server thread/INFO]: [ViaVersion] Loading server plugin ViaVersion v5.12.3-SNAPSHOT
-[00:28:15] [Server thread/INFO]: [ViaVersion] ViaVersion 5.12.3-SNAPSHOT is now loaded. Registering protocol transformers and injecting...
-[00:28:17] [Server thread/INFO]: [ViaBackwards] Loading translations...
-[00:28:17] [Server thread/INFO]: [ViaBackwards] Registering protocols...
-[00:28:17] [Server thread/INFO]: [ViaBackwards] Loading server plugin ViaBackwards v5.12.3-SNAPSHOT
-[00:28:17] [Server thread/INFO]: [PlaceholderAPI] Loading server plugin PlaceholderAPI v2.12.3
-[00:28:17] [Server thread/INFO]: [WorldEdit] Loading server plugin WorldEdit v7.4.6+7648-00664b0
-[00:28:18] [Server thread/INFO]: Got request to register class com.sk89q.worldedit.bukkit.BukkitServerInterface with WorldEdit [com.sk89q.worldedit.extension.platform.PlatformManager@4d921a09]
-[00:28:18] [Server thread/INFO]: [LuckPerms] Loading server plugin LuckPerms v5.5.71
-[00:28:19] [Server thread/INFO]: [LuckPerms] Loading configuration...
-[00:28:19] [Server thread/INFO]: [packetevents] Loading server plugin packetevents v2.14.0
-[00:28:19] [Server thread/INFO]: [packetevents] Loading packetevents...
-[00:28:20] [Server thread/INFO]: [packetevents] Loading block mappings for V_26_3/23...
-[00:28:21] [Server thread/INFO]: [packetevents] Finished loading block mappings for V_26_3/23 in 281.998ms
-[00:28:21] [Server thread/INFO]: [packetevents] Loaded packetevents v2.14.0
-[00:28:21] [Server thread/INFO]: [FancyNpcs] Loading server plugin FancyNpcs v2.12.1
-[00:28:21] [Server thread/INFO]: [WorldGuard] Loading server plugin WorldGuard v7.0.21+2424-da30a99
-[00:28:21] [Server thread/INFO]: [TAB] Loading server plugin TAB v6.2.1
-[00:28:21] [Server thread/INFO]: [DialogEngine] Loading server plugin DialogEngine v0.8.1
-[00:28:21] [Server thread/INFO]: [UnlimitedNameTags] Loading server plugin UnlimitedNameTags v2.0.1
-[00:28:21] [Server thread/INFO]: [SkinsRestorer] Loading server plugin SkinsRestorer v15.12.6
-[00:28:21] [Server thread/INFO]: [voicechat] Loading server plugin voicechat v2.6.25
-[00:28:21] [Server thread/INFO]: [AuthMe] Loading server plugin AuthMe v6.0.1-b2770
-[00:28:21] [Server thread/INFO]: [CustomMenus] Loading server plugin CustomMenus v0.1.0
-[00:28:21] [Server thread/INFO]: [GrimAC] Loading server plugin GrimAC v2.3.75-c6e8b37
-[00:28:21] [Server thread/INFO]: [GrimAC] Loading PacketEvents...
-[00:28:21] [Server thread/INFO]: [packetevents] Loading packetevents...
-[00:28:22] [Server thread/INFO]: [packetevents] Loading block mappings for V_26_3/23...
-[00:28:23] [Server thread/INFO]: [packetevents] Finished loading block mappings for V_26_3/23 in 304.6355ms
-[00:28:23] [Server thread/INFO]: [packetevents] Loaded packetevents v2.14.1+addb80e-SNAPSHOT for GrimAC
-[00:28:23] [Server thread/INFO]: [WorldGuardExtraFlagsPlus] Loading server plugin WorldGuardExtraFlagsPlus v4.4.6
-[00:28:23] [Server thread/INFO]: [SyncmaticaPaper] Loading server plugin SyncmaticaPaper v0.3.0
-[00:28:23] [Server thread/INFO]: [ShapedPortals] Loading server plugin ShapedPortals v2.0.0
-[00:28:23] [Server thread/INFO]: [OrbitIdentityMigration] Loading server plugin OrbitIdentityMigration v1.0.0
-[00:28:23] [Server thread/INFO]: [OrbitDialogRouter] Loading server plugin OrbitDialogRouter v1.0.0
-[00:28:23] [Server thread/INFO]: [OrbitAdmin] Loading server plugin OrbitAdmin v1.8.0
-[00:28:23] [Server thread/INFO]: [NetworkGuard] Loading server plugin NetworkGuard v0.1.0
-[00:28:23] [Server thread/INFO]: [LPC] Loading server plugin LPC v3.7.2
-[00:28:23] [Server thread/INFO]: [FancyHolograms] Loading server plugin FancyHolograms v2.12.0
-[00:28:23] [FancyLogger/INFO]: [FancyHolograms] (Server thread) INFO: Successfully loaded FancyHolograms version 2.12.0
-[00:28:23] [Server thread/INFO]: [WorldEdit] Enabling WorldEdit v7.4.6+7648-00664b0
-[00:28:23] [Server thread/INFO]: Registering commands with com.sk89q.worldedit.bukkit.BukkitServerInterface
-[00:28:24] [Server thread/INFO]: WEPIF: Using the Bukkit Permissions API.
-[00:28:24] [Server thread/INFO]: Using com.sk89q.worldedit.bukkit.adapter.impl.v26_3.PaperweightAdapter as the Bukkit adapter
-[00:28:24] [Server thread/INFO]: [LuckPerms] Enabling LuckPerms v5.5.71
-[00:28:24] [Server thread/INFO]:         __    
-[00:28:24] [Server thread/INFO]:   |    |__)   LuckPerms v5.5.71
-[00:28:24] [Server thread/INFO]:   |___ |      Running on Bukkit - Paper
-[00:28:24] [Server thread/INFO]: 
-[00:28:24] [Server thread/INFO]: [LuckPerms] Loading storage provider... [MARIADB]
-[00:28:25] [Server thread/INFO]: [me.lucko.luckperms.lib.hikari.HikariDataSource] luckperms-hikari - Starting...
-[00:28:25] [Server thread/INFO]: [me.lucko.luckperms.lib.hikari.HikariDataSource] luckperms-hikari - Start completed.
-[00:28:25] [Server thread/INFO]: [LuckPerms] Loading messaging service... [SQL]
-[00:28:25] [Server thread/INFO]: [LuckPerms] Loading internal permission managers...
-[00:28:25] [Server thread/INFO]: [LuckPerms] Performing initial data load...
-[00:28:25] [Server thread/INFO]: [LuckPerms] Successfully enabled. (took 1309ms)
-[00:28:25] [Server thread/INFO]: [SkinsRestorer] Enabling SkinsRestorer v15.12.6
-[00:28:26] [Server thread/INFO]: [SkinsRestorer] -------------------------/Warning\-------------------------
-[00:28:26] [Server thread/INFO]: [SkinsRestorer] This plugin is running in PROXY mode!
-[00:28:26] [Server thread/INFO]: [SkinsRestorer] You have to put the same config.yml on all servers and on the proxy.
-[00:28:26] [Server thread/INFO]: [SkinsRestorer] (<proxy>/plugins/SkinsRestorer/)
-[00:28:26] [Server thread/INFO]: [SkinsRestorer] -------------------------\Warning/-------------------------
-[00:28:26] [Server thread/INFO]: [SkinsRestorer] Running on Minecraft 26.3.0.
-[00:28:27] [Server thread/INFO]: [SkinsRestorer] Connected to MySQL!
-[00:28:27] [Server thread/INFO]: [PlaceholderAPI] Successfully registered internal expansion: skinsrestorer [15.12.6]
-[00:28:27] [Server thread/INFO]: [SkinsRestorer] PlaceholderAPI expansion registered!
-[00:28:27] [Server thread/WARN]: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
-[00:28:27] [Server thread/WARN]: The server will make no attempt to authenticate usernames. Beware.
-[00:28:27] [Server thread/WARN]: Whilst this makes it possible to use Velocity, unless access to your server is properly restricted, it also opens up the ability for hackers to connect with any username they choose.
-[00:28:27] [Server thread/WARN]: Please see https://docs.papermc.io/velocity/security for further information.
-[00:28:27] [Server thread/WARN]: To change this, set "online-mode" to "true" in the server.properties file.
-[00:28:27] [Server thread/INFO]: Preparing level "world"
-[00:28:27] [Folia Async Scheduler Thread #1/INFO]: [SkinsRestorer] ----------------------------------------------
-[00:28:27] [Folia Async Scheduler Thread #1/INFO]: [SkinsRestorer]     +===================+
-[00:28:27] [Folia Async Scheduler Thread #1/INFO]: [SkinsRestorer]     |   SkinsRestorer   |
-[00:28:27] [Folia Async Scheduler Thread #1/INFO]: [SkinsRestorer]     |-------------------|
-[00:28:27] [Folia Async Scheduler Thread #1/INFO]: [SkinsRestorer]     |     Proxy Mode    |
-[00:28:27] [Folia Async Scheduler Thread #1/INFO]: [SkinsRestorer]     +===================+
-[00:28:27] [Folia Async Scheduler Thread #1/INFO]: [SkinsRestorer] ----------------------------------------------
-[00:28:27] [Folia Async Scheduler Thread #1/INFO]: [SkinsRestorer]     Version: 15.12.6
-[00:28:27] [Folia Async Scheduler Thread #1/INFO]: [SkinsRestorer]     Commit: c8c321f
-[00:28:27] [Folia Async Scheduler Thread #1/INFO]: [SkinsRestorer]     This is the latest version!
-[00:28:27] [Folia Async Scheduler Thread #1/INFO]: [SkinsRestorer] ----------------------------------------------
-[00:28:27] [Folia Async Scheduler Thread #1/INFO]: [SkinsRestorer] Do you have issues? Read our troubleshooting guide: https://skinsrestorer.net/docs/troubleshooting
-[00:28:27] [Folia Async Scheduler Thread #1/INFO]: [SkinsRestorer] Want to support SkinsRestorer or receive priority support? Become a supporter: https://skinsrestorer.net/pricing
-[00:28:28] [Server thread/INFO]: Loading 0 persistent chunks for level 'minecraft:overworld'...
-[00:28:28] [Server thread/INFO]: Preparing spawn area: 100%
-[00:28:28] [Server thread/INFO]: Prepared spawn area in 4 ms
-[00:28:28] [Server thread/INFO]: Loading 0 persistent chunks for level 'minecraft:the_nether'...
-[00:28:28] [Server thread/INFO]: Prepared spawn area in 14 ms
-[00:28:28] [Server thread/INFO]: Loading 0 persistent chunks for level 'minecraft:the_end'...
-[00:28:28] [Server thread/INFO]: Prepared spawn area in 16 ms
-[00:28:28] [Server thread/INFO]: Done preparing level "world" (0.720s)
-[00:28:28] [Server thread/INFO]: [ViaVersion] Enabling ViaVersion v5.12.3-SNAPSHOT
-[00:28:28] [Server thread/INFO]: [ViaVersion] ViaVersion detected server version: 26.3 (777)
-[00:28:28] [Server thread/WARN]: [ViaVersion] The Vanilla protocol of Minecraft 1.20.5-1.21.4 is easily exploitable. If you don't need to support these versions, consider adding them to block-versions in the ViaVersion config: "1.20.5-1.20.6", "1.21-1.21.1", "1.21.2-1.21.3", "1.21.4"
-[00:28:28] [Server thread/INFO]: [ViaBackwards] Enabling ViaBackwards v5.12.3-SNAPSHOT
-[00:28:28] [Server thread/INFO]: [PlaceholderAPI] Enabling PlaceholderAPI v2.12.3
-[00:28:28] [Server thread/INFO]: [PlaceholderAPI] Fetching available expansion information...
-[00:28:28] [Server thread/INFO]: [packetevents] Enabling packetevents v2.14.0
-[00:28:28] [packetevents-update-check-thread/INFO]: [packetevents] Checking for updates, please wait...
-[00:28:28] [Server thread/INFO]: [FancyNpcs] Enabling FancyNpcs v2.12.1
-[00:28:28] [packetevents-update-check-thread/INFO]: [packetevents] You are running the latest release: 2.14.0
-[00:28:28] [Server thread/WARN]: [org.mineskin.MineSkinClient] Creating MineSkinClient without API key - Please get an API key from https://account.mineskin.org/keys
-[00:28:29] [Server thread/INFO]: [WorldGuard] Enabling WorldGuard v7.0.21+2424-da30a99
-[00:28:29] [FancyLogger/INFO]: [FancyNpcs] (Server thread) INFO: FancyNpcs (2.12.1) has been enabled.
-[00:28:29] [Server thread/INFO]: [WorldGuard] (world) TNT ignition is PERMITTED.
-[00:28:29] [Server thread/INFO]: [WorldGuard] (world) Lighters are PERMITTED.
-[00:28:29] [Server thread/INFO]: [WorldGuard] (world) Lava fire is PERMITTED.
-[00:28:29] [Server thread/INFO]: [WorldGuard] (world) Fire spread is UNRESTRICTED.
-[00:28:29] [Server thread/INFO]: [WorldGuard] Loaded configuration for world 'world'
-[00:28:29] [Server thread/INFO]: [WorldGuard] (world_nether) TNT ignition is PERMITTED.
-[00:28:29] [Server thread/INFO]: [WorldGuard] (world_nether) Lighters are PERMITTED.
-[00:28:29] [Server thread/INFO]: [WorldGuard] (world_nether) Lava fire is PERMITTED.
-[00:28:29] [Server thread/INFO]: [WorldGuard] (world_nether) Fire spread is UNRESTRICTED.
-[00:28:29] [Server thread/INFO]: [WorldGuard] Loaded configuration for world 'world_nether'
-[00:28:29] [Server thread/INFO]: [WorldGuard] (world_the_end) TNT ignition is PERMITTED.
-[00:28:29] [Server thread/INFO]: [WorldGuard] (world_the_end) Lighters are PERMITTED.
-[00:28:29] [Server thread/INFO]: [WorldGuard] (world_the_end) Lava fire is PERMITTED.
-[00:28:29] [Server thread/INFO]: [WorldGuard] (world_the_end) Fire spread is UNRESTRICTED.
-[00:28:29] [Server thread/INFO]: [WorldGuard] Loaded configuration for world 'world_the_end'
-[00:28:29] [Server thread/INFO]: [WorldGuard] Loading region data...
-[00:28:29] [Server thread/INFO]: [TAB] Enabling TAB v6.2.1
-[00:28:29] [Server thread/INFO]: [TAB] Found NMS implementation: me.neznamy.tab.platforms.bukkit.paper_26_2.NMSImplementationProvider
-[00:28:29] [Server thread/INFO]: [TAB] [config.yml] [Hint] Refresh interval of %orbit_killstreak% is same as default interval, therefore there is no need to override it.
-[00:28:29] [Server thread/INFO]: [TAB] Enabled in 231ms
-[00:28:29] [Server thread/INFO]: [DialogEngine] Enabling DialogEngine v0.8.1
-[00:28:30] [Server thread/INFO]: [PlaceholderAPI] Successfully registered internal expansion: dialogengine [0.8.1]
-[00:28:30] [Server thread/INFO]:  
-[00:28:30] [Server thread/INFO]: | Dialog Engine 0.8.1 - Minecraft's dialog screens in YAML, with an API.
-[00:28:30] [Server thread/INFO]: | Discord   https://resourcepack.ai/discord
-[00:28:30] [Server thread/INFO]: | Docs      https://resourcepack.ai/docs/dialog-engine
-[00:28:30] [Server thread/INFO]: | Studio    https://studio.resourcepack.ai
-[00:28:30] [Server thread/INFO]: | Designer  https://dialogbuilder.dev
-[00:28:30] [Server thread/INFO]: | 
-[00:28:30] [Server thread/INFO]: | Update    0.8.4 is out, you run 0.8.1: https://www.spigotmc.org/resources/139513/
-[00:28:30] [Server thread/INFO]: | 
-[00:28:30] [Server thread/INFO]: | + Dialogs         31 dialogs, shown through the server's dialog codec
-[00:28:30] [Server thread/INFO]: | + Clicks          Paper's event
-[00:28:30] [Server thread/INFO]: | + PlaceholderAPI  %dialogengine_setting_<name>% and the rest
-[00:28:30] [Server thread/INFO]: | Ready in 705 ms
-[00:28:30] [Server thread/INFO]:  
-[00:28:30] [Server thread/INFO]: [UnlimitedNameTags] Enabling UnlimitedNameTags v2.0.1
-[00:28:30] [Server thread/INFO]: [UnlimitedNameTags] Paper found, using Paper's tracker
-[00:28:30] [Server thread/INFO]: [UnlimitedNameTags] PacketEvents found, hooking into it
-[00:28:30] [Server thread/INFO]: [PlaceholderAPI] Successfully registered internal expansion: unt [2.0.1]
-[00:28:30] [Server thread/INFO]: [UnlimitedNameTags] ViaVersion found, hooking into it
-[00:28:30] [Server thread/INFO]: [UnlimitedNameTags] API registered
-[00:28:30] [Server thread/INFO]: [UnlimitedNameTags] UnlimitedNameTags has been enabled!
-[00:28:30] [Server thread/INFO]: [voicechat] Enabling voicechat v2.6.25
-[00:28:30] [Server thread/INFO]: [voicechat] Initializing compatibility for version 26.3.build.253-stable
-[00:28:30] [Server thread/INFO]: [voicechat] Compatibility version 20
-[00:28:30] [Server thread/INFO]: [voicechat] Successfully initialized commodore command completion
-[00:28:30] [Server thread/INFO]: [PlaceholderAPI] Successfully registered internal expansion: voicechat [2.6.25]
-[00:28:30] [Server thread/INFO]: [voicechat] Successfully registered PlaceholderAPI expansion
-[00:28:30] [Server thread/INFO]: [voicechat] Successfully added ViaVersion mappings
-[00:28:30] [Server thread/INFO]: [AuthMe] Enabling AuthMe v6.0.1-b2770
-[00:28:31] [Server thread/INFO]: [AuthMe] Connection arguments loaded, Hikari ConnectionPool ready!
-[00:28:31] [Server thread/INFO]: [com.zaxxer.hikari.HikariDataSource] AuthMeMYSQLPool - Starting...
-[00:28:31] [Server thread/INFO]: [com.zaxxer.hikari.pool.HikariPool] AuthMeMYSQLPool - Added connection org.mariadb.jdbc.Connection@5def00cb
-[00:28:31] [Server thread/INFO]: [com.zaxxer.hikari.HikariDataSource] AuthMeMYSQLPool - Start completed.
-[00:28:31] [Server thread/INFO]: [AuthMe] MySQL setup finished
-[00:28:31] [Server thread/INFO]: [AuthMe] Hooked into LuckPerms!
-[00:28:31] [Server thread/INFO]: [AuthMe] AuthMe 6.0.1 build n.2770 successfully enabled!
-[00:28:31] [Server thread/INFO]: [CustomMenus] Enabling CustomMenus v0.1.0
-[00:28:31] [Server thread/INFO]: [CustomMenus] CustomMenus iniciado: 5 menu(s).
-[00:28:31] [Server thread/INFO]: [GrimAC] Enabling GrimAC v2.3.75-c6e8b37
-[00:28:31] [Server thread/INFO]: [GrimAC] Registering packets...
-[00:28:31] [Server thread/INFO]: [GrimAC] Registering an outgoing plugin channel...
-[00:28:31] [Server thread/INFO]: [GrimAC] Registering tick schedulers...
-[00:28:32] [Server thread/INFO]: Grim Version: 2.3.75-c6e8b37
-[00:28:32] [Server thread/INFO]: [grim-datastore] [grim-datastore] SQLite engine 3.49.1 — using modern dialect
-[00:28:32] [Server thread/INFO]: [grim-datastore] [v2-bootstrap] grim:grim_players (players): 0 migration(s)
-[00:28:32] [Server thread/INFO]: [grim-datastore] [v2-bootstrap] grim:grim_violations (violations): 0 migration(s)
-[00:28:32] [Server thread/INFO]: [grim-datastore] [v2-bootstrap] grim:grim_checks (checks): 0 migration(s)
-[00:28:32] [Server thread/INFO]: [grim-datastore] [v2-bootstrap] grim:grim_sessions (sessions): 0 migration(s)
-[00:28:32] [Server thread/INFO]: [grim-datastore] [v2-bootstrap] grim:grim_settings (settings): 0 migration(s)
-[00:28:32] [Server thread/INFO]: [grim-datastore] [v2-bootstrap] grim:server_startups (server_startups): 0 migration(s)
-[00:28:32] [Server thread/INFO]: [grim-datastore] [grim-datastore] v2 cutover complete: 1 v2 backend(s), ac.grim.grimac.internal.storage.core.V2Routes@52f47fd5 routes installed, 0 legacy backends
-[00:28:32] [Server thread/INFO]: [grim-datastore] [grim-datastore] storage startup claimed: serverName='ChangeMe' instanceId=8aa0cabb-a870-4597-88d8-79dc07f1d0df startupId=b6092958-3f49-41be-a9d6-b6837bd70bef fence=cfb4d9f3-bd03-4602-8937-2153c47801a9.
-[00:28:32] [Server thread/WARN]: [GrimAC] GrimAC has detected that you have installed ViaBackwards on a 1.21.2+ server.
-[00:28:32] [Server thread/WARN]: [GrimAC] This setup is currently unsupported and you will experience issues with older clients using vehicles.
-[00:28:32] [Server thread/INFO]: [GrimAC] LuckPerms detected
-[00:28:32] [Server thread/INFO]: [PlaceholderAPI] Successfully registered internal expansion: grim [2.3.75-c6e8b37]
-[00:28:32] [Server thread/INFO]: [WorldGuardExtraFlagsPlus] Enabling WorldGuardExtraFlagsPlus v4.4.6
-[00:28:32] [Server thread/INFO]: 
-[00:28:32] [Server thread/INFO]: ＴＩＮＳ  ＭＣ  （ｔｉｎｓｗａｒｅ）
-[00:28:32] [Server thread/INFO]: ┓ ┏┏┓┏┓┏┓┏┓
-[00:28:32] [Server thread/INFO]: ┃┃┃┃┓┣ ┣ ┃┃
-[00:28:32] [Server thread/INFO]: ┗┻┛┗┛┗┛┻ ┣┛
-[00:28:32] [Server thread/INFO]: 
-[00:28:32] [Server thread/INFO]: [WorldGuard] Registering session handler dev.tins.worldguardextraflagsplus.wg.handlers.TeleportOnEntryFlagHandler
-[00:28:32] [Server thread/INFO]: [WorldGuard] Registering session handler dev.tins.worldguardextraflagsplus.wg.handlers.TeleportOnExitFlagHandler
-[00:28:32] [Server thread/INFO]: [WorldGuard] Registering session handler dev.tins.worldguardextraflagsplus.wg.handlers.WalkSpeedFlagHandler
-[00:28:32] [Server thread/INFO]: [WorldGuard] Registering session handler dev.tins.worldguardextraflagsplus.wg.handlers.FlySpeedFlagHandler
-[00:28:32] [Server thread/INFO]: [WorldGuard] Registering session handler dev.tins.worldguardextraflagsplus.wg.handlers.FlyFlagHandler
-[00:28:32] [Server thread/INFO]: [WorldGuard] Registering session handler dev.tins.worldguardextraflagsplus.wg.handlers.GlideFlagHandler
-[00:28:32] [Server thread/INFO]: [WorldGuard] Registering session handler dev.tins.worldguardextraflagsplus.wg.handlers.GodmodeFlagHandler
-[00:28:32] [Server thread/INFO]: [WorldGuard] Registering session handler dev.tins.worldguardextraflagsplus.wg.handlers.PlaySoundsFlagHandler
-[00:28:32] [Server thread/INFO]: [WorldGuard] Registering session handler dev.tins.worldguardextraflagsplus.wg.handlers.BlockedEffectsFlagHandler
-[00:28:32] [Server thread/INFO]: [WorldGuard] Registering session handler dev.tins.worldguardextraflagsplus.wg.handlers.GiveEffectsFlagHandler
-[00:28:32] [Server thread/INFO]: [WorldGuard] Registering session handler dev.tins.worldguardextraflagsplus.wg.handlers.CommandOnEntryFlagHandler
-[00:28:32] [Server thread/INFO]: [WorldGuard] Registering session handler dev.tins.worldguardextraflagsplus.wg.handlers.CommandOnExitFlagHandler
-[00:28:32] [Server thread/INFO]: [WorldGuard] Registering session handler dev.tins.worldguardextraflagsplus.wg.handlers.ConsoleCommandOnEntryFlagHandler
-[00:28:32] [Server thread/INFO]: [WorldGuard] Registering session handler dev.tins.worldguardextraflagsplus.wg.handlers.ConsoleCommandOnExitFlagHandler
-[00:28:32] [Server thread/INFO]: [WorldGuard] Registering session handler dev.tins.worldguardextraflagsplus.wg.handlers.EntryLevelFlagHandler
-[00:28:32] [Server thread/INFO]: [WorldGuard] Registering session handler dev.tins.worldguardextraflagsplus.wg.handlers.EntryPermissionFlagHandler
-[00:28:32] [Server thread/INFO]: [WorldGuard] Registering session handler dev.tins.worldguardextraflagsplus.wg.handlers.PlayerCountLimitFlagHandler
-[00:28:32] [Server thread/INFO]: [WorldGuard] Registering session handler dev.tins.worldguardextraflagsplus.wg.handlers.CollisionFlagHandler
-[00:28:32] [Server thread/INFO]: [WorldGuard] Registering session handler dev.tins.worldguardextraflagsplus.wg.handlers.ChamberedEnderPearlFlagHandler
-[00:28:32] [Server thread/INFO]: [SyncmaticaPaper] Enabling SyncmaticaPaper v0.3.0
-[00:28:32] [Server thread/INFO]: [SyncmaticaPaper] Loaded 1 placement(s).
-[00:28:32] [Server thread/INFO]: [SyncmaticaPaper] SyncmaticaPaper enabled (protocol 0.3.20, features CORE
+[21:38:27] [ServerMain/INFO]: [PluginInitializerManager] Bukkit plugins (29):
+ - AuthMe (6.0.1-b2770), CustomMenus (0.1.0), DialogEngine (0.8.1), FastLogin (1.12-SNAPSHOT-65a379c), GrimAC (2.3.75-c6e8b37), LPC (3.7.2), LuckPerms (5.5.71), NetworkGuard (0.1.0), OrbitAdmin (1.8.0), OrbitAjuda (1.0.0), OrbitBoard (1.0.0), OrbitCosmetics (1.0.0), OrbitDialogRouter (1.0.0), OrbitIdentityMigration (1.0.0), OrbitNotificacoes (1.0.0), OrbitParty (1.0.0), OrbitStats (1.0.0), PlaceholderAPI (2.12.3), ShapedPortals (2.0.0), SkinsRestorer (15.12.6), TAB (6.2.1), UnlimitedNameTags (2.0.1), ViaBackwards (5.12.3-SNAPSHOT), ViaVersion (5.12.3-SNAPSHOT), WorldEdit (7.4.6+7648-00664b0), WorldGuard (7.0.21+2424-da30a99), WorldGuardExtraFlagsPlus (4.4.6), packetevents (2.14.0), voicechat (2.6.25)
+[21:38:34] [DataConverter MCTypeRegistry init thread/INFO]: [ca.spottedleaf.dataconverter.minecraft.datatypes.MCTypeRegistry] Initialising converters for DataConverter...
+[21:38:34] [ServerMain/INFO]: [com.destroystokyo.paper.profile.PaperServicesDiscoveryService] Environment: Environment[discoveryUrl=https://discovery.minecraftservices.com/minecraft/client, name=PROD]
+[21:38:34] [DataConverter MCTypeRegistry init thread/INFO]: [ca.spottedleaf.dataconverter.minecraft.datatypes.MCTypeRegistry] Finished initialising converters for DataConverter in 642,5ms
+[21:38:37] [Worker-Main-3/INFO]: Loaded 1866 advancements
+[21:38:37] [Server thread/INFO]: Starting minecraft server version 26.3
+[21:38:37] [Server thread/INFO]: Loading properties
+[21:38:37] [Server thread/INFO]: This server is running Paper version 26.3-253-main@63e41db (2026-11-15T17:14:05Z) (Implementing API version 26.3.build.253-stable)
+[21:38:37] [Server thread/INFO]: [spark] This server bundles the spark profiler. For more information please visit https://docs.papermc.io/paper/profiling
+[21:38:37] [Server thread/INFO]: Server Ping Player Sample Count: 12
+[21:38:37] [Server thread/INFO]: Using 4 threads for Netty based IO
+[21:38:38] [Paper FMA initialiser/INFO]: [ca.spottedleaf.moonrise.common.util.FMA] FMA supported: true as determined by performance comparison test
+[21:38:38] [Server thread/INFO]: [MoonriseCommon] Paper is using 3 worker threads, 1 I/O threads
+[21:38:38] [Server thread/INFO]: Default game type: SURVIVAL
+[21:38:38] [Server thread/INFO]: Generating keypair
+[21:38:38] [Server thread/INFO]: Starting Minecraft server on *:25566
+[21:38:38] [Server thread/INFO]: Paper: Using Java compression from Velocity.
+[21:38:38] [Server thread/INFO]: Paper: Using Java cipher from Velocity.
+[21:38:39] [Server thread/INFO]: [SpigotLibraryLoader] [UnlimitedNameTags] Loading 3 libraries... please wait
+[21:38:39] [Server thread/INFO]: [SpigotLibraryLoader] [UnlimitedNameTags] Loaded library E:\RedeOrbit\network\servers\lobby\libraries\net\jodah\expiringmap\0.5.11\expiringmap-0.5.11.jar
+[21:38:39] [Server thread/INFO]: [SpigotLibraryLoader] [UnlimitedNameTags] Loaded library E:\RedeOrbit\network\servers\lobby\libraries\org\apache\commons\commons-jexl3\3.4.0\commons-jexl3-3.4.0.jar
+[21:38:39] [Server thread/INFO]: [SpigotLibraryLoader] [UnlimitedNameTags] Loaded library E:\RedeOrbit\network\servers\lobby\libraries\commons-logging\commons-logging\1.3.2\commons-logging-1.3.2.jar
+[21:38:39] [Server thread/INFO]: [SpigotLibraryLoader] [UnlimitedNameTags] Loaded library E:\RedeOrbit\network\servers\lobby\libraries\org\snakeyaml\snakeyaml-engine\2.7\snakeyaml-engine-2.7.jar
+[21:38:39] [Server thread/INFO]: [SpigotLibraryLoader] [AuthMe] Loading 15 libraries... please wait
+[21:38:40] [Server thread/INFO]: [SpigotLibraryLoader] [AuthMe] Loaded library E:\RedeOrbit\network\servers\lobby\libraries\ch\jalu\injector\1.0\injector-1.0.jar
+[21:38:40] [Server thread/INFO]: [SpigotLibraryLoader] [AuthMe] Loaded library E:\RedeOrbit\network\servers\lobby\libraries\javax\inject\javax.inject\1\javax.inject-1.jar
+[21:38:40] [Server thread/INFO]: [SpigotLibraryLoader] [AuthMe] Loaded library E:\RedeOrbit\network\servers\lobby\libraries\javax\annotation\javax.annotation-api\1.3.1\javax.annotation-api-1.3.1.jar
+[21:38:40] [Server thread/INFO]: [SpigotLibraryLoader] [AuthMe] Loaded library E:\RedeOrbit\network\servers\lobby\libraries\net\ricecode\string-similarity\1.0.0\string-similarity-1.0.0.jar
+[21:38:40] [Server thread/INFO]: [SpigotLibraryLoader] [AuthMe] Loaded library E:\RedeOrbit\network\servers\lobby\libraries\com\maxmind\geoip2\geoip2\4.3.0\geoip2-4.3.0.jar
+[21:38:40] [Server thread/INFO]: [SpigotLibraryLoader] [AuthMe] Loaded library E:\RedeOrbit\network\servers\lobby\libraries\com\maxmind\db\maxmind-db\3.1.1\maxmind-db-3.1.1.jar
+[21:38:40] [Server thread/INFO]: [SpigotLibraryLoader] [AuthMe] Loaded library E:\RedeOrbit\network\servers\lobby\libraries\com\fasterxml\jackson\core\jackson-databind\2.19.0\jackson-databind-2.19.0.jar
+[21:38:40] [Server thread/INFO]: [SpigotLibraryLoader] [AuthMe] Loaded library E:\RedeOrbit\network\servers\lobby\libraries\com\fasterxml\jackson\datatype\jackson-datatype-jsr310\2.19.0\jackson-datatype-jsr310-2.19.0.jar
+[21:38:40] [Server thread/INFO]: [SpigotLibraryLoader] [AuthMe] Loaded library E:\RedeOrbit\network\servers\lobby\libraries\com\fasterxml\jackson\core\jackson-core\2.19.0\jackson-core-2.19.0.jar
+[21:38:40] [Server thread/INFO]: [SpigotLibraryLoader] [AuthMe] Loaded library E:\RedeOrbit\network\servers\lobby\libraries\com\fasterxml\jackson\core\jackson-annotations\2.19.0\jackson-annotations-2.19.0.jar
+[21:38:40] [Server thread/INFO]: [SpigotLibraryLoader] [AuthMe] Loaded library E:\RedeOrbit\network\servers\lobby\libraries\javatar\javatar\2.5\javatar-2.5.jar
+[21:38:40] [Server thread/INFO]: [SpigotLibraryLoader] [AuthMe] Loaded library E:\RedeOrbit\network\servers\lobby\libraries\org\apache\commons\commons-email\1.6.0\commons-email-1.6.0.jar
+[21:38:40] [Server thread/INFO]: [SpigotLibraryLoader] [AuthMe] Loaded library E:\RedeOrbit\network\servers\lobby\libraries\com\sun\mail\jakarta.mail\1.6.7\jakarta.mail-1.6.7.jar
+[21:38:40] [Server thread/INFO]: [SpigotLibraryLoader] [AuthMe] Loaded library E:\RedeOrbit\network\servers\lobby\libraries\com\sun\activation\jakarta.activation\1.2.1\jakarta.activation-1.2.1.jar
+[21:38:40] [Server thread/INFO]: [SpigotLibraryLoader] [AuthMe] Loaded library E:\RedeOrbit\network\servers\lobby\libraries\com\zaxxer\HikariCP\7.0.2\HikariCP-7.0.2.jar
+[21:38:40] [Server thread/INFO]: [SpigotLibraryLoader] [AuthMe] Loaded library E:\RedeOrbit\network\servers\lobby\libraries\org\slf4j\slf4j-api\2.0.17\slf4j-api-2.0.17.jar
+[21:38:40] [Server thread/INFO]: [SpigotLibraryLoader] [AuthMe] Loaded library E:\RedeOrbit\network\servers\lobby\libraries\org\slf4j\slf4j-simple\2.0.13\slf4j-simple-2.0.13.jar
+[21:38:40] [Server thread/INFO]: [SpigotLibraryLoader] [AuthMe] Loaded library E:\RedeOrbit\network\servers\lobby\libraries\ch\jalu\datasourcecolumns\0.1.2\datasourcecolumns-0.1.2.jar
+[21:38:40] [Server thread/INFO]: [SpigotLibraryLoader] [AuthMe] Loaded library E:\RedeOrbit\network\servers\lobby\libraries\com\mysql\mysql-connector-j\9.3.0\mysql-connector-j-9.3.0.jar
+[21:38:40] [Server thread/INFO]: [SpigotLibraryLoader] [AuthMe] Loaded library E:\RedeOrbit\network\servers\lobby\libraries\com\google\protobuf\protobuf-java\4.29.0\protobuf-java-4.29.0.jar
+[21:38:40] [Server thread/INFO]: [SpigotLibraryLoader] [AuthMe] Loaded library E:\RedeOrbit\network\servers\lobby\libraries\org\mariadb\jdbc\mariadb-java-client\3.5.7\mariadb-java-client-3.5.7.jar
+[21:38:40] [Server thread/INFO]: [SpigotLibraryLoader] [AuthMe] Loaded library E:\RedeOrbit\network\servers\lobby\libraries\org\postgresql\postgresql\42.7.11\postgresql-42.7.11.jar
+[21:38:40] [Server thread/INFO]: [SpigotLibraryLoader] [AuthMe] Loaded library E:\RedeOrbit\network\servers\lobby\libraries\org\bouncycastle\bcprov-jdk18on\1.79\bcprov-jdk18on-1.79.jar
+[21:38:40] [Server thread/INFO]: [SpigotLibraryLoader] [AuthMe] Loaded library E:\RedeOrbit\network\servers\lobby\libraries\com\warrenstrange\googleauth\1.5.0\googleauth-1.5.0.jar
+[21:38:40] [Server thread/INFO]: [SpigotLibraryLoader] [AuthMe] Loaded library E:\RedeOrbit\network\servers\lobby\libraries\commons-codec\commons-codec\1.14\commons-codec-1.14.jar
+[21:38:40] [Server thread/INFO]: [SpigotLibraryLoader] [AuthMe] Loaded library E:\RedeOrbit\network\servers\lobby\libraries\org\apache\httpcomponents\httpclient\4.5.12\httpclient-4.5.12.jar
+[21:38:40] [Server thread/INFO]: [SpigotLibraryLoader] [AuthMe] Loaded library E:\RedeOrbit\network\servers\lobby\libraries\org\apache\httpcomponents\httpcore\4.4.13\httpcore-4.4.13.jar
+[21:38:40] [Server thread/INFO]: [SpigotLibraryLoader] [AuthMe] Loaded library E:\RedeOrbit\network\servers\lobby\libraries\commons-logging\commons-logging\1.2\commons-logging-1.2.jar
+[21:38:40] [Server thread/INFO]: [SpigotLibraryLoader] [AuthMe] Loaded library E:\RedeOrbit\network\servers\lobby\libraries\ch\jalu\configme\1.3.1\configme-1.3.1.jar
+[21:38:40] [Server thread/INFO]: [SpigotLibraryLoader] [AuthMe] Loaded library E:\RedeOrbit\network\servers\lobby\libraries\org\yaml\snakeyaml\2.0\snakeyaml-2.0.jar
+[21:38:40] [Server thread/INFO]: [SpigotLibraryLoader] [AuthMe] Loaded library E:\RedeOrbit\network\servers\lobby\libraries\org\bstats\bstats-bukkit\3.1.0\bstats-bukkit-3.1.0.jar
+[21:38:40] [Server thread/INFO]: [SpigotLibraryLoader] [AuthMe] Loaded library E:\RedeOrbit\network\servers\lobby\libraries\org\bstats\bstats-base\3.1.0\bstats-base-3.1.0.jar
+[21:38:40] [Server thread/INFO]: [SpigotLibraryLoader] [OrbitAdmin] Loading 1 libraries... please wait
+[21:38:40] [Server thread/INFO]: [SpigotLibraryLoader] [OrbitAdmin] Loaded library E:\RedeOrbit\network\servers\lobby\libraries\org\postgresql\postgresql\42.7.7\postgresql-42.7.7.jar
+[21:38:40] [Server thread/INFO]: [SpigotLibraryLoader] [OrbitAdmin] Loaded library E:\RedeOrbit\network\servers\lobby\libraries\org\checkerframework\checker-qual\3.49.3\checker-qual-3.49.3.jar
+[21:38:40] [Server thread/INFO]: [FastLogin] Initialize logging service
+[21:38:40] [Server thread/INFO]: [FastLogin] Using optimized green threads with Java 21
+[21:38:40] [Server thread/INFO]: [SpigotLibraryLoader] [OrbitStats] Loading 1 libraries... please wait
+[21:38:40] [Server thread/INFO]: [SpigotLibraryLoader] [OrbitStats] Loaded library E:\RedeOrbit\network\servers\lobby\libraries\org\postgresql\postgresql\42.7.7\postgresql-42.7.7.jar
+[21:38:40] [Server thread/INFO]: [SpigotLibraryLoader] [OrbitStats] Loaded library E:\RedeOrbit\network\servers\lobby\libraries\org\checkerframework\checker-qual\3.49.3\checker-qual-3.49.3.jar
+[21:38:41] [Server thread/INFO]: [ShapedPortals] Loaded embedded XZ runtime: 0cf3ddcf359ad6ecc4c060fd94df1f58c515febd65c3b44eac3fad214cf310c2.jar
+[21:38:41] [Server thread/INFO]: [ShapedPortals] Loading libraries...
+[21:38:41] [Server thread/INFO]: [ShapedPortals] Libraries loaded.
+[21:38:41] [Server thread/INFO]: [SpigotLibraryLoader] [OrbitNotificacoes] Loading 1 libraries... please wait
+[21:38:41] [Server thread/INFO]: [SpigotLibraryLoader] [OrbitNotificacoes] Loaded library E:\RedeOrbit\network\servers\lobby\libraries\org\postgresql\postgresql\42.7.7\postgresql-42.7.7.jar
+[21:38:41] [Server thread/INFO]: [SpigotLibraryLoader] [OrbitNotificacoes] Loaded library E:\RedeOrbit\network\servers\lobby\libraries\org\checkerframework\checker-qual\3.49.3\checker-qual-3.49.3.jar
+[21:38:41] [Server thread/INFO]: [SpigotLibraryLoader] [OrbitCosmetics] Loading 1 libraries... please wait
+[21:38:41] [Server thread/INFO]: [SpigotLibraryLoader] [OrbitCosmetics] Loaded library E:\RedeOrbit\network\servers\lobby\libraries\org\postgresql\postgresql\42.7.7\postgresql-42.7.7.jar
+[21:38:41] [Server thread/INFO]: [SpigotLibraryLoader] [OrbitCosmetics] Loaded library E:\RedeOrbit\network\servers\lobby\libraries\org\checkerframework\checker-qual\3.49.3\checker-qual-3.49.3.jar
+[21:38:41] [Server thread/INFO]: [ViaVersion] Loading server plugin ViaVersion v5.12.3-SNAPSHOT
+[21:38:41] [Server thread/INFO]: [ViaVersion] ViaVersion 5.12.3-SNAPSHOT is now loaded. Registering protocol transformers and injecting...
+[21:38:42] [Server thread/INFO]: [ViaBackwards] Loading translations...
+[21:38:42] [Server thread/INFO]: [ViaBackwards] Registering protocols...
+[21:38:42] [Server thread/INFO]: [ViaBackwards] Loading server plugin ViaBackwards v5.12.3-SNAPSHOT
+[21:38:42] [Server thread/INFO]: [PlaceholderAPI] Loading server plugin PlaceholderAPI v2.12.3
+[21:38:44] [Server thread/INFO]: [packetevents] Loading server plugin packetevents v2.14.0
+[21:38:44] [Server thread/INFO]: [packetevents] Loading packetevents...
+[21:38:45] [Server thread/INFO]: [packetevents] Loading block mappings for V_26_3/23...
+[21:38:45] [Server thread/INFO]: [packetevents] Finished loading block mappings for V_26_3/23 in 299.4203ms
+[21:38:46] [Server thread/INFO]: [packetevents] Loaded packetevents v2.14.0
+[21:38:46] [Server thread/INFO]: [LuckPerms] Loading server plugin LuckPerms v5.5.71
+[21:38:46] [Server thread/INFO]: [LuckPerms] Loading configuration...
+[21:38:46] [Server thread/INFO]: [FancyNpcs] Loading server plugin FancyNpcs v2.12.1
+[21:38:46] [Server thread/INFO]: [WorldEdit] Loading server plugin WorldEdit v7.4.6+7648-00664b0
+[21:38:47] [Server thread/INFO]: Got request to register class com.sk89q.worldedit.bukkit.BukkitServerInterface with WorldEdit [com.sk89q.worldedit.extension.platform.PlatformManager@9d8d89c]
+[21:38:47] [Server thread/INFO]: [UnlimitedNameTags] Loading server plugin UnlimitedNameTags v2.0.1
+[21:38:47] [Server thread/INFO]: [SkinsRestorer] Loading server plugin SkinsRestorer v15.12.6
+[21:38:47] [Server thread/INFO]: [TAB] Loading server plugin TAB v6.2.1
+[21:38:47] [Server thread/INFO]: [voicechat] Loading server plugin voicechat v2.6.25
+[21:38:47] [Server thread/INFO]: [AuthMe] Loading server plugin AuthMe v6.0.1-b2770
+[21:38:47] [Server thread/INFO]: [CustomMenus] Loading server plugin CustomMenus v0.1.0
+[21:38:47] [Server thread/INFO]: [WorldGuard] Loading server plugin WorldGuard v7.0.21+2424-da30a99
+[21:38:47] [Server thread/INFO]: [OrbitAdmin] Loading server plugin OrbitAdmin v1.8.0
+[21:38:47] [Server thread/INFO]: [DialogEngine] Loading server plugin DialogEngine v0.8.1
+[21:38:47] [Server thread/INFO]: [OrbitParty] Loading server plugin OrbitParty v1.0.0
+[21:38:47] [Server thread/INFO]: [FastLogin] Loading server plugin FastLogin v1.12-SNAPSHOT-65a379c
+[21:38:47] [Server thread/INFO]: [OrbitStats] Loading server plugin OrbitStats v1.0.0
+[21:38:47] [Server thread/INFO]: [GrimAC] Loading server plugin GrimAC v2.3.75-c6e8b37
+[21:38:48] [Server thread/INFO]: [GrimAC] Loading PacketEvents...
+[21:38:48] [Server thread/INFO]: [packetevents] Loading packetevents...
+[21:38:49] [Server thread/INFO]: [packetevents] Loading block mappings for V_26_3/23...
+[21:38:50] [Server thread/INFO]: [packetevents] Finished loading block mappings for V_26_3/23 in 335.1811ms
+[21:38:50] [Server thread/INFO]: [packetevents] Loaded packetevents v2.14.1+addb80e-SNAPSHOT for GrimAC
+[21:38:50] [Server thread/INFO]: [WorldGuardExtraFlagsPlus] Loading server plugin WorldGuardExtraFlagsPlus v4.4.6
+[21:38:50] [Server thread/INFO]: [SyncmaticaPaper] Loading server plugin SyncmaticaPaper v0.3.0
+[21:38:50] [Server thread/INFO]: [ShapedPortals] Loading server plugin ShapedPortals v2.0.0
+[21:38:50] [Server thread/INFO]: [OrbitNotificacoes] Loading server plugin OrbitNotificacoes v1.0.0
+[21:38:50] [Server thread/INFO]: [OrbitIdentityMigration] Loading server plugin OrbitIdentityMigration v1.0.0
+[21:38:50] [Server thread/INFO]: [OrbitDialogRouter] Loading server plugin OrbitDialogRouter v1.0.0
+[21:38:50] [Server thread/INFO]: [OrbitCosmetics] Loading server plugin OrbitCosmetics v1.0.0
+[21:38:50] [Server thread/INFO]: [OrbitBoard] Loading server plugin OrbitBoard v1.0.0
+[21:38:50] [Server thread/INFO]: [OrbitAjuda] Loading server plugin OrbitAjuda v1.0.0
+[21:38:50] [Server thread/INFO]: [NetworkGuard] Loading server plugin NetworkGuard v0.1.0
+[21:38:50] [Server thread/INFO]: [LPC] Loading server plugin LPC v3.7.2
+[21:38:50] [Server thread/INFO]: [FancyHolograms] Loading server plugin FancyHolograms v2.12.0
+[21:38:50] [FancyLogger/INFO]: [FancyHolograms] (Server thread) INFO: Successfully loaded FancyHolograms version 2.12.0
+[21:38:50] [Server thread/INFO]: [LuckPerms] Enabling LuckPerms v5.5.71
+[21:38:51] [Server thread/INFO]:         __    
+[21:38:51] [Server thread/INFO]:   |    |__)   LuckPerms v5.5.71
+[21:38:51] [Server thread/INFO]:   |___ |      Running on Bukkit - Paper
+[21:38:51] [Server thread/INFO]: 
+[21:38:51] [Server thread/INFO]: [LuckPerms] Loading storage provider... [POSTGRESQL]
+[21:38:51] [Server thread/INFO]: [me.lucko.luckperms.lib.hikari.HikariDataSource] luckperms-hikari - Starting...
+[21:38:51] [Server thread/INFO]: [me.lucko.luckperms.lib.hikari.HikariDataSource] luckperms-hikari - Start completed.
+[21:38:51] [Server thread/INFO]: [LuckPerms] Loading messaging service... [POSTGRESQL]
+[21:38:52] [Server thread/INFO]: [LuckPerms] Loading internal permission managers...
+[21:38:52] [Server thread/INFO]: [LuckPerms] Performing initial data load...
+[21:38:52] [Server thread/INFO]: [LuckPerms] Successfully enabled. (took 2068ms)
+[21:38:52] [Server thread/INFO]: [WorldEdit] Enabling WorldEdit v7.4.6+7648-00664b0
+[21:38:52] [Server thread/INFO]: Registering commands with com.sk89q.worldedit.bukkit.BukkitServerInterface
+[21:38:53] [Server thread/INFO]: WEPIF: Using the Bukkit Permissions API.
+[21:38:53] [Server thread/INFO]: Using com.sk89q.worldedit.bukkit.adapter.impl.v26_3.PaperweightAdapter as the Bukkit adapter
+[21:38:54] [Server thread/INFO]: [SkinsRestorer] Enabling SkinsRestorer v15.12.6
+[21:38:54] [Server thread/INFO]: [SkinsRestorer] -------------------------/Warning\-------------------------
+[21:38:54] [Server thread/INFO]: [SkinsRestorer] This plugin is running in PROXY mode!
+[21:38:54] [Server thread/INFO]: [SkinsRestorer] You have to put the same config.yml on all servers and on the proxy.
+[21:38:54] [Server thread/INFO]: [SkinsRestorer] (<proxy>/plugins/SkinsRestorer/)
+[21:38:54] [Server thread/INFO]: [SkinsRestorer] -------------------------\Warning/-------------------------
+[21:38:54] [Server thread/INFO]: [SkinsRestorer] Running on Minecraft 26.3.0.
+[21:38:55] [Server thread/INFO]: [SkinsRestorer] Connected to MySQL!
+[21:38:56] [Server thread/INFO]: [PlaceholderAPI] Successfully registered internal expansion: skinsrestorer [15.12.6]
+[21:38:56] [Server thread/INFO]: [SkinsRestorer] PlaceholderAPI expansion registered!
+[21:38:56] [Server thread/WARN]: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
+[21:38:56] [Server thread/WARN]: The server will make no attempt to authenticate usernames. Beware.
+[21:38:56] [Server thread/WARN]: Whilst this makes it possible to use Velocity, unless access to your server is properly restricted, it also opens up the ability for hackers to connect with any username they choose.
+[21:38:56] [Server thread/WARN]: Please see https://docs.papermc.io/velocity/security for further information.
+[21:38:56] [Server thread/WARN]: To change this, set "online-mode" to "true" in the server.properties file.
+[21:38:56] [Server thread/INFO]: Preparing level "world"
+[21:38:56] [Folia Async Scheduler Thread #1/INFO]: [SkinsRestorer] ----------------------------------------------
+[21:38:56] [Folia Async Scheduler Thread #1/INFO]: [SkinsRestorer]     +===================+
+[21:38:56] [Folia Async Scheduler Thread #1/INFO]: [SkinsRestorer]     |   SkinsRestorer   |
+[21:38:56] [Folia Async Scheduler Thread #1/INFO]: [SkinsRestorer]     |-------------------|
+[21:38:56] [Folia Async Scheduler Thread #1/INFO]: [SkinsRestorer]     |     Proxy Mode    |
+[21:38:56] [Folia Async Scheduler Thread #1/INFO]: [SkinsRestorer]     +===================+
+[21:38:56] [Folia Async Scheduler Thread #1/INFO]: [SkinsRestorer] ----------------------------------------------
+[21:38:56] [Folia Async Scheduler Thread #1/INFO]: [SkinsRestorer]     Version: 15.12.6
+[21:38:56] [Folia Async Scheduler Thread #1/INFO]: [SkinsRestorer]     Commit: c8c321f
+[21:38:56] [Folia Async Scheduler Thread #1/INFO]: [SkinsRestorer]     A new version (15.12.7) is available! Downloading update...
+[21:38:56] [Folia Async Scheduler Thread #1/INFO]: [SkinsRestorer] ----------------------------------------------
+[21:38:56] [Folia Async Scheduler Thread #1/INFO]: [SkinsRestorer] Do you have issues? Read our troubleshooting guide: https://skinsrestorer.net/docs/troubleshooting
+[21:38:56] [Folia Async Scheduler Thread #1/INFO]: [SkinsRestorer] Want to support SkinsRestorer or receive priority support? Become a supporter: https://skinsrestorer.net/pricing
+[21:38:56] [Folia Async Scheduler Thread #1/INFO]: [SkinsRestorer] [GitHubUpdate] Downloading update...
+[21:38:57] [Folia Async Scheduler Thread #1/INFO]: [SkinsRestorer] [GitHubUpdate] Downloaded update in 710ms
+[21:38:57] [Folia Async Scheduler Thread #1/INFO]: [SkinsRestorer] [GitHubUpdate] Update saved as SkinsRestorer-15.12.6.jar
+[21:38:57] [Folia Async Scheduler Thread #1/INFO]: [SkinsRestorer] [GitHubUpdate] The update will be loaded on the next server restart
+[21:38:57] [Server thread/INFO]: Loading 0 persistent chunks for level 'minecraft:overworld'...
+[21:38:57] [Server thread/INFO]: Prepared spawn area in 1 ms
+[21:38:57] [Server thread/INFO]: Loading 0 persistent chunks for level 'minecraft:the_nether'...
+[21:38:57] [Server thread/INFO]: Preparing spawn area: 100%
+[21:38:57] [Server thread/INFO]: Prepared spawn area in 3 ms
+[21:38:57] [Server thread/INFO]: Loading 0 persistent chunks for level 'minecraft:the_end'...
+[21:38:57] [Server thread/INFO]: Prepared spawn area in 2 ms
+[21:38:57] [Server thread/INFO]: Done preparing level "world" (1.196s)
+[21:38:57] [Server thread/INFO]: [ViaVersion] Enabling ViaVersion v5.12.3-SNAPSHOT
+[21:38:57] [Server thread/INFO]: [ViaVersion] ViaVersion detected server version: 26.3 (777)
+[21:38:57] [Server thread/WARN]: [ViaVersion] The Vanilla protocol of Minecraft 1.20.5-1.21.4 is easily exploitable. If you don't need to support these versions, consider adding them to block-versions in the ViaVersion config: "1.20.5-1.20.6", "1.21-1.21.1", "1.21.2-1.21.3", "1.21.4"
+[21:38:57] [Server thread/INFO]: [ViaBackwards] Enabling ViaBackwards v5.12.3-SNAPSHOT
+[21:38:57] [Server thread/INFO]: [PlaceholderAPI] Enabling PlaceholderAPI v2.12.3
+[21:38:57] [Server thread/INFO]: [PlaceholderAPI] Fetching available expansion information...
+[21:38:57] [Server thread/INFO]: [packetevents] Enabling packetevents v2.14.0
+[21:38:57] [packetevents-update-check-thread/INFO]: [packetevents] Checking for updates, please wait...
+[21:38:57] [Server thread/INFO]: [FancyNpcs] Enabling FancyNpcs v2.12.1
+[21:38:57] [packetevents-update-check-thread/INFO]: [packetevents] There is an update available! Your version: 2.14.0 | Latest release: 2.15.0
+[21:38:57] [Server thread/WARN]: [org.mineskin.MineSkinClient] Creating MineSkinClient without API key - Please get an API key from https://account.mineskin.org/keys
+[21:38:58] [Server thread/INFO]: [UnlimitedNameTags] Enabling UnlimitedNameTags v2.0.1
+[21:38:58] [FancyLogger/INFO]: [FancyNpcs] (Server thread) INFO: FancyNpcs (2.12.1) has been enabled.
+[21:38:58] [Server thread/INFO]: [UnlimitedNameTags] Paper found, using Paper's tracker
+[21:38:58] [Server thread/INFO]: [UnlimitedNameTags] PacketEvents found, hooking into it
+[21:38:58] [Server thread/INFO]: [PlaceholderAPI] Successfully registered internal expansion: unt [2.0.1]
+[21:38:58] [Server thread/INFO]: [UnlimitedNameTags] ViaVersion found, hooking into it
+[21:38:58] [Server thread/INFO]: [UnlimitedNameTags] API registered
+[21:38:58] [Server thread/INFO]: [UnlimitedNameTags] UnlimitedNameTags has been enabled!
+[21:38:58] [Server thread/INFO]: [TAB] Enabling TAB v6.2.1
+[21:38:58] [Server thread/INFO]: [TAB] Found NMS implementation: me.neznamy.tab.platforms.bukkit.paper_26_2.NMSImplementationProvider
+[21:38:58] [Server thread/INFO]: [TAB] [config.yml] [Hint] Refresh interval of %orbit_killstreak% is same as default interval, therefore there is no need to override it.
+[21:38:59] [Server thread/INFO]: [TAB] Enabled in 192ms
+[21:38:59] [Server thread/INFO]: [voicechat] Enabling voicechat v2.6.25
+[21:38:59] [Server thread/INFO]: [voicechat] Initializing compatibility for version 26.3.build.253-stable
+[21:38:59] [Server thread/INFO]: [voicechat] Compatibility version 20
+[21:38:59] [Server thread/INFO]: [voicechat] Successfully initialized commodore command completion
+[21:38:59] [Server thread/INFO]: [PlaceholderAPI] Successfully registered internal expansion: voicechat [2.6.25]
+[21:38:59] [Server thread/INFO]: [voicechat] Successfully registered PlaceholderAPI expansion
+[21:38:59] [Server thread/INFO]: [voicechat] Successfully added ViaVersion mappings
+[21:38:59] [Server thread/INFO]: [AuthMe] Enabling AuthMe v6.0.1-b2770
+[21:38:59] [Server thread/INFO]: [AuthMe] Connection arguments loaded, Hikari ConnectionPool ready!
+[21:38:59] [Server thread/INFO]: [com.zaxxer.hikari.HikariDataSource] AuthMePostgreSQLPool - Starting...
+[21:38:59] [Server thread/INFO]: [com.zaxxer.hikari.pool.HikariPool] AuthMePostgreSQLPool - Added connection org.postgresql.jdbc.PgConnection@6f181ce0
+[21:38:59] [Server thread/INFO]: [com.zaxxer.hikari.HikariDataSource] AuthMePostgreSQLPool - Start completed.
+[21:38:59] [Server thread/INFO]: [AuthMe] PostgreSQL setup finished
+[21:38:59] [Server thread/INFO]: [AuthMe] Hooked into LuckPerms!
+[21:39:00] [Server thread/INFO]: [AuthMe] AuthMe 6.0.1 build n.2770 successfully enabled!
+[21:39:00] [Server thread/INFO]: [CustomMenus] Enabling CustomMenus v0.1.0
+[21:39:00] [Server thread/INFO]: [CustomMenus] CustomMenus iniciado: 10 menu(s).
+[21:39:00] [Server thread/INFO]: [WorldGuard] Enabling WorldGuard v7.0.21+2424-da30a99
+[21:39:01] [Server thread/INFO]: [WorldGuard] (world) TNT ignition is PERMITTED.
+[21:39:01] [Server thread/INFO]: [WorldGuard] (world) Lighters are PERMITTED.
+[21:39:01] [Server thread/INFO]: [WorldGuard] (world) Lava fire is PERMITTED.
+[21:39:01] [Server thread/INFO]: [WorldGuard] (world) Fire spread is UNRESTRICTED.
+[21:39:01] [Server thread/INFO]: [WorldGuard] Loaded configuration for world 'world'
+[21:39:01] [Server thread/INFO]: [WorldGuard] (world_nether) TNT ignition is PERMITTED.
+[21:39:01] [Server thread/INFO]: [WorldGuard] (world_nether) Lighters are PERMITTED.
+[21:39:01] [Server thread/INFO]: [WorldGuard] (world_nether) Lava fire is PERMITTED.
+[21:39:01] [Server thread/INFO]: [WorldGuard] (world_nether) Fire spread is UNRESTRICTED.
+[21:39:01] [Server thread/INFO]: [WorldGuard] Loaded configuration for world 'world_nether'
+[21:39:01] [Server thread/INFO]: [WorldGuard] (world_the_end) TNT ignition is PERMITTED.
+[21:39:01] [Server thread/INFO]: [WorldGuard] (world_the_end) Lighters are PERMITTED.
+[21:39:01] [Server thread/INFO]: [WorldGuard] (world_the_end) Lava fire is PERMITTED.
+[21:39:01] [Server thread/INFO]: [WorldGuard] (world_the_end) Fire spread is UNRESTRICTED.
+[21:39:01] [Server thread/INFO]: [WorldGuard] Loaded configuration for world 'world_the_end'
+[21:39:01] [Server thread/INFO]: [WorldGuard] Loading region data...
+[21:39:01] [Server thread/INFO]: [OrbitAdmin] Enabling OrbitAdmin v1.8.0
+[21:39:01] [Server thread/INFO]: [OrbitAdmin] Éteres: saldo global ativo (PostgreSQL compartilhado).
+[21:39:01] [Server thread/INFO]: [OrbitAdmin] Pacote de dragão disponível: http://26.28.234.184:25666/Orbit-Dragon-Glacial.zip
+[21:39:01] [Server thread/INFO]: [OrbitAdmin] Pacote de dragão disponível: http://26.28.234.184:25666/Orbit-Dragon-Igneo.zip
+[21:39:01] [Server thread/INFO]: [OrbitAdmin] Pacote de dragão disponível: http://26.28.234.184:25666/Orbit-Dragon-Toxico.zip
+[21:39:01] [Server thread/INFO]: [OrbitAdmin] Pacote de dragão disponível: http://26.28.234.184:25666/Orbit-Dragon-Sombrio.zip
+[21:39:01] [Server thread/INFO]: [OrbitAdmin] Pacote de dragão disponível: http://26.28.234.184:25666/Orbit-Dragon-Tempestuoso.zip
+[21:39:01] [Server thread/INFO]: [OrbitAdmin] Resource pack disponível em http://26.28.234.184:25666/RedeOrbit-Tags.zip (SHA-1 98b005746cddea5139050b8ad6e48f6573f85109)
+[21:39:01] [Server thread/INFO]: Loading 0 persistent chunks for level 'minecraft:lobby'...
+[21:39:01] [Server thread/INFO]: Prepared spawn area in 2 ms
+[21:39:01] [Server thread/INFO]: [WorldGuard] (lobby) TNT ignition is PERMITTED.
+[21:39:01] [Server thread/INFO]: [WorldGuard] (lobby) Lighters are PERMITTED.
+[21:39:01] [Server thread/INFO]: [WorldGuard] (lobby) Lava fire is PERMITTED.
+[21:39:01] [Server thread/INFO]: [WorldGuard] (lobby) Fire spread is UNRESTRICTED.
+[21:39:01] [Server thread/INFO]: [WorldGuard] Loaded configuration for world 'lobby'
+[21:39:01] [Server thread/INFO]: [OrbitAdmin] Mundo configurado carregado: lobby (minecraft:lobby)
+[21:39:01] [Server thread/INFO]: Loading 0 persistent chunks for level 'minecraft:bridgearena1'...
+[21:39:01] [Server thread/INFO]: Preparing spawn area: 100%
+[21:39:01] [Server thread/INFO]: Prepared spawn area in 3 ms
+[21:39:01] [Server thread/INFO]: [WorldGuard] (bridgearena1) TNT ignition is PERMITTED.
+[21:39:01] [Server thread/INFO]: [WorldGuard] (bridgearena1) Lighters are PERMITTED.
+[21:39:01] [Server thread/INFO]: [WorldGuard] (bridgearena1) Lava fire is PERMITTED.
+[21:39:01] [Server thread/INFO]: [WorldGuard] (bridgearena1) Fire spread is UNRESTRICTED.
+[21:39:01] [Server thread/INFO]: [WorldGuard] Loaded configuration for world 'bridgearena1'
+[21:39:01] [Server thread/INFO]: [OrbitAdmin] Mundo configurado carregado: bridgearena1 (minecraft:bridgearena1)
+[21:39:01] [Server thread/INFO]: Loading 0 persistent chunks for level 'minecraft:lobby_the_end'...
+[21:39:01] [Server thread/INFO]: Preparing spawn area: 100%
+[21:39:01] [Server thread/INFO]: Prepared spawn area in 1 ms
+[21:39:01] [Server thread/INFO]: [WorldGuard] (lobby_the_end) TNT ignition is PERMITTED.
+[21:39:01] [Server thread/INFO]: [WorldGuard] (lobby_the_end) Lighters are PERMITTED.
+[21:39:01] [Server thread/INFO]: [WorldGuard] (lobby_the_end) Lava fire is PERMITTED.
+[21:39:01] [Server thread/INFO]: [WorldGuard] (lobby_the_end) Fire spread is UNRESTRICTED.
+[21:39:01] [Server thread/INFO]: [WorldGuard] Loaded configuration for world 'lobby_the_end'
+[21:39:01] [Server thread/INFO]: [OrbitAdmin] Dimensão carregada: lobby_the_end (THE_END)
+[21:39:01] [Server thread/INFO]: [OrbitAdmin] Sons de portal desativados no mundo do lobby.
+[21:39:02] [Server thread/INFO]: [PlaceholderAPI] Successfully registered internal expansion: orbit [1.8.0]
+[21:39:02] [Server thread/INFO]: [OrbitAdmin] Painel e estrela inicializados. Estrela removível; slot 9 protegido contra substituição.
+[21:39:02] [Server thread/INFO]: [DialogEngine] Enabling DialogEngine v0.8.1
+[21:39:03] [Server thread/INFO]: [PlaceholderAPI] Successfully registered internal expansion: dialogengine [0.8.1]
+[21:39:03] [Server thread/INFO]:  
+[21:39:03] [Server thread/INFO]: ▌ Dialog Engine 0.8.1 · Minecraft's dialog screens in YAML, with an API.
+[21:39:03] [Server thread/INFO]: ▌ Discord   https://resourcepack.ai/discord
+[21:39:03] [Server thread/INFO]: ▌ Docs      https://resourcepack.ai/docs/dialog-engine
+[21:39:03] [Server thread/INFO]: ▌ Studio    https://studio.resourcepack.ai
+[21:39:03] [Server thread/INFO]: ▌ Designer  https://dialogbuilder.dev
+[21:39:03] [Server thread/INFO]: │ 
+[21:39:03] [Server thread/INFO]: │ ✓ Dialogs         37 dialogs, shown through the server's dialog codec
+[21:39:03] [Server thread/INFO]: │ ✓ Clicks          Paper's event
+[21:39:03] [Server thread/INFO]: │ ✓ PlaceholderAPI  %dialogengine_setting_<name>% and the rest
+[21:39:03] [Server thread/INFO]: │ Ready in 1,585 ms
+[21:39:03] [Server thread/INFO]:  
+[21:39:03] [Server thread/INFO]: [OrbitParty] Enabling OrbitParty v1.0.0
+[21:39:04] [Server thread/INFO]: [PlaceholderAPI] Successfully registered internal expansion: orbitparty [1.0.0]
+[21:39:04] [Server thread/INFO]: [OrbitParty] OrbitParty (Paper) ativo. Canal: orbit:party
+[21:39:04] [Server thread/INFO]: [FastLogin] Enabling FastLogin v1.12-SNAPSHOT-65a379c
+[21:39:05] [Server thread/INFO]: [FastLogin] No valid IDs found. Minecraft proxy support cannot work in the current state
+[21:39:05] [Server thread/INFO]: [FastLogin] Found enabled proxy configuration
+[21:39:05] [Server thread/INFO]: [FastLogin] Remember to follow the proxy guide to complete your setup
+[21:39:05] [Server thread/INFO]: [PlaceholderAPI] Successfully registered internal expansion: FastLogin [1.12-SNAPSHOT-65a379c]
+[21:39:05] [Server thread/INFO]: [OrbitStats] Enabling OrbitStats v1.0.0
+[21:39:05] [Server thread/INFO]: [PlaceholderAPI] Successfully registered internal expansion: orbitstats [1.0.0]
+[21:39:05] [Server thread/INFO]: [PlaceholderAPI] Successfully registered internal expansion: orbitprofile [1.0.0]
+[21:39:05] [Server thread/INFO]: [PlaceholderAPI] Successfully registered internal expansion: orbitnet [1.0.0]
+[21:39:05] [Server thread/INFO]: [OrbitStats] Estado dos servidores ligado: [smp, creative, randomkits, bridge]
+[21:39:05] [Server thread/INFO]: [GrimAC] Enabling GrimAC v2.3.75-c6e8b37
+[21:39:05] [Server thread/INFO]: [GrimAC] Registering packets...
+[21:39:05] [Server thread/INFO]: [GrimAC] Registering an outgoing plugin channel...
+[21:39:05] [Server thread/INFO]: [GrimAC] Registering tick schedulers...
+[21:39:05] [Server thread/INFO]: [grim-datastore] [grim-datastore] SQLite engine 3.49.1 — using modern dialect
+[21:39:05] [Server thread/INFO]: [grim-datastore] [v2-bootstrap] grim:grim_settings (settings): 0 migration(s)
+[21:39:05] [Server thread/INFO]: [grim-datastore] [v2-bootstrap] grim:grim_sessions (sessions): 0 migration(s)
+[21:39:05] [Server thread/INFO]: [grim-datastore] [v2-bootstrap] grim:grim_players (players): 0 migration(s)
+[21:39:05] [Server thread/INFO]: [grim-datastore] [v2-bootstrap] grim:grim_violations (violations): 0 migration(s)
+[21:39:05] [Server thread/INFO]: [grim-datastore] [v2-bootstrap] grim:grim_checks (checks): 0 migration(s)
+[21:39:05] [Server thread/INFO]: [grim-datastore] [v2-bootstrap] grim:server_startups (server_startups): 0 migration(s)
+[21:39:05] [Server thread/INFO]: [grim-datastore] [grim-datastore] v2 cutover complete: 1 v2 backend(s), ac.grim.grimac.internal.storage.core.V2Routes@42ab4873 routes installed, 0 legacy backends
+[21:39:05] [Server thread/INFO]: [grim-datastore] [grim-datastore] storage startup claimed: serverName='ChangeMe' instanceId=8aa0cabb-a870-4597-88d8-79dc07f1d0df startupId=cbc13cbd-3500-4e21-987d-38c0e243d641 fence=4fd90bd1-e5ad-45a1-b60c-63739566925f.
+[21:39:05] [Server thread/WARN]: [GrimAC] GrimAC has detected that you have installed ViaBackwards on a 1.21.2+ server.
+[21:39:05] [Server thread/WARN]: [GrimAC] This setup is currently unsupported and you will experience issues with older clients using vehicles.
+[21:39:05] [Server thread/INFO]: [GrimAC] LuckPerms detected
+[21:39:05] [Server thread/INFO]: [PlaceholderAPI] Successfully registered internal expansion: grim [2.3.75-c6e8b37]
+[21:39:05] [Server thread/INFO]: [WorldGuardExtraFlagsPlus] Enabling WorldGuardExtraFlagsPlus v4.4.6
+[21:39:05] [Server thread/INFO]: 
+[21:39:05] [Server thread/INFO]: ＴＩＮＳ  ＭＣ  （ｔｉｎｓｗａｒｅ）
+[21:39:05] [Server thread/INFO]: ┓ ┏┏┓┏┓┏┓┏┓
+[21:39:05] [Server thread/INFO]: ┃┃┃┃┓┣ ┣ ┃┃
+[21:39:05] [Server thread/INFO]: ┗┻┛┗┛┗┛┻ ┣┛
+[21:39:05] [Server thread/INFO]: 
+[21:39:05] [Server thread/INFO]: [WorldGuard] Registering session handler dev.tins.worldguardextraflagsplus.wg.handlers.TeleportOnEntryFlagHandler
+[21:39:05] [Server thread/INFO]: [WorldGuard] Registering session handler dev.tins.worldguardextraflagsplus.wg.handlers.TeleportOnExitFlagHandler
+[21:39:05] [Server thread/INFO]: [WorldGuard] Registering session handler dev.tins.worldguardextraflagsplus.wg.handlers.WalkSpeedFlagHandler
+[21:39:05] [Server thread/INFO]: [WorldGuard] Registering session handler dev.tins.worldguardextraflagsplus.wg.handlers.FlySpeedFlagHandler
+[21:39:05] [Server thread/INFO]: [WorldGuard] Registering session handler dev.tins.worldguardextraflagsplus.wg.handlers.FlyFlagHandler
+[21:39:05] [Server thread/INFO]: [WorldGuard] Registering session handler dev.tins.worldguardextraflagsplus.wg.handlers.GlideFlagHandler
+[21:39:05] [Server thread/INFO]: [WorldGuard] Registering session handler dev.tins.worldguardextraflagsplus.wg.handlers.GodmodeFlagHandler
+[21:39:05] [Server thread/INFO]: [WorldGuard] Registering session handler dev.tins.worldguardextraflagsplus.wg.handlers.PlaySoundsFlagHandler
+[21:39:05] [Server thread/INFO]: [WorldGuard] Registering session handler dev.tins.worldguardextraflagsplus.wg.handlers.BlockedEffectsFlagHandler
+[21:39:05] [Server thread/INFO]: [WorldGuard] Registering session handler dev.tins.worldguardextraflagsplus.wg.handlers.GiveEffectsFlagHandler
+[21:39:05] [Server thread/INFO]: [WorldGuard] Registering session handler dev.tins.worldguardextraflagsplus.wg.handlers.CommandOnEntryFlagHandler
+[21:39:05] [Server thread/INFO]: [WorldGuard] Registering session handler dev.tins.worldguardextraflagsplus.wg.handlers.CommandOnExitFlagHandler
+[21:39:05] [Server thread/INFO]: [WorldGuard] Registering session handler dev.tins.worldguardextraflagsplus.wg.handlers.ConsoleCommandOnEntryFlagHandler
+[21:39:05] [Server thread/INFO]: [WorldGuard] Registering session handler dev.tins.worldguardextraflagsplus.wg.handlers.ConsoleCommandOnExitFlagHandler
+[21:39:05] [Server thread/INFO]: [WorldGuard] Registering session handler dev.tins.worldguardextraflagsplus.wg.handlers.EntryLevelFlagHandler
+[21:39:05] [Server thread/INFO]: [WorldGuard] Registering session handler dev.tins.worldguardextraflagsplus.wg.handlers.EntryPermissionFlagHandler
+[21:39:05] [Server thread/INFO]: [WorldGuard] Registering session handler dev.tins.worldguardextraflagsplus.wg.handlers.PlayerCountLimitFlagHandler
+[21:39:05] [Server thread/INFO]: [WorldGuard] Registering session handler dev.tins.worldguardextraflagsplus.wg.handlers.CollisionFlagHandler
+[21:39:05] [Server thread/INFO]: [WorldGuard] Registering session handler dev.tins.worldguardextraflagsplus.wg.handlers.ChamberedEnderPearlFlagHandler
+[21:39:05] [Server thread/INFO]: [SyncmaticaPaper] Enabling SyncmaticaPaper v0.3.0
+[21:39:05] [Server thread/INFO]: [SyncmaticaPaper] Loaded 1 placement(s).
+[21:39:05] [Server thread/INFO]: [SyncmaticaPaper] SyncmaticaPaper enabled (protocol 0.3.20, features CORE
 FEATURE
 MODIFY
 MESSAGE
@@ -285,216 +357,307 @@ DEBUG
 CORE_EX
 VERSION
 DISPLAY_NAME).
-[00:28:32] [Server thread/INFO]: [ShapedPortals] Enabling ShapedPortals v2.0.0
-[00:28:33] [Server thread/INFO]: 
+[21:39:05] [Server thread/INFO]: [ShapedPortals] Enabling ShapedPortals v2.0.0
+[21:39:06] [Server thread/INFO]: 
 ███████╗██╗  ██╗ █████╗ ██████╗ ███████╗██████╗ 
 ██╔════╝██║  ██║██╔══██╗██╔══██╗██╔════╝██╔══██╗   ShapedPortals, Free-form Nether and End Portals
 ███████╗███████║███████║██████╔╝█████╗  ██║  ██║   Version: 2.0.0
 ╚════██║██╔══██║██╔══██║██╔═══╝ ██╔══╝  ██║  ██║   By: VolmitSoftware (Arcane Arts) | VolmitSoftware.com
 ███████║██║  ██║██║  ██║██║     ███████╗██████╔╝   Server: 26.3-253-63e41db | MC Support: 26.1-26.3
-╚══════╝╚═╝  ╚═╝╚═╝  ╚═╝╚═╝     ╚══════╝╚═════╝    Java: 25 | Date: 2026-12-05
+╚══════╝╚═╝  ╚═╝╚═╝  ╚═╝╚═╝     ╚══════╝╚═════╝    Java: 25 | Date: 2026-12-11
 
-[00:28:33] [Server thread/INFO]: [ShapedPortals] ShapedPortals ready in 569 ms with Bukkit main-thread scheduling and 1 managed portals.
-[00:28:33] [Server thread/INFO]: [OrbitIdentityMigration] Enabling OrbitIdentityMigration v1.0.0
-[00:28:33] [Server thread/INFO]: [OrbitDialogRouter] Enabling OrbitDialogRouter v1.0.0
-[00:28:33] [Server thread/INFO]: [OrbitDialogRouter] OrbitDialogRouter ativo.
-[00:28:33] [Server thread/INFO]: [OrbitAdmin] Enabling OrbitAdmin v1.8.0
-[00:28:33] [Server thread/INFO]: [OrbitAdmin] Pacote de dragão disponível: http://26.28.234.184:25566/Orbit-Dragon-Igneo.zip
-[00:28:33] [Server thread/INFO]: [OrbitAdmin] Pacote de dragão disponível: http://26.28.234.184:25566/Orbit-Dragon-Toxico.zip
-[00:28:33] [Server thread/INFO]: [OrbitAdmin] Pacote de dragão disponível: http://26.28.234.184:25566/Orbit-Dragon-Sombrio.zip
-[00:28:33] [Server thread/INFO]: [OrbitAdmin] Pacote de dragão disponível: http://26.28.234.184:25566/Orbit-Dragon-Tempestuoso.zip
-[00:28:33] [Server thread/INFO]: [OrbitAdmin] Pacote de dragão disponível: http://26.28.234.184:25566/Orbit-Dragon-Glacial.zip
-[00:28:33] [Server thread/INFO]: [OrbitAdmin] Resource pack disponível em http://26.28.234.184:25666/RedeOrbit-Tags.zip (SHA-1 f88136f53ee3318f65c7bc265e2cbfe0a067a20b)
-[00:28:33] [Server thread/INFO]: [OrbitAdmin] Roteamento Velocity: ativado; canal BungeeCord
-[00:28:33] [Server thread/INFO]: Loading 0 persistent chunks for level 'minecraft:lobby'...
-[00:28:33] [Server thread/INFO]: Prepared spawn area in 7 ms
-[00:28:33] [Server thread/INFO]: [WorldGuard] (lobby) TNT ignition is PERMITTED.
-[00:28:33] [Server thread/INFO]: [WorldGuard] (lobby) Lighters are PERMITTED.
-[00:28:33] [Server thread/INFO]: [WorldGuard] (lobby) Lava fire is PERMITTED.
-[00:28:33] [Server thread/INFO]: [WorldGuard] (lobby) Fire spread is UNRESTRICTED.
-[00:28:33] [Server thread/INFO]: [WorldGuard] Loaded configuration for world 'lobby'
-[00:28:33] [Server thread/INFO]: [OrbitAdmin] Mundo configurado carregado: lobby (minecraft:lobby)
-[00:28:33] [Server thread/INFO]: Loading 0 persistent chunks for level 'minecraft:bridgearena1'...
-[00:28:33] [Server thread/INFO]: Prepared spawn area in 15 ms
-[00:28:33] [Server thread/INFO]: [WorldGuard] (bridgearena1) TNT ignition is PERMITTED.
-[00:28:33] [Server thread/INFO]: [WorldGuard] (bridgearena1) Lighters are PERMITTED.
-[00:28:33] [Server thread/INFO]: [WorldGuard] (bridgearena1) Lava fire is PERMITTED.
-[00:28:33] [Server thread/INFO]: [WorldGuard] (bridgearena1) Fire spread is UNRESTRICTED.
-[00:28:33] [Server thread/INFO]: [WorldGuard] Loaded configuration for world 'bridgearena1'
-[00:28:33] [Server thread/INFO]: [OrbitAdmin] Mundo configurado carregado: bridgearena1 (minecraft:bridgearena1)
-[00:28:33] [Server thread/INFO]: Loading 0 persistent chunks for level 'minecraft:lobby_the_end'...
-[00:28:33] [Server thread/INFO]: Prepared spawn area in 16 ms
-[00:28:33] [Server thread/INFO]: [WorldGuard] (lobby_the_end) TNT ignition is PERMITTED.
-[00:28:33] [Server thread/INFO]: [WorldGuard] (lobby_the_end) Lighters are PERMITTED.
-[00:28:33] [Server thread/INFO]: [WorldGuard] (lobby_the_end) Lava fire is PERMITTED.
-[00:28:33] [Server thread/INFO]: [WorldGuard] (lobby_the_end) Fire spread is UNRESTRICTED.
-[00:28:33] [Server thread/INFO]: [WorldGuard] Loaded configuration for world 'lobby_the_end'
-[00:28:33] [Server thread/INFO]: [OrbitAdmin] Dimensão carregada: lobby_the_end (THE_END)
-[00:28:33] [Server thread/INFO]: [OrbitAdmin] Sons de portal desativados no mundo do lobby.
-[00:28:33] [ShapedPortals-Language-Sync/INFO]: [ShapedPortals] ShapedPortals languages match VolmitSoftware/ShapedPortals@main (93079f5).
-[00:28:33] [Server thread/INFO]: [PlaceholderAPI] Successfully registered internal expansion: orbit [1.8.0]
-[00:28:33] [Server thread/INFO]: [OrbitAdmin] Painel e estrela inicializados. Estrela removível; slot 9 protegido contra substituição.
-[00:28:33] [Server thread/INFO]: [NetworkGuard] Enabling NetworkGuard v0.1.0
-[00:28:33] [Server thread/WARN]: [NetworkGuard] Could not save worlds.yml to plugins\NetworkGuard\worlds.yml because worlds.yml already exists.
-[00:28:33] [Server thread/WARN]: [NetworkGuard] Deprecated Grim flag string listener registered; use the Supplier<String> verbose handler and call verbose.get() only when text is needed.
-[00:28:33] [Server thread/WARN]: [NetworkGuard] Deprecated Grim command-execute string listener registered; use the Supplier<String> verbose handler and call verbose.get() only when text is needed.
-[00:28:33] [Server thread/INFO]: [NetworkGuard] Integração de eventos GrimAC ativa.
-[00:28:33] [Server thread/INFO]: [NetworkGuard] NetworkGuard carregado; punições automáticas e proteções ESP permanecem desativadas.
-[00:28:33] [Server thread/INFO]: [LPC] Enabling LPC v3.7.2
-[00:28:33] [Server thread/INFO]: [FancyHolograms] Enabling FancyHolograms v2.12.0
-[00:28:34] [FancyLogger/INFO]: [FancyHolograms] (Server thread) INFO: Successfully enabled FancyHolograms version 2.12.0
-[00:28:34] [Server thread/INFO]: [spark] Starting background profiler...
-[00:28:34] [Server thread/INFO]: [spark] The async-profiler engine is not supported for your os/arch (windows11/amd64), so the built-in Java engine will be used instead.
-[00:28:34] [Server thread/INFO]: [PlaceholderAPI] Placeholder expansion registration initializing...
-[00:28:34] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
-[00:28:34] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
-[00:28:34] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end
-[00:28:34] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:lobby
-[00:28:35] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:bridgearena1
-[00:28:35] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:lobby_the_end
-[00:28:35] [Server thread/INFO]: Running delayed init tasks
-[00:28:35] [Craft Scheduler Thread - 0 - AuthMe/INFO]: [AuthMe] Downloading GEO IP database, because the old database is older than 30 days or doesn't exist
-[00:28:35] [Craft Scheduler Thread - 0 - AuthMe/WARN]: [AuthMe] No MaxMind credentials found in the configuration file! GeoIp protections will be disabled.
-[00:28:35] [Craft Scheduler Thread - 0 - AuthMe/INFO]: [AuthMe] There is no newer GEO IP database uploaded to MaxMind. Using the old one for now.
-[00:28:35] [Craft Scheduler Thread - 2 - ViaVersion/INFO]: [ViaVersion] Finished mapping loading, shutting down loader executor.
-[00:28:35] [Craft Scheduler Thread - 0 - AuthMe/WARN]: [AuthMe] Could not download GeoLiteAPI database [FileNotFoundException]: plugins\AuthMe\GeoLite2-Country.mmdb (O sistema não pode encontrar o arquivo especificado)
-[00:28:35] [Server thread/INFO]: Done (34.116s)! For help, type "help"
-[00:28:35] [luckperms-worker-1/INFO]: [OrbitAdmin] Hierarquia Orbit aplicada via LuckPerms: cargos separados, permissões administrativas explícitas e herança Default preservada.
-[00:28:35] [Server thread/INFO]: [voicechat] Loading plugins
-[00:28:35] [Server thread/INFO]: [voicechat] Loaded 1 plugin(s)
-[00:28:35] [Server thread/INFO]: [voicechat] Initializing plugins
-[00:28:35] [Server thread/INFO]: [voicechat] Initialized 1 plugin(s)
-[00:28:35] [Server thread/INFO]: [voicechat] Registering events for 'redeorbit_nameplates'
-[00:28:35] [Server thread/WARN]: [voicechat] Running in offline mode - Voice chat encryption is not secure!
-[00:28:35] [VoiceChatServerThread/INFO]: [voicechat] Voice chat server started at port 24454
-[00:28:35] [Server thread/INFO]: [PlaceholderAPI] Successfully registered external expansion: luckperms [5.4-R2]
-[00:28:35] [Server thread/INFO]: [PlaceholderAPI] Successfully registered external expansion: player [2.0.9]
-[00:28:35] [Server thread/INFO]: 2 placeholder hook(s) registered!
-[00:28:35] [Server thread/WARN]: [ViaVersion] There is a newer plugin version available: 5.12.3, you're on: 5.12.3-SNAPSHOT
-[00:28:35] [Paper Async Task Handler Thread - 1/INFO]: *** Currently you are 20 builds behind ***
-[00:28:35] [Paper Async Task Handler Thread - 1/INFO]: *** It is highly recommended to download the latest build from https://papermc.io/downloads/paper ***
-[00:28:35] [Craft Scheduler Thread - 4 - GrimAC/INFO]: New GrimAC version found! Version 2.3.75-e42fa43 is available to be downloaded here: https://modrinth.com/plugin/grimac
-[00:28:36] [User Authenticator #0/INFO]: UUID of player Crownlez is 19bcb424-3df2-3fe3-a870-03cd251e3391
-[00:28:36] [Server thread/INFO]: [HorriblePlayerLoginEventHack] You have plugins listening to the PlayerLoginEvent, this will cause re-configuration APIs to be unavailable: [LuckPerms, WorldGuard]
-[00:28:38] [Netty NIO IO #1/INFO]: [packetevents] Loading block mappings for V_1_21_9/20...
-[00:28:38] [Netty NIO IO #1/INFO]: [packetevents] Finished loading block mappings for V_1_21_9/20 in 270.4346ms
-[00:28:39] [Server thread/INFO]: System chat: A Orbit ganhou mais uma presença: Crownlez.
-[00:28:39] [Server thread/INFO]: Crownlez[/127.0.0.1:53206] logged in with entity id 1 at ([minecraft:lobby_the_end]-157.95707840516428, 166.0, -118.98225454199869)
-[00:28:42] [Server thread/INFO]: [voicechat] Received secret request of Crownlez (20)
-[00:28:42] [Server thread/INFO]: [voicechat] Sent secret to Crownlez
-[00:28:42] [Server thread/INFO]: [DialogEngine] Another plugin sent Crownlez a resource pack after the drawn dialog pack, so it was sent again, on top of it.
-[00:28:43] [VoiceChatPacketProcessingThread/INFO]: [voicechat] Successfully authenticated player 19bcb424-3df2-3fe3-a870-03cd251e3391
-[00:28:44] [VoiceChatPacketProcessingThread/INFO]: [voicechat] Successfully validated connection of player 19bcb424-3df2-3fe3-a870-03cd251e3391
-[00:28:44] [VoiceChatPacketProcessingThread/INFO]: [voicechat] Player Crownlez (19bcb424-3df2-3fe3-a870-03cd251e3391) successfully connected to voice chat
-[00:29:52] [Syncmatica-Protocol/WARN]: [SyncmaticaPaper] Closing stale Syncmatica exchange for Crownlez after 60000ms idle.
-[00:30:10] [Server thread/INFO]: Crownlez issued server command: /dialogclick page close
-[00:30:14] [Server thread/INFO]: Crownlez issued server command: /dialogclick page close
-[00:30:18] [Server thread/INFO]: Crownlez issued server command: /dialogclick page close
-[00:30:58] [Server thread/INFO]: Crownlez issued server command: /dialogclick page close
-[00:32:10] [Server thread/INFO]: Crownlez issued server command: /dialogclick page close
-[00:32:20] [Server thread/INFO]: Crownlez issued server command: /dialogengine reload
-[00:32:32] [Server thread/INFO]: Crownlez issued server command: /dialogclick page close
-[00:32:42] [Server thread/INFO]: [DialogEngine] Redrew orbit:bridge from its dialog.yml.
-[00:33:00] [Server thread/INFO]: Crownlez issued server command: /dialogclick page close
-[00:33:05] [Server thread/INFO]: Crownlez issued server command: /dialogclick act 0 87ICBZOZfMY2
-[00:33:09] [Server thread/INFO]: Crownlez issued server command: /dialogclick page close
-[00:35:00] [Server thread/INFO]: Crownlez issued server command: /de reload
-[00:36:20] [Server thread/INFO]: Crownlez issued server command: /dialogclick page close
-[00:37:12] [Server thread/INFO]: System chat: Stopping the server
-[00:37:12] [Server thread/INFO]: Stopping server
-[00:37:12] [Server thread/INFO]: [FancyHolograms] Disabling FancyHolograms v2.12.0
-[00:37:12] [FancyLogger/INFO]: [FancyHolograms] (Server thread) INFO: Successfully disabled FancyHolograms version 2.12.0
-[00:37:12] [Server thread/INFO]: [LPC] Disabling LPC v3.7.2
-[00:37:12] [Server thread/INFO]: [NetworkGuard] Disabling NetworkGuard v0.1.0
-[00:37:12] [Server thread/INFO]: [OrbitAdmin] Disabling OrbitAdmin v1.8.0
-[00:37:12] [Server thread/INFO]: [OrbitDialogRouter] Disabling OrbitDialogRouter v1.0.0
-[00:37:12] [Server thread/INFO]: [OrbitIdentityMigration] Disabling OrbitIdentityMigration v1.0.0
-[00:37:12] [Server thread/INFO]: [ShapedPortals] Disabling ShapedPortals v2.0.0
-[00:37:12] [Server thread/INFO]: [SyncmaticaPaper] Disabling SyncmaticaPaper v0.3.0
-[00:37:12] [Server thread/INFO]: [SyncmaticaPaper] SyncmaticaPaper disabled.
-[00:37:12] [Server thread/INFO]: [WorldGuardExtraFlagsPlus] Disabling WorldGuardExtraFlagsPlus v4.4.6
-[00:37:12] [Server thread/INFO]: [GrimAC] Disabling GrimAC v2.3.75-c6e8b37
-[00:37:12] [Server thread/INFO]: [GrimAC] Terminating PacketEvents...
-[00:37:13] [Server thread/INFO]: [grim-datastore] [grim-datastore] closed 1 still-open session(s) for this server startup
-[00:37:13] [Server thread/INFO]: [CustomMenus] Disabling CustomMenus v0.1.0
-[00:37:13] [Server thread/INFO]: [AuthMe] Disabling AuthMe v6.0.1-b2770
-[00:37:13] [Server thread/INFO]: [AuthMe] Waiting for 0 tasks to finish
-[00:37:13] [Server thread/INFO]: [com.zaxxer.hikari.HikariDataSource] AuthMeMYSQLPool - Shutdown initiated...
-[00:37:13] [Server thread/INFO]: [com.zaxxer.hikari.HikariDataSource] AuthMeMYSQLPool - Shutdown completed.
-[00:37:13] [Server thread/INFO]: [AuthMe] AuthMe 6.0.1-b2770 disabled!
-[00:37:13] [Server thread/INFO]: [voicechat] Disabling voicechat v2.6.25
-[00:37:13] [Server thread/INFO]: [SkinsRestorer] Disabling SkinsRestorer v15.12.6
-[00:37:13] [Server thread/INFO]: [UnlimitedNameTags] Disabling UnlimitedNameTags v2.0.1
-[00:37:13] [Server thread/INFO]: [DialogEngine] Disabling DialogEngine v0.8.1
-[00:37:13] [Server thread/INFO]: [TAB] Disabling TAB v6.2.1
-[00:37:13] [Server thread/INFO]: [TAB] Disabled in 3ms
-[00:37:13] [Server thread/INFO]: [WorldGuard] Disabling WorldGuard v7.0.21+2424-da30a99
-[00:37:13] [Server thread/INFO]: [WorldGuard] Shutting down executor and cancelling any pending tasks...
-[00:37:13] [Server thread/INFO]: [FancyNpcs] Disabling FancyNpcs v2.12.1
-[00:37:13] [FancyLogger/INFO]: [FancyNpcs] (Server thread) INFO: FancyNpcs has been disabled.
-[00:37:13] [Server thread/INFO]: [packetevents] Disabling packetevents v2.14.0
-[00:37:13] [Server thread/INFO]: [LuckPerms] Disabling LuckPerms v5.5.71
-[00:37:13] [Server thread/INFO]: [PlaceholderAPI] Unregistered placeholder expansion luckperms
-[00:37:13] [Server thread/INFO]: [PlaceholderAPI] Reason: required plugin LuckPerms was disabled.
-[00:37:13] [Server thread/INFO]: [LuckPerms] Starting shutdown process...
-[00:37:13] [Server thread/INFO]: [LuckPerms] Closing messaging service...
-[00:37:13] [Server thread/INFO]: [LuckPerms] Closing storage...
-[00:37:13] [Server thread/INFO]: [me.lucko.luckperms.lib.hikari.HikariDataSource] luckperms-hikari - Shutdown initiated...
-[00:37:13] [Server thread/INFO]: [me.lucko.luckperms.lib.hikari.HikariDataSource] luckperms-hikari - Shutdown completed.
-[00:37:13] [Server thread/INFO]: [LuckPerms] Goodbye!
-[00:37:13] [Server thread/INFO]: [WorldEdit] Disabling WorldEdit v7.4.6+7648-00664b0
-[00:37:13] [Server thread/INFO]: Unregistering com.sk89q.worldedit.bukkit.BukkitServerInterface from WorldEdit
-[00:37:13] [Server thread/INFO]: [PlaceholderAPI] Disabling PlaceholderAPI v2.12.3
-[00:37:13] [Server thread/INFO]: [ViaBackwards] Disabling ViaBackwards v5.12.3-SNAPSHOT
-[00:37:13] [Server thread/INFO]: [ViaVersion] Disabling ViaVersion v5.12.3-SNAPSHOT
-[00:37:13] [Server thread/INFO]: [ViaVersion] ViaVersion has been disabled; uninjected the platform and shut down the scheduler.
-[00:37:13] [Server thread/INFO]: Saving players
-[00:37:13] [Server thread/INFO]: Crownlez lost connection: Disconnected
-[00:37:13] [Server thread/INFO]: System chat: Crownlez left the game
-[00:37:13] [Server thread/INFO]: Saving worlds
-[00:37:13] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
-[00:37:13] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'minecraft:overworld'
-[00:37:13] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'minecraft:overworld'
-[00:37:13] [Server thread/INFO]: [ChunkHolderManager] Saving all chunkholders for world 'minecraft:overworld'
-[00:37:13] [Server thread/INFO]: [ChunkHolderManager] Saved 0 block chunks, 0 entity chunks, 0 poi chunks in world 'minecraft:overworld' in 0,00s
-[00:37:13] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk I/O to halt for world 'minecraft:overworld'
-[00:37:13] [Server thread/INFO]: [ChunkHolderManager] Halted I/O scheduler for world 'minecraft:overworld'
-[00:37:13] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
-[00:37:13] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'minecraft:the_nether'
-[00:37:13] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'minecraft:the_nether'
-[00:37:13] [Server thread/INFO]: [ChunkHolderManager] Saving all chunkholders for world 'minecraft:the_nether'
-[00:37:13] [Server thread/INFO]: [ChunkHolderManager] Saved 0 block chunks, 0 entity chunks, 0 poi chunks in world 'minecraft:the_nether' in 0,00s
-[00:37:13] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk I/O to halt for world 'minecraft:the_nether'
-[00:37:13] [Server thread/INFO]: [ChunkHolderManager] Halted I/O scheduler for world 'minecraft:the_nether'
-[00:37:13] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end
-[00:37:13] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'minecraft:the_end'
-[00:37:13] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'minecraft:the_end'
-[00:37:13] [Server thread/INFO]: [ChunkHolderManager] Saving all chunkholders for world 'minecraft:the_end'
-[00:37:13] [Server thread/INFO]: [ChunkHolderManager] Saved 0 block chunks, 0 entity chunks, 0 poi chunks in world 'minecraft:the_end' in 0,00s
-[00:37:13] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk I/O to halt for world 'minecraft:the_end'
-[00:37:13] [Server thread/INFO]: [ChunkHolderManager] Halted I/O scheduler for world 'minecraft:the_end'
-[00:37:13] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:lobby
-[00:37:13] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'minecraft:lobby'
-[00:37:13] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'minecraft:lobby'
-[00:37:13] [Server thread/INFO]: [ChunkHolderManager] Saving all chunkholders for world 'minecraft:lobby'
-[00:37:13] [Server thread/INFO]: [ChunkHolderManager] Saved 0 block chunks, 0 entity chunks, 0 poi chunks in world 'minecraft:lobby' in 0,00s
-[00:37:13] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk I/O to halt for world 'minecraft:lobby'
-[00:37:13] [Server thread/INFO]: [ChunkHolderManager] Halted I/O scheduler for world 'minecraft:lobby'
-[00:37:13] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:bridgearena1
-[00:37:14] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'minecraft:bridgearena1'
-[00:37:14] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'minecraft:bridgearena1'
-[00:37:14] [Server thread/INFO]: [ChunkHolderManager] Saving all chunkholders for world 'minecraft:bridgearena1'
-[00:37:14] [Server thread/INFO]: [ChunkHolderManager] Saved 0 block chunks, 0 entity chunks, 0 poi chunks in world 'minecraft:bridgearena1' in 0,00s
-[00:37:14] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk I/O to halt for world 'minecraft:bridgearena1'
-[00:37:14] [Server thread/INFO]: [ChunkHolderManager] Halted I/O scheduler for world 'minecraft:bridgearena1'
-[00:37:14] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:lobby_the_end
-[00:37:14] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'minecraft:lobby_the_end'
-[00:37:14] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'minecraft:lobby_the_end'
-[00:37:14] [Server thread/INFO]: [ChunkHolderManager] Saving all chunkholders for world 'minecraft:lobby_the_end'
-[00:37:14] [Server thread/INFO]: [ChunkHolderManager] Saved 235 block chunks, 235 entity chunks, 0 poi chunks in world 'minecraft:lobby_the_end' in 0,59s
-[00:37:14] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk I/O to halt for world 'minecraft:lobby_the_end'
-[00:37:14] [Server thread/INFO]: [ChunkHolderManager] Halted I/O scheduler for world 'minecraft:lobby_the_end'
-[00:37:14] [Server thread/INFO]: Waiting for all RegionFile I/O tasks to complete...
-[00:37:14] [Server thread/INFO]: All RegionFile I/O tasks to complete
-[00:37:14] [Server thread/INFO]: [MoonriseCommon] Awaiting termination of worker pool for up to 60s...
-[00:37:14] [Server thread/INFO]: [MoonriseCommon] Awaiting termination of I/O pool for up to 60s...
+[21:39:06] [Server thread/INFO]: [ShapedPortals] ShapedPortals ready in 623 ms with Bukkit main-thread scheduling and 1 managed portals.
+[21:39:06] [Server thread/INFO]: [OrbitNotificacoes] Enabling OrbitNotificacoes v1.0.0
+[21:39:06] [ShapedPortals-Language-Sync/INFO]: [ShapedPortals] ShapedPortals languages match VolmitSoftware/ShapedPortals@main (0d4f5eb).
+[21:39:07] [Server thread/INFO]: [OrbitIdentityMigration] Enabling OrbitIdentityMigration v1.0.0
+[21:39:07] [Server thread/INFO]: [OrbitDialogRouter] Enabling OrbitDialogRouter v1.0.0
+[21:39:07] [Server thread/INFO]: [OrbitDialogRouter] OrbitDialogRouter ativo.
+[21:39:07] [Server thread/INFO]: [OrbitCosmetics] Enabling OrbitCosmetics v1.0.0
+[21:39:07] [Server thread/INFO]: [PlaceholderAPI] Successfully registered internal expansion: orbitloja [1.0.0]
+[21:39:07] [Server thread/INFO]: [OrbitCosmetics] OrbitCosmetics ativo no servidor 'lobby' (42 itens).
+[21:39:07] [Server thread/INFO]: [OrbitBoard] Enabling OrbitBoard v1.0.0
+[21:39:07] [Server thread/INFO]: [OrbitBoard] OrbitBoard ativo.
+[21:39:07] [Server thread/INFO]: [OrbitAjuda] Enabling OrbitAjuda v1.0.0
+[21:39:08] [Server thread/INFO]: [OrbitAjuda] OrbitAjuda ativo: 11 assuntos, diálogo ligado.
+[21:39:08] [Server thread/INFO]: [NetworkGuard] Enabling NetworkGuard v0.1.0
+[21:39:08] [Server thread/WARN]: [NetworkGuard] Could not save worlds.yml to plugins\NetworkGuard\worlds.yml because worlds.yml already exists.
+[21:39:08] [Server thread/WARN]: [NetworkGuard] Deprecated Grim flag string listener registered; use the Supplier<String> verbose handler and call verbose.get() only when text is needed.
+[21:39:08] [Server thread/WARN]: [NetworkGuard] Deprecated Grim command-execute string listener registered; use the Supplier<String> verbose handler and call verbose.get() only when text is needed.
+[21:39:08] [Server thread/INFO]: [NetworkGuard] Integração de eventos GrimAC ativa.
+[21:39:08] [Server thread/INFO]: [NetworkGuard] NetworkGuard carregado; punições automáticas e proteções ESP permanecem desativadas.
+[21:39:08] [Server thread/INFO]: [LPC] Enabling LPC v3.7.2
+[21:39:08] [Server thread/INFO]: [FancyHolograms] Enabling FancyHolograms v2.12.0
+[21:39:08] [FancyLogger/INFO]: [FancyHolograms] (Server thread) INFO: Successfully enabled FancyHolograms version 2.12.0
+[21:39:08] [Server thread/INFO]: [spark] Starting background profiler...
+[21:39:08] [Server thread/INFO]: [spark] The async-profiler engine is not supported for your os/arch (windows11/amd64), so the built-in Java engine will be used instead.
+[21:39:08] [Server thread/INFO]: [PlaceholderAPI] Placeholder expansion registration initializing...
+[21:39:08] [User Authenticator #0/INFO]: UUID of player Crownlez is 19bcb424-3df2-3fe3-a870-03cd251e3391
+[21:39:08] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
+[21:39:09] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
+[21:39:09] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end
+[21:39:09] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:lobby
+[21:39:09] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:bridgearena1
+[21:39:09] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:lobby_the_end
+[21:39:09] [Server thread/INFO]: Running delayed init tasks
+[21:39:09] [Craft Scheduler Thread - 4 - ViaVersion/INFO]: [ViaVersion] Finished mapping loading, shutting down loader executor.
+[21:39:09] [Server thread/INFO]: Done (45.649s)! For help, type "help"
+[21:39:09] [luckperms-worker-7/INFO]: [OrbitAdmin] Hierarquia Orbit aplicada via LuckPerms: cargos separados, permissões administrativas explícitas e herança Default preservada.
+[21:39:09] [Server thread/INFO]: [voicechat] Loading plugins
+[21:39:09] [Server thread/INFO]: [voicechat] Loaded 1 plugin(s)
+[21:39:09] [Server thread/INFO]: [voicechat] Initializing plugins
+[21:39:09] [Server thread/INFO]: [voicechat] Initialized 1 plugin(s)
+[21:39:09] [Server thread/INFO]: [voicechat] Registering events for 'redeorbit_nameplates'
+[21:39:09] [Server thread/WARN]: [voicechat] Running in offline mode - Voice chat encryption is not secure!
+[21:39:09] [VoiceChatServerThread/INFO]: [voicechat] Voice chat server started at port 24454
+[21:39:09] [Server thread/INFO]: [PlaceholderAPI] Successfully registered external expansion: luckperms [5.4-R2]
+[21:39:09] [Server thread/INFO]: [PlaceholderAPI] Successfully registered external expansion: player [2.0.9]
+[21:39:09] [Server thread/INFO]: 2 placeholder hook(s) registered!
+[21:39:09] [Server thread/INFO]: [HorriblePlayerLoginEventHack] You have plugins listening to the PlayerLoginEvent, this will cause re-configuration APIs to be unavailable: [LuckPerms, FastLogin, WorldGuard]
+[21:39:09] [Paper Async Task Handler Thread - 1/INFO]: *** Currently you are 20 builds behind ***
+[21:39:09] [Paper Async Task Handler Thread - 1/INFO]: *** It is highly recommended to download the latest build from https://papermc.io/downloads/paper ***
+[21:39:09] [Craft Scheduler Thread - 9 - OrbitCosmetics/INFO]: [OrbitCosmetics] Banco de cosméticos conectado.
+[21:39:10] [Craft Scheduler Thread - 8 - OrbitNotificacoes/INFO]: [OrbitNotificacoes] OrbitNotificacoes conectado ao PostgreSQL.
+[21:39:10] [Craft Scheduler Thread - 6 - OrbitStats/INFO]: [OrbitStats] Banco de estatísticas conectado (9 jogador(es)).
+[21:39:10] [Server thread/INFO]: [FastLogin] Hooking into auth plugin: AuthMeHook
+[21:39:10] [Server thread/INFO]: [FastLogin] BungeeCord setting detected. No auth plugin is required
+[21:39:11] [Netty NIO IO #0/INFO]: [packetevents] Loading block mappings for V_1_21_9/20...
+[21:39:11] [Netty NIO IO #0/INFO]: [packetevents] Finished loading block mappings for V_1_21_9/20 in 220.3605ms
+[21:39:12] [Server thread/INFO]: System chat: Crownlez chegou à Orbit. A história continua.
+[21:39:12] [Server thread/INFO]: Crownlez[/127.0.0.1:50677] logged in with entity id 1 at ([minecraft:lobby_the_end]-157.95707840516428, 166.0, -118.98225454199869)
+[21:39:13] [Server thread/INFO]: [voicechat] Received secret request of Crownlez (20)
+[21:39:13] [Server thread/INFO]: [voicechat] Sent secret to Crownlez
+[21:39:13] [Server thread/INFO]: [FastLogin] No on-going login session for player: CraftPlayer{name=Crownlez, uuid=19bcb424-3df2-3fe3-a870-03cd251e3391} with ID 127.0.0.1:50677. 
+[21:39:13] [Server thread/INFO]: [FastLogin] Setups using Minecraft proxies will start delayed when the command from the proxy is received
+[21:39:17] [FancyLogger/INFO]: [UUIDFetcher] 2026-12-11 21:39:17 ERROR: Could not fetch UUID for name: batimam | Exception: java.io.FileNotFoundException: https://api.minecraftservices.com/minecraft/profile/lookup/name/batimam
+[21:39:17] [FancyLogger/INFO]: [FancyNpcs] (Server thread) ERROR: NPC named 'NPC_TopAbates_1' identified by '90000000-0000-4000-8000-000000000001' could not have their skin loaded.
+[21:39:18] [FancyLogger/INFO]: [FancyNpcs] (Server thread) ERROR:   INVALID_USERNAME (USERNAME = 'Batimam')
+[21:39:18] [FancyLogger/INFO]: [UUIDFetcher] 2026-12-11 21:39:18 ERROR: Could not fetch UUID for name: batimam | Exception: java.io.FileNotFoundException: https://api.minecraftservices.com/minecraft/profile/lookup/name/batimam
+[21:39:18] [FancyLogger/INFO]: [FancyNpcs] (Server thread) ERROR: NPC named 'NPC_TopTempo_3' identified by '90000000-0000-4000-8000-000000000006' could not have their skin loaded.
+[21:39:18] [FancyLogger/INFO]: [FancyNpcs] (Server thread) ERROR:   INVALID_USERNAME (USERNAME = 'Batimam')
+[21:39:19] [VoiceChatPacketProcessingThread/INFO]: [voicechat] Successfully authenticated player 19bcb424-3df2-3fe3-a870-03cd251e3391
+[21:39:19] [Server thread/INFO]: [DialogEngine] Another plugin sent Crownlez a resource pack after the drawn dialog pack, so it was sent again, on top of it.
+[21:39:20] [VoiceChatPacketProcessingThread/INFO]: [voicechat] Successfully validated connection of player 19bcb424-3df2-3fe3-a870-03cd251e3391
+[21:39:20] [VoiceChatPacketProcessingThread/INFO]: [voicechat] Player Crownlez (19bcb424-3df2-3fe3-a870-03cd251e3391) successfully connected to voice chat
+[21:39:23] [User Authenticator #1/INFO]: UUID of player Batimam is fdb8e282-dd4a-368b-a9c4-46f0e9fec704
+[21:39:24] [Netty NIO IO #3/INFO]: [packetevents] Loading block mappings for V_26_2/22...
+[21:39:24] [Netty NIO IO #3/INFO]: [packetevents] Finished loading block mappings for V_26_2/22 in 317.1579ms
+[21:39:24] [Server thread/INFO]: System chat: Batimam chegou. Já tem história para contar nas arenas.
+[21:39:24] [Server thread/INFO]: Batimam[/26.155.137.23:64213] logged in with entity id 31 at ([minecraft:lobby_the_end]-157.95707840516428, 166.0, -118.98225454199869)
+[21:39:25] [Server thread/INFO]: [FastLogin] No on-going login session for player: CraftPlayer{name=Batimam, uuid=fdb8e282-dd4a-368b-a9c4-46f0e9fec704} with ID 127.0.0.1:64213. 
+[21:39:25] [Server thread/INFO]: [FastLogin] Setups using Minecraft proxies will start delayed when the command from the proxy is received
+[21:39:26] [Server thread/INFO]: [voicechat] Received secret request of Batimam (20)
+[21:39:26] [Server thread/INFO]: [voicechat] Sent secret to Batimam
+[21:39:27] [VoiceChatPacketProcessingThread/INFO]: [voicechat] Successfully authenticated player fdb8e282-dd4a-368b-a9c4-46f0e9fec704
+[21:39:28] [Server thread/INFO]: [DialogEngine] Another plugin sent Batimam a resource pack after the drawn dialog pack, so it was sent again, on top of it.
+[21:39:28] [VoiceChatPacketProcessingThread/INFO]: [voicechat] Successfully validated connection of player fdb8e282-dd4a-368b-a9c4-46f0e9fec704
+[21:39:28] [VoiceChatPacketProcessingThread/INFO]: [voicechat] Player Batimam (fdb8e282-dd4a-368b-a9c4-46f0e9fec704) successfully connected to voice chat
+[21:39:29] [Server thread/INFO]: Crownlez issued server command: /dialogclick act 0 e6qHj7BEXztI
+[21:39:31] [Server thread/INFO]: Crownlez issued server command: /dialogclick act 0 AEBCgTO_eaT_
+[21:39:34] [Server thread/INFO]: Crownlez issued server command: /dialogclick act 0 cPCf_0MILgca
+[21:39:36] [Server thread/INFO]: Crownlez issued server command: /dialogclick act 0 LNnW_WosVLMm
+[21:39:37] [Server thread/INFO]: Crownlez issued server command: /dialogclick act 1 RNaTNxKCQbqO
+[21:39:39] [Server thread/INFO]: Crownlez issued server command: /dialogclick act 2 jwuZjuHUhU5Y
+[21:39:54] [Server thread/INFO]: Crownlez issued server command: /dialogclick act 0 FX-rLv15klS8
+[21:39:55] [Server thread/INFO]: Crownlez issued server command: /dialogclick page close
+[21:39:56] [Server thread/INFO]: Crownlez issued server command: /dialogclick act 0 DpReRi2DPSKn
+[21:39:57] [Server thread/INFO]: Crownlez issued server command: /dialogclick page close
+[21:39:57] [luckperms-worker-0/INFO]: [LP] REGISTRO > (Console) [G] (dono)
+[21:39:57] [luckperms-worker-0/INFO]: [LP] REGISTRO > permission set orbitadmin.suspeitos true
+[21:39:57] [luckperms-worker-0/INFO]: [LP] REGISTRO > (Console) [G] (gerente)
+[21:39:57] [luckperms-worker-0/INFO]: [LP] REGISTRO > permission set orbitadmin.suspeitos true
+[21:39:57] [luckperms-worker-0/INFO]: [LP] REGISTRO > (Console) [G] (admin)
+[21:39:57] [luckperms-worker-0/INFO]: [LP] REGISTRO > permission set orbitadmin.suspeitos true
+[21:39:57] [luckperms-worker-0/INFO]: [LP] REGISTRO > (Console) [G] (mod)
+[21:39:57] [luckperms-worker-0/INFO]: [LP] REGISTRO > permission set orbitadmin.suspeitos true
+[21:39:57] [luckperms-worker-0/INFO]: [LP] REGISTRO > (Console) [G] (suporte)
+[21:39:57] [luckperms-worker-0/INFO]: [LP] REGISTRO > permission set orbitadmin.suspeitos true
+[21:39:57] [luckperms-worker-0/INFO]: [LP] REGISTRO > (Console) [G] (dono)
+[21:39:57] [luckperms-worker-0/INFO]: [LP] REGISTRO > permission set orbitadmin.suspeitos.arquivar true
+[21:39:57] [luckperms-worker-0/INFO]: [LP] REGISTRO > (Console) [G] (gerente)
+[21:39:57] [luckperms-worker-0/INFO]: [LP] REGISTRO > permission set orbitadmin.suspeitos.arquivar true
+[21:39:57] [luckperms-worker-0/INFO]: [LP] REGISTRO > (Console) [G] (admin)
+[21:39:57] [luckperms-worker-0/INFO]: [LP] REGISTRO > permission set orbitadmin.suspeitos.arquivar true
+[21:39:57] [luckperms-worker-0/INFO]: [LP] REGISTRO > (Console) [G] (mod)
+[21:39:57] [luckperms-worker-0/INFO]: [LP] REGISTRO > permission set orbitadmin.suspeitos.arquivar true
+[21:39:59] [luckperms-worker-0/INFO]: [LuckPerms] [Messaging] Received update ping with id: 5e039355-646c-4b8a-b7c4-74cf37215dc7
+[21:40:01] [Server thread/INFO]: Batimam issued server command: /dialogclick act 1 El8VM05bNeJ7
+[21:40:03] [Server thread/INFO]: Batimam issued server command: /dialogclick act 2 Exx452m0pLEz
+[21:40:05] [Server thread/INFO]: Batimam issued server command: /dialogclick act 0 nj0SIZEth7ej
+[21:40:06] [Server thread/INFO]: Batimam issued server command: /dialogclick act 0 RcrZvOz64eEV
+[21:40:06] [Server thread/INFO]: Batimam lost connection: Disconnected
+[21:40:07] [Server thread/INFO]: [voicechat] Disconnecting client Batimam
+[21:40:15] [Server thread/INFO]: Crownlez issued server command: /dialogclick act 0 LIjmRvmQMb0q
+[21:40:16] [Server thread/INFO]: Crownlez issued server command: /dialogclick act 0 _oAsy-6efish
+[21:40:16] [Server thread/INFO]: Crownlez lost connection: Disconnected
+[21:40:16] [Server thread/INFO]: [voicechat] Disconnecting client Crownlez
+[21:41:00] [User Authenticator #2/INFO]: UUID of player Crownlez is 19bcb424-3df2-3fe3-a870-03cd251e3391
+[21:41:01] [Server thread/INFO]: Crownlez[/127.0.0.1:61965] logged in with entity id 35 at ([minecraft:lobby_the_end]-157.95707840516428, 166.0, -118.98225454199869)
+[21:41:02] [Server thread/INFO]: [FastLogin] No on-going login session for player: CraftPlayer{name=Crownlez, uuid=19bcb424-3df2-3fe3-a870-03cd251e3391} with ID 127.0.0.1:61965. 
+[21:41:02] [Server thread/INFO]: [FastLogin] Setups using Minecraft proxies will start delayed when the command from the proxy is received
+[21:41:04] [Server thread/INFO]: [voicechat] Received secret request of Crownlez (20)
+[21:41:04] [Server thread/INFO]: [voicechat] Sent secret to Crownlez
+[21:41:04] [Server thread/INFO]: [DialogEngine] Another plugin sent Crownlez a resource pack after the drawn dialog pack, so it was sent again, on top of it.
+[21:41:05] [VoiceChatPacketProcessingThread/INFO]: [voicechat] Successfully authenticated player 19bcb424-3df2-3fe3-a870-03cd251e3391
+[21:41:06] [VoiceChatPacketProcessingThread/INFO]: [voicechat] Successfully validated connection of player 19bcb424-3df2-3fe3-a870-03cd251e3391
+[21:41:06] [VoiceChatPacketProcessingThread/INFO]: [voicechat] Player Crownlez (19bcb424-3df2-3fe3-a870-03cd251e3391) successfully connected to voice chat
+[21:41:12] [Server thread/INFO]: Crownlez issued server command: /dialogclick act 0 Jgs8_SkIQUPL
+[21:41:13] [Server thread/INFO]: Crownlez issued server command: /dialogclick act 0 pV4k4qcx83SY
+[21:41:13] [Server thread/INFO]: Crownlez lost connection: Disconnected
+[21:41:13] [Server thread/INFO]: [voicechat] Disconnecting client Crownlez
+[21:57:27] [User Authenticator #4/INFO]: UUID of player Crownlez is 19bcb424-3df2-3fe3-a870-03cd251e3391
+[21:57:27] [User Authenticator #3/INFO]: UUID of player Batimam is fdb8e282-dd4a-368b-a9c4-46f0e9fec704
+[21:57:28] [Server thread/INFO]: System chat: Batimam está na área. A experiência veio junto.
+[21:57:28] [Server thread/INFO]: Batimam[/26.155.137.23:50869] logged in with entity id 41 at ([minecraft:lobby_the_end]-157.95707840516428, 166.0, -118.98225454199869)
+[21:57:29] [Server thread/INFO]: System chat: Crownlez chegou à Orbit. A história continua.
+[21:57:29] [Server thread/INFO]: Crownlez[/127.0.0.1:50870] logged in with entity id 42 at ([minecraft:lobby_the_end]-157.95707840516428, 166.0, -118.98225454199869)
+[21:57:30] [Server thread/INFO]: [voicechat] Received secret request of Batimam (20)
+[21:57:30] [Server thread/INFO]: [voicechat] Sent secret to Batimam
+[21:57:30] [Server thread/INFO]: [voicechat] Received secret request of Crownlez (20)
+[21:57:30] [Server thread/INFO]: [voicechat] Sent secret to Crownlez
+[21:57:30] [Server thread/INFO]: [DialogEngine] Another plugin sent Crownlez a resource pack after the drawn dialog pack, so it was sent again, on top of it.
+[21:57:30] [VoiceChatPacketProcessingThread/INFO]: [voicechat] Successfully authenticated player 19bcb424-3df2-3fe3-a870-03cd251e3391
+[21:57:30] [Server thread/INFO]: [FastLogin] No on-going login session for player: CraftPlayer{name=Batimam, uuid=fdb8e282-dd4a-368b-a9c4-46f0e9fec704} with ID 127.0.0.1:50869. 
+[21:57:30] [Server thread/INFO]: [FastLogin] Setups using Minecraft proxies will start delayed when the command from the proxy is received
+[21:57:30] [Server thread/INFO]: [FastLogin] No on-going login session for player: CraftPlayer{name=Crownlez, uuid=19bcb424-3df2-3fe3-a870-03cd251e3391} with ID 127.0.0.1:50870. 
+[21:57:30] [Server thread/INFO]: [FastLogin] Setups using Minecraft proxies will start delayed when the command from the proxy is received
+[21:57:31] [VoiceChatPacketProcessingThread/INFO]: [voicechat] Successfully authenticated player fdb8e282-dd4a-368b-a9c4-46f0e9fec704
+[21:57:31] [VoiceChatPacketProcessingThread/INFO]: [voicechat] Successfully validated connection of player 19bcb424-3df2-3fe3-a870-03cd251e3391
+[21:57:31] [VoiceChatPacketProcessingThread/INFO]: [voicechat] Player Crownlez (19bcb424-3df2-3fe3-a870-03cd251e3391) successfully connected to voice chat
+[21:57:31] [Server thread/INFO]: [DialogEngine] Another plugin sent Batimam a resource pack after the drawn dialog pack, so it was sent again, on top of it.
+[21:57:32] [VoiceChatPacketProcessingThread/INFO]: [voicechat] Successfully validated connection of player fdb8e282-dd4a-368b-a9c4-46f0e9fec704
+[21:57:32] [VoiceChatPacketProcessingThread/INFO]: [voicechat] Player Batimam (fdb8e282-dd4a-368b-a9c4-46f0e9fec704) successfully connected to voice chat
+[21:58:47] [Syncmatica-Protocol/WARN]: [SyncmaticaPaper] Closing stale Syncmatica exchange for Batimam after 60000ms idle.
+[21:58:47] [Syncmatica-Protocol/WARN]: [SyncmaticaPaper] Closing stale Syncmatica exchange for Crownlez after 60000ms idle.
+[21:59:22] [Server thread/INFO]: Crownlez issued server command: /dialogclick act 0 a-cXKCK7_ItM
+[21:59:23] [Server thread/INFO]: Crownlez issued server command: /dialogclick act 0 l0o7_T2QiFFf
+[21:59:23] [Server thread/INFO]: Crownlez lost connection: Disconnected
+[21:59:23] [Server thread/INFO]: [voicechat] Disconnecting client Crownlez
+[21:59:25] [Server thread/INFO]: [ORBIT] Anuncio oficial enviado: orbit_support
+[22:00:14] [Server thread/INFO]: Batimam issued server command: /dialogclick act 0 OWKjfoaLbs3y
+[22:00:15] [Server thread/INFO]: Batimam issued server command: /dialogclick act 0 54E9XbtLlGid
+[22:00:15] [Server thread/INFO]: Batimam lost connection: Disconnected
+[22:00:15] [Server thread/INFO]: [voicechat] Disconnecting client Batimam
+[22:19:26] [Server thread/INFO]: [ORBIT] Anuncio oficial enviado: orbit_updates
+[22:39:43] [User Authenticator #5/INFO]: UUID of player Crownlez is 19bcb424-3df2-3fe3-a870-03cd251e3391
+[22:39:44] [Server thread/INFO]: System chat: A Orbit ganhou mais uma presença: Crownlez.
+[22:39:44] [Server thread/INFO]: Crownlez[/127.0.0.1:54425] logged in with entity id 60 at ([minecraft:lobby_the_end]-157.95707840516428, 166.0, -118.98225454199869)
+[22:39:45] [Server thread/INFO]: [FastLogin] No on-going login session for player: CraftPlayer{name=Crownlez, uuid=19bcb424-3df2-3fe3-a870-03cd251e3391} with ID 127.0.0.1:54425. 
+[22:39:45] [Server thread/INFO]: [FastLogin] Setups using Minecraft proxies will start delayed when the command from the proxy is received
+[22:39:46] [Server thread/INFO]: [voicechat] Received secret request of Crownlez (20)
+[22:39:46] [Server thread/INFO]: [voicechat] Sent secret to Crownlez
+[22:39:46] [Server thread/INFO]: [DialogEngine] Another plugin sent Crownlez a resource pack after the drawn dialog pack, so it was sent again, on top of it.
+[22:39:46] [VoiceChatPacketProcessingThread/INFO]: [voicechat] Successfully authenticated player 19bcb424-3df2-3fe3-a870-03cd251e3391
+[22:39:47] [VoiceChatPacketProcessingThread/INFO]: [voicechat] Successfully validated connection of player 19bcb424-3df2-3fe3-a870-03cd251e3391
+[22:39:47] [VoiceChatPacketProcessingThread/INFO]: [voicechat] Player Crownlez (19bcb424-3df2-3fe3-a870-03cd251e3391) successfully connected to voice chat
+[22:39:58] [Server thread/INFO]: [ORBIT] Anuncio oficial enviado: orbit_events
+[22:40:47] [Syncmatica-Protocol/WARN]: [SyncmaticaPaper] Closing stale Syncmatica exchange for Crownlez after 60000ms idle.
+[22:41:20] [Server thread/INFO]: Crownlez issued server command: /dialogclick act 0 6SVpUkWdJMfi
+[22:41:20] [Server thread/INFO]: Crownlez issued server command: /dialogclick act 0 OqSCqCqu62ni
+[22:41:21] [Server thread/INFO]: Crownlez lost connection: Disconnected
+[22:41:21] [Server thread/INFO]: [voicechat] Disconnecting client Crownlez
+[23:00:00] [Server thread/INFO]: [ORBIT] Anuncio oficial enviado: orbit_modes
+[23:17:06] [Server thread/INFO]: System chat: Stopping the server
+[23:17:06] [Server thread/INFO]: Stopping server
+[23:17:06] [Server thread/INFO]: [FancyHolograms] Disabling FancyHolograms v2.12.0
+[23:17:06] [FancyLogger/INFO]: [FancyHolograms] (Server thread) INFO: Successfully disabled FancyHolograms version 2.12.0
+[23:17:07] [Server thread/INFO]: [LPC] Disabling LPC v3.7.2
+[23:17:07] [Server thread/INFO]: [NetworkGuard] Disabling NetworkGuard v0.1.0
+[23:17:07] [Server thread/INFO]: [OrbitAjuda] Disabling OrbitAjuda v1.0.0
+[23:17:38] [Server thread/INFO]: [OrbitBoard] Disabling OrbitBoard v1.0.0
+[23:17:38] [Server thread/INFO]: [OrbitCosmetics] Disabling OrbitCosmetics v1.0.0
+[23:17:38] [Server thread/INFO]: [OrbitDialogRouter] Disabling OrbitDialogRouter v1.0.0
+[23:17:38] [Server thread/INFO]: [OrbitIdentityMigration] Disabling OrbitIdentityMigration v1.0.0
+[23:17:38] [Server thread/INFO]: [OrbitNotificacoes] Disabling OrbitNotificacoes v1.0.0
+[23:17:39] [Server thread/INFO]: [ShapedPortals] Disabling ShapedPortals v2.0.0
+[23:17:39] [Server thread/INFO]: [SyncmaticaPaper] Disabling SyncmaticaPaper v0.3.0
+[23:17:39] [Server thread/INFO]: [SyncmaticaPaper] SyncmaticaPaper disabled.
+[23:17:39] [Server thread/INFO]: [WorldGuardExtraFlagsPlus] Disabling WorldGuardExtraFlagsPlus v4.4.6
+[23:17:39] [Server thread/INFO]: [GrimAC] Disabling GrimAC v2.3.75-c6e8b37
+[23:17:39] [Server thread/INFO]: [GrimAC] Terminating PacketEvents...
+[23:17:39] [Server thread/INFO]: [OrbitStats] Disabling OrbitStats v1.0.0
+[23:17:39] [Server thread/INFO]: [FastLogin] Disabling FastLogin v1.12-SNAPSHOT-65a379c
+[23:17:39] [Server thread/INFO]: [PlaceholderAPI] Unregistered placeholder expansion FastLogin
+[23:17:39] [Server thread/INFO]: [PlaceholderAPI] Reason: required plugin FastLogin was disabled.
+[23:17:39] [Server thread/INFO]: [FastLogin] Safely shutting down scheduler. This could take up to one minute.
+[23:17:39] [Server thread/INFO]: [OrbitParty] Disabling OrbitParty v1.0.0
+[23:17:40] [Server thread/INFO]: [DialogEngine] Disabling DialogEngine v0.8.1
+[23:17:40] [Server thread/INFO]: [OrbitAdmin] Disabling OrbitAdmin v1.8.0
+[23:17:40] [Server thread/INFO]: [WorldGuard] Disabling WorldGuard v7.0.21+2424-da30a99
+[23:17:40] [Server thread/INFO]: [WorldGuard] Shutting down executor and cancelling any pending tasks...
+[23:17:40] [Server thread/INFO]: [CustomMenus] Disabling CustomMenus v0.1.0
+[23:17:40] [Server thread/INFO]: [AuthMe] Disabling AuthMe v6.0.1-b2770
+[23:17:40] [Server thread/INFO]: [AuthMe] Waiting for 0 tasks to finish
+[23:17:40] [Server thread/INFO]: [com.zaxxer.hikari.HikariDataSource] AuthMePostgreSQLPool - Shutdown initiated...
+[23:17:40] [Server thread/INFO]: [com.zaxxer.hikari.HikariDataSource] AuthMePostgreSQLPool - Shutdown completed.
+[23:17:40] [Server thread/INFO]: [AuthMe] AuthMe 6.0.1-b2770 disabled!
+[23:17:41] [Server thread/INFO]: [voicechat] Disabling voicechat v2.6.25
+[23:17:41] [Server thread/INFO]: [TAB] Disabling TAB v6.2.1
+[23:17:41] [Server thread/INFO]: [TAB] Disabled in 2ms
+[23:17:41] [Server thread/INFO]: [SkinsRestorer] Disabling SkinsRestorer v15.12.6
+[23:17:41] [Server thread/INFO]: [UnlimitedNameTags] Disabling UnlimitedNameTags v2.0.1
+[23:17:41] [Server thread/INFO]: [WorldEdit] Disabling WorldEdit v7.4.6+7648-00664b0
+[23:17:41] [Server thread/INFO]: Unregistering com.sk89q.worldedit.bukkit.BukkitServerInterface from WorldEdit
+[23:17:41] [Server thread/INFO]: [FancyNpcs] Disabling FancyNpcs v2.12.1
+[23:17:41] [FancyLogger/INFO]: [FancyNpcs] (Server thread) INFO: FancyNpcs has been disabled.
+[23:17:41] [Server thread/INFO]: [LuckPerms] Disabling LuckPerms v5.5.71
+[23:17:41] [Server thread/INFO]: [PlaceholderAPI] Unregistered placeholder expansion luckperms
+[23:17:41] [Server thread/INFO]: [PlaceholderAPI] Reason: required plugin LuckPerms was disabled.
+[23:17:41] [Server thread/INFO]: [LuckPerms] Starting shutdown process...
+[23:17:41] [Server thread/INFO]: [LuckPerms] Closing messaging service...
+[23:17:41] [Server thread/INFO]: [LuckPerms] Closing storage...
+[23:17:41] [Server thread/INFO]: [me.lucko.luckperms.lib.hikari.HikariDataSource] luckperms-hikari - Shutdown initiated...
+[23:17:41] [Server thread/INFO]: [me.lucko.luckperms.lib.hikari.HikariDataSource] luckperms-hikari - Shutdown completed.
+[23:17:41] [Server thread/INFO]: [LuckPerms] Goodbye!
+[23:17:41] [Server thread/INFO]: [packetevents] Disabling packetevents v2.14.0
+[23:17:41] [Server thread/INFO]: [PlaceholderAPI] Disabling PlaceholderAPI v2.12.3
+[23:17:41] [Server thread/INFO]: [ViaBackwards] Disabling ViaBackwards v5.12.3-SNAPSHOT
+[23:17:41] [Server thread/INFO]: [ViaVersion] Disabling ViaVersion v5.12.3-SNAPSHOT
+[23:17:41] [Server thread/INFO]: [ViaVersion] ViaVersion has been disabled; uninjected the platform and shut down the scheduler.
+[23:17:41] [Server thread/INFO]: Saving players
+[23:17:41] [Server thread/INFO]: Saving worlds
+[23:17:41] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
+[23:17:41] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'minecraft:overworld'
+[23:17:41] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'minecraft:overworld'
+[23:17:41] [Server thread/INFO]: [ChunkHolderManager] Saving all chunkholders for world 'minecraft:overworld'
+[23:17:41] [Server thread/INFO]: [ChunkHolderManager] Saved 0 block chunks, 0 entity chunks, 0 poi chunks in world 'minecraft:overworld' in 0,00s
+[23:17:41] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk I/O to halt for world 'minecraft:overworld'
+[23:17:41] [Server thread/INFO]: [ChunkHolderManager] Halted I/O scheduler for world 'minecraft:overworld'
+[23:17:41] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
+[23:17:41] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'minecraft:the_nether'
+[23:17:41] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'minecraft:the_nether'
+[23:17:41] [Server thread/INFO]: [ChunkHolderManager] Saving all chunkholders for world 'minecraft:the_nether'
+[23:17:41] [Server thread/INFO]: [ChunkHolderManager] Saved 0 block chunks, 0 entity chunks, 0 poi chunks in world 'minecraft:the_nether' in 0,00s
+[23:17:41] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk I/O to halt for world 'minecraft:the_nether'
+[23:17:41] [Server thread/INFO]: [ChunkHolderManager] Halted I/O scheduler for world 'minecraft:the_nether'
+[23:17:41] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end
+[23:17:41] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'minecraft:the_end'
+[23:17:41] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'minecraft:the_end'
+[23:17:41] [Server thread/INFO]: [ChunkHolderManager] Saving all chunkholders for world 'minecraft:the_end'
+[23:17:41] [Server thread/INFO]: [ChunkHolderManager] Saved 0 block chunks, 0 entity chunks, 0 poi chunks in world 'minecraft:the_end' in 0,00s
+[23:17:41] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk I/O to halt for world 'minecraft:the_end'
+[23:17:41] [Server thread/INFO]: [ChunkHolderManager] Halted I/O scheduler for world 'minecraft:the_end'
+[23:17:41] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:lobby
+[23:17:41] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'minecraft:lobby'
+[23:17:41] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'minecraft:lobby'
+[23:17:41] [Server thread/INFO]: [ChunkHolderManager] Saving all chunkholders for world 'minecraft:lobby'
+[23:17:41] [Server thread/INFO]: [ChunkHolderManager] Saved 0 block chunks, 0 entity chunks, 0 poi chunks in world 'minecraft:lobby' in 0,00s
+[23:17:41] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk I/O to halt for world 'minecraft:lobby'
+[23:17:41] [Server thread/INFO]: [ChunkHolderManager] Halted I/O scheduler for world 'minecraft:lobby'
+[23:17:41] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:bridgearena1
+[23:17:41] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'minecraft:bridgearena1'
+[23:17:41] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'minecraft:bridgearena1'
+[23:17:41] [Server thread/INFO]: [ChunkHolderManager] Saving all chunkholders for world 'minecraft:bridgearena1'
+[23:17:41] [Server thread/INFO]: [ChunkHolderManager] Saved 0 block chunks, 0 entity chunks, 0 poi chunks in world 'minecraft:bridgearena1' in 0,00s
+[23:17:41] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk I/O to halt for world 'minecraft:bridgearena1'
+[23:17:41] [Server thread/INFO]: [ChunkHolderManager] Halted I/O scheduler for world 'minecraft:bridgearena1'
+[23:17:41] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:lobby_the_end
+[23:17:41] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'minecraft:lobby_the_end'
+[23:17:41] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'minecraft:lobby_the_end'
+[23:17:41] [Server thread/INFO]: [ChunkHolderManager] Saving all chunkholders for world 'minecraft:lobby_the_end'
+[23:17:41] [Server thread/INFO]: [ChunkHolderManager] Saved 0 block chunks, 0 entity chunks, 0 poi chunks in world 'minecraft:lobby_the_end' in 0,24s
+[23:17:41] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk I/O to halt for world 'minecraft:lobby_the_end'
+[23:17:41] [Server thread/INFO]: [ChunkHolderManager] Halted I/O scheduler for world 'minecraft:lobby_the_end'
+[23:17:42] [Server thread/INFO]: Waiting for all RegionFile I/O tasks to complete...
+[23:17:42] [Server thread/INFO]: All RegionFile I/O tasks to complete
+[23:17:42] [Server thread/INFO]: [MoonriseCommon] Awaiting termination of worker pool for up to 60s...
+[23:17:42] [Server thread/INFO]: [MoonriseCommon] Awaiting termination of I/O pool for up to 60s...

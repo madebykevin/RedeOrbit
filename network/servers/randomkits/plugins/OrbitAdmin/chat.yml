@@ -94,32 +94,32 @@ announcements:
     enabled: false
     start: '23:00'
     end: 08:00
-  last-sent: 1796252456449
+  last-sent: 1796954275189
   last-index: 1
   messages:
   - Explore os lobby_modos da Rede Orbit com /lobby_modos.
   - Precisa de ajuda? Converse com a equipe de suporte.
   - Aproveite sua jornada na Rede Orbit!
   history:
+  - 10/12 22:57 | global | orbit_support
+  - 10/12 22:25 | global | orbit_modes
+  - 10/12 21:52 | global | orbit_events
+  - 10/12 21:32 | global | orbit_updates
+  - 10/12 21:12 | global | orbit_support
+  - 06/12 22:36 | global | orbit_modes
+  - 06/12 22:09 | global | orbit_events
+  - 06/12 21:49 | global | orbit_updates
+  - 06/12 21:29 | global | orbit_support
+  - 06/12 21:09 | global | orbit_modes
+  - 06/12 20:15 | global | orbit_events
+  - 06/12 19:55 | global | orbit_updates
+  - 06/12 19:35 | global | orbit_support
+  - 06/12 16:00 | global | orbit_modes
   - 02/12 20:00 | global | orbit_events
   - 02/12 19:40 | global | orbit_updates
   - 02/12 19:20 | global | orbit_support
   - 02/12 18:57 | global | orbit_modes
   - 02/12 00:10 | global | orbit_events
   - 01/12 00:00 | global | orbit_updates
-  - 30/11 23:40 | global | orbit_support
-  - 30/11 22:59 | global | orbit_modes
-  - 30/11 22:38 | global | orbit_events
-  - 30/11 21:28 | global | orbit_updates
-  - 30/11 20:59 | global | orbit_support
-  - 30/11 20:19 | global | orbit_modes
-  - 30/11 19:59 | global | orbit_events
-  - 30/11 19:38 | global | orbit_updates
-  - 30/11 00:09 | global | orbit_support
-  - 29/11 23:35 | global | orbit_modes
-  - 29/11 22:57 | global | orbit_events
-  - 29/11 22:37 | global | orbit_updates
-  - 29/11 21:39 | global | orbit_support
-  - 29/11 20:49 | global | orbit_modes
-  sent-count: 154
-  last-id: orbit_events
+  sent-count: 168
+  last-id: orbit_support

@@ -14,3 +14,8 @@ setup-default-voicechat-permissions: true
 lobby-permissions-installed: true
 voicechat-disabled-worlds:
 - lobby_the_end
+scoreboard-hidden:
+  19bcb424-3df2-3fe3-a870-03cd251e3391: []
+eteres:
+  migrado-para-banco: true
+setup-suspeitos-permissions: true

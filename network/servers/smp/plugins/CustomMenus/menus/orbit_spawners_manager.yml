@@ -1,0 +1,112 @@
+id: orbit_spawners_manager
+title: <gradient:#8b35ff:#cf79ff><bold>GERENCIADOR DE SPAWNER</bold></gradient>
+rows: 3
+columns: 9
+scope: global
+appearance:
+  style: VANILLA
+items:
+  '4':
+    material: SPAWNER
+    amount: 1
+    name: <light_purple>Spawner de {spawner_type}
+    lore:
+    - '<gray>Nível: <white>{spawner_level}'
+    - '<gray>Acumulados: <white>{spawner_mobs}'
+    - '<gray>Geração: <white>1 / {spawner_rate}'
+    - '<gray>XP guardado: <white>{spawner_xp}'
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+  '10':
+    material: ARMOR_STAND
+    amount: 1
+    name: '<aqua>Visual do mob: <white>{spawner_visual}'
+    lore:
+    - <gray>Ativa ou desativa a representação
+    - <gray>Não altera o estoque nem a geração
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.spawners.action|spawn
+  '11':
+    material: IRON_SWORD
+    amount: 1
+    name: <yellow>Mobs por golpe
+    lore:
+    - '<gray>Atual: {spawner_per_hit}'
+    - <yellow>Configurar quantidade
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.spawners.action|hits
+  '12':
+    material: EXPERIENCE_BOTTLE
+    amount: 1
+    name: <green>XP armazenado
+    lore:
+    - '<gray>XP: {spawner_xp}'
+    - <yellow>Clique para resgatar
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.spawners.action|xp
+  '13':
+    material: CHEST
+    amount: 1
+    name: <gold>Armazenamento de loot
+    lore:
+    - '<gray>Itens guardados: {spawner_capacity}'
+    - <yellow>Abrir armazenamento
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.spawners.action|loot
+  '14':
+    material: EMERALD
+    amount: 1
+    name: <light_purple>Melhorar spawner
+    lore:
+    - '<gray>Nível atual: {spawner_level}'
+    - <yellow>Ver custos e benefício
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.spawners.action|upgrade
+  '15':
+    material: BOOK
+    amount: 1
+    name: <white>Informações
+    lore:
+    - '<gray>ID: {spawner_id}'
+    - '<gray>Tipo: {spawner_type}'
+    - '<gray>Estoque: {spawner_mobs}'
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: orbit.spawners.action|info

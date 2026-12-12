@@ -9,3 +9,9 @@ mode-command-guard:
     OrbitSMP: smp
     RandomKits: randomkits
     OrbitCreative: creative
+# Lista de suspeitos (/denunciar e alertas do anticheat). Dados no PostgreSQL de orbit-stats.yml.
+suspeitos:
+  # Vazio: usa o nome da pasta do servidor (igual ao velocity.toml).
+  servidor: ''
+  denuncias-para-lista: 2
+  intervalo-entre-denuncias-segundos: 60

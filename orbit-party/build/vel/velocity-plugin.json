@@ -1,0 +1,9 @@
+{
+  "id": "orbitparty",
+  "name": "OrbitParty",
+  "version": "1.0.0",
+  "description": "Party global e unica da Rede Orbit (fonte da verdade no Velocity).",
+  "authors": ["Rede Orbit"],
+  "main": "net.redeorbit.party.velocity.OrbitPartyVelocity",
+  "dependencies": []
+}

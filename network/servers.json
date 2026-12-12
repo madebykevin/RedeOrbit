@@ -1,0 +1,12 @@
+{
+  "_comentario": "Servidores controlados pelo OrbitManager. 'dir' é relativo a esta pasta. 'stop' é o comando que desliga o servidor com segurança. Para adicionar um servidor novo, copie uma entrada e ajuste key, name, port e dir.",
+  "java": "java",
+  "servers": [
+    { "key": "velocity", "name": "Velocity", "port": 25565, "dir": "..\\velocity", "stop": "shutdown", "args": "-Xms256M -Xmx512M -XX:+UseG1GC -jar velocity-4.3.1-45.jar" },
+    { "key": "lobby", "name": "Lobby", "port": 25566, "dir": "servers\\lobby", "stop": "stop", "args": "-Xms512M -Xmx2G -XX:+UseG1GC -jar paper.jar --nogui" },
+    { "key": "smp", "name": "SMP", "port": 25567, "dir": "servers\\smp", "stop": "stop", "args": "-Xms512M -Xmx2G -XX:+UseG1GC -jar paper.jar --nogui" },
+    { "key": "creative", "name": "Creative", "port": 25568, "dir": "servers\\creative", "stop": "stop", "args": "-Xms512M -Xmx2G -XX:+UseG1GC -jar paper.jar --nogui" },
+    { "key": "randomkits", "name": "Random Kits", "port": 25569, "dir": "servers\\randomkits", "stop": "stop", "args": "-Xms512M -Xmx2G -XX:+UseG1GC -jar paper.jar --nogui" },
+    { "key": "bridge", "name": "The Bridge", "port": 25570, "dir": "servers\\bridge", "stop": "stop", "args": "-Xms512M -Xmx2G -XX:+UseG1GC -jar paper.jar --nogui" }
+  ]
+}

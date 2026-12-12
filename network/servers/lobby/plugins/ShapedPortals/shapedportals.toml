@@ -20,7 +20,7 @@ requireCreatePermission = true
 failureFeedback = true
 # Tell operators and players with shapedportals.update about new GitHub releases when they join.
 # Effect: Checks at startup and on /volmit plugins updates, and never downloads anything; off stops the checks.
-updateNotifications = true
+updateNotifications = false
 
 # Anonymous usage statistics.
 [metrics]

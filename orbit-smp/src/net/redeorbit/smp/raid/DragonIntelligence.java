@@ -26,6 +26,7 @@ import java.util.Map;
 import java.util.Set;
 import java.util.UUID;
 import java.util.concurrent.ThreadLocalRandom;
+import java.util.function.IntConsumer;
 
 /** Hybrid ODI core: vanilla dragon flight stays in control; Orbit chooses targets and executes warned arena abilities. */
 public final class DragonIntelligence implements AutoCloseable {
@@ -41,7 +42,7 @@ public final class DragonIntelligence implements AutoCloseable {
     private enum Phase { AWAKENING, FURY, DESPAIR }
     private record Skill(String key, String title, int pattern) {}
     private record Threat(double damage, long updatedAt) {}
-    private record Patch(Block block, BlockData before, Material placed) {}
+    private record Patch(Block block, BlockData before, Material placed, long expiresAt) {}
 
     private final JavaPlugin plugin;
     private final Host host;
@@ -51,6 +52,8 @@ public final class DragonIntelligence implements AutoCloseable {
     private final Set<BukkitTask> tasks = new HashSet<>();
     private final BukkitTask decisionTask;
     private final BukkitTask elementalTrailTask;
+    private final DragonAbilities abilities;
+    private final List<Runnable> cleanups = new ArrayList<>();
     private UUID lastTarget;
     private UUID forcedTarget;
     private long forcedTargetUntil;
@@ -69,6 +72,7 @@ public final class DragonIntelligence implements AutoCloseable {
         this.host = host;
         int interval = Math.max(10, plugin.getConfig().getInt("dragon-raids.intelligence.decisions.interval-ticks", 20));
         this.debug = plugin.getConfig().getBoolean("dragon-raids.intelligence.debug.enabled", false);
+        this.abilities = new DragonAbilities(new AbilityEnv());
         this.decisionTask = Bukkit.getScheduler().runTaskTimer(plugin, this::tick, interval, interval);
         this.elementalTrailTask = Bukkit.getScheduler().runTaskTimer(plugin, this::showElementalFlightTrail, 10L, 5L);
     }
@@ -179,8 +183,12 @@ public final class DragonIntelligence implements AutoCloseable {
         Phase previous = phase;
         phase = next;
         if (previous != null) {
-            String label = switch (phase) { case AWAKENING -> "Despertar"; case FURY -> "Fúria"; case DESPAIR -> "Desespero"; };
-            host.announce("<light_purple>✦ O dragão entrou na fase <white><bold>" + label + "</bold></white>! ✦");
+            // Sem aviso no chat: a barra do chefe já mostra a fase, e a mudança aparece no som e nas partículas.
+            View now = host.view();
+            if (now != null && now.dragon() != null) {
+                now.world().playSound(now.dragon().getLocation(), Sound.ENTITY_ENDER_DRAGON_GROWL, 4f, .5f);
+                now.world().spawnParticle(Particle.EXPLOSION_EMITTER, now.dragon().getLocation(), 1, 0, 0, 0, 0);
+            }
         }
     }
 
@@ -262,7 +270,7 @@ public final class DragonIntelligence implements AutoCloseable {
         windup = Math.max(20, Math.min(100, windup));
         double radius = radius(element, view.participantCount());
         String title = skill.title();
-        host.announce("<yellow>O dragão prepara <white>" + title + "<yellow> perto de <white>" + targetName + "<yellow>. Afaste-se da marca!");
+        abilities.windupEffects(center, element);
         center.getWorld().playSound(center, Sound.BLOCK_AMETHYST_BLOCK_CHIME, 1.0f, 0.75f);
         final long endAt = System.currentTimeMillis() + windup * 50L;
         final BukkitTask[] markerRef = new BukkitTask[1];
@@ -276,8 +284,10 @@ public final class DragonIntelligence implements AutoCloseable {
         schedule(() -> {
             cancel(markerRef[0]);
             if (!isValid(view, center)) { attackInProgress = false; return; }
-            executeAbility(view, center, radius, element, skill, title);
-            schedule(() -> attackInProgress = false, 20L);
+            long busy = 40;
+            try { busy = executeAbility(view, center, radius, element, skill); }
+            catch (RuntimeException ex) { plugin.getLogger().warning("[ODI] Falha na habilidade " + ability + ": " + ex); }
+            schedule(() -> attackInProgress = false, Math.max(20, busy));
         }, finalWindup);
     }
 
@@ -293,87 +303,76 @@ public final class DragonIntelligence implements AutoCloseable {
         world.spawnParticle(particle(element), center.clone().add(0, 0.3, 0), 4, radius * 0.25, 0.1, radius * 0.25, 0.01);
     }
 
-    private void executeAbility(View view, Location center, double radius, String element, Skill skill, String title) {
-        World world = center.getWorld();
-        if (world == null) return;
-        Material surface = surface(element);
-        boolean surfaceAbility = skill.pattern() == 0 || skill.pattern() == 5 || Set.of("ice", "glacial").contains(element);
-        Integer surfaceY = surfaceAbility ? findSurfaceY(world, center) : null;
-        if (surfaceY != null) paintTemporarySurface(world, center, radius, surfaceY, surface);
-        for (Player player : view.participants()) {
-            if (!player.isOnline() || player.isDead() || !player.getWorld().equals(world)) continue;
-            Location loc = player.getLocation();
-            double horizontal = Math.pow(loc.getX() - center.getX(), 2) + Math.pow(loc.getZ() - center.getZ(), 2);
-            double playerRadius = radius;
-            if (horizontal > playerRadius * playerRadius || Math.abs(loc.getY() - center.getY()) > 3.5) continue;
-            applyEffect(player, view.dragon(), element, skill, view.dangerTier(), center);
-        }
-        world.playSound(center, impactSound(element), 1.0f, 0.85f);
-        world.spawnParticle(particle(element), center.clone().add(0, 0.5, 0), 35, radius * 0.5, 0.3, radius * 0.5, 0.03);
-        long restoreTicks = Math.max(40, plugin.getConfig().getLong("dragon-raids.intelligence.arena.temporary-surface-ticks", 100));
-        if (surfaceY != null) schedule(() -> restoreSurface(world, center, radius, surfaceY, surface), restoreTicks);
-        host.announce("<light_purple>" + title + " foi liberado. <gray>O terreno marcado voltará ao normal em alguns segundos.");
-    }
-
-    private void applyEffect(Player player, EnderDragon dragon, String element, Skill skill, int dangerTier, Location center) {
+    private long executeAbility(View view, Location center, double radius, String element, Skill skill) {
         double base = plugin.getConfig().getDouble("dragon-raids.intelligence.abilities." + element + "." + skill.key() + ".damage",
                 plugin.getConfig().getDouble("dragon-raids.intelligence.abilities." + element + ".damage", 2.5 + skill.pattern() * 0.2));
+        center.getWorld().playSound(center, impactSound(element), 1.0f, 0.85f);
+        return abilities.run(element, skill.key(), center, radius, base);
+    }
+
+    /** Dano da habilidade com a escala de fase e de quantidade de jogadores. */
+    private void scaledDamage(Player player, double amount) {
+        View view = host.view();
+        if (view == null || view.dragon() == null) return;
         double phaseScale = phase == Phase.DESPAIR ? 1.2 : phase == Phase.FURY ? 1.1 : 1.0;
         double playerScale = Math.min(plugin.getConfig().getDouble("dragon-raids.intelligence.difficulty-scaling.player-cap", 1.25),
                 1.0 + Math.max(0, playerCount() - 1) * plugin.getConfig().getDouble("dragon-raids.intelligence.difficulty-scaling.damage-per-player", 0.035));
-        host.damage(player, dragon, Math.max(0.5, base * phaseScale * playerScale));
-        Vector direction = player.getLocation().toVector().subtract(center.toVector());
-        if (direction.lengthSquared() < 0.01) direction = new Vector(0, 0, 1);
-        direction.setY(0).normalize();
-        switch (element) {
-            case "fire", "igneo" -> player.setFireTicks(Math.max(player.getFireTicks(), 40 + Math.min(3, dangerTier) * 10));
-            case "toxic", "toxico" -> player.addPotionEffect(new org.bukkit.potion.PotionEffect(org.bukkit.potion.PotionEffectType.POISON, 50, 0, false, true, true));
-            case "ice", "glacial" -> player.addPotionEffect(new org.bukkit.potion.PotionEffect(org.bukkit.potion.PotionEffectType.SLOWNESS, 50, 1, false, true, true));
-            case "shadow", "sombrio" -> player.addPotionEffect(new org.bukkit.potion.PotionEffect(org.bukkit.potion.PotionEffectType.DARKNESS, 35, 0, false, true, true));
-            case "storm", "tempestuoso" -> player.getWorld().strikeLightningEffect(player.getLocation());
-            default -> { }
-        }
-        switch (skill.pattern()) {
-            case 1 -> player.setVelocity(player.getVelocity().add(direction.clone().multiply(0.55).setY(0.28)));
-            case 2 -> player.addPotionEffect(new org.bukkit.potion.PotionEffect(org.bukkit.potion.PotionEffectType.WEAKNESS, 70, 0, false, true, true));
-            case 3 -> player.addPotionEffect(new org.bukkit.potion.PotionEffect(org.bukkit.potion.PotionEffectType.DARKNESS, 45, 0, false, true, true));
-            case 4 -> player.setVelocity(player.getVelocity().subtract(direction.clone().multiply(0.45).setY(-0.15)));
-            case 5 -> player.addPotionEffect(new org.bukkit.potion.PotionEffect(org.bukkit.potion.PotionEffectType.SLOWNESS, 60, 1, false, true, true));
-            default -> { }
-        }
+        host.damage(player, view.dragon(), Math.max(0.5, amount * phaseScale * playerScale * gearFactor));
     }
 
-    private Integer findSurfaceY(World world, Location center) {
-        int x = center.getBlockX(), z = center.getBlockZ();
-        int first = Math.min(world.getMaxHeight() - 1, center.getBlockY() - 1);
-        int lowest = Math.max(world.getMinHeight(), first - 48);
-        for (int y = first; y >= lowest; y--) {
-            Block block = world.getBlockAt(x, y, z);
-            if (block.getType().isSolid() && !block.isLiquid() && !(block.getState() instanceof TileState)) return y;
-        }
-        return null;
+    /** Bloco temporário: guarda o original, devolve quando o prazo acaba e nunca mexe em bloco com dados nem em portal/bedrock. */
+    private void temporaryBlock(Block block, Material material, long ticks) {
+        if (block == null || !insideWorldBorder(block.getWorld(), block.getLocation())) return;
+        Material old = block.getType();
+        if (block.getState() instanceof TileState || block.isLiquid() || old == Material.BEDROCK || old == Material.END_PORTAL
+                || old == Material.END_PORTAL_FRAME || old == Material.END_GATEWAY || old == Material.BARRIER) return;
+        Patch previous = patches.get(block);
+        BlockData before = previous == null ? block.getBlockData().clone() : previous.before();
+        patches.put(block, new Patch(block, before, material, System.currentTimeMillis() + ticks * 50L));
+        block.setType(material, false);
+        schedule(() -> {
+            Patch patch = patches.get(block);
+            if (patch == null || patch.expiresAt() > System.currentTimeMillis() + 30) return;
+            patches.remove(block);
+            if (block.getType() == patch.placed()) block.setBlockData(patch.before(), false);
+        }, ticks + 1);
     }
 
-    private void paintTemporarySurface(World world, Location center, double radius, int y, Material material) {
-        int r = (int) Math.ceil(radius);
-        for (int x = -r; x <= r; x++) for (int z = -r; z <= r; z++) {
-            if (x * x + z * z > radius * radius) continue;
-            Block block = world.getBlockAt(center.getBlockX() + x, y, center.getBlockZ() + z);
-            if (!world.getWorldBorder().isInside(block.getLocation()) || !block.getType().isSolid() || block.isLiquid() || block.getState() instanceof TileState) continue;
-            patches.computeIfAbsent(block, b -> new Patch(b, b.getBlockData().clone(), material));
-            block.setType(material, false);
-        }
+    /** Fator de equipamento do grupo (0,75 a 1,35), definido pelo módulo da raid no início da luta. */
+    private volatile double gearFactor = 1.0;
+    public void setGearFactor(double factor) { gearFactor = Math.max(0.5, Math.min(1.6, factor)); }
+
+    private boolean raidRunning() {
+        View view = host.view();
+        return view != null && view.dragon() != null && !view.dragon().isDead();
     }
 
-    private void restoreSurface(World world, Location center, double radius, int y, Material placed) {
-        int r = (int) Math.ceil(radius);
-        for (int x = -r; x <= r; x++) for (int z = -r; z <= r; z++) {
-            Block block = world.getBlockAt(center.getBlockX() + x, y, center.getBlockZ() + z);
-            Patch patch = patches.remove(block);
-            if (patch != null && block.getType() == patch.placed()) block.setBlockData(patch.before(), false);
-        }
+    private void repeating(long period, int times, IntConsumer step) {
+        final BukkitTask[] ref = new BukkitTask[1];
+        final int[] index = {0};
+        ref[0] = Bukkit.getScheduler().runTaskTimer(plugin, () -> {
+            if (!raidRunning() || index[0] >= times) { cancel(ref[0]); return; }
+            try { step.accept(index[0]++); }
+            catch (RuntimeException ex) { plugin.getLogger().warning("[ODI] Falha em passo de habilidade: " + ex); cancel(ref[0]); }
+        }, 0L, Math.max(1, period));
+        tasks.add(ref[0]);
     }
 
+    private final class AbilityEnv implements DragonAbilities.Env {
+        @Override public List<Player> players(World world) {
+            View view = host.view();
+            if (view == null) return List.of();
+            return view.participants().stream().filter(p -> p.isOnline() && !p.isDead() && p.getWorld().equals(world)).toList();
+        }
+        @Override public EnderDragon dragon() { View view = host.view(); return view == null ? null : view.dragon(); }
+        @Override public void hurt(Player player, double amount) { scaledDamage(player, amount); }
+        @Override public void later(long ticks, Runnable action) { schedule(() -> { if (raidRunning()) action.run(); }, ticks); }
+        @Override public void repeat(long period, int times, IntConsumer step) { repeating(period, times, step); }
+        @Override public void temp(Block block, Material material, long ticks) { temporaryBlock(block, material, ticks); }
+        @Override public void cleanup(Runnable action) { cleanups.add(action); }
+        @Override public int tier() { return phase == Phase.DESPAIR ? 2 : phase == Phase.FURY ? 1 : 0; }
+        @Override public boolean valid() { return raidRunning(); }
+    }
     private double radius(String element, int participants) {
         double base = plugin.getConfig().getDouble("dragon-raids.intelligence.abilities." + element + "." + lastAbility.substring(lastAbility.lastIndexOf('.') + 1) + ".radius",
                 plugin.getConfig().getDouble("dragon-raids.intelligence.abilities." + element + ".radius", 15.0));
@@ -459,6 +458,8 @@ public final class DragonIntelligence implements AutoCloseable {
         tasks.clear();
         for (Patch patch : new ArrayList<>(patches.values())) if (patch.block().getType() == patch.placed()) patch.block().setBlockData(patch.before(), false);
         patches.clear();
+        for (Runnable cleanup : new ArrayList<>(cleanups)) { try { cleanup.run(); } catch (RuntimeException ignored) { } }
+        cleanups.clear();
         threat.clear(); cooldowns.clear(); lastTarget = null; lastTargetAt = 0; nextGlobalActionAt = 0;
         forcedTarget = null; forcedTargetUntil = 0;
         attackInProgress = false; phase = null; lastAbility = "nenhuma"; lastDecision = "aguardando raid"; lastTargetName = "nenhum"; decisions = 0;

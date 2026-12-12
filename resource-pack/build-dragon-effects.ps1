@@ -1,4 +1,4 @@
-$ErrorActionPreference = 'Stop'
+﻿$ErrorActionPreference = 'Stop'
 Add-Type -AssemblyName System.Drawing
 Add-Type -AssemblyName System.IO.Compression
 Add-Type -AssemblyName System.IO.Compression.FileSystem
@@ -6,11 +6,11 @@ Add-Type -AssemblyName System.IO.Compression.FileSystem
 $sourceRoot = Join-Path $PSScriptRoot 'experimentos/vanilla-dragon/assets/minecraft/textures'
 $sourceOrb = Join-Path $sourceRoot 'entity/enderdragon/dragon_fireball.png'
 $variants = @(
-    @{ Name='Igneo'; Palette=@('#35100B','#9D2D12','#FF641B','#FFE08A') },
-    @{ Name='Toxico'; Palette=@('#102410','#286C25','#8CFF49','#E5FFC0') },
-    @{ Name='Glacial'; Palette=@('#0A2945','#147CB5','#74E6FF','#E7FBFF') },
-    @{ Name='Sombrio'; Palette=@('#160C24','#4B1C79','#AA51F0','#F0D2FF') },
-    @{ Name='Tempestuoso'; Palette=@('#15275A','#1478E8','#42DFFF','#FFF19A') }
+    @{ Name='Igneo'; Eye='#FFB52E'; Palette=@('#35100B','#9D2D12','#FF641B','#FFE08A') },
+    @{ Name='Toxico'; Eye='#A9FF42'; Palette=@('#102410','#286C25','#8CFF49','#E5FFC0') },
+    @{ Name='Glacial'; Eye='#A8F6FF'; Palette=@('#0A2945','#147CB5','#74E6FF','#E7FBFF') },
+    @{ Name='Sombrio'; Eye='#E5C8FF'; Palette=@('#160C24','#4B1C79','#AA51F0','#F0D2FF') },
+    @{ Name='Tempestuoso'; Eye='#FFF04A'; Palette=@('#15275A','#1478E8','#42DFFF','#FFF19A') }
 )
 
 function Get-Color([string]$Hex) { [System.Drawing.ColorTranslator]::FromHtml($Hex) }
@@ -47,6 +47,26 @@ foreach ($variant in $variants) {
         $output.Save($fireballPath, [System.Drawing.Imaging.ImageFormat]::Png)
     } finally { $source.Dispose(); $output.Dispose() }
 
+    # The vanilla dragon_eyes layer is the purple glow over eyes and mouth. Recolor it with the element tint,
+    # keeping the original alpha and brightness pattern.
+    $eyesSource = Join-Path $sourceRoot 'entity/enderdragon/dragon_eyes.png'
+    $eyesPath = Join-Path $packRoot 'assets/minecraft/textures/entity/enderdragon/dragon_eyes.png'
+    $eyeTint = Get-Color $variant.Eye
+    $eyesIn = [System.Drawing.Bitmap]::new($eyesSource)
+    $eyesOut = [System.Drawing.Bitmap]::new($eyesIn.Width, $eyesIn.Height, [System.Drawing.Imaging.PixelFormat]::Format32bppArgb)
+    try {
+        $peak = 1.0
+        for ($y = 0; $y -lt $eyesIn.Height; $y++) { for ($x = 0; $x -lt $eyesIn.Width; $x++) { $q = $eyesIn.GetPixel($x, $y); if ($q.A -gt 0) { $peak = [math]::Max($peak, [math]::Max($q.R, [math]::Max($q.G, $q.B))) } } }
+        for ($y = 0; $y -lt $eyesIn.Height; $y++) {
+            for ($x = 0; $x -lt $eyesIn.Width; $x++) {
+                $q = $eyesIn.GetPixel($x, $y)
+                if ($q.A -eq 0) { $eyesOut.SetPixel($x, $y, [System.Drawing.Color]::FromArgb(0,0,0,0)); continue }
+                $k = [math]::Max($q.R, [math]::Max($q.G, $q.B)) / $peak
+                $eyesOut.SetPixel($x, $y, [System.Drawing.Color]::FromArgb($q.A, [int]($eyeTint.R * $k), [int]($eyeTint.G * $k), [int]($eyeTint.B * $k)))
+            }
+        }
+        $eyesOut.Save($eyesPath, [System.Drawing.Imaging.ImageFormat]::Png)
+    } finally { $eyesIn.Dispose(); $eyesOut.Dispose() }
     # DragonBreath is hard-coded purple by the client. Replace only its sprites with transparent
     # files; the plugin supplies visible, element-colored flight trails and breath effects instead.
     $transparent = [System.Drawing.Bitmap]::new(8, 8, [System.Drawing.Imaging.PixelFormat]::Format32bppArgb)

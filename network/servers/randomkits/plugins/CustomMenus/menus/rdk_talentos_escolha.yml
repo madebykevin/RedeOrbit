@@ -1,0 +1,97 @@
+id: rdk_talentos_escolha
+title: <gradient:#A855F7:#E879F9><bold>Escolha um Talento</bold></gradient>
+rows: 3
+scope: randomkits
+items:
+  '10':
+    material: BOOK
+    amount: 1
+    name: ''
+    lore: []
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: randomkits.talents.choose|vampiro
+  '11':
+    material: BOOK
+    amount: 1
+    name: ''
+    lore: []
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: randomkits.talents.choose|segunda-chance
+  '12':
+    material: BOOK
+    amount: 1
+    name: ''
+    lore: []
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: randomkits.talents.choose|berserker
+  '13':
+    material: BOOK
+    amount: 1
+    name: ''
+    lore: []
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: randomkits.talents.choose|pele-de-ferro
+  '14':
+    material: BOOK
+    amount: 1
+    name: ''
+    lore: []
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: randomkits.talents.choose|cacador
+  '15':
+    material: BOOK
+    amount: 1
+    name: ''
+    lore: []
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: randomkits.talents.choose|passos-do-cometa
+  '26':
+    material: ARROW
+    amount: 1
+    name: <gray>Voltar
+    lore:
+    - <gray>Voltar aos espaços.
+    glow: false
+    hidden: false
+    use-held-item: false
+    show-native-info: false
+    actions:
+      left:
+      - type: CUSTOM
+        value: randomkits.talents.open

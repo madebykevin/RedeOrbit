@@ -70,6 +70,7 @@ import net.kyori.adventure.text.event.ClickEvent;
 import net.kyori.adventure.text.event.HoverEvent;
 import net.kyori.adventure.text.event.HoverEventSource;
 import net.kyori.adventure.text.format.NamedTextColor;
+import net.kyori.adventure.text.format.Style;
 import net.kyori.adventure.text.format.TextColor;
 import net.kyori.adventure.text.format.TextDecoration;
 import net.kyori.adventure.text.minimessage.MiniMessage;
@@ -580,37 +581,61 @@ TabCompleter {
         return textComponent;
     }
 
+    /** Largura (em pixels da GUI) de um caractere na fonte padrão do Minecraft, sem negrito. */
     private int glyphWidth(char c) {
-        if (c == ' ') {
-            return 4;
+        switch (c) {
+            case ' ': return 4;
+            case '!': case '\'': case ',': case '.': case ':': case ';': case 'i': case '|': return 2;
+            case 'l': case '`': case 'í': case 'ì': return 3;
+            case 'I': case '[': case ']': case 't': case 'î': case 'ï': return 4;
+            case 'f': case 'k': case '<': case '>': case '(': case ')': case '{': case '}': case '"': case '*': return 5;
+            case '@': case '~': return 7;
+            default: break;
         }
-        if ("!.,:;'|iijl`".indexOf(c) >= 0) {
-            return 2;
-        }
-        if ("[](){}\"*<>tfr".indexOf(c) >= 0) {
-            return 4;
-        }
-        if ("@~%&QO#MW".indexOf(Character.toUpperCase(c)) >= 0) {
-            return 7;
+        if (c >= 0x2190) {
+            return 9; // símbolos (✦ ✧ ◉ ★ ...) vêm da fonte unicode: caractere largo
         }
         return 6;
     }
 
-    private int visualWidth(Component component, String string) {
-        String string2 = PlainTextComponentSerializer.plainText().serialize(component);
-        boolean bl = string.toLowerCase(Locale.ROOT).contains("<bold>") || string.toLowerCase(Locale.ROOT).contains("<b>");
-        int n = 0;
-        for (int i = 0; i < string2.length(); ++i) {
-            n += this.glyphWidth(string2.charAt(i)) + (bl && string2.charAt(i) != ' ' ? 1 : 0);
+    private int walkWidth(Component component, boolean inheritedBold) {
+        TextDecoration.State state = component.style().decoration(TextDecoration.BOLD);
+        boolean bold = state == TextDecoration.State.NOT_SET ? inheritedBold : state == TextDecoration.State.TRUE;
+        int total = 0;
+        if (component instanceof TextComponent text) {
+            String content = text.content();
+            for (int i = 0; i < content.length(); ++i) {
+                total += this.glyphWidth(content.charAt(i)) + (bold ? 1 : 0);
+            }
         }
-        return n;
+        for (Component child : component.children()) {
+            total += this.walkWidth(child, bold);
+        }
+        return total;
     }
 
+    private int visualWidth(Component component, String string) {
+        String lower = string.toLowerCase(Locale.ROOT);
+        boolean forced = lower.contains("<bold>") || lower.contains("<b>");
+        return this.walkWidth(component, forced);
+    }
+
+    /** Preenche à esquerda com espaços normais (4px) e em negrito (5px) para acertar o pixel exato. */
     private Component centered(Component component, String string) {
-        int n = Math.max(80, this.config.getInt("announcements.layout.reference-width", 320));
-        int n2 = this.config.getInt("announcements.layout.horizontal-offset", 0);
-        int n3 = Math.max(0, (n - this.visualWidth(component, string)) / 2 + n2);
-        return Component.text((String)" ".repeat(Math.min(80, n3 / 4))).append(component);
+        int reference = Math.max(80, this.config.getInt("announcements.layout.reference-width", 320));
+        int offset = this.config.getInt("announcements.layout.horizontal-offset", 0);
+        int pad = Math.max(0, (reference - this.visualWidth(component, string)) / 2 + offset);
+        int bold = pad % 4;
+        int normal = (pad - 5 * bold) / 4;
+        if (normal < 0) {
+            normal = pad / 4;
+            bold = 0;
+        }
+        Component padding = Component.text(" ".repeat(Math.min(80, normal)));
+        if (bold > 0) {
+            padding = padding.append(Component.text(" ".repeat(Math.min(8, bold)), Style.style(TextDecoration.BOLD)));
+        }
+        return padding.append(component);
     }
 
     private List<String> wrapLine(String string) {

@@ -1,0 +1,11 @@
+# Configuração do OrbitStats (lida por todos os servidores). Contém senha: não versionar nem copiar.
+database:
+  host: 127.0.0.1
+  port: 3306
+  name: luckperms
+  user: 'luckperms'
+  password: 'N7v!q4Rz#K2m8LxP6sW3'
+flush-seconds: 30
+refresh-seconds: 30
+podium:
+  fallback-skin: MHF_Question

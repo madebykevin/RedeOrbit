@@ -1,0 +1,14 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "orbit:vip-astral"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "orbit:vip-astral"
+      }
+    ]
+  }
+}

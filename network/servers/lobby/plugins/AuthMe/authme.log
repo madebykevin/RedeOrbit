@@ -8164,3 +8164,987 @@
 	at java.base/java.lang.Thread.run(Thread.java:1474)
 
 [12-05 00:37:13]: [INFO] AuthMe 6.0.1-b2770 disabled!
+[12-05 16:32:20]: [INFO] Connection arguments loaded, Hikari ConnectionPool ready!
+[12-05 16:32:20]: [INFO] MySQL setup finished
+[12-05 16:32:20]: [INFO] Hooked into LuckPerms!
+[12-05 16:32:20]: [INFO] AuthMe 6.0.1 build n.2770 successfully enabled!
+[12-05 16:32:26]: [INFO] Downloading GEO IP database, because the old database is older than 30 days or doesn't exist
+[12-05 16:32:26]: [WARN] No MaxMind credentials found in the configuration file! GeoIp protections will be disabled.
+[12-05 16:32:26]: [INFO] There is no newer GEO IP database uploaded to MaxMind. Using the old one for now.
+[12-05 16:32:26]: [WARN] Could not download GeoLiteAPI database [FileNotFoundException]: plugins\AuthMe\GeoLite2-Country.mmdb (O sistema não pode encontrar o arquivo especificado)
+[12-05 16:32:26]: java.io.FileNotFoundException: plugins\AuthMe\GeoLite2-Country.mmdb (O sistema não pode encontrar o arquivo especificado)
+	at java.base/java.io.RandomAccessFile.open0(Native Method)
+	at java.base/java.io.RandomAccessFile.open(RandomAccessFile.java:338)
+	at java.base/java.io.RandomAccessFile.<init>(RandomAccessFile.java:257)
+	at java.base/java.io.RandomAccessFile.<init>(RandomAccessFile.java:211)
+	at com.maxmind.db.BufferHolder.<init>(BufferHolder.java:19)
+	at com.maxmind.db.Reader.<init>(Reader.java:119)
+	at com.maxmind.geoip2.DatabaseReader.<init>(DatabaseReader.java:106)
+	at com.maxmind.geoip2.DatabaseReader$Builder.build(DatabaseReader.java:238)
+	at AuthMe-6.0.1-Paper.jar//fr.xephi.authme.service.GeoIpService.startReading(GeoIpService.java:183)
+	at AuthMe-6.0.1-Paper.jar//fr.xephi.authme.service.GeoIpService.updateDatabase(GeoIpService.java:150)
+	at org.bukkit.craftbukkit.scheduler.CraftTask.run(CraftTask.java:78)
+	at org.bukkit.craftbukkit.scheduler.CraftAsyncTask.run(CraftAsyncTask.java:57)
+	at com.destroystokyo.paper.ServerSchedulerReportingWrapper.run(ServerSchedulerReportingWrapper.java:22)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+
+[12-05 16:49:54]: [INFO] AuthMe 6.0.1-b2770 disabled!
+[12-05 23:07:15]: [INFO] Connection arguments loaded, Hikari ConnectionPool ready!
+[12-05 23:07:15]: [INFO] MySQL setup finished
+[12-05 23:07:15]: [INFO] Hooked into LuckPerms!
+[12-05 23:07:16]: [INFO] AuthMe 6.0.1 build n.2770 successfully enabled!
+[12-05 23:07:25]: [INFO] Downloading GEO IP database, because the old database is older than 30 days or doesn't exist
+[12-05 23:07:25]: [WARN] No MaxMind credentials found in the configuration file! GeoIp protections will be disabled.
+[12-05 23:07:25]: [INFO] There is no newer GEO IP database uploaded to MaxMind. Using the old one for now.
+[12-05 23:07:25]: [WARN] Could not download GeoLiteAPI database [FileNotFoundException]: plugins\AuthMe\GeoLite2-Country.mmdb (O sistema não pode encontrar o arquivo especificado)
+[12-05 23:07:25]: java.io.FileNotFoundException: plugins\AuthMe\GeoLite2-Country.mmdb (O sistema não pode encontrar o arquivo especificado)
+	at java.base/java.io.RandomAccessFile.open0(Native Method)
+	at java.base/java.io.RandomAccessFile.open(RandomAccessFile.java:338)
+	at java.base/java.io.RandomAccessFile.<init>(RandomAccessFile.java:257)
+	at java.base/java.io.RandomAccessFile.<init>(RandomAccessFile.java:211)
+	at com.maxmind.db.BufferHolder.<init>(BufferHolder.java:19)
+	at com.maxmind.db.Reader.<init>(Reader.java:119)
+	at com.maxmind.geoip2.DatabaseReader.<init>(DatabaseReader.java:106)
+	at com.maxmind.geoip2.DatabaseReader$Builder.build(DatabaseReader.java:238)
+	at AuthMe-6.0.1-Paper.jar//fr.xephi.authme.service.GeoIpService.startReading(GeoIpService.java:183)
+	at AuthMe-6.0.1-Paper.jar//fr.xephi.authme.service.GeoIpService.updateDatabase(GeoIpService.java:150)
+	at org.bukkit.craftbukkit.scheduler.CraftTask.run(CraftTask.java:78)
+	at org.bukkit.craftbukkit.scheduler.CraftAsyncTask.run(CraftAsyncTask.java:57)
+	at com.destroystokyo.paper.ServerSchedulerReportingWrapper.run(ServerSchedulerReportingWrapper.java:22)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+
+[12-06 00:38:56]: [INFO] AuthMe 6.0.1-b2770 disabled!
+[12-06 00:40:02]: [INFO] Connection arguments loaded, Hikari ConnectionPool ready!
+[12-06 00:40:03]: [INFO] MySQL setup finished
+[12-06 00:40:03]: [INFO] Hooked into LuckPerms!
+[12-06 00:40:03]: [INFO] AuthMe 6.0.1 build n.2770 successfully enabled!
+[12-06 00:40:19]: [INFO] Downloading GEO IP database, because the old database is older than 30 days or doesn't exist
+[12-06 00:40:19]: [WARN] No MaxMind credentials found in the configuration file! GeoIp protections will be disabled.
+[12-06 00:40:19]: [INFO] There is no newer GEO IP database uploaded to MaxMind. Using the old one for now.
+[12-06 00:40:19]: [WARN] Could not download GeoLiteAPI database [FileNotFoundException]: plugins\AuthMe\GeoLite2-Country.mmdb (O sistema não pode encontrar o arquivo especificado)
+[12-06 00:40:19]: java.io.FileNotFoundException: plugins\AuthMe\GeoLite2-Country.mmdb (O sistema não pode encontrar o arquivo especificado)
+	at java.base/java.io.RandomAccessFile.open0(Native Method)
+	at java.base/java.io.RandomAccessFile.open(RandomAccessFile.java:338)
+	at java.base/java.io.RandomAccessFile.<init>(RandomAccessFile.java:257)
+	at java.base/java.io.RandomAccessFile.<init>(RandomAccessFile.java:211)
+	at com.maxmind.db.BufferHolder.<init>(BufferHolder.java:19)
+	at com.maxmind.db.Reader.<init>(Reader.java:119)
+	at com.maxmind.geoip2.DatabaseReader.<init>(DatabaseReader.java:106)
+	at com.maxmind.geoip2.DatabaseReader$Builder.build(DatabaseReader.java:238)
+	at AuthMe-6.0.1-Paper.jar//fr.xephi.authme.service.GeoIpService.startReading(GeoIpService.java:183)
+	at AuthMe-6.0.1-Paper.jar//fr.xephi.authme.service.GeoIpService.updateDatabase(GeoIpService.java:150)
+	at org.bukkit.craftbukkit.scheduler.CraftTask.run(CraftTask.java:78)
+	at org.bukkit.craftbukkit.scheduler.CraftAsyncTask.run(CraftAsyncTask.java:57)
+	at com.destroystokyo.paper.ServerSchedulerReportingWrapper.run(ServerSchedulerReportingWrapper.java:22)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+
+[12-06 01:50:02]: [INFO] AuthMe 6.0.1-b2770 disabled!
+[12-06 12:42:36]: [INFO] Connection arguments loaded, Hikari ConnectionPool ready!
+[12-06 12:42:36]: [INFO] MySQL setup finished
+[12-06 12:42:36]: [INFO] Hooked into LuckPerms!
+[12-06 12:42:36]: [INFO] AuthMe 6.0.1 build n.2770 successfully enabled!
+[12-06 12:42:44]: [INFO] Downloading GEO IP database, because the old database is older than 30 days or doesn't exist
+[12-06 12:42:44]: [WARN] No MaxMind credentials found in the configuration file! GeoIp protections will be disabled.
+[12-06 12:42:44]: [INFO] There is no newer GEO IP database uploaded to MaxMind. Using the old one for now.
+[12-06 12:42:44]: [WARN] Could not download GeoLiteAPI database [FileNotFoundException]: plugins\AuthMe\GeoLite2-Country.mmdb (O sistema não pode encontrar o arquivo especificado)
+[12-06 12:42:44]: java.io.FileNotFoundException: plugins\AuthMe\GeoLite2-Country.mmdb (O sistema não pode encontrar o arquivo especificado)
+	at java.base/java.io.RandomAccessFile.open0(Native Method)
+	at java.base/java.io.RandomAccessFile.open(RandomAccessFile.java:338)
+	at java.base/java.io.RandomAccessFile.<init>(RandomAccessFile.java:257)
+	at java.base/java.io.RandomAccessFile.<init>(RandomAccessFile.java:211)
+	at com.maxmind.db.BufferHolder.<init>(BufferHolder.java:19)
+	at com.maxmind.db.Reader.<init>(Reader.java:119)
+	at com.maxmind.geoip2.DatabaseReader.<init>(DatabaseReader.java:106)
+	at com.maxmind.geoip2.DatabaseReader$Builder.build(DatabaseReader.java:238)
+	at AuthMe-6.0.1-Paper.jar//fr.xephi.authme.service.GeoIpService.startReading(GeoIpService.java:183)
+	at AuthMe-6.0.1-Paper.jar//fr.xephi.authme.service.GeoIpService.updateDatabase(GeoIpService.java:150)
+	at org.bukkit.craftbukkit.scheduler.CraftTask.run(CraftTask.java:78)
+	at org.bukkit.craftbukkit.scheduler.CraftAsyncTask.run(CraftAsyncTask.java:57)
+	at com.destroystokyo.paper.ServerSchedulerReportingWrapper.run(ServerSchedulerReportingWrapper.java:22)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+
+[12-06 12:51:27]: [INFO] AuthMe 6.0.1-b2770 disabled!
+[12-06 12:52:02]: [INFO] Connection arguments loaded, Hikari ConnectionPool ready!
+[12-06 12:52:02]: [INFO] MySQL setup finished
+[12-06 12:52:02]: [INFO] Hooked into LuckPerms!
+[12-06 12:52:02]: [INFO] AuthMe 6.0.1 build n.2770 successfully enabled!
+[12-06 12:52:07]: [INFO] Downloading GEO IP database, because the old database is older than 30 days or doesn't exist
+[12-06 12:52:07]: [WARN] No MaxMind credentials found in the configuration file! GeoIp protections will be disabled.
+[12-06 12:52:07]: [INFO] There is no newer GEO IP database uploaded to MaxMind. Using the old one for now.
+[12-06 12:52:07]: [WARN] Could not download GeoLiteAPI database [FileNotFoundException]: plugins\AuthMe\GeoLite2-Country.mmdb (O sistema não pode encontrar o arquivo especificado)
+[12-06 12:52:07]: java.io.FileNotFoundException: plugins\AuthMe\GeoLite2-Country.mmdb (O sistema não pode encontrar o arquivo especificado)
+	at java.base/java.io.RandomAccessFile.open0(Native Method)
+	at java.base/java.io.RandomAccessFile.open(RandomAccessFile.java:338)
+	at java.base/java.io.RandomAccessFile.<init>(RandomAccessFile.java:257)
+	at java.base/java.io.RandomAccessFile.<init>(RandomAccessFile.java:211)
+	at com.maxmind.db.BufferHolder.<init>(BufferHolder.java:19)
+	at com.maxmind.db.Reader.<init>(Reader.java:119)
+	at com.maxmind.geoip2.DatabaseReader.<init>(DatabaseReader.java:106)
+	at com.maxmind.geoip2.DatabaseReader$Builder.build(DatabaseReader.java:238)
+	at AuthMe-6.0.1-Paper.jar//fr.xephi.authme.service.GeoIpService.startReading(GeoIpService.java:183)
+	at AuthMe-6.0.1-Paper.jar//fr.xephi.authme.service.GeoIpService.updateDatabase(GeoIpService.java:150)
+	at org.bukkit.craftbukkit.scheduler.CraftTask.run(CraftTask.java:78)
+	at org.bukkit.craftbukkit.scheduler.CraftAsyncTask.run(CraftAsyncTask.java:57)
+	at com.destroystokyo.paper.ServerSchedulerReportingWrapper.run(ServerSchedulerReportingWrapper.java:22)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+
+[12-06 14:10:10]: [INFO] AuthMe 6.0.1-b2770 disabled!
+[12-06 14:10:45]: [INFO] Connection arguments loaded, Hikari ConnectionPool ready!
+[12-06 14:10:45]: [INFO] MySQL setup finished
+[12-06 14:10:45]: [INFO] Hooked into LuckPerms!
+[12-06 14:10:45]: [INFO] AuthMe 6.0.1 build n.2770 successfully enabled!
+[12-06 14:10:50]: [INFO] Downloading GEO IP database, because the old database is older than 30 days or doesn't exist
+[12-06 14:10:50]: [WARN] No MaxMind credentials found in the configuration file! GeoIp protections will be disabled.
+[12-06 14:10:50]: [INFO] There is no newer GEO IP database uploaded to MaxMind. Using the old one for now.
+[12-06 14:10:50]: [WARN] Could not download GeoLiteAPI database [FileNotFoundException]: plugins\AuthMe\GeoLite2-Country.mmdb (O sistema não pode encontrar o arquivo especificado)
+[12-06 14:10:50]: java.io.FileNotFoundException: plugins\AuthMe\GeoLite2-Country.mmdb (O sistema não pode encontrar o arquivo especificado)
+	at java.base/java.io.RandomAccessFile.open0(Native Method)
+	at java.base/java.io.RandomAccessFile.open(RandomAccessFile.java:338)
+	at java.base/java.io.RandomAccessFile.<init>(RandomAccessFile.java:257)
+	at java.base/java.io.RandomAccessFile.<init>(RandomAccessFile.java:211)
+	at com.maxmind.db.BufferHolder.<init>(BufferHolder.java:19)
+	at com.maxmind.db.Reader.<init>(Reader.java:119)
+	at com.maxmind.geoip2.DatabaseReader.<init>(DatabaseReader.java:106)
+	at com.maxmind.geoip2.DatabaseReader$Builder.build(DatabaseReader.java:238)
+	at AuthMe-6.0.1-Paper.jar//fr.xephi.authme.service.GeoIpService.startReading(GeoIpService.java:183)
+	at AuthMe-6.0.1-Paper.jar//fr.xephi.authme.service.GeoIpService.updateDatabase(GeoIpService.java:150)
+	at org.bukkit.craftbukkit.scheduler.CraftTask.run(CraftTask.java:78)
+	at org.bukkit.craftbukkit.scheduler.CraftAsyncTask.run(CraftAsyncTask.java:57)
+	at com.destroystokyo.paper.ServerSchedulerReportingWrapper.run(ServerSchedulerReportingWrapper.java:22)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+
+[12-06 15:03:28]: [INFO] AuthMe 6.0.1-b2770 disabled!
+[12-06 15:04:04]: [INFO] Connection arguments loaded, Hikari ConnectionPool ready!
+[12-06 15:04:04]: [INFO] MySQL setup finished
+[12-06 15:04:04]: [INFO] Hooked into LuckPerms!
+[12-06 15:04:05]: [INFO] AuthMe 6.0.1 build n.2770 successfully enabled!
+[12-06 15:04:11]: [INFO] Downloading GEO IP database, because the old database is older than 30 days or doesn't exist
+[12-06 15:04:11]: [WARN] No MaxMind credentials found in the configuration file! GeoIp protections will be disabled.
+[12-06 15:04:11]: [INFO] There is no newer GEO IP database uploaded to MaxMind. Using the old one for now.
+[12-06 15:04:11]: [WARN] Could not download GeoLiteAPI database [FileNotFoundException]: plugins\AuthMe\GeoLite2-Country.mmdb (O sistema não pode encontrar o arquivo especificado)
+[12-06 15:04:11]: java.io.FileNotFoundException: plugins\AuthMe\GeoLite2-Country.mmdb (O sistema não pode encontrar o arquivo especificado)
+	at java.base/java.io.RandomAccessFile.open0(Native Method)
+	at java.base/java.io.RandomAccessFile.open(RandomAccessFile.java:338)
+	at java.base/java.io.RandomAccessFile.<init>(RandomAccessFile.java:257)
+	at java.base/java.io.RandomAccessFile.<init>(RandomAccessFile.java:211)
+	at com.maxmind.db.BufferHolder.<init>(BufferHolder.java:19)
+	at com.maxmind.db.Reader.<init>(Reader.java:119)
+	at com.maxmind.geoip2.DatabaseReader.<init>(DatabaseReader.java:106)
+	at com.maxmind.geoip2.DatabaseReader$Builder.build(DatabaseReader.java:238)
+	at AuthMe-6.0.1-Paper.jar//fr.xephi.authme.service.GeoIpService.startReading(GeoIpService.java:183)
+	at AuthMe-6.0.1-Paper.jar//fr.xephi.authme.service.GeoIpService.updateDatabase(GeoIpService.java:150)
+	at org.bukkit.craftbukkit.scheduler.CraftTask.run(CraftTask.java:78)
+	at org.bukkit.craftbukkit.scheduler.CraftAsyncTask.run(CraftAsyncTask.java:57)
+	at com.destroystokyo.paper.ServerSchedulerReportingWrapper.run(ServerSchedulerReportingWrapper.java:22)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+
+[12-06 15:10:03]: [INFO] AuthMe 6.0.1-b2770 disabled!
+[12-06 15:10:36]: [INFO] Connection arguments loaded, Hikari ConnectionPool ready!
+[12-06 15:10:37]: [INFO] MySQL setup finished
+[12-06 15:10:37]: [INFO] Hooked into LuckPerms!
+[12-06 15:10:37]: [INFO] AuthMe 6.0.1 build n.2770 successfully enabled!
+[12-06 15:10:42]: [INFO] Downloading GEO IP database, because the old database is older than 30 days or doesn't exist
+[12-06 15:10:42]: [WARN] No MaxMind credentials found in the configuration file! GeoIp protections will be disabled.
+[12-06 15:10:42]: [INFO] There is no newer GEO IP database uploaded to MaxMind. Using the old one for now.
+[12-06 15:10:42]: [WARN] Could not download GeoLiteAPI database [FileNotFoundException]: plugins\AuthMe\GeoLite2-Country.mmdb (O sistema não pode encontrar o arquivo especificado)
+[12-06 15:10:42]: java.io.FileNotFoundException: plugins\AuthMe\GeoLite2-Country.mmdb (O sistema não pode encontrar o arquivo especificado)
+	at java.base/java.io.RandomAccessFile.open0(Native Method)
+	at java.base/java.io.RandomAccessFile.open(RandomAccessFile.java:338)
+	at java.base/java.io.RandomAccessFile.<init>(RandomAccessFile.java:257)
+	at java.base/java.io.RandomAccessFile.<init>(RandomAccessFile.java:211)
+	at com.maxmind.db.BufferHolder.<init>(BufferHolder.java:19)
+	at com.maxmind.db.Reader.<init>(Reader.java:119)
+	at com.maxmind.geoip2.DatabaseReader.<init>(DatabaseReader.java:106)
+	at com.maxmind.geoip2.DatabaseReader$Builder.build(DatabaseReader.java:238)
+	at AuthMe-6.0.1-Paper.jar//fr.xephi.authme.service.GeoIpService.startReading(GeoIpService.java:183)
+	at AuthMe-6.0.1-Paper.jar//fr.xephi.authme.service.GeoIpService.updateDatabase(GeoIpService.java:150)
+	at org.bukkit.craftbukkit.scheduler.CraftTask.run(CraftTask.java:78)
+	at org.bukkit.craftbukkit.scheduler.CraftAsyncTask.run(CraftAsyncTask.java:57)
+	at com.destroystokyo.paper.ServerSchedulerReportingWrapper.run(ServerSchedulerReportingWrapper.java:22)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+
+[12-06 15:35:38]: [INFO] AuthMe 6.0.1-b2770 disabled!
+[12-06 15:36:19]: [INFO] Connection arguments loaded, Hikari ConnectionPool ready!
+[12-06 15:36:19]: [INFO] MySQL setup finished
+[12-06 15:36:19]: [INFO] Hooked into LuckPerms!
+[12-06 15:36:19]: [INFO] AuthMe 6.0.1 build n.2770 successfully enabled!
+[12-06 15:36:24]: [INFO] Downloading GEO IP database, because the old database is older than 30 days or doesn't exist
+[12-06 15:36:24]: [WARN] No MaxMind credentials found in the configuration file! GeoIp protections will be disabled.
+[12-06 15:36:24]: [INFO] There is no newer GEO IP database uploaded to MaxMind. Using the old one for now.
+[12-06 15:36:24]: [WARN] Could not download GeoLiteAPI database [FileNotFoundException]: plugins\AuthMe\GeoLite2-Country.mmdb (O sistema não pode encontrar o arquivo especificado)
+[12-06 15:36:24]: java.io.FileNotFoundException: plugins\AuthMe\GeoLite2-Country.mmdb (O sistema não pode encontrar o arquivo especificado)
+	at java.base/java.io.RandomAccessFile.open0(Native Method)
+	at java.base/java.io.RandomAccessFile.open(RandomAccessFile.java:338)
+	at java.base/java.io.RandomAccessFile.<init>(RandomAccessFile.java:257)
+	at java.base/java.io.RandomAccessFile.<init>(RandomAccessFile.java:211)
+	at com.maxmind.db.BufferHolder.<init>(BufferHolder.java:19)
+	at com.maxmind.db.Reader.<init>(Reader.java:119)
+	at com.maxmind.geoip2.DatabaseReader.<init>(DatabaseReader.java:106)
+	at com.maxmind.geoip2.DatabaseReader$Builder.build(DatabaseReader.java:238)
+	at AuthMe-6.0.1-Paper.jar//fr.xephi.authme.service.GeoIpService.startReading(GeoIpService.java:183)
+	at AuthMe-6.0.1-Paper.jar//fr.xephi.authme.service.GeoIpService.updateDatabase(GeoIpService.java:150)
+	at org.bukkit.craftbukkit.scheduler.CraftTask.run(CraftTask.java:78)
+	at org.bukkit.craftbukkit.scheduler.CraftAsyncTask.run(CraftAsyncTask.java:57)
+	at com.destroystokyo.paper.ServerSchedulerReportingWrapper.run(ServerSchedulerReportingWrapper.java:22)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+
+[12-06 16:19:06]: [INFO] AuthMe 6.0.1-b2770 disabled!
+[12-06 16:19:48]: [INFO] Connection arguments loaded, Hikari ConnectionPool ready!
+[12-06 16:19:48]: [INFO] MySQL setup finished
+[12-06 16:19:48]: [INFO] Hooked into LuckPerms!
+[12-06 16:19:48]: [INFO] AuthMe 6.0.1 build n.2770 successfully enabled!
+[12-06 16:19:56]: [INFO] Downloading GEO IP database, because the old database is older than 30 days or doesn't exist
+[12-06 16:19:56]: [WARN] No MaxMind credentials found in the configuration file! GeoIp protections will be disabled.
+[12-06 16:19:56]: [INFO] There is no newer GEO IP database uploaded to MaxMind. Using the old one for now.
+[12-06 16:19:56]: [WARN] Could not download GeoLiteAPI database [FileNotFoundException]: plugins\AuthMe\GeoLite2-Country.mmdb (O sistema não pode encontrar o arquivo especificado)
+[12-06 16:19:56]: java.io.FileNotFoundException: plugins\AuthMe\GeoLite2-Country.mmdb (O sistema não pode encontrar o arquivo especificado)
+	at java.base/java.io.RandomAccessFile.open0(Native Method)
+	at java.base/java.io.RandomAccessFile.open(RandomAccessFile.java:338)
+	at java.base/java.io.RandomAccessFile.<init>(RandomAccessFile.java:257)
+	at java.base/java.io.RandomAccessFile.<init>(RandomAccessFile.java:211)
+	at com.maxmind.db.BufferHolder.<init>(BufferHolder.java:19)
+	at com.maxmind.db.Reader.<init>(Reader.java:119)
+	at com.maxmind.geoip2.DatabaseReader.<init>(DatabaseReader.java:106)
+	at com.maxmind.geoip2.DatabaseReader$Builder.build(DatabaseReader.java:238)
+	at AuthMe-6.0.1-Paper.jar//fr.xephi.authme.service.GeoIpService.startReading(GeoIpService.java:183)
+	at AuthMe-6.0.1-Paper.jar//fr.xephi.authme.service.GeoIpService.updateDatabase(GeoIpService.java:150)
+	at org.bukkit.craftbukkit.scheduler.CraftTask.run(CraftTask.java:78)
+	at org.bukkit.craftbukkit.scheduler.CraftAsyncTask.run(CraftAsyncTask.java:57)
+	at com.destroystokyo.paper.ServerSchedulerReportingWrapper.run(ServerSchedulerReportingWrapper.java:22)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+
+[12-06 17:19:11]: [INFO] AuthMe 6.0.1-b2770 disabled!
+[12-06 17:19:48]: [INFO] Connection arguments loaded, Hikari ConnectionPool ready!
+[12-06 17:19:48]: [INFO] MySQL setup finished
+[12-06 17:19:48]: [INFO] Hooked into LuckPerms!
+[12-06 17:19:48]: [INFO] AuthMe 6.0.1 build n.2770 successfully enabled!
+[12-06 17:19:53]: [INFO] Downloading GEO IP database, because the old database is older than 30 days or doesn't exist
+[12-06 17:19:53]: [WARN] No MaxMind credentials found in the configuration file! GeoIp protections will be disabled.
+[12-06 17:19:53]: [INFO] There is no newer GEO IP database uploaded to MaxMind. Using the old one for now.
+[12-06 17:19:53]: [WARN] Could not download GeoLiteAPI database [FileNotFoundException]: plugins\AuthMe\GeoLite2-Country.mmdb (O sistema não pode encontrar o arquivo especificado)
+[12-06 17:19:53]: java.io.FileNotFoundException: plugins\AuthMe\GeoLite2-Country.mmdb (O sistema não pode encontrar o arquivo especificado)
+	at java.base/java.io.RandomAccessFile.open0(Native Method)
+	at java.base/java.io.RandomAccessFile.open(RandomAccessFile.java:338)
+	at java.base/java.io.RandomAccessFile.<init>(RandomAccessFile.java:257)
+	at java.base/java.io.RandomAccessFile.<init>(RandomAccessFile.java:211)
+	at com.maxmind.db.BufferHolder.<init>(BufferHolder.java:19)
+	at com.maxmind.db.Reader.<init>(Reader.java:119)
+	at com.maxmind.geoip2.DatabaseReader.<init>(DatabaseReader.java:106)
+	at com.maxmind.geoip2.DatabaseReader$Builder.build(DatabaseReader.java:238)
+	at AuthMe-6.0.1-Paper.jar//fr.xephi.authme.service.GeoIpService.startReading(GeoIpService.java:183)
+	at AuthMe-6.0.1-Paper.jar//fr.xephi.authme.service.GeoIpService.updateDatabase(GeoIpService.java:150)
+	at org.bukkit.craftbukkit.scheduler.CraftTask.run(CraftTask.java:78)
+	at org.bukkit.craftbukkit.scheduler.CraftAsyncTask.run(CraftAsyncTask.java:57)
+	at com.destroystokyo.paper.ServerSchedulerReportingWrapper.run(ServerSchedulerReportingWrapper.java:22)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+
+[12-06 17:33:18]: [INFO] AuthMe 6.0.1-b2770 disabled!
+[12-06 17:33:48]: [INFO] Connection arguments loaded, Hikari ConnectionPool ready!
+[12-06 17:33:48]: [INFO] MySQL setup finished
+[12-06 17:33:48]: [INFO] Hooked into LuckPerms!
+[12-06 17:33:49]: [INFO] AuthMe 6.0.1 build n.2770 successfully enabled!
+[12-06 17:33:53]: [INFO] Downloading GEO IP database, because the old database is older than 30 days or doesn't exist
+[12-06 17:33:53]: [WARN] No MaxMind credentials found in the configuration file! GeoIp protections will be disabled.
+[12-06 17:33:53]: [INFO] There is no newer GEO IP database uploaded to MaxMind. Using the old one for now.
+[12-06 17:33:53]: [WARN] Could not download GeoLiteAPI database [FileNotFoundException]: plugins\AuthMe\GeoLite2-Country.mmdb (O sistema não pode encontrar o arquivo especificado)
+[12-06 17:33:53]: java.io.FileNotFoundException: plugins\AuthMe\GeoLite2-Country.mmdb (O sistema não pode encontrar o arquivo especificado)
+	at java.base/java.io.RandomAccessFile.open0(Native Method)
+	at java.base/java.io.RandomAccessFile.open(RandomAccessFile.java:338)
+	at java.base/java.io.RandomAccessFile.<init>(RandomAccessFile.java:257)
+	at java.base/java.io.RandomAccessFile.<init>(RandomAccessFile.java:211)
+	at com.maxmind.db.BufferHolder.<init>(BufferHolder.java:19)
+	at com.maxmind.db.Reader.<init>(Reader.java:119)
+	at com.maxmind.geoip2.DatabaseReader.<init>(DatabaseReader.java:106)
+	at com.maxmind.geoip2.DatabaseReader$Builder.build(DatabaseReader.java:238)
+	at AuthMe-6.0.1-Paper.jar//fr.xephi.authme.service.GeoIpService.startReading(GeoIpService.java:183)
+	at AuthMe-6.0.1-Paper.jar//fr.xephi.authme.service.GeoIpService.updateDatabase(GeoIpService.java:150)
+	at org.bukkit.craftbukkit.scheduler.CraftTask.run(CraftTask.java:78)
+	at org.bukkit.craftbukkit.scheduler.CraftAsyncTask.run(CraftAsyncTask.java:57)
+	at com.destroystokyo.paper.ServerSchedulerReportingWrapper.run(ServerSchedulerReportingWrapper.java:22)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+
+[12-06 17:45:01]: [INFO] AuthMe 6.0.1-b2770 disabled!
+[12-06 17:45:31]: [INFO] Connection arguments loaded, Hikari ConnectionPool ready!
+[12-06 17:45:31]: [INFO] MySQL setup finished
+[12-06 17:45:31]: [INFO] Hooked into LuckPerms!
+[12-06 17:45:31]: [INFO] AuthMe 6.0.1 build n.2770 successfully enabled!
+[12-06 17:45:36]: [INFO] Downloading GEO IP database, because the old database is older than 30 days or doesn't exist
+[12-06 17:45:36]: [WARN] No MaxMind credentials found in the configuration file! GeoIp protections will be disabled.
+[12-06 17:45:36]: [INFO] There is no newer GEO IP database uploaded to MaxMind. Using the old one for now.
+[12-06 17:45:36]: [WARN] Could not download GeoLiteAPI database [FileNotFoundException]: plugins\AuthMe\GeoLite2-Country.mmdb (O sistema não pode encontrar o arquivo especificado)
+[12-06 17:45:36]: java.io.FileNotFoundException: plugins\AuthMe\GeoLite2-Country.mmdb (O sistema não pode encontrar o arquivo especificado)
+	at java.base/java.io.RandomAccessFile.open0(Native Method)
+	at java.base/java.io.RandomAccessFile.open(RandomAccessFile.java:338)
+	at java.base/java.io.RandomAccessFile.<init>(RandomAccessFile.java:257)
+	at java.base/java.io.RandomAccessFile.<init>(RandomAccessFile.java:211)
+	at com.maxmind.db.BufferHolder.<init>(BufferHolder.java:19)
+	at com.maxmind.db.Reader.<init>(Reader.java:119)
+	at com.maxmind.geoip2.DatabaseReader.<init>(DatabaseReader.java:106)
+	at com.maxmind.geoip2.DatabaseReader$Builder.build(DatabaseReader.java:238)
+	at AuthMe-6.0.1-Paper.jar//fr.xephi.authme.service.GeoIpService.startReading(GeoIpService.java:183)
+	at AuthMe-6.0.1-Paper.jar//fr.xephi.authme.service.GeoIpService.updateDatabase(GeoIpService.java:150)
+	at org.bukkit.craftbukkit.scheduler.CraftTask.run(CraftTask.java:78)
+	at org.bukkit.craftbukkit.scheduler.CraftAsyncTask.run(CraftAsyncTask.java:57)
+	at com.destroystokyo.paper.ServerSchedulerReportingWrapper.run(ServerSchedulerReportingWrapper.java:22)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+
+[12-06 18:33:47]: [INFO] AuthMe 6.0.1-b2770 disabled!
+[12-06 18:34:18]: [INFO] Connection arguments loaded, Hikari ConnectionPool ready!
+[12-06 18:34:18]: [INFO] MySQL setup finished
+[12-06 18:34:18]: [INFO] Hooked into LuckPerms!
+[12-06 18:34:19]: [INFO] AuthMe 6.0.1 build n.2770 successfully enabled!
+[12-06 18:34:23]: [INFO] Downloading GEO IP database, because the old database is older than 30 days or doesn't exist
+[12-06 18:34:23]: [WARN] No MaxMind credentials found in the configuration file! GeoIp protections will be disabled.
+[12-06 18:34:23]: [INFO] There is no newer GEO IP database uploaded to MaxMind. Using the old one for now.
+[12-06 18:34:23]: [WARN] Could not download GeoLiteAPI database [FileNotFoundException]: plugins\AuthMe\GeoLite2-Country.mmdb (O sistema não pode encontrar o arquivo especificado)
+[12-06 18:34:23]: java.io.FileNotFoundException: plugins\AuthMe\GeoLite2-Country.mmdb (O sistema não pode encontrar o arquivo especificado)
+	at java.base/java.io.RandomAccessFile.open0(Native Method)
+	at java.base/java.io.RandomAccessFile.open(RandomAccessFile.java:338)
+	at java.base/java.io.RandomAccessFile.<init>(RandomAccessFile.java:257)
+	at java.base/java.io.RandomAccessFile.<init>(RandomAccessFile.java:211)
+	at com.maxmind.db.BufferHolder.<init>(BufferHolder.java:19)
+	at com.maxmind.db.Reader.<init>(Reader.java:119)
+	at com.maxmind.geoip2.DatabaseReader.<init>(DatabaseReader.java:106)
+	at com.maxmind.geoip2.DatabaseReader$Builder.build(DatabaseReader.java:238)
+	at AuthMe-6.0.1-Paper.jar//fr.xephi.authme.service.GeoIpService.startReading(GeoIpService.java:183)
+	at AuthMe-6.0.1-Paper.jar//fr.xephi.authme.service.GeoIpService.updateDatabase(GeoIpService.java:150)
+	at org.bukkit.craftbukkit.scheduler.CraftTask.run(CraftTask.java:78)
+	at org.bukkit.craftbukkit.scheduler.CraftAsyncTask.run(CraftAsyncTask.java:57)
+	at com.destroystokyo.paper.ServerSchedulerReportingWrapper.run(ServerSchedulerReportingWrapper.java:22)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+
+[12-06 20:40:45]: [INFO] AuthMe 6.0.1-b2770 disabled!
+[12-06 20:41:18]: [INFO] Connection arguments loaded, Hikari ConnectionPool ready!
+[12-06 20:41:18]: [INFO] MySQL setup finished
+[12-06 20:41:18]: [INFO] Hooked into LuckPerms!
+[12-06 20:41:18]: [INFO] AuthMe 6.0.1 build n.2770 successfully enabled!
+[12-06 20:41:25]: [INFO] Downloading GEO IP database, because the old database is older than 30 days or doesn't exist
+[12-06 20:41:25]: [WARN] No MaxMind credentials found in the configuration file! GeoIp protections will be disabled.
+[12-06 20:41:25]: [INFO] There is no newer GEO IP database uploaded to MaxMind. Using the old one for now.
+[12-06 20:41:25]: [WARN] Could not download GeoLiteAPI database [FileNotFoundException]: plugins\AuthMe\GeoLite2-Country.mmdb (O sistema não pode encontrar o arquivo especificado)
+[12-06 20:41:25]: java.io.FileNotFoundException: plugins\AuthMe\GeoLite2-Country.mmdb (O sistema não pode encontrar o arquivo especificado)
+	at java.base/java.io.RandomAccessFile.open0(Native Method)
+	at java.base/java.io.RandomAccessFile.open(RandomAccessFile.java:338)
+	at java.base/java.io.RandomAccessFile.<init>(RandomAccessFile.java:257)
+	at java.base/java.io.RandomAccessFile.<init>(RandomAccessFile.java:211)
+	at com.maxmind.db.BufferHolder.<init>(BufferHolder.java:19)
+	at com.maxmind.db.Reader.<init>(Reader.java:119)
+	at com.maxmind.geoip2.DatabaseReader.<init>(DatabaseReader.java:106)
+	at com.maxmind.geoip2.DatabaseReader$Builder.build(DatabaseReader.java:238)
+	at AuthMe-6.0.1-Paper.jar//fr.xephi.authme.service.GeoIpService.startReading(GeoIpService.java:183)
+	at AuthMe-6.0.1-Paper.jar//fr.xephi.authme.service.GeoIpService.updateDatabase(GeoIpService.java:150)
+	at org.bukkit.craftbukkit.scheduler.CraftTask.run(CraftTask.java:78)
+	at org.bukkit.craftbukkit.scheduler.CraftAsyncTask.run(CraftAsyncTask.java:57)
+	at com.destroystokyo.paper.ServerSchedulerReportingWrapper.run(ServerSchedulerReportingWrapper.java:22)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+
+[12-06 20:48:10]: [INFO] AuthMe 6.0.1-b2770 disabled!
+[12-06 20:49:26]: [INFO] Connection arguments loaded, Hikari ConnectionPool ready!
+[12-06 20:49:26]: [INFO] MySQL setup finished
+[12-06 20:49:26]: [INFO] Hooked into LuckPerms!
+[12-06 20:49:26]: [INFO] AuthMe 6.0.1 build n.2770 successfully enabled!
+[12-06 20:49:44]: [INFO] Downloading GEO IP database, because the old database is older than 30 days or doesn't exist
+[12-06 20:49:44]: [WARN] No MaxMind credentials found in the configuration file! GeoIp protections will be disabled.
+[12-06 20:49:44]: [INFO] There is no newer GEO IP database uploaded to MaxMind. Using the old one for now.
+[12-06 20:49:44]: [WARN] Could not download GeoLiteAPI database [FileNotFoundException]: plugins\AuthMe\GeoLite2-Country.mmdb (O sistema não pode encontrar o arquivo especificado)
+[12-06 20:49:44]: java.io.FileNotFoundException: plugins\AuthMe\GeoLite2-Country.mmdb (O sistema não pode encontrar o arquivo especificado)
+	at java.base/java.io.RandomAccessFile.open0(Native Method)
+	at java.base/java.io.RandomAccessFile.open(RandomAccessFile.java:338)
+	at java.base/java.io.RandomAccessFile.<init>(RandomAccessFile.java:257)
+	at java.base/java.io.RandomAccessFile.<init>(RandomAccessFile.java:211)
+	at com.maxmind.db.BufferHolder.<init>(BufferHolder.java:19)
+	at com.maxmind.db.Reader.<init>(Reader.java:119)
+	at com.maxmind.geoip2.DatabaseReader.<init>(DatabaseReader.java:106)
+	at com.maxmind.geoip2.DatabaseReader$Builder.build(DatabaseReader.java:238)
+	at AuthMe-6.0.1-Paper.jar//fr.xephi.authme.service.GeoIpService.startReading(GeoIpService.java:183)
+	at AuthMe-6.0.1-Paper.jar//fr.xephi.authme.service.GeoIpService.updateDatabase(GeoIpService.java:150)
+	at org.bukkit.craftbukkit.scheduler.CraftTask.run(CraftTask.java:78)
+	at org.bukkit.craftbukkit.scheduler.CraftAsyncTask.run(CraftAsyncTask.java:57)
+	at com.destroystokyo.paper.ServerSchedulerReportingWrapper.run(ServerSchedulerReportingWrapper.java:22)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+
+[12-06 22:48:10]: [INFO] AuthMe 6.0.1-b2770 disabled!
+[12-06 22:54:04]: [INFO] Connection arguments loaded, Hikari ConnectionPool ready!
+[12-06 22:54:05]: [INFO] MySQL setup finished
+[12-06 22:54:05]: [INFO] Hooked into LuckPerms!
+[12-06 22:54:05]: [INFO] AuthMe 6.0.1 build n.2770 successfully enabled!
+[12-06 22:54:11]: [INFO] Downloading GEO IP database, because the old database is older than 30 days or doesn't exist
+[12-06 22:54:11]: [WARN] No MaxMind credentials found in the configuration file! GeoIp protections will be disabled.
+[12-06 22:54:11]: [INFO] There is no newer GEO IP database uploaded to MaxMind. Using the old one for now.
+[12-06 22:54:11]: [WARN] Could not download GeoLiteAPI database [FileNotFoundException]: plugins\AuthMe\GeoLite2-Country.mmdb (O sistema não pode encontrar o arquivo especificado)
+[12-06 22:54:11]: java.io.FileNotFoundException: plugins\AuthMe\GeoLite2-Country.mmdb (O sistema não pode encontrar o arquivo especificado)
+	at java.base/java.io.RandomAccessFile.open0(Native Method)
+	at java.base/java.io.RandomAccessFile.open(RandomAccessFile.java:338)
+	at java.base/java.io.RandomAccessFile.<init>(RandomAccessFile.java:257)
+	at java.base/java.io.RandomAccessFile.<init>(RandomAccessFile.java:211)
+	at com.maxmind.db.BufferHolder.<init>(BufferHolder.java:19)
+	at com.maxmind.db.Reader.<init>(Reader.java:119)
+	at com.maxmind.geoip2.DatabaseReader.<init>(DatabaseReader.java:106)
+	at com.maxmind.geoip2.DatabaseReader$Builder.build(DatabaseReader.java:238)
+	at AuthMe-6.0.1-Paper.jar//fr.xephi.authme.service.GeoIpService.startReading(GeoIpService.java:183)
+	at AuthMe-6.0.1-Paper.jar//fr.xephi.authme.service.GeoIpService.updateDatabase(GeoIpService.java:150)
+	at org.bukkit.craftbukkit.scheduler.CraftTask.run(CraftTask.java:78)
+	at org.bukkit.craftbukkit.scheduler.CraftAsyncTask.run(CraftAsyncTask.java:57)
+	at com.destroystokyo.paper.ServerSchedulerReportingWrapper.run(ServerSchedulerReportingWrapper.java:22)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+
+[12-06 22:58:54]: [INFO] AuthMe 6.0.1-b2770 disabled!
+[12-06 22:59:29]: [INFO] Connection arguments loaded, Hikari ConnectionPool ready!
+[12-06 22:59:29]: [INFO] MySQL setup finished
+[12-06 22:59:30]: [INFO] Hooked into LuckPerms!
+[12-06 22:59:30]: [INFO] AuthMe 6.0.1 build n.2770 successfully enabled!
+[12-06 22:59:36]: [INFO] Downloading GEO IP database, because the old database is older than 30 days or doesn't exist
+[12-06 22:59:36]: [WARN] No MaxMind credentials found in the configuration file! GeoIp protections will be disabled.
+[12-06 22:59:36]: [INFO] There is no newer GEO IP database uploaded to MaxMind. Using the old one for now.
+[12-06 22:59:36]: [WARN] Could not download GeoLiteAPI database [FileNotFoundException]: plugins\AuthMe\GeoLite2-Country.mmdb (O sistema não pode encontrar o arquivo especificado)
+[12-06 22:59:36]: java.io.FileNotFoundException: plugins\AuthMe\GeoLite2-Country.mmdb (O sistema não pode encontrar o arquivo especificado)
+	at java.base/java.io.RandomAccessFile.open0(Native Method)
+	at java.base/java.io.RandomAccessFile.open(RandomAccessFile.java:338)
+	at java.base/java.io.RandomAccessFile.<init>(RandomAccessFile.java:257)
+	at java.base/java.io.RandomAccessFile.<init>(RandomAccessFile.java:211)
+	at com.maxmind.db.BufferHolder.<init>(BufferHolder.java:19)
+	at com.maxmind.db.Reader.<init>(Reader.java:119)
+	at com.maxmind.geoip2.DatabaseReader.<init>(DatabaseReader.java:106)
+	at com.maxmind.geoip2.DatabaseReader$Builder.build(DatabaseReader.java:238)
+	at AuthMe-6.0.1-Paper.jar//fr.xephi.authme.service.GeoIpService.startReading(GeoIpService.java:183)
+	at AuthMe-6.0.1-Paper.jar//fr.xephi.authme.service.GeoIpService.updateDatabase(GeoIpService.java:150)
+	at org.bukkit.craftbukkit.scheduler.CraftTask.run(CraftTask.java:78)
+	at org.bukkit.craftbukkit.scheduler.CraftAsyncTask.run(CraftAsyncTask.java:57)
+	at com.destroystokyo.paper.ServerSchedulerReportingWrapper.run(ServerSchedulerReportingWrapper.java:22)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+
+[12-06 23:02:35]: [INFO] AuthMe 6.0.1-b2770 disabled!
+[12-06 23:03:10]: [INFO] Connection arguments loaded, Hikari ConnectionPool ready!
+[12-06 23:03:11]: [INFO] MySQL setup finished
+[12-06 23:03:11]: [INFO] Hooked into LuckPerms!
+[12-06 23:03:11]: [INFO] AuthMe 6.0.1 build n.2770 successfully enabled!
+[12-06 23:03:17]: [INFO] Downloading GEO IP database, because the old database is older than 30 days or doesn't exist
+[12-06 23:03:17]: [WARN] No MaxMind credentials found in the configuration file! GeoIp protections will be disabled.
+[12-06 23:03:17]: [INFO] There is no newer GEO IP database uploaded to MaxMind. Using the old one for now.
+[12-06 23:03:17]: [WARN] Could not download GeoLiteAPI database [FileNotFoundException]: plugins\AuthMe\GeoLite2-Country.mmdb (O sistema não pode encontrar o arquivo especificado)
+[12-06 23:03:17]: java.io.FileNotFoundException: plugins\AuthMe\GeoLite2-Country.mmdb (O sistema não pode encontrar o arquivo especificado)
+	at java.base/java.io.RandomAccessFile.open0(Native Method)
+	at java.base/java.io.RandomAccessFile.open(RandomAccessFile.java:338)
+	at java.base/java.io.RandomAccessFile.<init>(RandomAccessFile.java:257)
+	at java.base/java.io.RandomAccessFile.<init>(RandomAccessFile.java:211)
+	at com.maxmind.db.BufferHolder.<init>(BufferHolder.java:19)
+	at com.maxmind.db.Reader.<init>(Reader.java:119)
+	at com.maxmind.geoip2.DatabaseReader.<init>(DatabaseReader.java:106)
+	at com.maxmind.geoip2.DatabaseReader$Builder.build(DatabaseReader.java:238)
+	at AuthMe-6.0.1-Paper.jar//fr.xephi.authme.service.GeoIpService.startReading(GeoIpService.java:183)
+	at AuthMe-6.0.1-Paper.jar//fr.xephi.authme.service.GeoIpService.updateDatabase(GeoIpService.java:150)
+	at org.bukkit.craftbukkit.scheduler.CraftTask.run(CraftTask.java:78)
+	at org.bukkit.craftbukkit.scheduler.CraftAsyncTask.run(CraftAsyncTask.java:57)
+	at com.destroystokyo.paper.ServerSchedulerReportingWrapper.run(ServerSchedulerReportingWrapper.java:22)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+
+[12-06 23:20:24]: [INFO] AuthMe 6.0.1-b2770 disabled!
+[12-06 23:20:58]: [INFO] Connection arguments loaded, Hikari ConnectionPool ready!
+[12-06 23:20:58]: [INFO] MySQL setup finished
+[12-06 23:20:58]: [INFO] Hooked into LuckPerms!
+[12-06 23:20:58]: [INFO] AuthMe 6.0.1 build n.2770 successfully enabled!
+[12-06 23:21:04]: [INFO] Downloading GEO IP database, because the old database is older than 30 days or doesn't exist
+[12-06 23:21:04]: [WARN] No MaxMind credentials found in the configuration file! GeoIp protections will be disabled.
+[12-06 23:21:04]: [INFO] There is no newer GEO IP database uploaded to MaxMind. Using the old one for now.
+[12-06 23:21:04]: [WARN] Could not download GeoLiteAPI database [FileNotFoundException]: plugins\AuthMe\GeoLite2-Country.mmdb (O sistema não pode encontrar o arquivo especificado)
+[12-06 23:21:04]: java.io.FileNotFoundException: plugins\AuthMe\GeoLite2-Country.mmdb (O sistema não pode encontrar o arquivo especificado)
+	at java.base/java.io.RandomAccessFile.open0(Native Method)
+	at java.base/java.io.RandomAccessFile.open(RandomAccessFile.java:338)
+	at java.base/java.io.RandomAccessFile.<init>(RandomAccessFile.java:257)
+	at java.base/java.io.RandomAccessFile.<init>(RandomAccessFile.java:211)
+	at com.maxmind.db.BufferHolder.<init>(BufferHolder.java:19)
+	at com.maxmind.db.Reader.<init>(Reader.java:119)
+	at com.maxmind.geoip2.DatabaseReader.<init>(DatabaseReader.java:106)
+	at com.maxmind.geoip2.DatabaseReader$Builder.build(DatabaseReader.java:238)
+	at AuthMe-6.0.1-Paper.jar//fr.xephi.authme.service.GeoIpService.startReading(GeoIpService.java:183)
+	at AuthMe-6.0.1-Paper.jar//fr.xephi.authme.service.GeoIpService.updateDatabase(GeoIpService.java:150)
+	at org.bukkit.craftbukkit.scheduler.CraftTask.run(CraftTask.java:78)
+	at org.bukkit.craftbukkit.scheduler.CraftAsyncTask.run(CraftAsyncTask.java:57)
+	at com.destroystokyo.paper.ServerSchedulerReportingWrapper.run(ServerSchedulerReportingWrapper.java:22)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+
+[12-06 23:37:18]: [INFO] AuthMe 6.0.1-b2770 disabled!
+[12-06 23:37:49]: [INFO] Connection arguments loaded, Hikari ConnectionPool ready!
+[12-06 23:37:49]: [INFO] MySQL setup finished
+[12-06 23:37:49]: [INFO] Hooked into LuckPerms!
+[12-06 23:37:50]: [INFO] AuthMe 6.0.1 build n.2770 successfully enabled!
+[12-06 23:37:55]: [INFO] Downloading GEO IP database, because the old database is older than 30 days or doesn't exist
+[12-06 23:37:55]: [WARN] No MaxMind credentials found in the configuration file! GeoIp protections will be disabled.
+[12-06 23:37:55]: [INFO] There is no newer GEO IP database uploaded to MaxMind. Using the old one for now.
+[12-06 23:37:55]: [WARN] Could not download GeoLiteAPI database [FileNotFoundException]: plugins\AuthMe\GeoLite2-Country.mmdb (O sistema não pode encontrar o arquivo especificado)
+[12-06 23:37:55]: java.io.FileNotFoundException: plugins\AuthMe\GeoLite2-Country.mmdb (O sistema não pode encontrar o arquivo especificado)
+	at java.base/java.io.RandomAccessFile.open0(Native Method)
+	at java.base/java.io.RandomAccessFile.open(RandomAccessFile.java:338)
+	at java.base/java.io.RandomAccessFile.<init>(RandomAccessFile.java:257)
+	at java.base/java.io.RandomAccessFile.<init>(RandomAccessFile.java:211)
+	at com.maxmind.db.BufferHolder.<init>(BufferHolder.java:19)
+	at com.maxmind.db.Reader.<init>(Reader.java:119)
+	at com.maxmind.geoip2.DatabaseReader.<init>(DatabaseReader.java:106)
+	at com.maxmind.geoip2.DatabaseReader$Builder.build(DatabaseReader.java:238)
+	at AuthMe-6.0.1-Paper.jar//fr.xephi.authme.service.GeoIpService.startReading(GeoIpService.java:183)
+	at AuthMe-6.0.1-Paper.jar//fr.xephi.authme.service.GeoIpService.updateDatabase(GeoIpService.java:150)
+	at org.bukkit.craftbukkit.scheduler.CraftTask.run(CraftTask.java:78)
+	at org.bukkit.craftbukkit.scheduler.CraftAsyncTask.run(CraftAsyncTask.java:57)
+	at com.destroystokyo.paper.ServerSchedulerReportingWrapper.run(ServerSchedulerReportingWrapper.java:22)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+
+[12-06 23:46:38]: [INFO] AuthMe 6.0.1-b2770 disabled!
+[12-07 23:54:57]: [INFO] Connection arguments loaded, Hikari ConnectionPool ready!
+[12-07 23:54:57]: [INFO] MySQL setup finished
+[12-07 23:54:57]: [INFO] Hooked into LuckPerms!
+[12-07 23:54:57]: [INFO] AuthMe 6.0.1 build n.2770 successfully enabled!
+[12-07 23:55:08]: [INFO] Downloading GEO IP database, because the old database is older than 30 days or doesn't exist
+[12-07 23:55:08]: [WARN] No MaxMind credentials found in the configuration file! GeoIp protections will be disabled.
+[12-07 23:55:08]: [INFO] There is no newer GEO IP database uploaded to MaxMind. Using the old one for now.
+[12-07 23:55:08]: [WARN] Could not download GeoLiteAPI database [FileNotFoundException]: plugins\AuthMe\GeoLite2-Country.mmdb (O sistema não pode encontrar o arquivo especificado)
+[12-07 23:55:08]: java.io.FileNotFoundException: plugins\AuthMe\GeoLite2-Country.mmdb (O sistema não pode encontrar o arquivo especificado)
+	at java.base/java.io.RandomAccessFile.open0(Native Method)
+	at java.base/java.io.RandomAccessFile.open(RandomAccessFile.java:338)
+	at java.base/java.io.RandomAccessFile.<init>(RandomAccessFile.java:257)
+	at java.base/java.io.RandomAccessFile.<init>(RandomAccessFile.java:211)
+	at com.maxmind.db.BufferHolder.<init>(BufferHolder.java:19)
+	at com.maxmind.db.Reader.<init>(Reader.java:119)
+	at com.maxmind.geoip2.DatabaseReader.<init>(DatabaseReader.java:106)
+	at com.maxmind.geoip2.DatabaseReader$Builder.build(DatabaseReader.java:238)
+	at AuthMe-6.0.1-Paper.jar//fr.xephi.authme.service.GeoIpService.startReading(GeoIpService.java:183)
+	at AuthMe-6.0.1-Paper.jar//fr.xephi.authme.service.GeoIpService.updateDatabase(GeoIpService.java:150)
+	at org.bukkit.craftbukkit.scheduler.CraftTask.run(CraftTask.java:78)
+	at org.bukkit.craftbukkit.scheduler.CraftAsyncTask.run(CraftAsyncTask.java:57)
+	at com.destroystokyo.paper.ServerSchedulerReportingWrapper.run(ServerSchedulerReportingWrapper.java:22)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+
+[12-08 00:23:18]: [INFO] AuthMe 6.0.1-b2770 disabled!
+[12-08 00:23:53]: [INFO] Connection arguments loaded, Hikari ConnectionPool ready!
+[12-08 00:23:54]: [INFO] MySQL setup finished
+[12-08 00:23:54]: [INFO] Hooked into LuckPerms!
+[12-08 00:23:54]: [INFO] AuthMe 6.0.1 build n.2770 successfully enabled!
+[12-08 00:23:58]: [INFO] Downloading GEO IP database, because the old database is older than 30 days or doesn't exist
+[12-08 00:23:58]: [WARN] No MaxMind credentials found in the configuration file! GeoIp protections will be disabled.
+[12-08 00:23:58]: [INFO] There is no newer GEO IP database uploaded to MaxMind. Using the old one for now.
+[12-08 00:23:58]: [WARN] Could not download GeoLiteAPI database [FileNotFoundException]: plugins\AuthMe\GeoLite2-Country.mmdb (O sistema não pode encontrar o arquivo especificado)
+[12-08 00:23:58]: java.io.FileNotFoundException: plugins\AuthMe\GeoLite2-Country.mmdb (O sistema não pode encontrar o arquivo especificado)
+	at java.base/java.io.RandomAccessFile.open0(Native Method)
+	at java.base/java.io.RandomAccessFile.open(RandomAccessFile.java:338)
+	at java.base/java.io.RandomAccessFile.<init>(RandomAccessFile.java:257)
+	at java.base/java.io.RandomAccessFile.<init>(RandomAccessFile.java:211)
+	at com.maxmind.db.BufferHolder.<init>(BufferHolder.java:19)
+	at com.maxmind.db.Reader.<init>(Reader.java:119)
+	at com.maxmind.geoip2.DatabaseReader.<init>(DatabaseReader.java:106)
+	at com.maxmind.geoip2.DatabaseReader$Builder.build(DatabaseReader.java:238)
+	at AuthMe-6.0.1-Paper.jar//fr.xephi.authme.service.GeoIpService.startReading(GeoIpService.java:183)
+	at AuthMe-6.0.1-Paper.jar//fr.xephi.authme.service.GeoIpService.updateDatabase(GeoIpService.java:150)
+	at org.bukkit.craftbukkit.scheduler.CraftTask.run(CraftTask.java:78)
+	at org.bukkit.craftbukkit.scheduler.CraftAsyncTask.run(CraftAsyncTask.java:57)
+	at com.destroystokyo.paper.ServerSchedulerReportingWrapper.run(ServerSchedulerReportingWrapper.java:22)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+
+[12-08 00:28:42]: [INFO] AuthMe 6.0.1-b2770 disabled!
+[12-08 00:29:12]: [INFO] Connection arguments loaded, Hikari ConnectionPool ready!
+[12-08 00:29:12]: [INFO] MySQL setup finished
+[12-08 00:29:12]: [INFO] Hooked into LuckPerms!
+[12-08 00:29:12]: [INFO] AuthMe 6.0.1 build n.2770 successfully enabled!
+[12-08 00:29:17]: [INFO] Downloading GEO IP database, because the old database is older than 30 days or doesn't exist
+[12-08 00:29:17]: [WARN] No MaxMind credentials found in the configuration file! GeoIp protections will be disabled.
+[12-08 00:29:17]: [INFO] There is no newer GEO IP database uploaded to MaxMind. Using the old one for now.
+[12-08 00:29:17]: [WARN] Could not download GeoLiteAPI database [FileNotFoundException]: plugins\AuthMe\GeoLite2-Country.mmdb (O sistema não pode encontrar o arquivo especificado)
+[12-08 00:29:17]: java.io.FileNotFoundException: plugins\AuthMe\GeoLite2-Country.mmdb (O sistema não pode encontrar o arquivo especificado)
+	at java.base/java.io.RandomAccessFile.open0(Native Method)
+	at java.base/java.io.RandomAccessFile.open(RandomAccessFile.java:338)
+	at java.base/java.io.RandomAccessFile.<init>(RandomAccessFile.java:257)
+	at java.base/java.io.RandomAccessFile.<init>(RandomAccessFile.java:211)
+	at com.maxmind.db.BufferHolder.<init>(BufferHolder.java:19)
+	at com.maxmind.db.Reader.<init>(Reader.java:119)
+	at com.maxmind.geoip2.DatabaseReader.<init>(DatabaseReader.java:106)
+	at com.maxmind.geoip2.DatabaseReader$Builder.build(DatabaseReader.java:238)
+	at AuthMe-6.0.1-Paper.jar//fr.xephi.authme.service.GeoIpService.startReading(GeoIpService.java:183)
+	at AuthMe-6.0.1-Paper.jar//fr.xephi.authme.service.GeoIpService.updateDatabase(GeoIpService.java:150)
+	at org.bukkit.craftbukkit.scheduler.CraftTask.run(CraftTask.java:78)
+	at org.bukkit.craftbukkit.scheduler.CraftAsyncTask.run(CraftAsyncTask.java:57)
+	at com.destroystokyo.paper.ServerSchedulerReportingWrapper.run(ServerSchedulerReportingWrapper.java:22)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+
+[12-08 00:51:07]: [INFO] AuthMe 6.0.1-b2770 disabled!
+[12-08 11:14:45]: [INFO] Connection arguments loaded, Hikari ConnectionPool ready!
+[12-08 11:14:46]: [INFO] MySQL setup finished
+[12-08 11:14:46]: [INFO] Hooked into LuckPerms!
+[12-08 11:14:46]: [INFO] AuthMe 6.0.1 build n.2770 successfully enabled!
+[12-08 11:15:08]: [INFO] Downloading GEO IP database, because the old database is older than 30 days or doesn't exist
+[12-08 11:15:08]: [WARN] No MaxMind credentials found in the configuration file! GeoIp protections will be disabled.
+[12-08 11:15:08]: [INFO] There is no newer GEO IP database uploaded to MaxMind. Using the old one for now.
+[12-08 11:15:08]: [WARN] Could not download GeoLiteAPI database [FileNotFoundException]: plugins\AuthMe\GeoLite2-Country.mmdb (O sistema não pode encontrar o arquivo especificado)
+[12-08 11:15:08]: java.io.FileNotFoundException: plugins\AuthMe\GeoLite2-Country.mmdb (O sistema não pode encontrar o arquivo especificado)
+	at java.base/java.io.RandomAccessFile.open0(Native Method)
+	at java.base/java.io.RandomAccessFile.open(RandomAccessFile.java:338)
+	at java.base/java.io.RandomAccessFile.<init>(RandomAccessFile.java:257)
+	at java.base/java.io.RandomAccessFile.<init>(RandomAccessFile.java:211)
+	at com.maxmind.db.BufferHolder.<init>(BufferHolder.java:19)
+	at com.maxmind.db.Reader.<init>(Reader.java:119)
+	at com.maxmind.geoip2.DatabaseReader.<init>(DatabaseReader.java:106)
+	at com.maxmind.geoip2.DatabaseReader$Builder.build(DatabaseReader.java:238)
+	at AuthMe-6.0.1-Paper.jar//fr.xephi.authme.service.GeoIpService.startReading(GeoIpService.java:183)
+	at AuthMe-6.0.1-Paper.jar//fr.xephi.authme.service.GeoIpService.updateDatabase(GeoIpService.java:150)
+	at org.bukkit.craftbukkit.scheduler.CraftTask.run(CraftTask.java:78)
+	at org.bukkit.craftbukkit.scheduler.CraftAsyncTask.run(CraftAsyncTask.java:57)
+	at com.destroystokyo.paper.ServerSchedulerReportingWrapper.run(ServerSchedulerReportingWrapper.java:22)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+
+[12-08 17:30:33]: [INFO] AuthMe 6.0.1-b2770 disabled!
+[12-08 23:44:30]: [INFO] Connection arguments loaded, Hikari ConnectionPool ready!
+[12-08 23:44:31]: [INFO] MySQL setup finished
+[12-08 23:44:31]: [INFO] Hooked into LuckPerms!
+[12-08 23:44:31]: [INFO] AuthMe 6.0.1 build n.2770 successfully enabled!
+[12-08 23:44:52]: [INFO] Downloading GEO IP database, because the old database is older than 30 days or doesn't exist
+[12-08 23:44:52]: [WARN] No MaxMind credentials found in the configuration file! GeoIp protections will be disabled.
+[12-08 23:44:52]: [INFO] There is no newer GEO IP database uploaded to MaxMind. Using the old one for now.
+[12-08 23:44:52]: [WARN] Could not download GeoLiteAPI database [FileNotFoundException]: plugins\AuthMe\GeoLite2-Country.mmdb (O sistema não pode encontrar o arquivo especificado)
+[12-08 23:44:52]: java.io.FileNotFoundException: plugins\AuthMe\GeoLite2-Country.mmdb (O sistema não pode encontrar o arquivo especificado)
+	at java.base/java.io.RandomAccessFile.open0(Native Method)
+	at java.base/java.io.RandomAccessFile.open(RandomAccessFile.java:338)
+	at java.base/java.io.RandomAccessFile.<init>(RandomAccessFile.java:257)
+	at java.base/java.io.RandomAccessFile.<init>(RandomAccessFile.java:211)
+	at com.maxmind.db.BufferHolder.<init>(BufferHolder.java:19)
+	at com.maxmind.db.Reader.<init>(Reader.java:119)
+	at com.maxmind.geoip2.DatabaseReader.<init>(DatabaseReader.java:106)
+	at com.maxmind.geoip2.DatabaseReader$Builder.build(DatabaseReader.java:238)
+	at AuthMe-6.0.1-Paper.jar//fr.xephi.authme.service.GeoIpService.startReading(GeoIpService.java:183)
+	at AuthMe-6.0.1-Paper.jar//fr.xephi.authme.service.GeoIpService.updateDatabase(GeoIpService.java:150)
+	at org.bukkit.craftbukkit.scheduler.CraftTask.run(CraftTask.java:78)
+	at org.bukkit.craftbukkit.scheduler.CraftAsyncTask.run(CraftAsyncTask.java:57)
+	at com.destroystokyo.paper.ServerSchedulerReportingWrapper.run(ServerSchedulerReportingWrapper.java:22)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+
+[12-09 00:01:13]: [INFO] AuthMe 6.0.1-b2770 disabled!
+[12-09 00:01:52]: [INFO] Connection arguments loaded, Hikari ConnectionPool ready!
+[12-09 00:01:52]: [INFO] MySQL setup finished
+[12-09 00:01:52]: [INFO] Hooked into LuckPerms!
+[12-09 00:01:52]: [INFO] AuthMe 6.0.1 build n.2770 successfully enabled!
+[12-09 00:01:59]: [INFO] Downloading GEO IP database, because the old database is older than 30 days or doesn't exist
+[12-09 00:01:59]: [WARN] No MaxMind credentials found in the configuration file! GeoIp protections will be disabled.
+[12-09 00:01:59]: [INFO] There is no newer GEO IP database uploaded to MaxMind. Using the old one for now.
+[12-09 00:01:59]: [WARN] Could not download GeoLiteAPI database [FileNotFoundException]: plugins\AuthMe\GeoLite2-Country.mmdb (O sistema não pode encontrar o arquivo especificado)
+[12-09 00:01:59]: java.io.FileNotFoundException: plugins\AuthMe\GeoLite2-Country.mmdb (O sistema não pode encontrar o arquivo especificado)
+	at java.base/java.io.RandomAccessFile.open0(Native Method)
+	at java.base/java.io.RandomAccessFile.open(RandomAccessFile.java:338)
+	at java.base/java.io.RandomAccessFile.<init>(RandomAccessFile.java:257)
+	at java.base/java.io.RandomAccessFile.<init>(RandomAccessFile.java:211)
+	at com.maxmind.db.BufferHolder.<init>(BufferHolder.java:19)
+	at com.maxmind.db.Reader.<init>(Reader.java:119)
+	at com.maxmind.geoip2.DatabaseReader.<init>(DatabaseReader.java:106)
+	at com.maxmind.geoip2.DatabaseReader$Builder.build(DatabaseReader.java:238)
+	at AuthMe-6.0.1-Paper.jar//fr.xephi.authme.service.GeoIpService.startReading(GeoIpService.java:183)
+	at AuthMe-6.0.1-Paper.jar//fr.xephi.authme.service.GeoIpService.updateDatabase(GeoIpService.java:150)
+	at org.bukkit.craftbukkit.scheduler.CraftTask.run(CraftTask.java:78)
+	at org.bukkit.craftbukkit.scheduler.CraftAsyncTask.run(CraftAsyncTask.java:57)
+	at com.destroystokyo.paper.ServerSchedulerReportingWrapper.run(ServerSchedulerReportingWrapper.java:22)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+
+[12-09 00:21:15]: [INFO] AuthMe 6.0.1-b2770 disabled!
+[12-09 00:21:46]: [INFO] Connection arguments loaded, Hikari ConnectionPool ready!
+[12-09 00:21:46]: [INFO] MySQL setup finished
+[12-09 00:21:46]: [INFO] Hooked into LuckPerms!
+[12-09 00:21:47]: [INFO] AuthMe 6.0.1 build n.2770 successfully enabled!
+[12-09 00:21:53]: [INFO] Downloading GEO IP database, because the old database is older than 30 days or doesn't exist
+[12-09 00:21:53]: [WARN] No MaxMind credentials found in the configuration file! GeoIp protections will be disabled.
+[12-09 00:21:53]: [INFO] There is no newer GEO IP database uploaded to MaxMind. Using the old one for now.
+[12-09 00:21:53]: [WARN] Could not download GeoLiteAPI database [FileNotFoundException]: plugins\AuthMe\GeoLite2-Country.mmdb (O sistema não pode encontrar o arquivo especificado)
+[12-09 00:21:53]: java.io.FileNotFoundException: plugins\AuthMe\GeoLite2-Country.mmdb (O sistema não pode encontrar o arquivo especificado)
+	at java.base/java.io.RandomAccessFile.open0(Native Method)
+	at java.base/java.io.RandomAccessFile.open(RandomAccessFile.java:338)
+	at java.base/java.io.RandomAccessFile.<init>(RandomAccessFile.java:257)
+	at java.base/java.io.RandomAccessFile.<init>(RandomAccessFile.java:211)
+	at com.maxmind.db.BufferHolder.<init>(BufferHolder.java:19)
+	at com.maxmind.db.Reader.<init>(Reader.java:119)
+	at com.maxmind.geoip2.DatabaseReader.<init>(DatabaseReader.java:106)
+	at com.maxmind.geoip2.DatabaseReader$Builder.build(DatabaseReader.java:238)
+	at AuthMe-6.0.1-Paper.jar//fr.xephi.authme.service.GeoIpService.startReading(GeoIpService.java:183)
+	at AuthMe-6.0.1-Paper.jar//fr.xephi.authme.service.GeoIpService.updateDatabase(GeoIpService.java:150)
+	at org.bukkit.craftbukkit.scheduler.CraftTask.run(CraftTask.java:78)
+	at org.bukkit.craftbukkit.scheduler.CraftAsyncTask.run(CraftAsyncTask.java:57)
+	at com.destroystokyo.paper.ServerSchedulerReportingWrapper.run(ServerSchedulerReportingWrapper.java:22)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+
+[12-09 00:36:42]: [INFO] AuthMe 6.0.1-b2770 disabled!
+[12-09 00:37:12]: [INFO] Connection arguments loaded, Hikari ConnectionPool ready!
+[12-09 00:37:12]: [INFO] MySQL setup finished
+[12-09 00:37:12]: [INFO] Hooked into LuckPerms!
+[12-09 00:37:12]: [INFO] AuthMe 6.0.1 build n.2770 successfully enabled!
+[12-09 00:37:19]: [INFO] Downloading GEO IP database, because the old database is older than 30 days or doesn't exist
+[12-09 00:37:19]: [WARN] No MaxMind credentials found in the configuration file! GeoIp protections will be disabled.
+[12-09 00:37:19]: [INFO] There is no newer GEO IP database uploaded to MaxMind. Using the old one for now.
+[12-09 00:37:19]: [WARN] Could not download GeoLiteAPI database [FileNotFoundException]: plugins\AuthMe\GeoLite2-Country.mmdb (O sistema não pode encontrar o arquivo especificado)
+[12-09 00:37:19]: java.io.FileNotFoundException: plugins\AuthMe\GeoLite2-Country.mmdb (O sistema não pode encontrar o arquivo especificado)
+	at java.base/java.io.RandomAccessFile.open0(Native Method)
+	at java.base/java.io.RandomAccessFile.open(RandomAccessFile.java:338)
+	at java.base/java.io.RandomAccessFile.<init>(RandomAccessFile.java:257)
+	at java.base/java.io.RandomAccessFile.<init>(RandomAccessFile.java:211)
+	at com.maxmind.db.BufferHolder.<init>(BufferHolder.java:19)
+	at com.maxmind.db.Reader.<init>(Reader.java:119)
+	at com.maxmind.geoip2.DatabaseReader.<init>(DatabaseReader.java:106)
+	at com.maxmind.geoip2.DatabaseReader$Builder.build(DatabaseReader.java:238)
+	at AuthMe-6.0.1-Paper.jar//fr.xephi.authme.service.GeoIpService.startReading(GeoIpService.java:183)
+	at AuthMe-6.0.1-Paper.jar//fr.xephi.authme.service.GeoIpService.updateDatabase(GeoIpService.java:150)
+	at org.bukkit.craftbukkit.scheduler.CraftTask.run(CraftTask.java:78)
+	at org.bukkit.craftbukkit.scheduler.CraftAsyncTask.run(CraftAsyncTask.java:57)
+	at com.destroystokyo.paper.ServerSchedulerReportingWrapper.run(ServerSchedulerReportingWrapper.java:22)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+
+[12-09 00:44:59]: [INFO] AuthMe 6.0.1-b2770 disabled!
+[12-09 12:02:52]: [INFO] Connection arguments loaded, Hikari ConnectionPool ready!
+[12-09 12:02:52]: [INFO] MySQL setup finished
+[12-09 12:02:52]: [INFO] Hooked into LuckPerms!
+[12-09 12:02:52]: [INFO] AuthMe 6.0.1 build n.2770 successfully enabled!
+[12-09 12:03:14]: [INFO] Downloading GEO IP database, because the old database is older than 30 days or doesn't exist
+[12-09 12:03:14]: [WARN] No MaxMind credentials found in the configuration file! GeoIp protections will be disabled.
+[12-09 12:03:14]: [INFO] There is no newer GEO IP database uploaded to MaxMind. Using the old one for now.
+[12-09 12:03:14]: [WARN] Could not download GeoLiteAPI database [FileNotFoundException]: plugins\AuthMe\GeoLite2-Country.mmdb (O sistema não pode encontrar o arquivo especificado)
+[12-09 12:03:14]: java.io.FileNotFoundException: plugins\AuthMe\GeoLite2-Country.mmdb (O sistema não pode encontrar o arquivo especificado)
+	at java.base/java.io.RandomAccessFile.open0(Native Method)
+	at java.base/java.io.RandomAccessFile.open(RandomAccessFile.java:338)
+	at java.base/java.io.RandomAccessFile.<init>(RandomAccessFile.java:257)
+	at java.base/java.io.RandomAccessFile.<init>(RandomAccessFile.java:211)
+	at com.maxmind.db.BufferHolder.<init>(BufferHolder.java:19)
+	at com.maxmind.db.Reader.<init>(Reader.java:119)
+	at com.maxmind.geoip2.DatabaseReader.<init>(DatabaseReader.java:106)
+	at com.maxmind.geoip2.DatabaseReader$Builder.build(DatabaseReader.java:238)
+	at AuthMe-6.0.1-Paper.jar//fr.xephi.authme.service.GeoIpService.startReading(GeoIpService.java:183)
+	at AuthMe-6.0.1-Paper.jar//fr.xephi.authme.service.GeoIpService.updateDatabase(GeoIpService.java:150)
+	at org.bukkit.craftbukkit.scheduler.CraftTask.run(CraftTask.java:78)
+	at org.bukkit.craftbukkit.scheduler.CraftAsyncTask.run(CraftAsyncTask.java:57)
+	at com.destroystokyo.paper.ServerSchedulerReportingWrapper.run(ServerSchedulerReportingWrapper.java:22)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+
+[12-09 12:04:05]: [INFO] AuthMe 6.0.1-b2770 disabled!
+[12-09 12:06:07]: [INFO] Connection arguments loaded, Hikari ConnectionPool ready!
+[12-09 12:06:08]: [INFO] Created column 'regdate' and set the current timestamp, 1796828768092, to all 0 rows
+[12-09 12:06:08]: [INFO] PostgreSQL setup finished
+[12-09 12:06:08]: [INFO] Hooked into LuckPerms!
+[12-09 12:06:08]: [INFO] AuthMe 6.0.1 build n.2770 successfully enabled!
+[12-09 12:06:14]: [INFO] Downloading GEO IP database, because the old database is older than 30 days or doesn't exist
+[12-09 12:06:14]: [WARN] No MaxMind credentials found in the configuration file! GeoIp protections will be disabled.
+[12-09 12:06:14]: [INFO] There is no newer GEO IP database uploaded to MaxMind. Using the old one for now.
+[12-09 12:06:14]: [WARN] Could not download GeoLiteAPI database [FileNotFoundException]: plugins\AuthMe\GeoLite2-Country.mmdb (O sistema não pode encontrar o arquivo especificado)
+[12-09 12:06:14]: java.io.FileNotFoundException: plugins\AuthMe\GeoLite2-Country.mmdb (O sistema não pode encontrar o arquivo especificado)
+	at java.base/java.io.RandomAccessFile.open0(Native Method)
+	at java.base/java.io.RandomAccessFile.open(RandomAccessFile.java:338)
+	at java.base/java.io.RandomAccessFile.<init>(RandomAccessFile.java:257)
+	at java.base/java.io.RandomAccessFile.<init>(RandomAccessFile.java:211)
+	at com.maxmind.db.BufferHolder.<init>(BufferHolder.java:19)
+	at com.maxmind.db.Reader.<init>(Reader.java:119)
+	at com.maxmind.geoip2.DatabaseReader.<init>(DatabaseReader.java:106)
+	at com.maxmind.geoip2.DatabaseReader$Builder.build(DatabaseReader.java:238)
+	at AuthMe-6.0.1-Paper.jar//fr.xephi.authme.service.GeoIpService.startReading(GeoIpService.java:183)
+	at AuthMe-6.0.1-Paper.jar//fr.xephi.authme.service.GeoIpService.updateDatabase(GeoIpService.java:150)
+	at org.bukkit.craftbukkit.scheduler.CraftTask.run(CraftTask.java:78)
+	at org.bukkit.craftbukkit.scheduler.CraftAsyncTask.run(CraftAsyncTask.java:57)
+	at com.destroystokyo.paper.ServerSchedulerReportingWrapper.run(ServerSchedulerReportingWrapper.java:22)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+
+[12-09 14:31:13]: [INFO] AuthMe 6.0.1-b2770 disabled!
+[12-09 14:36:43]: [INFO] Connection arguments loaded, Hikari ConnectionPool ready!
+[12-09 14:36:43]: [INFO] PostgreSQL setup finished
+[12-09 14:36:43]: [INFO] Hooked into LuckPerms!
+[12-09 14:36:44]: [INFO] AuthMe 6.0.1 build n.2770 successfully enabled!
+[12-09 14:37:04]: [INFO] Downloading GEO IP database, because the old database is older than 30 days or doesn't exist
+[12-09 14:37:04]: [WARN] No MaxMind credentials found in the configuration file! GeoIp protections will be disabled.
+[12-09 14:37:04]: [INFO] There is no newer GEO IP database uploaded to MaxMind. Using the old one for now.
+[12-09 14:37:04]: [WARN] Could not download GeoLiteAPI database [FileNotFoundException]: plugins\AuthMe\GeoLite2-Country.mmdb (O sistema não pode encontrar o arquivo especificado)
+[12-09 14:37:04]: java.io.FileNotFoundException: plugins\AuthMe\GeoLite2-Country.mmdb (O sistema não pode encontrar o arquivo especificado)
+	at java.base/java.io.RandomAccessFile.open0(Native Method)
+	at java.base/java.io.RandomAccessFile.open(RandomAccessFile.java:338)
+	at java.base/java.io.RandomAccessFile.<init>(RandomAccessFile.java:257)
+	at java.base/java.io.RandomAccessFile.<init>(RandomAccessFile.java:211)
+	at com.maxmind.db.BufferHolder.<init>(BufferHolder.java:19)
+	at com.maxmind.db.Reader.<init>(Reader.java:119)
+	at com.maxmind.geoip2.DatabaseReader.<init>(DatabaseReader.java:106)
+	at com.maxmind.geoip2.DatabaseReader$Builder.build(DatabaseReader.java:238)
+	at AuthMe-6.0.1-Paper.jar//fr.xephi.authme.service.GeoIpService.startReading(GeoIpService.java:183)
+	at AuthMe-6.0.1-Paper.jar//fr.xephi.authme.service.GeoIpService.updateDatabase(GeoIpService.java:150)
+	at org.bukkit.craftbukkit.scheduler.CraftTask.run(CraftTask.java:78)
+	at org.bukkit.craftbukkit.scheduler.CraftAsyncTask.run(CraftAsyncTask.java:57)
+	at com.destroystokyo.paper.ServerSchedulerReportingWrapper.run(ServerSchedulerReportingWrapper.java:22)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+
+[12-09 16:35:12]: [INFO] AuthMe 6.0.1-b2770 disabled!
+[12-09 16:35:55]: [INFO] Connection arguments loaded, Hikari ConnectionPool ready!
+[12-09 16:35:55]: [INFO] PostgreSQL setup finished
+[12-09 16:35:55]: [INFO] Hooked into LuckPerms!
+[12-09 16:35:55]: [INFO] AuthMe 6.0.1 build n.2770 successfully enabled!
+[12-09 16:51:36]: [INFO] AuthMe 6.0.1-b2770 disabled!
+[12-09 16:52:08]: [INFO] Connection arguments loaded, Hikari ConnectionPool ready!
+[12-09 16:52:08]: [INFO] PostgreSQL setup finished
+[12-09 16:52:08]: [INFO] Hooked into LuckPerms!
+[12-09 16:52:08]: [INFO] AuthMe 6.0.1 build n.2770 successfully enabled!
+[12-09 16:53:26]: [INFO] AuthMe 6.0.1-b2770 disabled!
+[12-09 16:53:52]: [INFO] Connection arguments loaded, Hikari ConnectionPool ready!
+[12-09 16:53:53]: [INFO] PostgreSQL setup finished
+[12-09 16:53:53]: [INFO] Hooked into LuckPerms!
+[12-09 16:53:53]: [INFO] AuthMe 6.0.1 build n.2770 successfully enabled!
+[12-09 16:54:07]: [INFO] AuthMe 6.0.1-b2770 disabled!
+[12-09 16:54:37]: [INFO] Connection arguments loaded, Hikari ConnectionPool ready!
+[12-09 16:54:37]: [INFO] PostgreSQL setup finished
+[12-09 16:54:37]: [INFO] Hooked into LuckPerms!
+[12-09 16:54:37]: [INFO] AuthMe 6.0.1 build n.2770 successfully enabled!
+[12-09 16:55:12]: [INFO] AuthMe 6.0.1-b2770 disabled!
+[12-09 16:55:39]: [INFO] Connection arguments loaded, Hikari ConnectionPool ready!
+[12-09 16:55:40]: [INFO] PostgreSQL setup finished
+[12-09 16:55:40]: [INFO] Hooked into LuckPerms!
+[12-09 16:55:40]: [INFO] AuthMe 6.0.1 build n.2770 successfully enabled!
+[12-09 17:25:27]: [INFO] AuthMe 6.0.1-b2770 disabled!
+[12-09 17:26:02]: [INFO] Connection arguments loaded, Hikari ConnectionPool ready!
+[12-09 17:26:03]: [INFO] PostgreSQL setup finished
+[12-09 17:26:03]: [INFO] Hooked into LuckPerms!
+[12-09 17:26:03]: [INFO] AuthMe 6.0.1 build n.2770 successfully enabled!
+[12-09 17:39:51]: [INFO] AuthMe 6.0.1-b2770 disabled!
+[12-09 17:41:58]: [INFO] Connection arguments loaded, Hikari ConnectionPool ready!
+[12-09 17:41:59]: [INFO] PostgreSQL setup finished
+[12-09 17:41:59]: [INFO] Hooked into LuckPerms!
+[12-09 17:41:59]: [INFO] AuthMe 6.0.1 build n.2770 successfully enabled!
+[12-09 20:22:26]: [INFO] AuthMe 6.0.1-b2770 disabled!
+[12-09 20:23:00]: [INFO] Connection arguments loaded, Hikari ConnectionPool ready!
+[12-09 20:23:01]: [INFO] PostgreSQL setup finished
+[12-09 20:23:01]: [INFO] Hooked into LuckPerms!
+[12-09 20:23:01]: [INFO] AuthMe 6.0.1 build n.2770 successfully enabled!
+[12-09 20:23:34]: [INFO] AuthMe 6.0.1-b2770 disabled!
+[12-09 20:41:02]: [INFO] Connection arguments loaded, Hikari ConnectionPool ready!
+[12-09 20:41:02]: [INFO] PostgreSQL setup finished
+[12-09 20:41:02]: [INFO] Hooked into LuckPerms!
+[12-09 20:41:02]: [INFO] AuthMe 6.0.1 build n.2770 successfully enabled!
+[12-09 20:47:42]: [INFO] AuthMe 6.0.1-b2770 disabled!
+[12-09 20:54:43]: [INFO] Connection arguments loaded, Hikari ConnectionPool ready!
+[12-09 20:54:43]: [INFO] PostgreSQL setup finished
+[12-09 20:54:43]: [INFO] Hooked into LuckPerms!
+[12-09 20:54:43]: [INFO] AuthMe 6.0.1 build n.2770 successfully enabled!
+[12-09 22:08:02]: [INFO] AuthMe 6.0.1-b2770 disabled!
+[12-09 22:09:03]: [INFO] Connection arguments loaded, Hikari ConnectionPool ready!
+[12-09 22:09:03]: [INFO] PostgreSQL setup finished
+[12-09 22:09:03]: [INFO] Hooked into LuckPerms!
+[12-09 22:09:03]: [INFO] AuthMe 6.0.1 build n.2770 successfully enabled!
+[12-09 22:16:18]: [INFO] AuthMe 6.0.1-b2770 disabled!
+[12-09 22:17:36]: [INFO] Connection arguments loaded, Hikari ConnectionPool ready!
+[12-09 22:17:36]: [INFO] PostgreSQL setup finished
+[12-09 22:17:36]: [INFO] Hooked into LuckPerms!
+[12-09 22:17:36]: [INFO] AuthMe 6.0.1 build n.2770 successfully enabled!
+[12-09 22:26:02]: [INFO] AuthMe 6.0.1-b2770 disabled!
+[12-09 22:26:29]: [INFO] Connection arguments loaded, Hikari ConnectionPool ready!
+[12-09 22:26:30]: [INFO] PostgreSQL setup finished
+[12-09 22:26:30]: [INFO] Hooked into LuckPerms!
+[12-09 22:26:30]: [INFO] AuthMe 6.0.1 build n.2770 successfully enabled!
+[12-09 22:36:41]: [INFO] AuthMe 6.0.1-b2770 disabled!
+[12-09 22:37:13]: [INFO] Connection arguments loaded, Hikari ConnectionPool ready!
+[12-09 22:37:13]: [INFO] PostgreSQL setup finished
+[12-09 22:37:13]: [INFO] Hooked into LuckPerms!
+[12-09 22:37:14]: [INFO] AuthMe 6.0.1 build n.2770 successfully enabled!
+[12-09 22:43:21]: [INFO] AuthMe 6.0.1-b2770 disabled!
+[12-09 22:43:48]: [INFO] Connection arguments loaded, Hikari ConnectionPool ready!
+[12-09 22:43:48]: [INFO] PostgreSQL setup finished
+[12-09 22:43:48]: [INFO] Hooked into LuckPerms!
+[12-09 22:43:48]: [INFO] AuthMe 6.0.1 build n.2770 successfully enabled!
+[12-09 22:53:30]: [INFO] AuthMe 6.0.1-b2770 disabled!
+[12-09 22:55:11]: [INFO] Connection arguments loaded, Hikari ConnectionPool ready!
+[12-09 22:55:11]: [INFO] PostgreSQL setup finished
+[12-09 22:55:11]: [INFO] Hooked into LuckPerms!
+[12-09 22:55:11]: [INFO] AuthMe 6.0.1 build n.2770 successfully enabled!
+[12-09 23:03:23]: [INFO] AuthMe 6.0.1-b2770 disabled!
+[12-09 23:03:50]: [INFO] Connection arguments loaded, Hikari ConnectionPool ready!
+[12-09 23:03:50]: [INFO] PostgreSQL setup finished
+[12-09 23:03:50]: [INFO] Hooked into LuckPerms!
+[12-09 23:03:51]: [INFO] AuthMe 6.0.1 build n.2770 successfully enabled!
+[12-09 23:05:48]: [INFO] Connection arguments loaded, Hikari ConnectionPool ready!
+[12-09 23:05:48]: [INFO] PostgreSQL setup finished
+[12-09 23:05:48]: [INFO] Hooked into LuckPerms!
+[12-09 23:05:49]: [INFO] AuthMe 6.0.1 build n.2770 successfully enabled!
+[12-10 00:02:19]: [INFO] AuthMe 6.0.1-b2770 disabled!
+[12-10 00:03:35]: [INFO] Connection arguments loaded, Hikari ConnectionPool ready!
+[12-10 00:03:35]: [INFO] PostgreSQL setup finished
+[12-10 00:03:35]: [INFO] Hooked into LuckPerms!
+[12-10 00:03:35]: [INFO] AuthMe 6.0.1 build n.2770 successfully enabled!
+[12-10 00:14:04]: [INFO] AuthMe 6.0.1-b2770 disabled!
+[12-10 20:30:18]: [INFO] Connection arguments loaded, Hikari ConnectionPool ready!
+[12-10 20:30:18]: [INFO] PostgreSQL setup finished
+[12-10 20:30:18]: [INFO] Hooked into LuckPerms!
+[12-10 20:30:19]: [INFO] AuthMe 6.0.1 build n.2770 successfully enabled!
+[12-10 23:18:22]: [INFO] AuthMe 6.0.1-b2770 disabled!
+[12-10 23:19:04]: [INFO] Connection arguments loaded, Hikari ConnectionPool ready!
+[12-10 23:19:05]: [INFO] PostgreSQL setup finished
+[12-10 23:19:05]: [INFO] Hooked into LuckPerms!
+[12-10 23:19:05]: [INFO] AuthMe 6.0.1 build n.2770 successfully enabled!
+[12-10 23:34:35]: [INFO] AuthMe 6.0.1-b2770 disabled!
+[12-10 23:35:17]: [INFO] Connection arguments loaded, Hikari ConnectionPool ready!
+[12-10 23:35:17]: [INFO] PostgreSQL setup finished
+[12-10 23:35:17]: [INFO] Hooked into LuckPerms!
+[12-10 23:35:17]: [INFO] AuthMe 6.0.1 build n.2770 successfully enabled!
+[12-10 23:36:58]: [INFO] AuthMe 6.0.1-b2770 disabled!
+[12-11 20:52:44]: [INFO] Connection arguments loaded, Hikari ConnectionPool ready!
+[12-11 20:52:44]: [INFO] PostgreSQL setup finished
+[12-11 20:52:44]: [INFO] Hooked into LuckPerms!
+[12-11 20:52:45]: [INFO] AuthMe 6.0.1 build n.2770 successfully enabled!
+[12-11 21:33:15]: [INFO] AuthMe 6.0.1-b2770 disabled!
+[12-11 21:38:59]: [INFO] Connection arguments loaded, Hikari ConnectionPool ready!
+[12-11 21:38:59]: [INFO] PostgreSQL setup finished
+[12-11 21:38:59]: [INFO] Hooked into LuckPerms!
+[12-11 21:39:00]: [INFO] AuthMe 6.0.1 build n.2770 successfully enabled!
+[12-11 23:17:40]: [INFO] AuthMe 6.0.1-b2770 disabled!

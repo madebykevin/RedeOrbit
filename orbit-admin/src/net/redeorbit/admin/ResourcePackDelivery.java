@@ -25,10 +25,10 @@ import java.util.concurrent.Executors;
 
 final class ResourcePackDelivery {
     private static final UUID PACK_ID=UUID.fromString("ec9a9bfd-96b8-4bcc-812d-69e3c183c2b9");
-    private static final String PACK_URL="http://26.28.234.184:25566/RedeOrbit-Tags.zip";
+    /** Endereço público do HTTP deste backend; montado em start() com resource-pack-http-host e resource-pack-http-port. */
+    private String baseUrl="http://26.28.234.184:25566";
     private static final String PACK_PROMPT="Aceite o pacote de recursos da Rede Orbit para ver a identidade visual. Recusar desconecta.";
     private static final UUID CLOUD_PACK_ID=UUID.fromString("3c8d5f65-761b-4ceb-9e12-862ae051c5a3");
-    private static final String CLOUD_PACK_URL="http://26.28.234.184:25566/Orbit-Cloudless.zip";
     private static final List<String> DRAGON_PACKS=List.of("Igneo","Toxico","Glacial","Sombrio","Tempestuoso");
     private static final Component PROMPT=Component.text(
         "Aceite o pacote de recursos da Rede Orbit para ver a identidade visual. Recusar desconecta.",
@@ -57,6 +57,7 @@ final class ResourcePackDelivery {
     void start(){
         try{
             int port=plugin.getConfig().getInt("resource-pack-http-port",25566);
+            baseUrl="http://"+plugin.getConfig().getString("resource-pack-http-host","26.28.234.184")+":"+port;
             if(port<=0){plugin.getLogger().info("Servidor HTTP do pacote de recursos desativado pela configuracao.");return;}
             if(!Files.isRegularFile(packFile))throw new IOException("Arquivo não encontrado: "+packFile);
             sha1=HexFormat.of().formatHex(MessageDigest.getInstance("SHA-1").digest(Files.readAllBytes(packFile)));
@@ -67,13 +68,13 @@ final class ResourcePackDelivery {
             for(var entry:dragonPackFiles.entrySet()){
                 String route=entry.getKey();Path file=entry.getValue();
                 httpServer.createContext(route,exchange->serveFile(exchange,route,file));
-                if(Files.isRegularFile(file))plugin.getLogger().info("Pacote de dragão disponível: http://26.28.234.184:25566"+route);
+                if(Files.isRegularFile(file))plugin.getLogger().info("Pacote de dragão disponível: "+baseUrl+route);
                 else plugin.getLogger().warning("Pacote de dragão ausente; rota retornará 404: "+file);
             }
             executor=Executors.newFixedThreadPool(2,r->{Thread t=new Thread(r,"Orbit-ResourcePack-HTTP");t.setDaemon(true);return t;});
             httpServer.setExecutor(executor);
             httpServer.start();
-            plugin.getLogger().info("Resource pack disponível em "+PACK_URL+" (SHA-1 "+sha1+")");
+            plugin.getLogger().info("Resource pack disponível em "+baseUrl+"/RedeOrbit-Tags.zip"+" (SHA-1 "+sha1+")");
         }catch(Exception ex){
             stop();
             plugin.getLogger().log(java.util.logging.Level.SEVERE,"Não foi possível iniciar o servidor HTTP do resource pack na porta configurada",ex);
@@ -110,7 +111,7 @@ final class ResourcePackDelivery {
         if(enabled){if(cloudPackActive.remove(player.getUniqueId()))player.removeResourcePack(CLOUD_PACK_ID);return;}
         if(cloudPackActive.contains(player.getUniqueId()))return;
         if(cloudSha1==null){plugin.getLogger().warning("Pacote Orbit-Cloudless.zip ausente; nuvens não podem ser ocultadas por mundo.");return;}
-        try{player.addResourcePack(CLOUD_PACK_ID,CLOUD_PACK_URL,cloudSha1,"Ocultar nuvens neste mundo",false);cloudPackActive.add(player.getUniqueId());}
+        try{player.addResourcePack(CLOUD_PACK_ID,baseUrl+"/Orbit-Cloudless.zip",cloudSha1,"Ocultar nuvens neste mundo",false);cloudPackActive.add(player.getUniqueId());}
         catch(IllegalArgumentException ex){plugin.getLogger().warning("Falha ao enviar pacote de nuvens para "+player.getName()+": "+ex.getMessage());}
     }
 
@@ -118,7 +119,7 @@ final class ResourcePackDelivery {
 
     void send(Player player){
         if(sha1==null){player.sendMessage(Component.text("Pacote indisponível. Avise a equipe.",NamedTextColor.RED));return;}
-        try{player.addResourcePack(PACK_ID,PACK_URL,HexFormat.of().parseHex(sha1),PACK_PROMPT,true);}
+        try{player.addResourcePack(PACK_ID,baseUrl+"/RedeOrbit-Tags.zip",HexFormat.of().parseHex(sha1),PACK_PROMPT,true);}
         catch(IllegalArgumentException ex){plugin.getLogger().log(java.util.logging.Level.WARNING,"Falha ao enviar resource pack para "+player.getName(),ex);player.sendMessage(Component.text("Não foi possível solicitar o pacote. Tente novamente em instantes.",NamedTextColor.RED));}
     }
 

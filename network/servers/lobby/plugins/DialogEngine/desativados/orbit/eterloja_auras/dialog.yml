@@ -1,0 +1,199 @@
+# A drawn dialog: Studio's dialog editor document, as YAML.
+# Edit it with /de edit, or by hand here and run /de reload: a changed
+# file is redrawn by Studio (resourcepack.ai), which needs the internet.
+# A clickable piece's command can be Dialog Engine actions, e.g.
+#   value: "[console] give {player} diamond; [message] <green>Here you go"
+title: ' '
+hideTitle: true
+tooltipStyle:
+  background: '#292828f2'
+  border: '#101010'
+  borderBottom: '#101010'
+  title: '#b273ff'
+  text: '#aeadad'
+style: dialog
+document:
+  column:
+  - text: 'AURAS'
+    style: heading
+    align: center
+    scale: 1
+    w: grow
+  - text: 'Saldo: %orbitloja_balance% Éteres'
+    style: muted
+    align: center
+    scale: 1
+    w: grow
+  - space: 4
+  - button: '%orbitloja_aura_1_label%'
+    look: light
+    skin: pill
+    color: '#b273ff'
+    w: grow
+    onClick:
+      action: run_command
+      value: '[player] eterloja item aura 1'
+  - button: '%orbitloja_aura_2_label%'
+    look: light
+    skin: pill
+    color: '#b273ff'
+    w: grow
+    onClick:
+      action: run_command
+      value: '[player] eterloja item aura 2'
+  - button: '%orbitloja_aura_3_label%'
+    look: light
+    skin: pill
+    color: '#b273ff'
+    w: grow
+    onClick:
+      action: run_command
+      value: '[player] eterloja item aura 3'
+  - button: '%orbitloja_aura_4_label%'
+    look: light
+    skin: pill
+    color: '#b273ff'
+    w: grow
+    onClick:
+      action: run_command
+      value: '[player] eterloja item aura 4'
+  - button: '%orbitloja_aura_5_label%'
+    look: light
+    skin: pill
+    color: '#b273ff'
+    w: grow
+    onClick:
+      action: run_command
+      value: '[player] eterloja item aura 5'
+  - button: '%orbitloja_aura_6_label%'
+    look: light
+    skin: pill
+    color: '#b273ff'
+    w: grow
+    onClick:
+      action: run_command
+      value: '[player] eterloja item aura 6'
+  - button: '%orbitloja_aura_7_label%'
+    look: light
+    skin: pill
+    color: '#b273ff'
+    w: grow
+    onClick:
+      action: run_command
+      value: '[player] eterloja item aura 7'
+  - button: '%orbitloja_aura_8_label%'
+    look: light
+    skin: pill
+    color: '#b273ff'
+    w: grow
+    onClick:
+      action: run_command
+      value: '[player] eterloja item aura 8'
+  - button: '%orbitloja_aura_9_label%'
+    look: light
+    skin: pill
+    color: '#b273ff'
+    w: grow
+    onClick:
+      action: run_command
+      value: '[player] eterloja item aura 9'
+  - button: '%orbitloja_aura_10_label%'
+    look: light
+    skin: pill
+    color: '#b273ff'
+    w: grow
+    onClick:
+      action: run_command
+      value: '[player] eterloja item aura 10'
+  - button: '%orbitloja_aura_11_label%'
+    look: light
+    skin: pill
+    color: '#b273ff'
+    w: grow
+    onClick:
+      action: run_command
+      value: '[player] eterloja item aura 11'
+  - button: '%orbitloja_aura_12_label%'
+    look: light
+    skin: pill
+    color: '#b273ff'
+    w: grow
+    onClick:
+      action: run_command
+      value: '[player] eterloja item aura 12'
+  - button: '%orbitloja_aura_13_label%'
+    look: light
+    skin: pill
+    color: '#b273ff'
+    w: grow
+    onClick:
+      action: run_command
+      value: '[player] eterloja item aura 13'
+  - button: '%orbitloja_aura_14_label%'
+    look: light
+    skin: pill
+    color: '#b273ff'
+    w: grow
+    onClick:
+      action: run_command
+      value: '[player] eterloja item aura 14'
+  - button: '%orbitloja_aura_15_label%'
+    look: light
+    skin: pill
+    color: '#b273ff'
+    w: grow
+    onClick:
+      action: run_command
+      value: '[player] eterloja item aura 15'
+  - button: '%orbitloja_aura_16_label%'
+    look: light
+    skin: pill
+    color: '#b273ff'
+    w: grow
+    onClick:
+      action: run_command
+      value: '[player] eterloja item aura 16'
+  - space: 4
+  - text: 'Clique para comprar, ativar ou remover. Só uma aura por vez.'
+    style: muted
+    align: center
+    scale: 1
+    w: grow
+  - button: 'Voltar'
+    icon: ui:cross
+    color: '#ff5361'
+    look: light
+    skin: pill
+    w: fit
+    onClick:
+      action: run_command
+      value: '[player] eterloja'
+  w: fit
+  h: grow
+  gap: 3
+  pad: 4
+  align: start
+  cross: center
+  surface: dark
+  theme:
+    face: '#292828'
+    accent: '#b273ff'
+contentWidth: 360
+columns: 1
+hideFooter: true
+canCloseWithEscape: true
+pause: false
+showWarning: false
+afterAction: seamless
+drawButtons: false
+buttonPlacement: footer
+nudge:
+  x: 0
+  y: 0
+buttons:
+- id: close
+  label: ''
+  width: 48
+  action: none
+  value: ''
+inputs: []

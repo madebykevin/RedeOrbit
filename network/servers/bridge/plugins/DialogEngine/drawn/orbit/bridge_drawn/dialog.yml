@@ -1,0 +1,288 @@
+# A drawn dialog: Studio's dialog editor document, as YAML.
+# Edit it with /de edit, or by hand here and run /de reload: a changed
+# file is redrawn by Studio (resourcepack.ai), which needs the internet.
+# A clickable piece's command can be Dialog Engine actions, e.g.
+#   value: "[console] give {player} diamond; [message] <green>Here you go"
+title: ' '
+command: bridge-drawn
+style: dialog
+document:
+  column:
+  - row:
+    - row:
+      - icon: item:red_concrete
+        size: 20
+      - column:
+        - text: THE BRIDGE
+          style: heading
+          align: center
+          scale: 1.2
+          w: grow
+        - text: Escolha um modo de jogo
+          style: muted
+          align: center
+          scale: 1
+          w: grow
+        w: grow
+        h: fit
+        gap: 2
+        pad: 0
+        align: center
+        cross: center
+      - icon: item:blue_concrete
+        size: 20
+      w: grow
+      h: fit
+      gap: 4
+      pad: 0
+      align: center
+      cross: center
+    w: grow
+    h: fit
+    gap: 3
+    pad: 4
+    align: start
+    cross: center
+    surface: well
+    name: Cabeçalho
+  - row:
+    - column:
+      - row:
+        - text: 1X1
+          style: heading
+          align: center
+          scale: 1
+          w: grow
+        w: grow
+        h: 13
+        gap: 3
+        pad: 0
+        align: center
+        cross: center
+        surface: head
+        name: Título 1X1
+      - text: Duelo individual
+        style: body
+        align: center
+        scale: 1
+        w: grow
+      - text: '◉ %orbit_bridge_queue_1v1% na fila'
+        style: muted
+        align: center
+        scale: 1
+        w: grow
+      - row:
+        - text: '%orbit_bridge_queue_1v1_player_1%'
+          style: body
+          align: left
+          scale: 1
+          w: grow
+        w: grow
+        h: fit
+        gap: 3
+        pad: 3
+        align: start
+        cross: center
+        surface: well
+        name: Fila 1X1 jogador 1
+        when:
+        - value: '{%orbit_bridge_queue_1v1_player_1%}'
+          is: '!='
+          to: ''
+      - row:
+        - text: '%orbit_bridge_queue_1v1_player_2%'
+          style: body
+          align: left
+          scale: 1
+          w: grow
+        w: grow
+        h: fit
+        gap: 3
+        pad: 3
+        align: start
+        cross: center
+        surface: well
+        name: Fila 1X1 jogador 2
+        when:
+        - value: '{%orbit_bridge_queue_1v1_player_2%}'
+          is: '!='
+          to: ''
+      - button: JOGAR
+        icon: ui:play
+        color: '#2dbe5b'
+        look: raised
+        selected: true
+        w: grow
+        onClick:
+          action: run_command
+          value: '[player] bridge fila 1v1'
+      w: grow
+      h: fit
+      gap: 3
+      pad: 4
+      align: center
+      cross: center
+      surface: sheet
+      name: 1X1
+    - column:
+      - row:
+        - text: 2X2
+          style: heading
+          align: center
+          scale: 1
+          w: grow
+        w: grow
+        h: 13
+        gap: 3
+        pad: 0
+        align: center
+        cross: center
+        surface: head
+        name: Título 2X2
+      - text: Batalha em duplas
+        style: body
+        align: center
+        scale: 1
+        w: grow
+      - text: '◉ %orbit_bridge_queue_2v2% na fila'
+        style: muted
+        align: center
+        scale: 1
+        w: grow
+      - row:
+        - text: '%orbit_bridge_queue_2v2_player_1%'
+          style: body
+          align: left
+          scale: 1
+          w: grow
+        w: grow
+        h: fit
+        gap: 3
+        pad: 3
+        align: start
+        cross: center
+        surface: well
+        name: Fila 2X2 jogador 1
+        when:
+        - value: '{%orbit_bridge_queue_2v2_player_1%}'
+          is: '!='
+          to: ''
+      - row:
+        - text: '%orbit_bridge_queue_2v2_player_2%'
+          style: body
+          align: left
+          scale: 1
+          w: grow
+        w: grow
+        h: fit
+        gap: 3
+        pad: 3
+        align: start
+        cross: center
+        surface: well
+        name: Fila 2X2 jogador 2
+        when:
+        - value: '{%orbit_bridge_queue_2v2_player_2%}'
+          is: '!='
+          to: ''
+      - row:
+        - text: '%orbit_bridge_queue_2v2_player_3%'
+          style: body
+          align: left
+          scale: 1
+          w: grow
+        w: grow
+        h: fit
+        gap: 3
+        pad: 3
+        align: start
+        cross: center
+        surface: well
+        name: Fila 2X2 jogador 3
+        when:
+        - value: '{%orbit_bridge_queue_2v2_player_3%}'
+          is: '!='
+          to: ''
+      - button: JOGAR
+        icon: ui:play
+        color: '#2dbe5b'
+        look: raised
+        selected: true
+        w: grow
+        onClick:
+          action: run_command
+          value: '[player] bridge fila 2v2'
+      w: grow
+      h: fit
+      gap: 3
+      pad: 4
+      align: center
+      cross: center
+      surface: sheet
+      name: 2X2
+    w: grow
+    h: fit
+    gap: 4
+    pad: 0
+    align: start
+    cross: start
+  - row:
+    - text: 'Caso esteja em party, seu companheiro será levado junto com você. Se o modo não aceitar a quantidade de jogadores da sua party, um membro aleatório da party irá com você.'
+      style: muted
+      align: center
+      scale: 1
+      w: grow
+    w: grow
+    h: fit
+    gap: 3
+    pad: 4
+    align: start
+    cross: center
+    surface: well
+    name: Aviso da Party
+  - row:
+    - space: grow
+    - button: Sair da fila
+      icon: ui:exit
+      look: light
+      w: fit
+      onClick:
+        action: run_command
+        value: '[player] bridge sair'
+    - button: Fechar
+      icon: ui:cross
+      color: '#ff5361'
+      look: light
+      w: fit
+      onClick:
+        action: close
+        value: ''
+    - space: grow
+    w: grow
+    h: fit
+    gap: 4
+    pad: 0
+    align: start
+    cross: center
+  w: fit
+  h: fit
+  gap: 4
+  pad: 0
+  align: start
+  cross: start
+  theme:
+    face: '#c6c6c6'
+    accent: '#b273ff'
+contentWidth: 480
+columns: 2
+hideFooter: true
+canCloseWithEscape: true
+pause: true
+showWarning: false
+afterAction: none
+drawButtons: true
+nudge:
+  x: 0
+  y: 0
+buttons: []
+inputs: []

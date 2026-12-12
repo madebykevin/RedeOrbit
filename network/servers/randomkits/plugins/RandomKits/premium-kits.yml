@@ -1,111 +1,142 @@
+# Kits VIP do Random Kits. Cada cargo tem um estilo, uma arma do tema (com o visual do VIP) e um poder fixo.
+# Slots: 1 a 9 = hotbar; 10 a 18 = primeira linha do inventário (aparece na segunda linha da prévia).
+# Campos opcionais de item: name e lore (MiniMessage), enchantments (nível limitado por max-enchantment-level),
+# potion (tipo de poção do Paper: SWIFTNESS, FIRE_RESISTANCE, STRONG_HEALING...).
+# power: id de powers.yml. O poder vai para o primeiro espaço livre do inventário. Sem power, o kit sorteia um.
+# Backups: premium-kits.yml.bak-20261210 (original) e premium-kits.yml.bak-20261210-forte (versão forte).
+# Equilíbrio: melhor que o kit aleatório (ferro/pedra, encantamento até II em 30% dos itens), sem atropelar.
 max-enchantment-level: 2
 kit-cooldown-after-death-seconds: 1800
 reroll-cooldown-seconds: 300
 kits:
+  # ECLIPSE: emboscada. Espada afiada, arco leve e o véu de fumaça para sumir e reaparecer.
   eclipse:
     permission: orbit.nametag.eclipse
+    power: veu-da-fumaca
     items:
-      '1': {material: IRON_SWORD, amount: 1, enchantments: {sharpness: 1}}
-      '2': {material: IRON_AXE, amount: 1}
-      '3': {material: COBBLESTONE, amount: 32}
-      '4': {material: WATER_BUCKET, amount: 1}
-      '5': {material: COBWEB, amount: 4}
-      '6': {material: COOKED_BEEF, amount: 32}
-      '7': {material: BOW, amount: 1, enchantments: {power: 1}}
-      '8': {material: ARROW, amount: 16}
+      '1': {material: IRON_SWORD, name: '<gradient:#FF304F:#791327><bold>Lâmina do Eclipse</bold></gradient>', lore: ['<gray>Corta na sombra.'], enchantments: {sharpness: 1, unbreaking: 2}}
+      '2': {material: IRON_AXE, name: '<gradient:#FF304F:#791327>Machado do Eclipse</gradient>', enchantments: {efficiency: 2}}
+      '3': {material: BOW, enchantments: {power: 1}}
+      '4': {material: WATER_BUCKET}
+      '5': {material: COBWEB, amount: 6}
+      '6': {material: COBBLESTONE, amount: 64}
+      '7': {material: GOLDEN_APPLE, amount: 1}
+      '8': {material: COOKED_BEEF, amount: 24}
+      '10': {material: ARROW, amount: 16}
+      '11': {material: SPLASH_POTION, potion: SWIFTNESS, name: '<aqua>Poção de Fuga', lore: ['<gray>Velocidade para escapar.']}
     armor:
-      boots: {material: CHAINMAIL_BOOTS, enchantments: {protection: 1}}
-      leggings: {material: CHAINMAIL_LEGGINGS}
-      chestplate: {material: IRON_CHESTPLATE}
-      helmet: {material: CHAINMAIL_HELMET}
-    offhand: {material: SHIELD, enchantments: {unbreaking: 1}}
+      helmet: {material: CHAINMAIL_HELMET, enchantments: {protection: 1}}
+      chestplate: {material: IRON_CHESTPLATE, enchantments: {protection: 1}}
+      leggings: {material: IRON_LEGGINGS, enchantments: {protection: 1}}
+      boots: {material: CHAINMAIL_BOOTS, enchantments: {protection: 1, feather_falling: 2}}
+    offhand: {material: SHIELD, enchantments: {unbreaking: 2}}
+
+  # ASTRAL: lanceiro. O Cajado Astral (tridente) volta para a mão; o salto do cometa fecha a distância.
   astral:
     permission: orbit.nametag.astral
+    power: salto-do-cometa
     items:
-      '1': {material: DIAMOND_SWORD, amount: 1, enchantments: {sharpness: 1}}
-      '2': {material: IRON_AXE, amount: 1}
-      '3': {material: STONE, amount: 32}
-      '4': {material: WATER_BUCKET, amount: 1}
+      '1': {material: IRON_SWORD, name: '<gradient:#B44AFF:#562080><bold>Espada Astral</bold></gradient>', enchantments: {sharpness: 1, unbreaking: 2}}
+      '2': {material: TRIDENT, name: '<gradient:#B44AFF:#562080><bold>Cajado Astral</bold></gradient>', lore: ['<gray>Arremesse: ele volta.'], enchantments: {loyalty: 2, impaling: 1}}
+      '3': {material: IRON_AXE, enchantments: {efficiency: 2}}
+      '4': {material: WATER_BUCKET}
       '5': {material: COBWEB, amount: 6}
-      '6': {material: COOKED_BEEF, amount: 32}
-      '7': {material: BOW, amount: 1, enchantments: {power: 1}}
-      '8': {material: ARROW, amount: 24}
-      '9': {material: GOLDEN_APPLE, amount: 1}
+      '6': {material: STONE, amount: 64}
+      '7': {material: GOLDEN_APPLE, amount: 2}
+      '8': {material: COOKED_BEEF, amount: 32}
+      '9': {material: ENDER_PEARL, amount: 1}
     armor:
-      boots: {material: DIAMOND_BOOTS, enchantments: {protection: 1}}
-      leggings: {material: IRON_LEGGINGS, enchantments: {protection: 1}}
-      chestplate: {material: IRON_CHESTPLATE, enchantments: {protection: 1}}
       helmet: {material: DIAMOND_HELMET}
-    offhand: {material: SHIELD, enchantments: {unbreaking: 1}}
+      chestplate: {material: IRON_CHESTPLATE, enchantments: {protection: 1}}
+      leggings: {material: IRON_LEGGINGS, enchantments: {protection: 1}}
+      boots: {material: DIAMOND_BOOTS, enchantments: {feather_falling: 2}}
+    offhand: {material: SHIELD, enchantments: {unbreaking: 2}}
+
+  # QUASAR: atirador. Arco forte com recuo e a mordida do inverno para segurar quem foge.
   quasar:
     permission: orbit.nametag.quasar
+    power: mordida-do-inverno
     items:
-      '1': {material: DIAMOND_SWORD, amount: 1, enchantments: {sharpness: 2}}
-      '2': {material: DIAMOND_AXE, amount: 1, enchantments: {sharpness: 1}}
-      '3': {material: STONE_BRICKS, amount: 32}
-      '4': {material: LAVA_BUCKET, amount: 1}
+      '1': {material: IRON_SWORD, name: '<gradient:#00D5FF:#005368>Espada do Quasar</gradient>', enchantments: {sharpness: 2}}
+      '2': {material: BOW, name: '<gradient:#00D5FF:#005368><bold>Arco do Quasar</bold></gradient>', lore: ['<gray>Disparos que empurram.'], enchantments: {power: 2, punch: 1, unbreaking: 2}}
+      '3': {material: DIAMOND_AXE, enchantments: {efficiency: 2}}
+      '4': {material: WATER_BUCKET}
       '5': {material: COBWEB, amount: 8}
-      '6': {material: COOKED_BEEF, amount: 32}
-      '7': {material: CROSSBOW, amount: 1, enchantments: {quick_charge: 1}}
-      '8': {material: ARROW, amount: 24}
-      '9': {material: GOLDEN_APPLE, amount: 2}
+      '6': {material: STONE_BRICKS, amount: 64}
+      '7': {material: GOLDEN_APPLE, amount: 2}
+      '8': {material: COOKED_BEEF, amount: 32}
+      '10': {material: ARROW, amount: 32}
+      '11': {material: SPECTRAL_ARROW, amount: 8, name: '<yellow>Flechas Marcadoras', lore: ['<gray>Revelam o alvo.']}
     armor:
-      boots: {material: DIAMOND_BOOTS, enchantments: {protection: 1}}
-      leggings: {material: DIAMOND_LEGGINGS, enchantments: {protection: 1}}
-      chestplate: {material: DIAMOND_CHESTPLATE, enchantments: {protection: 1}}
-      helmet: {material: DIAMOND_HELMET, enchantments: {protection: 1}}
-    offhand: {material: SHIELD, enchantments: {unbreaking: 1}}
+      helmet: {material: IRON_HELMET, enchantments: {protection: 1}}
+      chestplate: {material: DIAMOND_CHESTPLATE, enchantments: {projectile_protection: 2}}
+      leggings: {material: IRON_LEGGINGS, enchantments: {protection: 1}}
+      boots: {material: IRON_BOOTS, enchantments: {protection: 1, feather_falling: 2}}
+    offhand: {material: SHIELD, enchantments: {unbreaking: 2}}
+
+  # BLAZAR: fogo. Lâmina e arco em chamas, resistência ao fogo e o coração da fênix para voltar à luta.
   blazar:
     permission: orbit.nametag.blazar
+    power: coracao-da-fenix
     items:
-      '1': {material: DIAMOND_SWORD, amount: 1, enchantments: {sharpness: 2}}
-      '2': {material: DIAMOND_AXE, amount: 1, enchantments: {sharpness: 1}}
-      '3': {material: STONE_BRICKS, amount: 32}
-      '4': {material: LAVA_BUCKET, amount: 1}
-      '5': {material: COBWEB, amount: 8}
-      '6': {material: COOKED_BEEF, amount: 32}
-      '7': {material: BOW, amount: 1, enchantments: {power: 1}}
-      '8': {material: ARROW, amount: 24}
-      '9': {material: GOLDEN_APPLE, amount: 2}
+      '1': {material: DIAMOND_SWORD, name: '<gradient:#FF6A00:#8F1D00><bold>Lâmina Solar</bold></gradient>', lore: ['<gray>Incendeia quem toca.'], enchantments: {sharpness: 1, fire_aspect: 1}}
+      '2': {material: BOW, name: '<gradient:#FF6A00:#8F1D00><bold>Arco do Blazar</bold></gradient>', lore: ['<gray>Flechas em chamas.'], enchantments: {power: 1, flame: 1}}
+      '3': {material: DIAMOND_AXE, enchantments: {efficiency: 2}}
+      '4': {material: LAVA_BUCKET}
+      '5': {material: WATER_BUCKET}
+      '6': {material: STONE_BRICKS, amount: 64}
+      '7': {material: GOLDEN_APPLE, amount: 2}
+      '8': {material: COOKED_BEEF, amount: 32}
+      '10': {material: ARROW, amount: 24}
+      '11': {material: POTION, amount: 1, potion: LONG_FIRE_RESISTANCE, name: '<gold>Poção Ígnea', lore: ['<gray>Imune ao fogo.']}
+      '12': {material: COBWEB, amount: 6}
     armor:
-      boots: {material: DIAMOND_BOOTS, enchantments: {protection: 1, feather_falling: 1}}
-      leggings: {material: DIAMOND_LEGGINGS, enchantments: {protection: 1}}
+      helmet: {material: IRON_HELMET, enchantments: {protection: 1}}
       chestplate: {material: DIAMOND_CHESTPLATE, enchantments: {protection: 1, thorns: 1}}
-      helmet: {material: DIAMOND_HELMET, enchantments: {protection: 1}}
-    offhand: {material: SHIELD, enchantments: {unbreaking: 1}}
+      leggings: {material: IRON_LEGGINGS, enchantments: {fire_protection: 2}}
+      boots: {material: IRON_BOOTS, enchantments: {protection: 1, feather_falling: 2}}
+    offhand: {material: SHIELD, enchantments: {unbreaking: 2}}
+
+  # HYPERNOVA: impacto. Maça com cargas de vento para subir e cair com tudo; chuva de meteoros.
   hypernova:
     permission: orbit.nametag.hypernova
+    power: chuva-de-meteoros
     items:
-      '1': {material: DIAMOND_SWORD, amount: 1, enchantments: {sharpness: 2, unbreaking: 1}}
-      '2': {material: DIAMOND_AXE, amount: 1, enchantments: {sharpness: 1}}
-      '3': {material: STONE_BRICKS, amount: 32}
-      '4': {material: LAVA_BUCKET, amount: 1}
-      '5': {material: COBWEB, amount: 9}
-      '6': {material: COOKED_BEEF, amount: 32}
-      '7': {material: CROSSBOW, amount: 1, enchantments: {quick_charge: 1, piercing: 1}}
-      '8': {material: ARROW, amount: 28}
-      '9': {material: GOLDEN_APPLE, amount: 2}
+      '1': {material: DIAMOND_SWORD, name: '<gradient:#FF3D81:#7D1BFF>Espada Hypernova</gradient>', enchantments: {unbreaking: 2}}
+      '2': {material: MACE, name: '<gradient:#FF3D81:#7D1BFF><bold>Maça Hypernova</bold></gradient>', lore: ['<gray>Quanto maior a queda,', '<gray>maior o estrago.'], enchantments: {density: 1, wind_burst: 1}}
+      '3': {material: WIND_CHARGE, amount: 8, name: '<white>Carga de Vento', lore: ['<gray>Suba e caia com a maça.']}
+      '4': {material: DIAMOND_AXE, enchantments: {efficiency: 2}}
+      '5': {material: WATER_BUCKET}
+      '6': {material: COBWEB, amount: 8}
+      '7': {material: STONE_BRICKS, amount: 64}
+      '8': {material: GOLDEN_APPLE, amount: 2}
+      '9': {material: COOKED_BEEF, amount: 32}
     armor:
-      boots: {material: DIAMOND_BOOTS, enchantments: {protection: 2, feather_falling: 1}}
-      leggings: {material: DIAMOND_LEGGINGS, enchantments: {protection: 1}}
-      chestplate: {material: DIAMOND_CHESTPLATE, enchantments: {protection: 2}}
-      helmet: {material: DIAMOND_HELMET, enchantments: {protection: 1, respiration: 1}}
-    offhand: {material: SHIELD, enchantments: {unbreaking: 1}}
+      helmet: {material: DIAMOND_HELMET, enchantments: {protection: 1}}
+      chestplate: {material: DIAMOND_CHESTPLATE, enchantments: {protection: 1}}
+      leggings: {material: IRON_LEGGINGS, enchantments: {protection: 1}}
+      boots: {material: IRON_BOOTS, enchantments: {protection: 1, feather_falling: 2}}
+    offhand: {material: SHIELD, enchantments: {unbreaking: 2}}
+
+  # OBLIVION: o mais completo. Diamante inteiro, cura em poção, pérolas e a troca de destino.
   oblivion:
     permission: orbit.nametag.oblivion
+    power: troca-de-destino
     items:
-      '1': {material: DIAMOND_SWORD, amount: 1, enchantments: {sharpness: 2, unbreaking: 1}}
-      '2': {material: DIAMOND_AXE, amount: 1, enchantments: {sharpness: 1}}
-      '3': {material: STONE_BRICKS, amount: 32}
-      '4': {material: LAVA_BUCKET, amount: 1}
-      '5': {material: COBWEB, amount: 10}
-      '6': {material: COOKED_BEEF, amount: 32}
-      '7': {material: BOW, amount: 1, enchantments: {power: 2}}
-      '8': {material: ARROW, amount: 32}
-      '9': {material: GOLDEN_APPLE, amount: 2}
+      '1': {material: DIAMOND_SWORD, name: '<gradient:#FFBF00:#805F00><bold>Lâmina do Oblivion</bold></gradient>', lore: ['<gray>A última coisa que veem.'], enchantments: {sharpness: 2, unbreaking: 2}}
+      '2': {material: DIAMOND_AXE, name: '<gradient:#FFBF00:#805F00>Machado do Oblivion</gradient>', enchantments: {efficiency: 2}}
+      '3': {material: BOW, name: '<gradient:#FFBF00:#805F00>Arco do Oblivion</gradient>', enchantments: {power: 1, infinity: 1}}
+      '4': {material: WATER_BUCKET}
+      '5': {material: COBWEB, amount: 8}
+      '6': {material: STONE_BRICKS, amount: 64}
+      '7': {material: GOLDEN_APPLE, amount: 3}
+      '8': {material: COOKED_BEEF, amount: 32}
+      '9': {material: ENDER_PEARL, amount: 2}
+      '10': {material: ARROW, amount: 1}
+      '11': {material: SPLASH_POTION, amount: 2, potion: HEALING, name: '<red>Poção de Cura', lore: ['<gray>Cura instantânea.']}
     armor:
-      boots: {material: DIAMOND_BOOTS, enchantments: {protection: 2}}
-      leggings: {material: DIAMOND_LEGGINGS, enchantments: {protection: 2}}
+      helmet: {material: DIAMOND_HELMET, enchantments: {protection: 1}}
       chestplate: {material: DIAMOND_CHESTPLATE, enchantments: {protection: 2}}
-      helmet: {material: DIAMOND_HELMET, enchantments: {protection: 2}}
-    offhand: {material: SHIELD, enchantments: {unbreaking: 1}}
+      leggings: {material: DIAMOND_LEGGINGS, enchantments: {protection: 1}}
+      boots: {material: DIAMOND_BOOTS, enchantments: {protection: 1, feather_falling: 2}}
+    offhand: {material: SHIELD, enchantments: {unbreaking: 3}}
